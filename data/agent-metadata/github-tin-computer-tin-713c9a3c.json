@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tin-computer-tin-713c9a3c",
+  "links": {
+    "docs": "https://github.com/tin-computer/tin/blob/637dba607563efdc58e183469f83d00248a73fe4/README.md"
+  },
+  "repository": {
+    "databaseId": 1373890722,
+    "defaultBranch": "main",
+    "commit": "637dba607563efdc58e183469f83d00248a73fe4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:41.219599+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22marketing%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"marketing\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      13,
+      79,
+      96
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 173,
+    "pushedAt": "2026-12-09T20:43:06Z",
+    "sampledAt": "2026-12-09T22:48:41.219599+00:00",
+    "release": null
+  }
+}

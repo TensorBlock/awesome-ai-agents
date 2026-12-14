@@ -1,0 +1,60 @@
+{
+  "id": "github-carsonscott-openagent-99b19652",
+  "name": "CarsonScott/OpenAgent",
+  "description": "An agent library for systems of nested automata.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 23
+  },
+  "links": {
+    "primary": "https://github.com/CarsonScott/OpenAgent",
+    "repo": "https://github.com/CarsonScott/OpenAgent",
+    "docs": "https://github.com/CarsonScott/OpenAgent/blob/09985fc45c0efa7fffa8a15127a0e7f48d5de30d/README.md"
+  },
+  "repository": {
+    "databaseId": 86055725,
+    "defaultBranch": "master",
+    "commit": "09985fc45c0efa7fffa8a15127a0e7f48d5de30d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:04.553268+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      1
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 41,
+    "pushedAt": "2017-04-10T12:40:41Z",
+    "sampledAt": "2026-12-09T22:46:04.553268+00:00",
+    "release": null
+  }
+}

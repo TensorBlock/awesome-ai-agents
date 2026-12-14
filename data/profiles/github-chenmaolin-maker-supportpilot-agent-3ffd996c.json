@@ -1,0 +1,66 @@
+{
+  "id": "github-chenmaolin-maker-supportpilot-agent-3ffd996c",
+  "name": "Chenmaolin-maker/supportpilot-agent",
+  "description": "Customer-support agent with order and ticket tools, knowledge retrieval, human approval, and evaluation workflows.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/Chenmaolin-maker/supportpilot-agent",
+    "repo": "https://github.com/Chenmaolin-maker/supportpilot-agent",
+    "docs": "https://github.com/Chenmaolin-maker/supportpilot-agent/blob/56f11b2c2bda2b31b7b6c26cbd6a72d5cf3fdc2c/README.md"
+  },
+  "repository": {
+    "databaseId": 1363637555,
+    "defaultBranch": "main",
+    "commit": "56f11b2c2bda2b31b7b6c26cbd6a72d5cf3fdc2c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:07.015905+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary README explicitly documents tool-calling business actions and human approval",
+    "evidenceLines": [
+      3,
+      9,
+      13,
+      14,
+      15,
+      16,
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 20,
+    "pushedAt": "2026-09-10T12:27:07Z",
+    "sampledAt": "2026-12-09T22:46:07.015905+00:00",
+    "release": null
+  }
+}

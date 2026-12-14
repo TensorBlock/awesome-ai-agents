@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-damianvtran-local-operator-caf40ccc",
+  "links": {
+    "docs": "https://github.com/damianvtran/local-operator/blob/f284194c8083e7fe6f98c9515abbfd1cd2113b5b/README.md",
+    "homepage": "https://local-operator.com"
+  },
+  "repository": {
+    "databaseId": 922327641,
+    "defaultBranch": "main",
+    "commit": "f284194c8083e7fe6f98c9515abbfd1cd2113b5b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:15.300828+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 235,
+    "pushedAt": "2026-12-09T22:40:55Z",
+    "sampledAt": "2026-12-09T22:46:15.300828+00:00",
+    "release": {
+      "tagName": "v0.118.41",
+      "publishedAt": "2026-12-09T21:15:40Z"
+    }
+  }
+}

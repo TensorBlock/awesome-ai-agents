@@ -1,0 +1,60 @@
+{
+  "id": "github-rowboatlabs-rowboat-187bdd24",
+  "name": "rowboatlabs/rowboat",
+  "description": "Your agent team, in one group chat.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 258
+  },
+  "links": {
+    "primary": "https://github.com/rowboatlabs/rowboat",
+    "repo": "https://github.com/rowboatlabs/rowboat",
+    "docs": "https://github.com/rowboatlabs/rowboat/blob/85940ad884f708ceee724f11e596f57aa3af62de/README.md",
+    "homepage": "https://www.rowboatlabs.com"
+  },
+  "repository": {
+    "databaseId": 916009087,
+    "defaultBranch": "main",
+    "commit": "85940ad884f708ceee724f11e596f57aa3af62de",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:37.979337+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L139",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "agent团队群聊应用"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 18361,
+    "pushedAt": "2026-12-09T17:21:02Z",
+    "sampledAt": "2026-12-09T22:05:37.979337+00:00",
+    "release": {
+      "tagName": "v1.1.4",
+      "publishedAt": "2026-12-08T17:05:47Z"
+    }
+  }
+}

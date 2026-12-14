@@ -1,0 +1,58 @@
+{
+  "id": "github-regent-vcs-re-gent-c965e25c",
+  "name": "regent-vcs/re_gent",
+  "description": "Version control for AI agents — track what your agent did, blame any line to a prompt, inspect any step.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 83
+  },
+  "links": {
+    "primary": "https://github.com/regent-vcs/re_gent",
+    "repo": "https://github.com/regent-vcs/re_gent",
+    "docs": "https://github.com/regent-vcs/re_gent/blob/14e9831447033a50d19407012808be47d7fb3ad1/README.md"
+  },
+  "repository": {
+    "databaseId": 1225427533,
+    "defaultBranch": "main",
+    "commit": "14e9831447033a50d19407012808be47d7fb3ad1",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:36.875575+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L219",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 808,
+    "pushedAt": "2026-11-11T08:07:32Z",
+    "sampledAt": "2026-12-09T22:05:36.875575+00:00",
+    "release": {
+      "tagName": "v1.1.0",
+      "publishedAt": "2026-06-01T07:07:18Z"
+    }
+  }
+}

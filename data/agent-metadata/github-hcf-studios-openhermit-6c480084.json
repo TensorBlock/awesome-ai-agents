@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-hcf-studios-openhermit-6c480084",
+  "links": {
+    "docs": "https://github.com/HCF-STUDIOS/openhermit/blob/eb4b4b19874802b9775ab5a232af33793c5b9fc9/README.md",
+    "homepage": "https://openhermit.ai"
+  },
+  "repository": {
+    "databaseId": 1175350548,
+    "defaultBranch": "main",
+    "commit": "eb4b4b19874802b9775ab5a232af33793c5b9fc9",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:02.421483+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L99",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 89,
+    "pushedAt": "2026-11-23T11:02:57Z",
+    "sampledAt": "2026-12-09T22:05:02.421483+00:00",
+    "release": null
+  }
+}

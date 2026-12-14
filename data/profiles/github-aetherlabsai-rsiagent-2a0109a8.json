@@ -1,0 +1,60 @@
+{
+  "id": "github-aetherlabsai-rsiagent-2a0109a8",
+  "name": "AetherLabsAI/RSIAgent",
+  "description": "Coordinates agents that explore unfamiliar environments and reuse what they learn from earlier runs.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 12
+  },
+  "links": {
+    "primary": "https://github.com/AetherLabsAI/RSIAgent",
+    "repo": "https://github.com/AetherLabsAI/RSIAgent",
+    "docs": "https://github.com/AetherLabsAI/RSIAgent/blob/88d1486a067afcdfea9c0f29d79f39eac4ea886a/README.md"
+  },
+  "repository": {
+    "databaseId": 1367897629,
+    "defaultBranch": "main",
+    "commit": "88d1486a067afcdfea9c0f29d79f39eac4ea886a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.046021+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      50
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 632,
+    "pushedAt": "2026-11-23T01:02:51Z",
+    "sampledAt": "2026-12-09T22:45:36.046021+00:00",
+    "release": null
+  }
+}

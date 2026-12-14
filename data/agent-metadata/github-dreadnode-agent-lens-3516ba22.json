@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dreadnode-agent-lens-3516ba22",
+  "links": {
+    "docs": "https://github.com/dreadnode/agent-lens/blob/9eab2b0ca729947cbfed3ecd8cab3f45521447cf/README.md",
+    "homepage": "https://dreadnode.github.io/agent-lens/"
+  },
+  "repository": {
+    "databaseId": 1185529623,
+    "defaultBranch": "main",
+    "commit": "9eab2b0ca729947cbfed3ecd8cab3f45521447cf",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:25.853619+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 117,
+    "pushedAt": "2026-06-19T01:05:54Z",
+    "sampledAt": "2026-12-09T22:46:25.853619+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "github-joonspk-research-generative-agents-7db8bdcf",
+  "name": "joonspk-research/generative_agents",
+  "description": "Research simulation of generative agents that remember, plan, and interact within a shared game environment.",
+  "category": "Games & Simulation",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/games--simulation.md",
+    "line": 20
+  },
+  "links": {
+    "primary": "https://github.com/joonspk-research/generative_agents",
+    "repo": "https://github.com/joonspk-research/generative_agents",
+    "docs": "https://github.com/joonspk-research/generative_agents/blob/fe05a71d3e4ed7d10bf68aa4eda6dd995ec070f4/README.md"
+  },
+  "repository": {
+    "databaseId": 669727723,
+    "defaultBranch": "main",
+    "commit": "fe05a71d3e4ed7d10bf68aa4eda6dd995ec070f4",
+    "archived": false,
+    "isFork": false,
+    "language": null
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.568686+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L656",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "README identifies simulation implementation under reverie and environment, rather than conventional src directories",
+    "evidenceLines": [
+      9,
+      15,
+      50,
+      52
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 22469,
+    "pushedAt": "2024-08-05T21:38:56Z",
+    "sampledAt": "2026-12-09T22:05:07.568686+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,84 @@
+## 🏥 Healthcare & Life Sciences
+
+Explore biomedical literature, analyze health data and support clinical workflows. [All categories](../README.md#browse-by-category) · [Submit a project](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml)
+
+Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
+
+- [2023Anita/MedicalAI-Platform](https://github.com/2023Anita/MedicalAI-Platform): Medical analysis platform where orchestrator, imaging, laboratory and history agents analyze multimodal data and generate reports.
+- [abhigyanpatwari/Medical-Research-Assistant](https://github.com/abhigyanpatwari/Medical-Research-Assistant): Coordinates research agents to answer medical questions and refine responses based on user feedback.
+- [Ahmadgatany/drug-discovery-rag-agent](https://github.com/Ahmadgatany/drug-discovery-rag-agent): Combines knowledge graphs, literature search and web retrieval for drug discovery research.
+- [alexander2618/MedLA](https://github.com/alexander2618/MedLA): The official code base for paper AAAI2026.
+- [alibaba-damo-academy/MedVR](https://github.com/alibaba-damo-academy/MedVR): ICLR'26 MedVR: Annotation-Free Medical Visual Reasoning via Agentic Reinforcement Learning.
+- [alicelee1/ad_care](https://github.com/alicelee1/ad_care): a multi agent system for detecting ad.
+- [AQ-MedAI/MedResearcher-R1](https://github.com/AQ-MedAI/MedResearcher-R1): MedResearcher-R1 is a deep research agent for medical scenarios, built on a knowledge-informed trajectory synthesis framework.
+- [asanmateu/medgraph-ai](https://github.com/asanmateu/medgraph-ai): Healthcare RAG agent with Neo4j knowledge graphs - Query medical data using LangChain, FastAPI & Streamlit.
+- [bcefghj/medical-multi-agent-system](https://github.com/bcefghj/medical-multi-agent-system): Interview-oriented clinical decision support pipeline of intake, diagnosis, treatment, coding and audit agents in Python, Java and Go.
+- [BlueZeros/ReflecTool](https://github.com/BlueZeros/ReflecTool): Benchmark, Toolbox, and Reflection-based Method for Clinical Agent.
+- [bowang-lab/MedRAX](https://github.com/bowang-lab/MedRAX): MedRAX: Medical Reasoning Agent for Chest X-ray - ICML 2025.
+- [cong-lab/crispr-gpt-pub](https://github.com/cong-lab/crispr-gpt-pub): LLM agent system that plans and automates CRISPR gene-editing experiment design using planner, executor, user-proxy agents and external tools.
+- [constantjxyz/KERAP](https://github.com/constantjxyz/KERAP): Code repo for paper "KERAP: A Knowledge-Enhanced Reasoning Approach for Accurate Zero-shot Diagnosis Prediction Using Multi-agent LLMs".
+- [CUHK-AIM-Group/MedSAM-Agent](https://github.com/CUHK-AIM-Group/MedSAM-Agent): MedSAM-Agent: Empowering Interactive Medical Image Segmentation with Multi-turn Agentic Reinforcement Learning.
+- [dungnotnull/smart-parenting-companion-agent](https://github.com/dungnotnull/smart-parenting-companion-agent): AI companion answering parenting questions from peer-reviewed pediatric research, matched to a child's developmental stage.
+- [eltzanis/mAIstro](https://github.com/eltzanis/mAIstro): A multi-agent framework for autonomous end-to-end development of radiomics and deep learning models for medical imaging.
+- [eth-medical-ai-lab/rad-agent](https://github.com/eth-medical-ai-lab/rad-agent): RadAgent: A tool-using AI agent for stepwise interpretation of chest computed tomography.
+- [fqhank/UCAgents](https://github.com/fqhank/UCAgents): UCAgents: Unidirectional Convergence for Visual Evidence Anchored Multi-Agent Medical Decision-Making.
+- [FudanDISC/PIORS](https://github.com/FudanDISC/PIORS): Research code for an LLM-based outpatient reception nurse integrated with hospital information systems, plus a multi-agent medical scenario simulation.
+- [gersteinlab/MedAgents](https://github.com/gersteinlab/MedAgents): ACL 2024 Findings MedAgents: Large Language Models as Collaborators for Zero-shot Medical Reasoning.
+- [geteff1/Multi-agent-conversation-for-disease-diagnosis](https://github.com/geteff1/Multi-agent-conversation-for-disease-diagnosis): This depository introduces a multi-agent conversation framework which facilitates in depth conversation among LLMs for complex disease diagnosis.
+- [Hadi-Hsn/CareConnect](https://github.com/Hadi-Hsn/CareConnect): Full-stack healthcare logistics assistant where an OpenAI function-calling agent orchestrates tools and RAG lookups for patients.
+- [hoon-ock/AgentD](https://github.com/hoon-ock/AgentD): llm agent for drug discovery.
+- [HougeLangley/MediCareAI-Agent](https://github.com/HougeLangley/MediCareAI-Agent): Multi-Agent Autonomous Medical Collaboration System.
+- [HovChen/Aegle](https://github.com/HovChen/Aegle): ACL 2026 Findings Beyond the Individual: Virtualizing Multi-Disciplinary Reasoning for Clinical Intake via Collaborative Agents.
+- [ImYangC7/LungNoduleAgent](https://github.com/ImYangC7/LungNoduleAgent): AAAI 2026 LungNoduleAgent: A Collaborative Multi-Agent System for Precision Diagnosis of Lung Nodules.
+- [Institute4FutureHealth/CHA](https://github.com/Institute4FutureHealth/CHA): Conversational Health Agents: A Personalized LLM-powered Agent Framework.
+- [IzzetYoung/CAMI](https://github.com/IzzetYoung/CAMI): Official Implementation of Motivational Interviewing Counselor Agent for Paper CAMI: A Counselor Agent Supporting Motivational Interviewing through State Inference and Topic Exploration.
+- [j-frei/Infherno](https://github.com/j-frei/Infherno): End-to-end agent to transform unstructured clinical notes into structured FHIR data (EACL 2026).
+- [JarvisUSTC/DoctorAgent-RL](https://github.com/JarvisUSTC/DoctorAgent-RL): DoctorAgent-RL: A Multi-Agent Collaborative Reinforcement Learning System for Multi-Turn Clinical Dialogue.
+- [jihyechoi77/malade](https://github.com/jihyechoi77/malade): Repository for the paper "MALADE: Orchestration of LLM-powered Agents with Retrieval Augmented Generation for Pharmacovigilance".
+- [JINGEWU/BioMedAgent](https://github.com/JINGEWU/BioMedAgent): BioMedAgent reproduction - Multi-agent LLM framework for biomedical data analysis.
+- [jinlab-imvr/MedAgent-Pro](https://github.com/jinlab-imvr/MedAgent-Pro): 2026 ICLR The official code for MedAgent_Pro.
+- [KaiChenNJ/MDTeamGPT](https://github.com/KaiChenNJ/MDTeamGPT): Multi-agent framework for medical multidisciplinary team consultations using LangGraph, with specialists calling web search and PubMed tools.
+- [kyle103/medical_agent](https://github.com/kyle103/medical_agent): Personal health assistant with agents for drug interaction checks, lab report reading and medication records, without diagnosis.
+- [ldi-kyunghee/TrustEHRAgent](https://github.com/ldi-kyunghee/TrustEHRAgent): Research code for a confidence-aware LLM agent with step-wise confidence estimation for clinical question answering on electronic health records.
+- [liu-shiqiang/CellAgent](https://github.com/liu-shiqiang/CellAgent): Multi-agent LLM framework automating single-cell RNA sequencing analysis through Planner, Executor, and Evaluator roles.
+- [liutj9/ComPeer](https://github.com/liutj9/ComPeer): A Generative Agent for Proactive Peer support.
+- [longyaoyoudu/Multilevel_Decomposition_Medical_Agent](https://github.com/longyaoyoudu/Multilevel_Decomposition_Medical_Agent): Disease-centered medical knowledge graph QA system with rule-based and LLM-RAG engines, multi-path recall and reranking.
+- [LucZot/veritas](https://github.com/LucZot/veritas): VERITAS: A Multi-Agent Co-Scientist for Verifiable Image-Derived Hypothesis Testing.
+- [LumaLabAI/MESHAgents](https://github.com/LumaLabAI/MESHAgents): Official implementation of “Multi-Agent Reasoning for Cardiovascular Imaging Phenotype Analysis” (MICCAI 2025).
+- [MAGIC-AI4Med/Deep-DxSearch](https://github.com/MAGIC-AI4Med/Deep-DxSearch): An agentic RL framework to enhance retreival-augmented reasoning in Diagnostic Policy.
+- [MAGIC-AI4Med/M3Builder](https://github.com/MAGIC-AI4Med/M3Builder): The official codes for "M^3Builder: A Multi-Agent System for Automated Machine Learning in Medical Imaging".
+- [malavikhasudarshan/Multi-Agent-Patient-Letter-Generation](https://github.com/malavikhasudarshan/Multi-Agent-Patient-Letter-Generation): Patient Letter Generation.
+- [MAXNORM8650/MedAgentSim](https://github.com/MAXNORM8650/MedAgentSim): MedAgentSim: Self-Evolving Multi-Agent Simulations for Realistic Clinical Interactions, MICCAI 2025 (oral and early accepted).
+- [mims-harvard/ATHENA](https://github.com/mims-harvard/ATHENA): ATHENA-R1: AI agent for treatment reasoning over a biomedical tool universe.
+- [mims-harvard/KGARevion](https://github.com/mims-harvard/KGARevion): KGARevion: AI Agent for Knowledge-Intensive Biomedical QA.
+- [mims-harvard/TxAgent](https://github.com/mims-harvard/TxAgent): TxAgent: An AI Agent for Therapeutic Reasoning Across a Universe of Tools.
+- [mitmedialab/MDAgents](https://github.com/mitmedialab/MDAgents): Official implementation for NeurIPS'24 paper: MDAgents: An Adaptive Collaboration of LLMs for Medical Decision-Making.
+- [ncbi-nlp/GeneAgent](https://github.com/ncbi-nlp/GeneAgent): The code for gene set analysis by accessing domain databases.
+- [NimaFathi/AURA](https://github.com/NimaFathi/AURA): Research medical imaging agent that uses an LLM to select and orchestrate segmentation, VQA and pathology-detection tools for image explanation.
+- [NJU-RL/MA-RAG](https://github.com/NJU-RL/MA-RAG): ICML 2026 Official codebase for From Conflict to Consensus: Boosting Medical Reasoning via Multi-Round Agentic RAG.
+- [PKU-AICare/ConfAgents](https://github.com/PKU-AICare/ConfAgents): ConfAgents: A Conformal-Guided Multi-Agent Framework for Cost-Efficient Medical Diagnosis.
+- [PKU-AICare/EHRFlow](https://github.com/PKU-AICare/EHRFlow): Multi-agent system with planning, tool, code and review agents that decompose and execute tasks using a healthcare tool bank.
+- [Schuture/Meissa](https://github.com/Schuture/Meissa): Meissa is a multi-modal medical agent, built on trajectory-based agentic behavior distillation framework.
+- [sci-m-wang/AnnaAgent](https://github.com/sci-m-wang/AnnaAgent): Dynamic evolution agent system with multi-session memory for realistic seeker simulation in psychological counseling.
+- [SDH-Lab/Evo-RAD](https://github.com/SDH-Lab/Evo-RAD): Code of "Evo-RAD: Navigating Rare Retinal Disease Diagnosis via Self-Evolving Agentic Retrieval".
+- [som-shahlab/opt-paradox](https://github.com/som-shahlab/opt-paradox): Research code comparing single-agent and multi-agent clinical diagnosis systems with separate models for information gathering, interpretation and diagnosis.
+- [souvikmajumder26/Multi-Agent-Medical-Assistant](https://github.com/souvikmajumder26/Multi-Agent-Medical-Assistant): ⚕️GenAI powered multi-agentic medical diagnostics and healthcare research assistance chatbot. 🏥 Designed for healthcare professionals, researchers and patients.
+- [tamashi486/Medical-Qwen-Agents](https://github.com/tamashi486/Medical-Qwen-Agents): Medical domain system on Qwen3-32B spanning SFT and DPO alignment, hybrid-retrieval RAG, a reflective agent and vLLM inference.
+- [The-Swarm-Corporation/MedicalCoderSwarm](https://github.com/The-Swarm-Corporation/MedicalCoderSwarm): A production-grade multi-agent system for comprehensive medical diagnosis and coding using specialized AI agents.
+- [The-Swarm-Corporation/radiology-swarm](https://github.com/The-Swarm-Corporation/radiology-swarm): Demonstrates how multiple agents can analyze radiology images and draft findings in sequence.
+- [TruhnLab/Contrastive-Agent-Reasoning](https://github.com/TruhnLab/Contrastive-Agent-Reasoning): MICCAI'26 Can Agents Distinguish Visually Hard-to-Separate Diseases in a Zero-Shot Setting? A Pilot Study.
+- [uheal/IMAS](https://github.com/uheal/IMAS): Agentic medical assistant system using fine-tuned healthcare LLMs to support Community Health Workers in rural areas.
+- [UnderstandingImage-Group/EgoMed-Agent](https://github.com/UnderstandingImage-Group/EgoMed-Agent): Code for “Understanding From Human Perspective: A Multi-agent System for Interactive Egocentric Medical Image Segmentation”.
+- [uni-medical/MedSegAgent](https://github.com/uni-medical/MedSegAgent): IEEE JBHI 2026 | MedSegAgent: A Universal and Scalable Multi-Agent System for Instructive Medical Image Segmentation.
+- [Wangyixinxin/MMedAgent](https://github.com/Wangyixinxin/MMedAgent): Learning to Use Medical Tools with Multi-modal Agent.
+- [Wenchuan-Zhang/Patho-AgenticRAG](https://github.com/Wenchuan-Zhang/Patho-AgenticRAG): AAAI-2026 Patho-AgenticRAG: Towards Multimodal Agentic Retrieval-Augmented Generation for Pathology VLMs via Reinforcement Learning.
+- [wisdom-pan/Agent_Hospital](https://github.com/wisdom-pan/Agent_Hospital): Simulates doctor agents questioning patients, ordering examinations, and diagnosing, with an attending physician grading them.
+- [Wxysnx/CTAnalyticsAgent](https://github.com/Wxysnx/CTAnalyticsAgent): Multi-agent project combining CT image analysis and medical document retrieval to draft reports.
+- [XinhengLyu/WSI-Agents](https://github.com/XinhengLyu/WSI-Agents): AutoGen-based multi-agent system for whole slide image analysis, routing questions to morphology, diagnosis, treatment and report agents with verification.
+- [yczhou001/MAM](https://github.com/yczhou001/MAM): MAM: ModularMulti-Agent Framework for Multi-Modal Medical Diagnosis via Role-Specialized Collaboration.
+- [yf-he/EvoClinician](https://github.com/yf-he/EvoClinician): EvoClinician: A Self-Evolving Agent for Multi-Turn Medical Diagnosis via Test-Time Evolutionary Learning.
+- [yhzhu99/HealthFlow](https://github.com/yhzhu99/HealthFlow): npj Digital Medicine 2026 HealthFlow: Automating electronic health record analysis via a strategically self-evolving multi-agent framework.
+- [ys-feng/PASS](https://github.com/ys-feng/PASS): Multimodal agentic framework for chest X-ray reasoning that samples tool workflows from an agentic supernet with a probabilistic controller.
+- [zatpds/drugagent](https://github.com/zatpds/drugagent): Multi-agent LLM system for drug-target interaction prediction, with coordinator, ML prediction, knowledge graph, search and reasoning agents.
+- [zhenxianglance/medagent-cdr-agent](https://github.com/zhenxianglance/medagent-cdr-agent): A medagent for CDR selection and execution.
+- [laigit-dot/ai-voice-agent](https://github.com/laigit-dot/ai-voice-agent): Voice-based healthcare prototype with LangGraph workflows for patient intake and triage.

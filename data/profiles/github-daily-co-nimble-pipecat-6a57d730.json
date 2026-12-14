@@ -1,0 +1,80 @@
+{
+  "id": "github-daily-co-nimble-pipecat-6a57d730",
+  "name": "daily-co/nimble-pipecat",
+  "description": "Voice-agent reference implementation combining Pipecat tool calling with NVIDIA NIM language and speech models.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 43
+  },
+  "links": {
+    "primary": "https://github.com/daily-co/nimble-pipecat",
+    "repo": "https://github.com/daily-co/nimble-pipecat",
+    "docs": "https://github.com/daily-co/nimble-pipecat/blob/aeddeb2ca914875a8e3d4889d1a7a8f3a7a242a4/README.md"
+  },
+  "repository": {
+    "databaseId": 902556426,
+    "defaultBranch": "main",
+    "commit": "aeddeb2ca914875a8e3d4889d1a7a8f3a7a242a4",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:15.299780+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "voice"
+        ],
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:03.449842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:44:31.095707+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Voice-agent reference implementation combining Pipecat tool calling with NVIDIA NIM language and speech models.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/daily-co/nimble-pipecat/blob/aeddeb2ca914875a8e3d4889d1a7a8f3a7a242a4/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "001-hello-pipecat-nim.py",
+        "blobSha": "ad8eb1f92081aae9ae6d4d467098e9c344de34b8",
+        "lines": [
+          83,
+          120,
+          146
+        ],
+        "url": "https://github.com/daily-co/nimble-pipecat/blob/aeddeb2ca914875a8e3d4889d1a7a8f3a7a242a4/001-hello-pipecat-nim.py"
+      }
+    ],
+    "verificationIndex": 166
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

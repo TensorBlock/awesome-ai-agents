@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-openmoss-swe-bench-science-e8d3684b",
+  "links": {
+    "docs": "https://github.com/OpenMOSS/SWE-bench-Science/blob/08cea5a2ff7f56252de8658a75a4144c18a6c946/README.md",
+    "homepage": "https://swescience.github.io/"
+  },
+  "repository": {
+    "databaseId": 1333969048,
+    "defaultBranch": "main",
+    "commit": "08cea5a2ff7f56252de8658a75a4144c18a6c946",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:56.185805+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      15,
+      43,
+      69
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 88,
+    "pushedAt": "2026-10-01T15:54:12Z",
+    "sampledAt": "2026-12-09T22:47:56.185805+00:00",
+    "release": null
+  }
+}

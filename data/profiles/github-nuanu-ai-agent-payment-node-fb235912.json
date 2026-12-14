@@ -1,0 +1,64 @@
+{
+  "id": "github-nuanu-ai-agent-payment-node-fb235912",
+  "name": "nuanu-ai/agent-payment-node",
+  "description": "Agent Payment Node (APN): open-source local-first payment runtime and MCP server for AI agents. x402, USDC, EVM, Solana, TRON.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 131
+  },
+  "links": {
+    "primary": "https://github.com/nuanu-ai/agent-payment-node",
+    "repo": "https://github.com/nuanu-ai/agent-payment-node",
+    "docs": "https://github.com/nuanu-ai/agent-payment-node/blob/1b61c87bb6d9854d1df7bb3f2f39e34153ff34c2/README.md",
+    "homepage": "https://agentpaymentnode.com"
+  },
+  "repository": {
+    "databaseId": 1349176124,
+    "defaultBranch": "main",
+    "commit": "1b61c87bb6d9854d1df7bb3f2f39e34153ff34c2",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:27.589172+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L373",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 41,
+    "pushedAt": "2026-12-07T18:38:11Z",
+    "sampledAt": "2026-12-09T22:05:27.589172+00:00",
+    "release": {
+      "tagName": "v0.5.118",
+      "publishedAt": "2026-11-25T06:33:23Z"
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "github-station-sciences-bot-crossing-7ff30693",
+  "name": "Station-Sciences/bot-crossing",
+  "description": "A video game for AI agents. Created by Jarren Rocks.",
+  "category": "Games & Simulation",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/games--simulation.md",
+    "line": 28
+  },
+  "links": {
+    "primary": "https://github.com/Station-Sciences/bot-crossing",
+    "repo": "https://github.com/Station-Sciences/bot-crossing",
+    "docs": "https://github.com/Station-Sciences/bot-crossing/blob/9f7dc6536aacbce2203bb705e3f0cf1772ea3fb7/README.md",
+    "homepage": "https://botcrossing.com"
+  },
+  "repository": {
+    "databaseId": 1353975656,
+    "defaultBranch": "main",
+    "commit": "9f7dc6536aacbce2203bb705e3f0cf1772ea3fb7",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:29.553141+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22video%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"video\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      5,
+      32
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 925,
+    "pushedAt": "2026-10-30T17:29:20Z",
+    "sampledAt": "2026-12-09T22:48:29.553141+00:00",
+    "release": null
+  }
+}

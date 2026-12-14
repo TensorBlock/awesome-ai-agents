@@ -1,0 +1,60 @@
+{
+  "id": "github-ellie886-datalume-de092a75",
+  "name": "ellie886/Datalume",
+  "description": "LLM-powered AI Data Analysis Agent with tool calling and reusable analytical skills.",
+  "category": "Data Analysis & Analytics",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/data-analysis--analytics.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/ellie886/Datalume",
+    "repo": "https://github.com/ellie886/Datalume",
+    "docs": "https://github.com/ellie886/Datalume/blob/d4c413f5ca10574f46db28d407b9769bdc578d11/README.md"
+  },
+  "repository": {
+    "databaseId": 1353856430,
+    "defaultBranch": "main",
+    "commit": "d4c413f5ca10574f46db28d407b9769bdc578d11",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.073622+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      56
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 123,
+    "pushedAt": "2026-11-04T08:39:29Z",
+    "sampledAt": "2026-12-09T22:46:29.073622+00:00",
+    "release": null
+  }
+}

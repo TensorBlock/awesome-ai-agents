@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ghost-xdd-memforks-5460942d",
+  "links": {
+    "docs": "https://github.com/Ghost-xDD/memforks/blob/314b207b05e52e7a299393be70991da73b690739/README.md",
+    "homepage": "https://memforks.dev"
+  },
+  "repository": {
+    "databaseId": 1256826613,
+    "defaultBranch": "main",
+    "commit": "314b207b05e52e7a299393be70991da73b690739",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:40.195035+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      84
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 105,
+    "pushedAt": "2026-08-28T11:35:07Z",
+    "sampledAt": "2026-12-09T22:46:40.195035+00:00",
+    "release": {
+      "tagName": "v0.1.75",
+      "publishedAt": "2026-08-05T13:21:59Z"
+    }
+  }
+}

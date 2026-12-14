@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aws-samples-sample-pluggable-agentic-ai-framework-e24b8569",
+  "links": {
+    "docs": "https://github.com/aws-samples/sample-pluggable-agentic-ai-framework/blob/993306f90a81cac7493f66f7cf96725481ea0694/README.md"
+  },
+  "repository": {
+    "databaseId": 1279461191,
+    "defaultBranch": "main",
+    "commit": "993306f90a81cac7493f66f7cf96725481ea0694",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:54.338985+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      56
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT-0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-11-19T04:04:56Z",
+    "sampledAt": "2026-12-09T22:45:54.338985+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-0xlittledream-embertail-5a03ad99",
+  "name": "0xLittleDream/embertail",
+  "description": "Tests agent payment decisions on a simulated ledger and records results for offline replay.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/0xLittleDream/embertail",
+    "repo": "https://github.com/0xLittleDream/embertail",
+    "docs": "https://github.com/0xLittleDream/embertail/blob/15c7a73d7f9fddaa407ac542abcd7d7486365a1b/README.md",
+    "homepage": "https://embertail.xyz"
+  },
+  "repository": {
+    "databaseId": 1431831102,
+    "defaultBranch": "main",
+    "commit": "15c7a73d7f9fddaa407ac542abcd7d7486365a1b",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:29.226955+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-11-14T13:43:34Z",
+    "sampledAt": "2026-12-09T22:04:29.226955+00:00",
+    "release": {
+      "tagName": "v0.1.1",
+      "publishedAt": "2026-10-25T17:40:14Z"
+    }
+  }
+}

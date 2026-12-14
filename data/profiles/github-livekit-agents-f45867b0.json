@@ -1,0 +1,74 @@
+{
+  "id": "github-livekit-agents-f45867b0",
+  "name": "livekit/agents",
+  "description": "Framework for realtime voice agents and programmable audio/video participants.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 147
+  },
+  "links": {
+    "primary": "https://github.com/livekit/agents",
+    "repo": "https://github.com/livekit/agents",
+    "docs": "https://github.com/livekit/agents/blob/ff14c9dfcb267204a60eb5eaa267d505db5cf865/README.md",
+    "homepage": "https://docs.livekit.io/agents"
+  },
+  "repository": {
+    "databaseId": 707441527,
+    "defaultBranch": "main",
+    "commit": "ff14c9dfcb267204a60eb5eaa267d505db5cf865",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:14.219805+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L787",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L80",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L225",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15536,
+    "pushedAt": "2026-12-09T20:41:44Z",
+    "sampledAt": "2026-12-09T22:05:14.219805+00:00",
+    "release": {
+      "tagName": "livekit-agents@1.9.1",
+      "publishedAt": "2026-12-02T18:37:13Z"
+    }
+  }
+}

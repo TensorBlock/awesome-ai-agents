@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-doronp-agentshield-benchmark-d8b1637a",
+  "links": {
+    "docs": "https://github.com/doronp/agentshield-benchmark/blob/235b6e3acacee6f54824c797a628e027ea5620ca/README.md",
+    "homepage": "https://doronp.github.io/agentshield-benchmark/"
+  },
+  "repository": {
+    "databaseId": 1158377756,
+    "defaultBranch": "main",
+    "commit": "235b6e3acacee6f54824c797a628e027ea5620ca",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:23.026503+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 31,
+    "pushedAt": "2026-09-07T05:24:09Z",
+    "sampledAt": "2026-12-09T22:46:23.026503+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-02-15T16:26:50Z"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dungnotnull-smart-parenting-companion-agent-58ac8088",
+  "links": {
+    "docs": "https://github.com/dungnotnull/smart-parenting-companion-agent/blob/b7df087c732576a2bfa3516eceaf2b3db4a523bb/README.md"
+  },
+  "repository": {
+    "databaseId": 1262965849,
+    "defaultBranch": "main",
+    "commit": "b7df087c732576a2bfa3516eceaf2b3db4a523bb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:25.380785+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22education%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"education\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      73
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-06-08T13:50:59Z",
+    "sampledAt": "2026-12-09T22:46:25.380785+00:00",
+    "release": null
+  }
+}

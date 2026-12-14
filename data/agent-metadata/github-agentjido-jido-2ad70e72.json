@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agentjido-jido-2ad70e72",
+  "links": {
+    "docs": "https://github.com/agentjido/jido/blob/f5485ea1a75a2734a4882ec045e6543cee031026/README.md",
+    "homepage": "https://jido.run"
+  },
+  "repository": {
+    "databaseId": 903999320,
+    "defaultBranch": "main",
+    "commit": "f5485ea1a75a2734a4882ec045e6543cee031026",
+    "archived": false,
+    "isFork": false,
+    "language": "Elixir"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.031268+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1944,
+    "pushedAt": "2026-12-09T15:54:02Z",
+    "sampledAt": "2026-12-09T22:45:40.031268+00:00",
+    "release": {
+      "tagName": "v2.4.0",
+      "publishedAt": "2026-10-08T21:42:39Z"
+    }
+  }
+}

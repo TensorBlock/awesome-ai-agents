@@ -1,0 +1,60 @@
+{
+  "id": "github-diegocp01-peter-ai-d15c315a",
+  "name": "diegocp01/peter_ai",
+  "description": "PeterAI is an open-source SwiftUI AI voice agent for iPhone and Apple Watch using OpenAI Realtime with GPT-Realtime-2.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 21
+  },
+  "links": {
+    "primary": "https://github.com/diegocp01/peter_ai",
+    "repo": "https://github.com/diegocp01/peter_ai",
+    "docs": "https://github.com/diegocp01/peter_ai/blob/be6d42b66078752ea89852ab4ff8b5d2da971391/README.md"
+  },
+  "repository": {
+    "databaseId": 1233329957,
+    "defaultBranch": "main",
+    "commit": "be6d42b66078752ea89852ab4ff8b5d2da971391",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:21.359883+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 22,
+    "pushedAt": "2026-05-16T20:45:14Z",
+    "sampledAt": "2026-12-09T22:46:21.359883+00:00",
+    "release": null
+  }
+}

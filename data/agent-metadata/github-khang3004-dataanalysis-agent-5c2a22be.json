@@ -1,0 +1,69 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-khang3004-dataanalysis-agent-5c2a22be",
+  "links": {
+    "docs": "https://github.com/khang3004/DataAnalysis_Agent/blob/cbe10bc50006c496f710ef2c8c30ce90d317882f/README.md"
+  },
+  "repository": {
+    "databaseId": 985590101,
+    "defaultBranch": "main",
+    "commit": "cbe10bc50006c496f710ef2c8c30ce90d317882f",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:15.710615+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "data-analysis"
+        ],
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:36.129648+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.296946+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: An agentic AI system for conversational data analysis. Upload any CSV, query your data in natural language, and receive instant insights, auto-generated visualizations, and…",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/khang3004/DataAnalysis_Agent/blob/cbe10bc50006c496f710ef2c8c30ce90d317882f/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "1_Chat_With_My_Data.py",
+        "blobSha": "887b29623ee356b9d8d6cd1d089f63e631238415",
+        "lines": [
+          20
+        ],
+        "url": "https://github.com/khang3004/DataAnalysis_Agent/blob/cbe10bc50006c496f710ef2c8c30ce90d317882f/1_Chat_With_My_Data.py"
+      }
+    ],
+    "verificationIndex": 640
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

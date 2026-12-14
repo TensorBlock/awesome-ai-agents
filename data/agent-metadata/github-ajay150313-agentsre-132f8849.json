@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ajay150313-agentsre-132f8849",
+  "links": {
+    "docs": "https://github.com/Ajay150313/agentsre/blob/f46baad3a0ffa8e66008f01ab3b9a537cb42163e/README.md"
+  },
+  "repository": {
+    "databaseId": 1220947600,
+    "defaultBranch": "main",
+    "commit": "f46baad3a0ffa8e66008f01ab3b9a537cb42163e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:42.404413+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      30
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 312,
+    "pushedAt": "2026-10-20T16:31:03Z",
+    "sampledAt": "2026-12-09T22:45:42.404413+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-05-23T22:12:03Z"
+    }
+  }
+}

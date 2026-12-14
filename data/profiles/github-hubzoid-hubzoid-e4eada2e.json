@@ -1,0 +1,59 @@
+{
+  "id": "github-hubzoid-hubzoid-e4eada2e",
+  "name": "hubzoid/hubzoid",
+  "description": "Open-source platform for internal AI agents. Your team's knowledge, rules and tools once, used in chat, workflows and your AI assistants.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 154
+  },
+  "links": {
+    "primary": "https://github.com/hubzoid/hubzoid",
+    "repo": "https://github.com/hubzoid/hubzoid",
+    "docs": "https://github.com/hubzoid/hubzoid/blob/a21f445774ad4f8806d51031d14729ff18614ca5/README.md",
+    "homepage": "https://hubzoid.com"
+  },
+  "repository": {
+    "databaseId": 1237751978,
+    "defaultBranch": "main",
+    "commit": "a21f445774ad4f8806d51031d14729ff18614ca5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.308749+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 22,
+    "pushedAt": "2026-12-09T20:06:34Z",
+    "sampledAt": "2026-12-09T22:05:03.308749+00:00",
+    "release": {
+      "tagName": "v2.2.1",
+      "publishedAt": "2026-12-08T08:29:53Z"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "github-ismail-2001-mcp-token-auditor-35620aa1",
+  "name": "Ismail-2001/mcp-token-auditor",
+  "description": "Proxy between MCP clients and servers that counts tokens per tool call, raises alerts and streams to a dashboard.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 49
+  },
+  "links": {
+    "primary": "https://github.com/Ismail-2001/mcp-token-auditor",
+    "repo": "https://github.com/Ismail-2001/mcp-token-auditor",
+    "docs": "https://github.com/Ismail-2001/mcp-token-auditor/blob/502ddcdf653f615c6dc8409d61d3658ccb961d64/README.md"
+  },
+  "repository": {
+    "databaseId": 1192036330,
+    "defaultBranch": "main",
+    "commit": "502ddcdf653f615c6dc8409d61d3658ccb961d64",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:01.531986+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-03-25T21:01:42Z",
+    "sampledAt": "2026-12-09T22:47:01.531986+00:00",
+    "release": null
+  }
+}

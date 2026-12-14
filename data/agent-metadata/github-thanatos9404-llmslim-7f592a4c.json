@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-thanatos9404-llmslim-7f592a4c",
+  "links": {
+    "docs": "https://github.com/Thanatos9404/llmslim/blob/2b6b1c0fef40d9183526de35256a4d1d4422709a/README.md",
+    "homepage": "https://www.llmslim.app"
+  },
+  "repository": {
+    "databaseId": 1270509963,
+    "defaultBranch": "main",
+    "commit": "2b6b1c0fef40d9183526de35256a4d1d4422709a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:49.985824+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 27,
+    "pushedAt": "2026-12-07T09:49:05Z",
+    "sampledAt": "2026-12-09T22:05:49.985824+00:00",
+    "release": {
+      "tagName": "v0.12.0",
+      "publishedAt": "2026-10-27T17:08:08Z"
+    }
+  }
+}

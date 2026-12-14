@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-el-bach-claude-trader-6d06e244",
+  "links": {
+    "docs": "https://github.com/El-Bach/claude-trader/blob/29fc46cde0f99ef7fd0c1aeaab0d367c7787e0f1/README.md"
+  },
+  "repository": {
+    "databaseId": 1201150878,
+    "defaultBranch": "main",
+    "commit": "29fc46cde0f99ef7fd0c1aeaab0d367c7787e0f1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.487215+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 32,
+    "pushedAt": "2026-04-06T08:52:14Z",
+    "sampledAt": "2026-12-09T22:46:29.487215+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-04-04T09:55:46Z"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-the-swarm-corporation-autohedge-c1ca66b2",
+  "links": {
+    "docs": "https://github.com/The-Swarm-Corporation/AutoHedge/blob/c549c7950da112286e76725d49f6a25de8fa99bd/README.md",
+    "homepage": "https://swarms.xyz/"
+  },
+  "repository": {
+    "databaseId": 901529145,
+    "defaultBranch": "main",
+    "commit": "c549c7950da112286e76725d49f6a25de8fa99bd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:50.570383+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L237",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6792,
+    "pushedAt": "2026-05-11T05:44:09Z",
+    "sampledAt": "2026-12-09T22:05:50.570383+00:00",
+    "release": null
+  }
+}

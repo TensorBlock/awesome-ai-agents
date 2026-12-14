@@ -1,0 +1,64 @@
+{
+  "id": "github-bojieli-agentreach-f2eb6b6c",
+  "name": "bojieli/agentreach",
+  "description": "AgentReach (reach): Point your coding agent at any box you can SSH into. The server never gets your agent.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 26
+  },
+  "links": {
+    "primary": "https://github.com/bojieli/agentreach",
+    "repo": "https://github.com/bojieli/agentreach",
+    "docs": "https://github.com/bojieli/agentreach/blob/b7692937c99c0233523121dee4b65341ae1ce0a7/README.md",
+    "homepage": "https://github.com/bojieli/agentreach"
+  },
+  "repository": {
+    "databaseId": 1334359931,
+    "defaultBranch": "main",
+    "commit": "b7692937c99c0233523121dee4b65341ae1ce0a7",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:59.546674+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 241,
+    "pushedAt": "2026-12-01T11:39:46Z",
+    "sampledAt": "2026-12-09T22:45:59.546674+00:00",
+    "release": {
+      "tagName": "v0.8.0",
+      "publishedAt": "2026-09-23T15:28:33Z"
+    }
+  }
+}

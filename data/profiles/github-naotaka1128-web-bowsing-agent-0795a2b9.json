@@ -1,0 +1,62 @@
+{
+  "id": "github-naotaka1128-web-bowsing-agent-0795a2b9",
+  "name": "naotaka1128/web_bowsing_agent",
+  "description": "Web Browsing Agent App.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 22
+  },
+  "links": {
+    "primary": "https://github.com/naotaka1128/web_bowsing_agent",
+    "repo": "https://github.com/naotaka1128/web_bowsing_agent",
+    "docs": "https://github.com/naotaka1128/web_bowsing_agent/blob/9a256d35b9bfdd0d0d77b1445b5bcab5e4ee0145/README.md"
+  },
+  "repository": {
+    "databaseId": 686844634,
+    "defaultBranch": "main",
+    "commit": "9a256d35b9bfdd0d0d77b1445b5bcab5e4ee0145",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:46.726578+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      10,
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 51,
+    "pushedAt": "2023-10-31T01:45:48Z",
+    "sampledAt": "2026-12-09T22:47:46.726578+00:00",
+    "release": null
+  }
+}

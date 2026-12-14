@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-commonstackai-twinrouterbench-90866e5f",
+  "links": {
+    "docs": "https://github.com/CommonstackAI/TwinRouterBench/blob/1f9c3aac01d82d27d81ef1f2ff3d04f279348ecb/README.md",
+    "homepage": "https://commonstackai.github.io/TwinRouterBench/"
+  },
+  "repository": {
+    "databaseId": 1225230022,
+    "defaultBranch": "main",
+    "commit": "1f9c3aac01d82d27d81ef1f2ff3d04f279348ecb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:11.394116+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 37,
+    "pushedAt": "2026-11-19T13:53:48Z",
+    "sampledAt": "2026-12-09T22:46:11.394116+00:00",
+    "release": null
+  }
+}

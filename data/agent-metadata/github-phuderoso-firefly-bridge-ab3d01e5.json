@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-phuderoso-firefly-bridge-ab3d01e5",
+  "links": {
+    "docs": "https://github.com/Phuderoso/firefly-bridge/blob/35d39f3d6877380742e7a40a348c0ca61fcd82dc/README.md"
+  },
+  "repository": {
+    "databaseId": 1472620999,
+    "defaultBranch": "main",
+    "commit": "35d39f3d6877380742e7a40a348c0ca61fcd82dc",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:30.900704+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-03T14:27:54Z",
+    "sampledAt": "2026-12-09T22:05:30.900704+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-12-03T14:27:54Z"
+    }
+  }
+}

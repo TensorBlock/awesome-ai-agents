@@ -1,0 +1,63 @@
+{
+  "id": "github-evedensity-agenthub-cf43644d",
+  "name": "EVEDensity/AgentHub",
+  "description": "Self-hosted multi-agent platform where an orchestrator decomposes goals and dispatches review, verification and deploy agent roles.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 122
+  },
+  "links": {
+    "primary": "https://github.com/EVEDensity/AgentHub",
+    "repo": "https://github.com/EVEDensity/AgentHub",
+    "docs": "https://github.com/EVEDensity/AgentHub/blob/9ad1d881a357b86641c255f797c79d00cfa3685b/README.md"
+  },
+  "repository": {
+    "databaseId": 1243417197,
+    "defaultBranch": "main",
+    "commit": "9ad1d881a357b86641c255f797c79d00cfa3685b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:32.188372+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35,
+    "pushedAt": "2026-10-20T13:19:39Z",
+    "sampledAt": "2026-12-09T22:46:32.188372+00:00",
+    "release": {
+      "tagName": "cli-v0.3.4",
+      "publishedAt": "2026-09-08T07:09:37Z"
+    }
+  }
+}

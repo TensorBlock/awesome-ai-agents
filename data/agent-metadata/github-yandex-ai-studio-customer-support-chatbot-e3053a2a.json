@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-yandex-ai-studio-customer-support-chatbot-e3053a2a",
+  "links": {
+    "docs": "https://github.com/yandex-ai-studio/customer-support-chatbot/blob/7194d5b02bb0f64b0a42b3c6c4975c48c4387f67/README.md"
+  },
+  "repository": {
+    "databaseId": 1101122164,
+    "defaultBranch": "main",
+    "commit": "7194d5b02bb0f64b0a42b3c6c4975c48c4387f67",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:57.748152+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      39,
+      81
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-04-01T12:50:23Z",
+    "sampledAt": "2026-12-09T22:48:57.748152+00:00",
+    "release": null
+  }
+}

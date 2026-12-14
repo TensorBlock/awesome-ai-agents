@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-zheng977-mutiagent4fraud-eff5f43d",
+  "links": {
+    "docs": "https://github.com/zheng977/MutiAgent4Fraud/blob/950e4898c3088f0024c4dc035775f516dc864eeb/README.md"
+  },
+  "repository": {
+    "databaseId": 1072627067,
+    "defaultBranch": "main",
+    "commit": "950e4898c3088f0024c4dc035775f516dc864eeb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.181371+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L400",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 54,
+    "pushedAt": "2026-02-03T06:33:32Z",
+    "sampledAt": "2026-12-09T22:06:02.181371+00:00",
+    "release": null
+  }
+}

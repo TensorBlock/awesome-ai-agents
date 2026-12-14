@@ -1,0 +1,62 @@
+{
+  "id": "github-thearnavrustagi-marketmenow-45151ed9",
+  "name": "thearnavrustagi/marketmenow",
+  "description": "An agentic outbound marketing automation for startups (ClawCompatible).",
+  "category": "Marketing & Sales",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/marketing--sales.md",
+    "line": 28
+  },
+  "links": {
+    "primary": "https://github.com/thearnavrustagi/marketmenow",
+    "repo": "https://github.com/thearnavrustagi/marketmenow",
+    "docs": "https://github.com/thearnavrustagi/marketmenow/blob/538bdd047ac648e2869450dc3e7766318288ef68/README.md"
+  },
+  "repository": {
+    "databaseId": 1183226075,
+    "defaultBranch": "main",
+    "commit": "538bdd047ac648e2869450dc3e7766318288ef68",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:38.603098+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22marketing%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"marketing\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      77,
+      203,
+      316
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 138,
+    "pushedAt": "2026-04-13T05:44:40Z",
+    "sampledAt": "2026-12-09T22:48:38.603098+00:00",
+    "release": null
+  }
+}

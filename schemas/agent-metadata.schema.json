@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TensorBlock Agent Metadata Sidecar",
+  "type": "object",
+  "required": ["id", "repository", "discovery", "review", "license"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "minLength": 1 },
+    "links": {
+      "type": "object",
+      "properties": {
+        "docs": { "type": "string", "format": "uri" },
+        "homepage": { "type": "string", "format": "uri" }
+      },
+      "additionalProperties": false
+    },
+    "repository": {
+      "type": "object",
+      "required": ["databaseId", "defaultBranch", "commit", "archived"],
+      "properties": {
+        "databaseId": { "type": "integer", "minimum": 1 },
+        "defaultBranch": { "type": ["string", "null"] },
+        "commit": { "type": ["string", "null"] },
+        "archived": { "const": false },
+        "language": { "type": ["string", "null"] }
+      }
+    },
+    "discovery": {
+      "type": "object",
+      "required": ["status", "checkedAt", "sources"],
+      "properties": {
+        "status": { "const": "metadata-checked" },
+        "checkedAt": { "type": "string", "format": "date-time" },
+        "sources": { "type": "array", "minItems": 1 }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": ["classificationMethod", "runtimeTested", "editorialPick"],
+      "properties": {
+        "classificationMethod": { "type": "string" },
+        "runtimeTested": { "type": "boolean" },
+        "editorialPick": { "type": "boolean" }
+      }
+    },
+    "license": {
+      "type": "object",
+      "required": ["detectedSpdx", "reviewStatus"],
+      "properties": {
+        "detectedSpdx": { "type": ["string", "null"] },
+        "reviewStatus": { "enum": ["not-manually-reviewed", "reviewed"] }
+      }
+    },
+    "host": { "type": ["string", "null"] },
+    "observed": { "type": "object" }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,66 @@
+{
+  "id": "github-legalnice-mju-e921cbec",
+  "name": "LegalNice/mju",
+  "description": "Local-first agent workbench for legal work — case boards, global dates, and task-bound AI chat on top of your Obsidian vault.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 183
+  },
+  "links": {
+    "primary": "https://github.com/LegalNice/mju",
+    "repo": "https://github.com/LegalNice/mju",
+    "docs": "https://github.com/LegalNice/mju/blob/4faf087384606ae380ff6dfdab6d66f89d65fb26/README.md"
+  },
+  "repository": {
+    "databaseId": 1307176583,
+    "defaultBranch": "main",
+    "commit": "4faf087384606ae380ff6dfdab6d66f89d65fb26",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:21.476386+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      23,
+      27,
+      36,
+      72
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-08-05T08:46:10Z",
+    "sampledAt": "2026-12-09T22:47:21.476386+00:00",
+    "release": {
+      "tagName": "v1.8.2",
+      "publishedAt": "2026-08-05T03:04:17Z"
+    }
+  }
+}

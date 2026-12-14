@@ -1,0 +1,63 @@
+{
+  "id": "github-msft-innovation-hub-india-langgraph-foundry-hostedagent-travelagent-5c9f9819",
+  "name": "MSFT-Innovation-Hub-India/LangGraph-Foundry-HostedAgent-TravelAgent",
+  "description": "This project showcases a multi-agent customer support system built with LangGraph deployed as a Hosted Agent on the new Microsoft Foundry.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 29
+  },
+  "links": {
+    "primary": "https://github.com/MSFT-Innovation-Hub-India/LangGraph-Foundry-HostedAgent-TravelAgent",
+    "repo": "https://github.com/MSFT-Innovation-Hub-India/LangGraph-Foundry-HostedAgent-TravelAgent",
+    "docs": "https://github.com/MSFT-Innovation-Hub-India/LangGraph-Foundry-HostedAgent-TravelAgent/blob/938072d77e781459369e93b42a2ed838d6729067/README.md"
+  },
+  "repository": {
+    "databaseId": 1122758038,
+    "defaultBranch": "main",
+    "commit": "938072d77e781459369e93b42a2ed838d6729067",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:42.987736+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      5,
+      16,
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2025-12-26T07:39:29Z",
+    "sampledAt": "2026-12-09T22:47:42.987736+00:00",
+    "release": null
+  }
+}

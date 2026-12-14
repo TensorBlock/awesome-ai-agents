@@ -1,0 +1,59 @@
+{
+  "id": "github-igorganapolsky-aplus-loop-61c2414c",
+  "name": "IgorGanapolsky/aplus-loop",
+  "description": "Markdown-based accountability loop with a Python checker that records agent claims, baselines, evidence, and graded outcomes.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 99
+  },
+  "links": {
+    "primary": "https://github.com/IgorGanapolsky/aplus-loop",
+    "repo": "https://github.com/IgorGanapolsky/aplus-loop",
+    "docs": "https://github.com/IgorGanapolsky/aplus-loop/blob/5327ec6ebc2c9aef62c583f777bbfc7bd7088bbe/README.md",
+    "homepage": "https://igorganapolsky.github.io/aplus-loop/"
+  },
+  "repository": {
+    "databaseId": 1477006602,
+    "defaultBranch": "main",
+    "commit": "5327ec6ebc2c9aef62c583f777bbfc7bd7088bbe",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:05.977613+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-05T14:24:22Z",
+    "sampledAt": "2026-12-09T22:05:05.977613+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-11-30T16:22:38Z"
+    }
+  }
+}

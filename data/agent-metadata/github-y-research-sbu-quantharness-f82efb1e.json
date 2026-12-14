@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-y-research-sbu-quantharness-f82efb1e",
+  "links": {
+    "docs": "https://github.com/Y-Research-SBU/QuantHarness/blob/2e64c7befa75a88d254a426f5f29fa61b0b56732/README.md"
+  },
+  "repository": {
+    "databaseId": 1017049444,
+    "defaultBranch": "main",
+    "commit": "2e64c7befa75a88d254a426f5f29fa61b0b56732",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:59.988237+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L328",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "多Agent交易分析，有Web界面和编程入口",
+    "evidenceLines": [
+      49,
+      70,
+      76,
+      82
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2915,
+    "pushedAt": "2026-08-18T08:35:31Z",
+    "sampledAt": "2026-12-09T22:05:59.988237+00:00",
+    "release": null
+  }
+}

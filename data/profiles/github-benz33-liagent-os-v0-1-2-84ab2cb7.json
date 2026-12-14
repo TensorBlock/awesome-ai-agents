@@ -1,0 +1,60 @@
+{
+  "id": "github-benz33-liagent-os-v0-1-2-84ab2cb7",
+  "name": "benz33/Liagent_OS_V0.1.2",
+  "description": "Local assistant runtime with scheduled tasks, human approvals and an audit log.",
+  "category": "Personal Assistants",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/personal-assistants.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/benz33/Liagent_OS_V0.1.2",
+    "repo": "https://github.com/benz33/Liagent_OS_V0.1.2",
+    "docs": "https://github.com/benz33/Liagent_OS_V0.1.2/blob/1f92363322ac1d3fcb5aa913c1bb82fb54cfa578/README.md"
+  },
+  "repository": {
+    "databaseId": 1175202916,
+    "defaultBranch": "main",
+    "commit": "1f92363322ac1d3fcb5aa913c1bb82fb54cfa578",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:58.243415+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22personal+assistant%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"personal assistant\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7,
+    "pushedAt": "2026-03-09T15:58:11Z",
+    "sampledAt": "2026-12-09T22:45:58.243415+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "github-tonysmm-local-ecommerce-ai-agent-ba1983d7",
+  "name": "TonySMM/local-ecommerce-ai-agent",
+  "description": "Fully local e-commerce support agent using a Dify chatflow, Ollama models and a Python MCP server simulating store data.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 41
+  },
+  "links": {
+    "primary": "https://github.com/TonySMM/local-ecommerce-ai-agent",
+    "repo": "https://github.com/TonySMM/local-ecommerce-ai-agent",
+    "docs": "https://github.com/TonySMM/local-ecommerce-ai-agent/blob/b4fc2578fc146e41ec6cdb2f897827469f1d4d97/readme.md"
+  },
+  "repository": {
+    "databaseId": 1137629146,
+    "defaultBranch": "main",
+    "commit": "b4fc2578fc146e41ec6cdb2f897827469f1d4d97",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:42.622998+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E5%AE%A2%E6%9C%8D+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "客服 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      22,
+      10,
+      32
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-01-19T16:22:38Z",
+    "sampledAt": "2026-12-09T22:48:42.622998+00:00",
+    "release": null
+  }
+}

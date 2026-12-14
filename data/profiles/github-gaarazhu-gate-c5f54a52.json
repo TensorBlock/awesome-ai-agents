@@ -1,0 +1,63 @@
+{
+  "id": "github-gaarazhu-gate-c5f54a52",
+  "name": "GaaraZhu/gate",
+  "description": "A deterministic privacy boundary between your data and AI.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 57
+  },
+  "links": {
+    "primary": "https://github.com/GaaraZhu/gate",
+    "repo": "https://github.com/GaaraZhu/gate",
+    "docs": "https://github.com/GaaraZhu/gate/blob/825330845f12d491675ba78679882fced29d2340/README.md"
+  },
+  "repository": {
+    "databaseId": 1225344059,
+    "defaultBranch": "main",
+    "commit": "825330845f12d491675ba78679882fced29d2340",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:38.732872+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 214,
+    "pushedAt": "2026-08-20T09:39:38Z",
+    "sampledAt": "2026-12-09T22:46:38.732872+00:00",
+    "release": {
+      "tagName": "v0.11.6",
+      "publishedAt": "2026-08-20T09:41:37Z"
+    }
+  }
+}

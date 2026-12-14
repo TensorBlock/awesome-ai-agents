@@ -1,0 +1,63 @@
+{
+  "id": "github-byte271-openlive-da9d60e1",
+  "name": "byte271/Openlive",
+  "description": "Open, self-hosted runtime for real-time voice agents — a Rust recreation of ChatGPT's Advanced Voice Mode (GPT-Live), model-neutral.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 14
+  },
+  "links": {
+    "primary": "https://github.com/byte271/Openlive",
+    "repo": "https://github.com/byte271/Openlive",
+    "docs": "https://github.com/byte271/Openlive/blob/4ea922d31ed767da69ee305f092f8fe45f18c15c/README.md"
+  },
+  "repository": {
+    "databaseId": 1296962465,
+    "defaultBranch": "main",
+    "commit": "4ea922d31ed767da69ee305f092f8fe45f18c15c",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:02.343554+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 39,
+    "pushedAt": "2026-08-28T18:49:38Z",
+    "sampledAt": "2026-12-09T22:46:02.343554+00:00",
+    "release": {
+      "tagName": "v26.7.16",
+      "publishedAt": "2026-07-17T00:50:41Z"
+    }
+  }
+}

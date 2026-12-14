@@ -1,0 +1,63 @@
+{
+  "id": "github-congchuanling-dot-cohort-b0766889",
+  "name": "congchuanling-dot/Cohort",
+  "description": "Local-first Agent Runtime connecting LLMs to controlled tools, Chrome, desktop automation, MCP, context governance, and verifiable memory.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/congchuanling-dot/Cohort",
+    "repo": "https://github.com/congchuanling-dot/Cohort",
+    "docs": "https://github.com/congchuanling-dot/Cohort/blob/a0479a6e62e1db83a1fc0dca14ba18af81168d72/README.md"
+  },
+  "repository": {
+    "databaseId": 1282804111,
+    "defaultBranch": "master",
+    "commit": "a0479a6e62e1db83a1fc0dca14ba18af81168d72",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:11.395579+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      89
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 178,
+    "pushedAt": "2026-08-15T19:42:25Z",
+    "sampledAt": "2026-12-09T22:46:11.395579+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-07-31T03:25:03Z"
+    }
+  }
+}

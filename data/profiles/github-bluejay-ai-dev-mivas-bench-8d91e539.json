@@ -1,0 +1,61 @@
+{
+  "id": "github-bluejay-ai-dev-mivas-bench-8d91e539",
+  "name": "bluejay-ai-dev/mivas-bench",
+  "description": "Benchmark of speech-to-speech voice AI models in multi-agent environments for healthcare, legal services and customer support.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 34
+  },
+  "links": {
+    "primary": "https://github.com/bluejay-ai-dev/mivas-bench",
+    "repo": "https://github.com/bluejay-ai-dev/mivas-bench",
+    "docs": "https://github.com/bluejay-ai-dev/mivas-bench/blob/4f811fc25eae8feef8dde02aad35ece6de3e3c40/README.md",
+    "homepage": "https://research.getbluejay.ai/benchmarks/mivas/leaderboard"
+  },
+  "repository": {
+    "databaseId": 1327181303,
+    "defaultBranch": "main",
+    "commit": "4f811fc25eae8feef8dde02aad35ece6de3e3c40",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:59.545807+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 51,
+    "pushedAt": "2026-12-09T02:03:10Z",
+    "sampledAt": "2026-12-09T22:45:59.545807+00:00",
+    "release": null
+  }
+}

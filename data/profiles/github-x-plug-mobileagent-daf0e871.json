@@ -1,0 +1,55 @@
+{
+  "id": "github-x-plug-mobileagent-daf0e871",
+  "name": "X-PLUG/MobileAgent",
+  "description": "Mobile-Agent: The Powerful GUI Agent Family.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 31
+  },
+  "links": {
+    "primary": "https://github.com/X-PLUG/MobileAgent",
+    "repo": "https://github.com/X-PLUG/MobileAgent",
+    "docs": "https://github.com/X-PLUG/MobileAgent/blob/c4cd0a8f9ddedad24dd8a3daf3a56ca69343849f/README.md"
+  },
+  "repository": {
+    "databaseId": 748674684,
+    "defaultBranch": "main",
+    "commit": "c4cd0a8f9ddedad24dd8a3daf3a56ca69343849f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:58.116656+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L206",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9439,
+    "pushedAt": "2026-11-03T05:27:08Z",
+    "sampledAt": "2026-12-09T22:05:58.116656+00:00",
+    "release": null
+  }
+}

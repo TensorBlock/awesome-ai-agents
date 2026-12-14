@@ -1,0 +1,63 @@
+{
+  "id": "github-isthatyou-auto-bench-audit-8426450e",
+  "name": "IsThatYou/auto-bench-audit",
+  "description": "Automated auditing pipeline for LLM and agent benchmarks — surfaces task ambiguity, environment conflicts, and evaluation bugs.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 104
+  },
+  "links": {
+    "primary": "https://github.com/IsThatYou/auto-bench-audit",
+    "repo": "https://github.com/IsThatYou/auto-bench-audit",
+    "docs": "https://github.com/IsThatYou/auto-bench-audit/blob/ba249e4376c0bcdda8ebe60597df7bccee5b7cc5/README.md",
+    "homepage": "https://autobenchaudit.com"
+  },
+  "repository": {
+    "databaseId": 1249406215,
+    "defaultBranch": "main",
+    "commit": "ba249e4376c0bcdda8ebe60597df7bccee5b7cc5",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:01.532406+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      16,
+      222
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17,
+    "pushedAt": "2026-11-23T20:28:50Z",
+    "sampledAt": "2026-12-09T22:47:01.532406+00:00",
+    "release": null
+  }
+}

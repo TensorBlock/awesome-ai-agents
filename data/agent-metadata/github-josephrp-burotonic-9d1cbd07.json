@@ -1,0 +1,79 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-josephrp-burotonic-9d1cbd07",
+  "links": {
+    "docs": "https://github.com/Josephrp/burotonic/blob/7a7ccf179ba14348b981e9a28ef4c6b9b275ef17/README.md"
+  },
+  "repository": {
+    "databaseId": 761822856,
+    "defaultBranch": "main",
+    "commit": "7a7ccf179ba14348b981e9a28ef4c6b9b275ef17",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:08.257975+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "sales"
+        ],
+        "url": "https://github.com/search?q=%22sales%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"sales\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:46.907181+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.288890+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Multi-agent business assistant for sales, marketing research, and data-analysis workflows.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/Josephrp/burotonic/blob/7a7ccf179ba14348b981e9a28ef4c6b9b275ef17/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/agentics/agentbuilder.py",
+        "blobSha": "32d1a9f9bbeb9888a1de2c1c69bbc047fad5b838",
+        "lines": [
+          44
+        ],
+        "url": "https://github.com/Josephrp/burotonic/blob/7a7ccf179ba14348b981e9a28ef4c6b9b275ef17/src/agentics/agentbuilder.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/agentics/agentcreate.py",
+        "blobSha": "dfcffe8d9c15cbfa14ebba3e0aecd6d64f5a3fb2",
+        "lines": [
+          20,
+          57
+        ],
+        "url": "https://github.com/Josephrp/burotonic/blob/7a7ccf179ba14348b981e9a28ef4c6b9b275ef17/src/agentics/agentcreate.py"
+      }
+    ],
+    "verificationIndex": 565
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

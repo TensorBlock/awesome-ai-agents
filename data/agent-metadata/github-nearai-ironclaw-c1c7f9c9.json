@@ -1,0 +1,107 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-nearai-ironclaw-c1c7f9c9",
+  "links": {
+    "docs": "https://github.com/nearai/ironclaw/blob/b0b999d96781516ee05e6ba961d6f3ead900da96/README.md"
+  },
+  "repository": {
+    "databaseId": 1148615527,
+    "defaultBranch": "main",
+    "commit": "b0b999d96781516ee05e6ba961d6f3ead900da96",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:47.146914+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "security"
+        ],
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:26.543971+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T02:56:48.894973+00:00",
+    "notes": "The README describes the personal assistant and its interaction channels and documents a source build through the ironclaw_cli crate. The pinned canonical executor iterates through prompt/model stages, routes model capability calls into the capability stage and processes the resulting state before continuing. Its model stage awaits the host model stream, and the dispatch path awaits capability invocation. These are actual implementations rather than only contracts or test harnesses; the advertised security properties were not independently tested.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          8,
+          65,
+          92,
+          94,
+          95,
+          108,
+          109,
+          149,
+          152,
+          155
+        ],
+        "url": "https://github.com/nearai/ironclaw/blob/b0b999d96781516ee05e6ba961d6f3ead900da96/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "crates/loop/ironclaw_agent_loop/src/executor/canonical.rs",
+        "blobSha": "ed3dbf536c5f6f52c464896278bce33557c72699",
+        "lines": [
+          26,
+          123,
+          127,
+          138,
+          150,
+          179,
+          183,
+          198,
+          202
+        ],
+        "url": "https://github.com/nearai/ironclaw/blob/b0b999d96781516ee05e6ba961d6f3ead900da96/crates/loop/ironclaw_agent_loop/src/executor/canonical.rs"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "crates/loop/ironclaw_agent_loop/src/executor/model.rs",
+        "blobSha": "5a116103e3beea8dd24511c227053aa8eedcca41",
+        "lines": [
+          135
+        ],
+        "url": "https://github.com/nearai/ironclaw/blob/b0b999d96781516ee05e6ba961d6f3ead900da96/crates/loop/ironclaw_agent_loop/src/executor/model.rs"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "crates/loop/ironclaw_agent_loop/src/executor/capability_dispatch.rs",
+        "blobSha": "ad77c52ad3d93bb751f39a14af0d680762bcb623",
+        "lines": [
+          725,
+          727,
+          728
+        ],
+        "url": "https://github.com/nearai/ironclaw/blob/b0b999d96781516ee05e6ba961d6f3ead900da96/crates/loop/ironclaw_agent_loop/src/executor/capability_dispatch.rs"
+      }
+    ],
+    "verificationIndex": 1062,
+    "focusPath": "crates/loop/ironclaw_agent_loop"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

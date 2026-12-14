@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bytedance-seed-m3-agent-c1cdc0e8",
+  "links": {
+    "docs": "https://github.com/ByteDance-Seed/m3-agent/blob/0e3e41939bd8a0b66d756e7b7eb8d5fe9992da5c/README.md"
+  },
+  "repository": {
+    "databaseId": 1029059614,
+    "defaultBranch": "master",
+    "commit": "0e3e41939bd8a0b66d756e7b7eb8d5fe9992da5c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:41.339170+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L146",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "论文实现，有记忆构建和迭代推理控制流程及运行脚本。",
+    "evidenceLines": [
+      15,
+      56,
+      137,
+      167
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1489,
+    "pushedAt": "2026-02-12T06:03:56Z",
+    "sampledAt": "2026-12-09T22:04:41.339170+00:00",
+    "release": null
+  }
+}

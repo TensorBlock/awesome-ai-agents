@@ -1,0 +1,69 @@
+{
+  "id": "github-microsoft-agent-framework-b6a803a2",
+  "name": "microsoft/agent-framework",
+  "description": "Python and .NET framework for building and orchestrating agents and multi-agent workflows.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 165
+  },
+  "links": {
+    "primary": "https://github.com/microsoft/agent-framework",
+    "repo": "https://github.com/microsoft/agent-framework",
+    "docs": "https://github.com/microsoft/agent-framework/blob/1807b4fd83fb0c412273337909a2e38368bb1984/README.md",
+    "homepage": "https://aka.ms/agent-framework"
+  },
+  "repository": {
+    "databaseId": 974445592,
+    "defaultBranch": "main",
+    "commit": "1807b4fd83fb0c412273337909a2e38368bb1984",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:19.893172+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L55",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L131",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 257,
+    "pushedAt": "2026-12-09T21:36:19Z",
+    "sampledAt": "2026-12-09T22:05:19.893172+00:00",
+    "release": {
+      "tagName": "python-1.27.0",
+      "publishedAt": "2026-12-08T15:16:29Z"
+    }
+  }
+}

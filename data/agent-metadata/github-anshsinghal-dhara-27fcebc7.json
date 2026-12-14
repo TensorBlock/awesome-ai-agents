@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-anshsinghal-dhara-27fcebc7",
+  "links": {
+    "docs": "https://github.com/AnshSinghal/DHARA/blob/837ba8585049836bd14d0628cfe406eefab43406/README.md",
+    "homepage": "https://www.anshsinghal.dev/dhara"
+  },
+  "repository": {
+    "databaseId": 1056473431,
+    "defaultBranch": "main",
+    "commit": "837ba8585049836bd14d0628cfe406eefab43406",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:47.662655+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7,
+    "pushedAt": "2025-09-14T08:16:42Z",
+    "sampledAt": "2026-12-09T22:45:47.662655+00:00",
+    "release": null
+  }
+}

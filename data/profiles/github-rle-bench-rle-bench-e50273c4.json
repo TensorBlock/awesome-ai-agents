@@ -1,0 +1,85 @@
+{
+  "id": "github-rle-bench-rle-bench-e50273c4",
+  "name": "RLE-Bench/RLE-Bench",
+  "description": "A coding-agent qualification benchmark for robotics-engineering tasks, with pinned task families and a runner that launches isolated agent policies under task-specific resource settings.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 265
+  },
+  "links": {
+    "primary": "https://github.com/RLE-Bench/RLE-Bench",
+    "repo": "https://github.com/RLE-Bench/RLE-Bench",
+    "docs": "https://github.com/RLE-Bench/RLE-Bench/blob/c6bf572283b5453c0ee76eaa3054f23d691e433d/README.md"
+  },
+  "repository": {
+    "databaseId": 1370172544,
+    "defaultBranch": "master",
+    "commit": "c6bf572283b5453c0ee76eaa3054f23d691e433d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:11.699606+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "robotics"
+        ],
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:11.706132+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T01:46:36.303245+00:00",
+    "notes": "The primary documentation defines the coding-agent evaluation goal and task families. The pinned runner resolves agent backends, launches harbor tasks with the selected agent, configures isolation and resource options, and executes runs with bounded worker concurrency.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          6,
+          24
+        ],
+        "url": "https://github.com/RLE-Bench/RLE-Bench/blob/c6bf572283b5453c0ee76eaa3054f23d691e433d/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "rlebench/runner.py",
+        "blobSha": "eb1aeedaba2dba2cc3c6d590a61f5cb07cb96d79",
+        "lines": [
+          131,
+          138,
+          141,
+          152,
+          164,
+          187,
+          196
+        ],
+        "url": "https://github.com/RLE-Bench/RLE-Bench/blob/c6bf572283b5453c0ee76eaa3054f23d691e433d/rlebench/runner.py"
+      }
+    ],
+    "verificationIndex": 1406
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

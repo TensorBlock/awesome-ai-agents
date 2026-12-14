@@ -1,0 +1,61 @@
+{
+  "id": "github-bytedance-trae-agent-227e87fb",
+  "name": "bytedance/trae-agent",
+  "description": "Trae Agent is an LLM-based agent for general purpose software engineering tasks.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/bytedance/trae-agent",
+    "repo": "https://github.com/bytedance/trae-agent",
+    "docs": "https://github.com/bytedance/trae-agent/blob/e839e559ac61bdd0e057c375dd1dee391fee797d/README.md",
+    "homepage": "https://www.trae.ai/"
+  },
+  "repository": {
+    "databaseId": 1001452682,
+    "defaultBranch": "main",
+    "commit": "e839e559ac61bdd0e057c375dd1dee391fee797d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:41.339476+00:00",
+    "sources": [
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L62",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L339",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12240,
+    "pushedAt": "2026-02-05T11:21:00Z",
+    "sampledAt": "2026-12-09T22:04:41.339476+00:00",
+    "release": null
+  }
+}

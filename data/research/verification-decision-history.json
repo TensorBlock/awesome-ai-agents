@@ -1,0 +1,784 @@
+[
+  {
+    "previousDecision": {
+      "index": 212,
+      "repositoryId": 770633006,
+      "repo": "e2b-dev/code-interpreter",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "status": "include",
+      "category": "sandboxes--execution",
+      "description": "SDKs and isolated execution runtimes for running agent-generated Python and JavaScript code.",
+      "reason": "Primary purpose and cited implementation/definition support this scoped listing: SDKs and isolated execution runtimes for running agent-generated Python and JavaScript code.",
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-09T23:44:31.098641+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "implementation-or-definition",
+          "path": "template/server/main.py",
+          "blobSha": "a8d43b7430694b19a54c60663cfa3b805e9f392a",
+          "lines": [
+            82,
+            124,
+            133
+          ],
+          "url": "https://github.com/e2b-dev/code-interpreter/blob/88ee36e7550d29078e472808f9730ad9fec1a8f2/template/server/main.py"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T01:11:33.595022+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 267,
+      "repositoryId": 196214773,
+      "repo": "FlameskyDexive/Legends-Of-Heroes",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "status": "include",
+      "category": "tools--integrations",
+      "description": "Unity game-development workspace with exported coding-Agent skills and an editor automation bridge.",
+      "focusPath": ".codex/skills",
+      "reason": "Primary purpose and cited implementation/definition support this scoped listing: Unity game-development workspace with exported coding-Agent skills and an editor automation bridge.",
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-10T00:31:09.363949+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            8
+          ],
+          "url": "https://github.com/FlameskyDexive/Legends-Of-Heroes/blob/0bd8ac12c6e15b13c0b8f74d176fd80b308eb535/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": ".codex/skills/aibridge-batch-script/SKILL.md",
+          "blobSha": "b436e665a9d7605a81050da5b3b4a72afcda2d01",
+          "lines": [
+            2,
+            8
+          ],
+          "url": "https://github.com/FlameskyDexive/Legends-Of-Heroes/blob/0bd8ac12c6e15b13c0b8f74d176fd80b308eb535/.codex/skills/aibridge-batch-script/SKILL.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": ".codex/skills/aibridge-code-index/SKILL.md",
+          "blobSha": "7179342c640f10acffe17735b9229200e7acb089",
+          "lines": [
+            2,
+            10
+          ],
+          "url": "https://github.com/FlameskyDexive/Legends-Of-Heroes/blob/0bd8ac12c6e15b13c0b8f74d176fd80b308eb535/.codex/skills/aibridge-code-index/SKILL.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "Packages/com.unity.ide.cursor/Editor/ProcessRunner.cs",
+          "blobSha": "a17dea50d2a7c4ce74709aaff7eaeec55ec5774f",
+          "lines": [
+            89
+          ],
+          "url": "https://github.com/FlameskyDexive/Legends-Of-Heroes/blob/0bd8ac12c6e15b13c0b8f74d176fd80b308eb535/Packages/com.unity.ide.cursor/Editor/ProcessRunner.cs"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T01:11:33.597671+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 2019,
+      "repositoryId": 1018408931,
+      "repo": "ystemsrx/sql-to-ER",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "status": "include",
+      "category": "skills--plugins",
+      "formatContract": "Agent Skills",
+      "host": "Agent Skills-compatible runtime (SKILL.md)",
+      "description": "Agent skill and CLI workflow for creating and editing ER diagrams from SQL or DBML.",
+      "focusPath": "skills/sql2er",
+      "reason": "Primary purpose and cited implementation/definition support this scoped listing: Agent skill and CLI workflow for creating and editing ER diagrams from SQL or DBML.",
+      "formatCheck": {
+        "scope": "required metadata and substantive body only; not a full conformance or client-runtime test",
+        "definitions": [
+          {
+            "path": "skills/sql2er/SKILL.md",
+            "declaredName": "sql2er",
+            "requiredMetadataAndBody": true
+          }
+        ],
+        "specification": "https://agentskills.io/specification"
+      },
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-10T00:31:09.320810+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            39
+          ],
+          "url": "https://github.com/ystemsrx/sql-to-ER/blob/b9c98048af2aa1c990c512746017dd5c7bdb995f/README.md"
+        },
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            32
+          ],
+          "url": "https://github.com/ystemsrx/sql-to-ER/blob/b9c98048af2aa1c990c512746017dd5c7bdb995f/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "skills/sql2er/SKILL.md",
+          "blobSha": "2f81c1c859ec9fe708815ffdf30543aba829235c",
+          "lines": [
+            2,
+            14
+          ],
+          "url": "https://github.com/ystemsrx/sql-to-ER/blob/b9c98048af2aa1c990c512746017dd5c7bdb995f/skills/sql2er/SKILL.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "skills/sql2er/scripts/sql2er-agent.mjs",
+          "blobSha": "0ffee15a0ae7acd7f7a052c032a219f939602e87",
+          "lines": [
+            23,
+            28
+          ],
+          "url": "https://github.com/ystemsrx/sql-to-ER/blob/b9c98048af2aa1c990c512746017dd5c7bdb995f/skills/sql2er/scripts/sql2er-agent.mjs"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "src/graph/forceLoop.ts",
+          "blobSha": "8d2b347bd865540171f42797e5756fe718add11a",
+          "lines": [
+            89
+          ],
+          "url": "https://github.com/ystemsrx/sql-to-ER/blob/b9c98048af2aa1c990c512746017dd5c7bdb995f/src/graph/forceLoop.ts"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T01:11:33.597671+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 19,
+      "repositoryId": 946808056,
+      "repo": "Ad1tyaRaj/finingenius-Ai",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "status": "include",
+      "category": "finance--trading",
+      "description": "Financial research application combining web-search and market-data agents for investment questions.",
+      "reason": "Primary purpose and cited implementation/definition support this scoped listing: Financial research application combining web-search and market-data agents for investment questions.",
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-09T23:44:31.092866+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            3
+          ],
+          "url": "https://github.com/Ad1tyaRaj/finingenius-Ai/blob/17e3223b383662f18af3f6f3a6851acf8b3071f5/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "app.py",
+          "blobSha": "a5184c5b64329104ba7ff2ba33fb47de0fa9d14d",
+          "lines": [
+            60,
+            66
+          ],
+          "url": "https://github.com/Ad1tyaRaj/finingenius-Ai/blob/17e3223b383662f18af3f6f3a6851acf8b3071f5/app.py"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "team_app.py",
+          "blobSha": "1b38dac221c85f17233008d9da8a5470819e0129",
+          "lines": [
+            14,
+            24
+          ],
+          "url": "https://github.com/Ad1tyaRaj/finingenius-Ai/blob/17e3223b383662f18af3f6f3a6851acf8b3071f5/team_app.py"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T01:44:59.715058+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 37,
+      "repositoryId": 669551037,
+      "repo": "ajhous44/cody",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "status": "exclude",
+      "reason": "Codebase question-answering assistant built around retrieval and chat; no autonomous editing or action workflow is established by its primary purpose and sampled implementation.",
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-09T23:44:31.099245+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            5
+          ],
+          "url": "https://github.com/ajhous44/cody/blob/cd88192a945d4b910855ac7218d972e920dbd8cb/README.md"
+        },
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            17
+          ],
+          "url": "https://github.com/ajhous44/cody/blob/cd88192a945d4b910855ac7218d972e920dbd8cb/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "cody.py",
+          "blobSha": "53890ddbeda7326515181dd808a8e8c931251017",
+          "lines": [
+            110,
+            149
+          ],
+          "url": "https://github.com/ajhous44/cody/blob/cd88192a945d4b910855ac7218d972e920dbd8cb/cody.py"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T01:46:33.852983+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 40,
+      "repositoryId": 1026186153,
+      "repo": "al3rez/ooda-subagents",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "status": "include",
+      "category": "subagents--roles",
+      "description": "Claude Code role definitions for observation, orientation, decision-making, and execution using the OODA workflow.",
+      "host": "Claude Code",
+      "reason": "Primary purpose and cited implementation/definition support this scoped listing: Claude Code role definitions for observation, orientation, decision-making, and execution using the OODA workflow.",
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-09T23:44:31.093864+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            3
+          ],
+          "url": "https://github.com/al3rez/ooda-subagents/blob/2282e7c9d5c58e6976fd80c550a0e9166f74db44/README.md"
+        },
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            13
+          ],
+          "url": "https://github.com/al3rez/ooda-subagents/blob/2282e7c9d5c58e6976fd80c550a0e9166f74db44/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": ".claude/agents/act.md",
+          "blobSha": "306137ae97724844c5806d39429e24c23b630020",
+          "lines": [
+            2,
+            3
+          ],
+          "url": "https://github.com/al3rez/ooda-subagents/blob/2282e7c9d5c58e6976fd80c550a0e9166f74db44/.claude/agents/act.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": ".claude/agents/decide.md",
+          "blobSha": "6d750897500005f635b0e9fac0f5b7f605384fe2",
+          "lines": [
+            2,
+            3
+          ],
+          "url": "https://github.com/al3rez/ooda-subagents/blob/2282e7c9d5c58e6976fd80c550a0e9166f74db44/.claude/agents/decide.md"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T01:46:33.855020+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 2313,
+      "repositoryId": 1079456184,
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "previousStatus": "included",
+      "previousCategory": "Agent Skills & Plugins",
+      "status": "include",
+      "category": "skills--plugins",
+      "description": "A library of science and research task skills, each with Agent Skills metadata and procedural instructions for specialized workflows such as carbon-13 metabolic flux inference.",
+      "reason": "The README presents a reusable scientific skills library and states it follows the Agent Skills standard; the separate K-Dense BYOK co-scientist is not the basis for this decision. The pinned SKILL.md has a valid name and description plus substantive task instructions for carbon-13 metabolic-flux inference, including input requirements, execution steps, and constraints. Record only generic Agent Skills compatibility, without claiming specific host compatibility.",
+      "host": "Agent Skills-compatible runtime (SKILL.md)",
+      "formatContract": "Agent Skills",
+      "formatCheck": {
+        "scope": "required metadata and substantive body only; not a full conformance or client-runtime test",
+        "definitions": [
+          {
+            "path": "skills/13c-metabolic-flux/SKILL.md",
+            "declaredName": "13c-metabolic-flux",
+            "requiredMetadataAndBody": true
+          }
+        ],
+        "specification": "https://agentskills.io/specification"
+      },
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-10T02:09:01.083736+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            18,
+            29,
+            31,
+            37
+          ],
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "skills/13c-metabolic-flux/SKILL.md",
+          "blobSha": "66081586c20b2e042496bee48a4921cf617e7716",
+          "lines": [
+            1,
+            2,
+            3,
+            12,
+            14,
+            20,
+            28,
+            43,
+            48
+          ],
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/13c-metabolic-flux/SKILL.md"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T02:12:49.744003+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 2564,
+      "repositoryId": 1164477708,
+      "repo": "mksglu/context-mode",
+      "previousStatus": "included",
+      "previousCategory": "Memory & Context",
+      "status": "include",
+      "category": "memory--context",
+      "description": "A local coding-agent plugin that captures tool activity, runs bounded commands in a sandbox, indexes full output in SQLite, and returns selected excerpts or compact summaries to reduce context usage.",
+      "reason": "The README identifies a local plugin for coding agents, explains that hooks, sandbox, and search run locally, and documents installation for several agent environments. The pinned hook dispatcher decodes host events and routes pre/post-tool events through policy and host response encoding; the execute implementation runs commands through its sandbox process layer and indexes/selects output when it exceeds the response budget. This substantiates agent-context infrastructure; the separately hosted Context Mode Gateway is explicitly excluded.",
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-10T02:09:01.085738+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            3,
+            9,
+            20,
+            21,
+            24,
+            25,
+            28,
+            50,
+            52,
+            54,
+            56,
+            57
+          ],
+          "url": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "src/core/hooks/dispatch.ts",
+          "blobSha": "9ad1f1ce5b0375825b43fd4de211d39e61d47012",
+          "lines": [
+            64,
+            65,
+            91,
+            94,
+            111,
+            115,
+            119,
+            121
+          ],
+          "url": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/src/core/hooks/dispatch.ts"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "src/core/tools/execute.ts",
+          "blobSha": "a58d1a2c4a78c1bef2ea4428629d6a8c35b23291",
+          "lines": [
+            139,
+            141,
+            150,
+            154,
+            162,
+            163,
+            167,
+            171,
+            173,
+            194,
+            200,
+            219,
+            220
+          ],
+          "url": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/src/core/tools/execute.ts"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T02:12:49.744003+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 2708,
+      "repositoryId": 1167965563,
+      "repo": "openai/symphony",
+      "previousStatus": "included",
+      "previousCategory": "Coding & Software Development",
+      "status": "include",
+      "category": "coding--software-development",
+      "description": "An experimental Elixir service that polls a configured issue tracker, prioritizes eligible work, and dispatches isolated repository tasks to Codex-backed agents while tracking concurrency, retries, and blocked issues.",
+      "reason": "The README describes Symphony as autonomous implementation runs coordinated from a Linear board and links a runnable experimental Elixir reference implementation. At the pinned implementation, the orchestrator polls active issues, filters and prioritizes work, enforces capacity, and starts AgentRunner workers. This is a coding-agent operations product, scoped to the Elixir reference implementation; the README warns it is an engineering preview.",
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-10T02:09:01.034161+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            3,
+            8,
+            11,
+            28,
+            30,
+            31
+          ],
+          "url": "https://github.com/openai/symphony/blob/be10a1b79df723d6d7612b5651c8522704dafb2e/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "elixir/lib/symphony_elixir/orchestrator.ex",
+          "blobSha": "b52e991c08ac14d1d5c1c4e6f63e33c35f35bb8c",
+          "lines": [
+            781,
+            785,
+            788,
+            816,
+            826,
+            953,
+            955
+          ],
+          "url": "https://github.com/openai/symphony/blob/be10a1b79df723d6d7612b5651c8522704dafb2e/elixir/lib/symphony_elixir/orchestrator.ex"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T02:12:49.689178+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 2770,
+      "repositoryId": 1170266927,
+      "repo": "phuryn/pm-skills",
+      "previousStatus": "included",
+      "previousCategory": "Agent Skills & Plugins",
+      "status": "include",
+      "category": "skills--plugins",
+      "description": "A user-installable marketplace of product-management Agent Skills and chained commands, including a guided workflow for drafting product requirements documents.",
+      "reason": "The README presents installable plugins with skills and commands and says the skills work with other AI assistants. The pinned create-prd/SKILL.md definition passes the required name/description/frontmatter/body checks and contains substantive instructions for producing a decision-ready PRD. Treat this as a portable Agent Skills pack; use a generic compatible-runtime contract rather than inferring support for specific unnamed clients.",
+      "host": "Agent Skills-compatible runtime (SKILL.md)",
+      "formatContract": "Agent Skills",
+      "formatCheck": {
+        "scope": "required metadata and substantive body only; not a full conformance or client-runtime test",
+        "definitions": [
+          {
+            "path": "pm-execution/skills/create-prd/SKILL.md",
+            "declaredName": "create-prd",
+            "requiredMetadataAndBody": true
+          }
+        ],
+        "specification": "https://agentskills.io/specification"
+      },
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-10T02:09:01.087241+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            7,
+            9,
+            13,
+            37,
+            41,
+            43,
+            51,
+            56,
+            58
+          ],
+          "url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "pm-execution/skills/create-prd/SKILL.md",
+          "blobSha": "9aa4b7a5a19af2fe4ade43da564dd607efdf0488",
+          "lines": [
+            1,
+            2,
+            6,
+            8,
+            10,
+            21,
+            23
+          ],
+          "url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/create-prd/SKILL.md"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T02:12:49.744003+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 2819,
+      "repositoryId": 694939378,
+      "repo": "QwenLM/Qwen-Agent",
+      "previousStatus": "included",
+      "previousCategory": "Frameworks & SDKs",
+      "status": "include",
+      "category": "frameworks--sdks",
+      "description": "A framework for building Qwen-based LLM applications with reusable agent components, function calling, tool execution, planning, memory, and example assistants.",
+      "reason": "The README describes a developer framework, example Browser Assistant and Code Interpreter apps, and composable LLM, Tool, and Agent components. The pinned ReActChat implementation repeatedly calls the model, parses actions, invokes tools, and feeds observations back into the next turn, establishing agent behavior beyond retrieval-only functionality.",
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-10T02:09:01.034161+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            32,
+            34,
+            85,
+            87,
+            90,
+            91
+          ],
+          "url": "https://github.com/QwenLM/Qwen-Agent/blob/31a4d36d123688581a9e9744427272b33ce940e0/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "qwen_agent/agents/react_chat.py",
+          "blobSha": "65316684d6f448a7e7400c67ba62ac58fbf737db",
+          "lines": [
+            50,
+            53,
+            61,
+            73,
+            78,
+            91,
+            96,
+            97,
+            107
+          ],
+          "url": "https://github.com/QwenLM/Qwen-Agent/blob/31a4d36d123688581a9e9744427272b33ce940e0/qwen_agent/agents/react_chat.py"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T02:12:49.690688+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 3237,
+      "repositoryId": 1410124849,
+      "repo": "wheresryan22/anatomy",
+      "previousStatus": "included",
+      "previousCategory": "Agent Skills & Plugins",
+      "status": "include",
+      "category": "skills--plugins",
+      "description": "A portable skill that guides an agent to explain technical ideas through detailed, interactive isometric SVG and WebGL objects, with runnable examples and an optional 3D mode.",
+      "reason": "The README gives a direct skill installation command and agent-targeted use instructions. The pinned root SKILL.md has valid Agent Skills metadata and substantive object-design workflow instructions; its examples provide working outputs. Record the skill format and the hosts explicitly documented by the README only, without expanding compatibility beyond its named environments.",
+      "host": "Agent Skills-compatible runtime (SKILL.md)",
+      "formatContract": "Agent Skills",
+      "formatCheck": {
+        "scope": "required metadata and substantive body only; not a full conformance or client-runtime test",
+        "definitions": [
+          {
+            "path": "SKILL.md",
+            "declaredName": "anatomy",
+            "requiredMetadataAndBody": true
+          }
+        ],
+        "specification": "https://agentskills.io/specification"
+      },
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-10T02:09:01.087241+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            3,
+            45,
+            48,
+            51,
+            53,
+            55,
+            56,
+            59,
+            61
+          ],
+          "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "SKILL.md",
+          "blobSha": "36f22e400814d84e41fa6c0568928d9d5620c47a",
+          "lines": [
+            1,
+            2,
+            3,
+            10,
+            12,
+            14,
+            16,
+            18,
+            23
+          ],
+          "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/SKILL.md"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T02:12:49.744003+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 3244,
+      "repositoryId": 488804911,
+      "repo": "windmill-labs/windmill",
+      "previousStatus": "included",
+      "previousCategory": "Platforms & Builders",
+      "status": "include",
+      "category": "platforms--builders",
+      "description": "A self-hostable platform with reusable AI-agent resources that bundle a model, instructions, memory, and tools; agents can be invoked directly or embedded as workflow steps, with an iterative worker runtime for model/tool calls.",
+      "reason": "The README exposes AI-agent construction and invocation through saved agent resources, standalone agent runs, AI sessions, and MCP; this review is narrowly scoped to the reusable-agent flow feature. The pinned architecture guide defines linked agent resources, standalone execution, memory, and approval-aware tool calls, while the worker's run_agent implementation performs a bounded model loop and executes tool calls. This is dedicated agent orchestration rather than a generic workflow claim.",
+      "focusPath": "reusable AI-agent flow steps and standalone agent runner",
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-10T02:09:01.103511+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            9,
+            71,
+            72,
+            181,
+            188,
+            189
+          ],
+          "url": "https://github.com/windmill-labs/windmill/blob/0ae0b61e17ab05b9c1ccfac5ed84ce62664f75cb/README.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "docs/reusable-ai-agents.md",
+          "blobSha": "74739586afa33a4ba931a43d012abc1fdac7d71c",
+          "lines": [
+            3,
+            4,
+            13,
+            16,
+            30,
+            38,
+            48,
+            52,
+            62,
+            85,
+            214,
+            218,
+            237
+          ],
+          "url": "https://github.com/windmill-labs/windmill/blob/0ae0b61e17ab05b9c1ccfac5ed84ce62664f75cb/docs/reusable-ai-agents.md"
+        },
+        {
+          "kind": "implementation-or-definition",
+          "path": "backend/windmill-worker/src/ai_executor.rs",
+          "blobSha": "12e728da4e0d7e754f6a8e23862f50a3cbe55482",
+          "lines": [
+            1816,
+            1827,
+            1828,
+            1829,
+            1853,
+            1860,
+            2362,
+            2366,
+            3087,
+            3123,
+            3127,
+            3133,
+            3135
+          ],
+          "url": "https://github.com/windmill-labs/windmill/blob/0ae0b61e17ab05b9c1ccfac5ed84ce62664f75cb/backend/windmill-worker/src/ai_executor.rs"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T02:12:49.759634+00:00"
+  },
+  {
+    "previousDecision": {
+      "index": 21,
+      "repositoryId": 1307622136,
+      "repo": "Adeel-Gill/agentic-ai-clinical-decision-support",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "status": "exclude",
+      "reason": "This repository is a thesis and research artifact. Its README says the clinician-platform prototype uses synthetic data and is runnable, but also states that the LLM agent loop remains a scaffold; the pinned tree does not expose implementation source that would demonstrate actual Agent behavior. The thesis/proposed framework is not a delivered Agent implementation in this snapshot.",
+      "method": "primary-source-verification",
+      "reviewedAt": "2026-12-10T01:44:59.715058+00:00",
+      "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+      "evidence": [
+        {
+          "kind": "primary-document",
+          "path": "README.md",
+          "lines": [
+            3,
+            4,
+            5,
+            15,
+            16,
+            35,
+            36,
+            37
+          ],
+          "url": "https://github.com/Adeel-Gill/agentic-ai-clinical-decision-support/blob/f49cedd23eaf0d883f1d7d976d1ec065f35c0191/README.md"
+        },
+        {
+          "kind": "repository-tree",
+          "url": "https://github.com/Adeel-Gill/agentic-ai-clinical-decision-support/tree/f49cedd23eaf0d883f1d7d976d1ec065f35c0191",
+          "observedAt": "2026-12-09T22:45:36.098014+00:00"
+        }
+      ]
+    },
+    "replacedAt": "2026-12-10T03:20:04.734701+00:00"
+  }
+]

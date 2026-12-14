@@ -1,0 +1,66 @@
+{
+  "id": "github-nolabs-ai-nono-py-93020b2b",
+  "name": "nolabs-ai/nono-py",
+  "description": "Python Library for nono - kernel enforced agent sandboxing.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 69
+  },
+  "links": {
+    "primary": "https://github.com/nolabs-ai/nono-py",
+    "repo": "https://github.com/nolabs-ai/nono-py",
+    "docs": "https://github.com/nolabs-ai/nono-py/blob/2646f640495ad69765b9ea0a3bddf397d3a8a2f9/README.md"
+  },
+  "repository": {
+    "databaseId": 1153457731,
+    "defaultBranch": "main",
+    "commit": "2646f640495ad69765b9ea0a3bddf397d3a8a2f9",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:50.185544+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      163,
+      184,
+      112,
+      118
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 38,
+    "pushedAt": "2026-11-02T10:45:24Z",
+    "sampledAt": "2026-12-09T22:47:50.185544+00:00",
+    "release": {
+      "tagName": "v0.16.0",
+      "publishedAt": "2026-08-24T08:23:05Z"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "github-servicenow-browsergym-094817a8",
+  "name": "ServiceNow/BrowserGym",
+  "description": "BrowserGym, a Gym environment for web task automation.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 198
+  },
+  "links": {
+    "primary": "https://github.com/ServiceNow/BrowserGym",
+    "repo": "https://github.com/ServiceNow/BrowserGym",
+    "docs": "https://github.com/ServiceNow/BrowserGym/blob/62a678feefaff0f93e9bab03f51c5402a1e1db00/README.md"
+  },
+  "repository": {
+    "databaseId": 754167312,
+    "defaultBranch": "main",
+    "commit": "62a678feefaff0f93e9bab03f51c5402a1e1db00",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.418885+00:00",
+    "sources": [
+      {
+        "repository": "steel-dev/awesome-web-agents",
+        "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md#L214",
+        "sourceBlobSha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1460,
+    "pushedAt": "2026-11-18T05:00:33Z",
+    "sampledAt": "2026-12-09T22:05:43.418885+00:00",
+    "release": {
+      "tagName": "v0.14.3",
+      "publishedAt": "2026-01-20T20:23:26Z"
+    }
+  }
+}

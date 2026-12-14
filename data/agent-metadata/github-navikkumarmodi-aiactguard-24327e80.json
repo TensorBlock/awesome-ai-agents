@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-navikkumarmodi-aiactguard-24327e80",
+  "links": {
+    "docs": "https://github.com/NavikkumarModi/AIActGuard/blob/ba631ba4a8d343f0510d258c46edb29726035c1f/README.md"
+  },
+  "repository": {
+    "databaseId": 1323774295,
+    "defaultBranch": "main",
+    "commit": "ba631ba4a8d343f0510d258c46edb29726035c1f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:23.023359+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "以装饰器/回调包裹现有Agent的合规护栏与审计层，属Agent专用基础设施",
+    "evidenceLines": [
+      4,
+      7,
+      88,
+      89,
+      92
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-10-25T11:22:05Z",
+    "sampledAt": "2026-12-09T22:05:23.023359+00:00",
+    "release": {
+      "tagName": "v0.1.7",
+      "publishedAt": "2026-10-25T11:22:05Z"
+    }
+  }
+}

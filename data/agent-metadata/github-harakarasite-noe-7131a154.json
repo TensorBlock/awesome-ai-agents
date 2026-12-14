@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-harakarasite-noe-7131a154",
+  "links": {
+    "docs": "https://github.com/HarakaraSite/noe/blob/f995d4b64999265d4e6b0e38fd096603a1246117/README.md"
+  },
+  "repository": {
+    "databaseId": 1415543425,
+    "defaultBranch": "main",
+    "commit": "f995d4b64999265d4e6b0e38fd096603a1246117",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:02.420318+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-08T21:26:00Z",
+    "sampledAt": "2026-12-09T22:05:02.420318+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "github-lexmount-browseruse-agent-bench-100195c2",
+  "name": "lexmount/browseruse-agent-bench",
+  "description": "Real-world browser-agent benchmark: 210 tasks across 107 websites, multi-agent/multi-browser evaluation, reproducible leaderboard and result submissions.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 126
+  },
+  "links": {
+    "primary": "https://github.com/lexmount/browseruse-agent-bench",
+    "repo": "https://github.com/lexmount/browseruse-agent-bench",
+    "docs": "https://github.com/lexmount/browseruse-agent-bench/blob/6a0b310928c54fd6fa5a68a37d51bd912d671739/README.md",
+    "homepage": "https://lexmount.github.io/browseruse-agent-bench/"
+  },
+  "repository": {
+    "databaseId": 1233522763,
+    "defaultBranch": "main",
+    "commit": "6a0b310928c54fd6fa5a68a37d51bd912d671739",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:22.011667+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      20,
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 21,
+    "pushedAt": "2026-07-31T06:46:17Z",
+    "sampledAt": "2026-12-09T22:47:22.011667+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-05-11T10:41:53Z"
+    }
+  }
+}

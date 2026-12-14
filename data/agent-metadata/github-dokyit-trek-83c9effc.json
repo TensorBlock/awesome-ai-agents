@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dokyit-trek-83c9effc",
+  "links": {
+    "docs": "https://github.com/dokyit/Trek/blob/dc262981be84921a43eaa561742a6527fafee60c/README.md",
+    "homepage": "https://trekdesktop.com"
+  },
+  "repository": {
+    "databaseId": 1402307198,
+    "defaultBranch": "main",
+    "commit": "dc262981be84921a43eaa561742a6527fafee60c",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:51.466426+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent桌面收件箱应用"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 31,
+    "pushedAt": "2026-12-09T15:13:44Z",
+    "sampledAt": "2026-12-09T22:04:51.466426+00:00",
+    "release": {
+      "tagName": "v0.4.78",
+      "publishedAt": "2026-12-06T03:15:34Z"
+    }
+  }
+}

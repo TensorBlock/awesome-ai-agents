@@ -1,0 +1,55 @@
+{
+  "id": "github-horizon-llm-alphaquanter-2480601a",
+  "name": "horizon-llm/AlphaQuanter",
+  "description": "ACL2026 AlphaQuanter: An End-to-End Tool-Orchestrated Agentic Reinforcement Learning Framework for Stock Trading.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/horizon-llm/AlphaQuanter",
+    "repo": "https://github.com/horizon-llm/AlphaQuanter",
+    "docs": "https://github.com/horizon-llm/AlphaQuanter/blob/fac423cb1b45a3d0593e88a0f9805c338d7e0fea/README.md"
+  },
+  "repository": {
+    "databaseId": 1077446662,
+    "defaultBranch": "main",
+    "commit": "fac423cb1b45a3d0593e88a0f9805c338d7e0fea",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.307621+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L340",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 88,
+    "pushedAt": "2026-10-24T04:28:54Z",
+    "sampledAt": "2026-12-09T22:05:03.307621+00:00",
+    "release": null
+  }
+}

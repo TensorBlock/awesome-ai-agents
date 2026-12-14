@@ -1,0 +1,60 @@
+{
+  "id": "github-alpic-ai-webmcp-proxy-083e08e1",
+  "name": "alpic-ai/webmcp-proxy",
+  "description": "Integrate your existing MCP server on your website for browsing agent.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/alpic-ai/webmcp-proxy",
+    "repo": "https://github.com/alpic-ai/webmcp-proxy",
+    "docs": "https://github.com/alpic-ai/webmcp-proxy/blob/51f4269afcde2d3d9530ae87d498b4cc1ffd576c/README.md"
+  },
+  "repository": {
+    "databaseId": 1164551980,
+    "defaultBranch": "main",
+    "commit": "51f4269afcde2d3d9530ae87d498b4cc1ffd576c",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:43.148291+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 21,
+    "pushedAt": "2026-11-27T13:31:28Z",
+    "sampledAt": "2026-12-09T22:45:43.148291+00:00",
+    "release": null
+  }
+}

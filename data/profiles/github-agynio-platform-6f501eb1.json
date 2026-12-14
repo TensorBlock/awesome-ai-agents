@@ -1,0 +1,61 @@
+{
+  "id": "github-agynio-platform-6f501eb1",
+  "name": "agynio/platform",
+  "description": "Runs agents such as Claude Code and Codex on Kubernetes with isolated credentials.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 32
+  },
+  "links": {
+    "primary": "https://github.com/agynio/platform",
+    "repo": "https://github.com/agynio/platform",
+    "docs": "https://github.com/agynio/platform/blob/6a778d39828aaf096dbe2b7f2ea676a48957404b/README.md",
+    "homepage": "https://agyn.io"
+  },
+  "repository": {
+    "databaseId": 1230132368,
+    "defaultBranch": "main",
+    "commit": "6a778d39828aaf096dbe2b7f2ea676a48957404b",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:38.766818+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 247,
+    "pushedAt": "2026-09-19T13:01:21Z",
+    "sampledAt": "2026-12-09T22:45:38.766818+00:00",
+    "release": null
+  }
+}

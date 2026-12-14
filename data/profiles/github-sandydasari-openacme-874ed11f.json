@@ -1,0 +1,60 @@
+{
+  "id": "github-sandydasari-openacme-874ed11f",
+  "name": "sandydasari/openacme",
+  "description": "An AI workforce platform: role-specialized agents with multi-provider LLM, MCP, tasks, and a web + CLI UI. You're in charge.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 261
+  },
+  "links": {
+    "primary": "https://github.com/sandydasari/openacme",
+    "repo": "https://github.com/sandydasari/openacme",
+    "docs": "https://github.com/sandydasari/openacme/blob/e76a79b40705df25c66760981917cfc1aae3a50a/README.md",
+    "homepage": "https://openacme.org"
+  },
+  "repository": {
+    "databaseId": 1258778783,
+    "defaultBranch": "main",
+    "commit": "e76a79b40705df25c66760981917cfc1aae3a50a",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:40.324252+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L78",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "自托管AI workforce平台(Web+CLI)"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 90,
+    "pushedAt": "2026-07-28T20:56:49Z",
+    "sampledAt": "2026-12-09T22:05:40.324252+00:00",
+    "release": {
+      "tagName": "@openacme/config@0.14.0",
+      "publishedAt": "2026-06-18T06:35:56Z"
+    }
+  }
+}

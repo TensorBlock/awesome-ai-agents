@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-preloop-preloop-4e3a71c1",
+  "links": {
+    "docs": "https://github.com/preloop/preloop/blob/b1b4d48a7a85c04fad505bccf6d1559d4904fdce/README.md",
+    "homepage": "https://preloop.ai"
+  },
+  "repository": {
+    "databaseId": 1131305895,
+    "defaultBranch": "main",
+    "commit": "b1b4d48a7a85c04fad505bccf6d1559d4904fdce",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:33.362152+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L171",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 108,
+    "pushedAt": "2026-12-09T19:40:10Z",
+    "sampledAt": "2026-12-09T22:05:33.362152+00:00",
+    "release": {
+      "tagName": "v1.0.2",
+      "publishedAt": "2026-11-12T11:03:37Z"
+    }
+  }
+}

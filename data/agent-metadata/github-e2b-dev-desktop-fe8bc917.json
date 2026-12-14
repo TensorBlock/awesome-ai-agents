@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-e2b-dev-desktop-fe8bc917",
+  "links": {
+    "docs": "https://github.com/e2b-dev/desktop/blob/91f23acaab7312e847596acc44e6f7763f56917f/README.md",
+    "homepage": "https://e2b.dev/"
+  },
+  "repository": {
+    "databaseId": 806216118,
+    "defaultBranch": "main",
+    "commit": "91f23acaab7312e847596acc44e6f7763f56917f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.197196+00:00",
+    "sources": [
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://e2b.dev/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1584,
+    "pushedAt": "2026-12-08T02:38:29Z",
+    "sampledAt": "2026-12-09T22:46:26.197196+00:00",
+    "release": {
+      "tagName": "@e2b/desktop-python@2.4.2",
+      "publishedAt": "2026-07-23T16:57:46Z"
+    }
+  }
+}

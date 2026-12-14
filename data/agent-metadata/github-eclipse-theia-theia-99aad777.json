@@ -1,0 +1,110 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-eclipse-theia-theia-99aad777",
+  "links": {
+    "docs": "https://github.com/eclipse-theia/theia/blob/dc92bc6f283977b44e8c993b4555f45d094b8833/README.md"
+  },
+  "repository": {
+    "databaseId": 83050680,
+    "defaultBranch": "master",
+    "commit": "dc92bc6f283977b44e8c993b4555f45d094b8833",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.559130+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "agentic-ai->=250"
+        ],
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250",
+        "checkedAt": "2026-12-09T22:41:36.698813+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T02:08:59.891323+00:00",
+    "notes": "The root README documents the IDE framework and adoption path; the pinned ai-ide package README describes concrete Agent roles, and CoderAgent implements workspace-aware coding behavior and a distinct confirmation-gated Agent mode. The repository-wide description is scoped to the AI IDE component.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          16,
+          68,
+          70,
+          71,
+          72,
+          74
+        ],
+        "url": "https://github.com/eclipse-theia/theia/blob/dc92bc6f283977b44e8c993b4555f45d094b8833/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "packages/ai-ide/README.md",
+        "blobSha": "60b0b4faad1f9235b74412bad2b922a66c9a9406",
+        "lines": [
+          15,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          33
+        ],
+        "url": "https://github.com/eclipse-theia/theia/blob/dc92bc6f283977b44e8c993b4555f45d094b8833/packages/ai-ide/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "packages/ai-ide/src/browser/coder-agent.ts",
+        "blobSha": "7ecd7e228e208eb03aa2fc8f7dae0fa3eb609a2a",
+        "lines": [
+          38,
+          41,
+          47,
+          56,
+          57,
+          58,
+          59,
+          62,
+          64,
+          68,
+          72,
+          77,
+          82,
+          86,
+          87,
+          88,
+          95,
+          103,
+          104
+        ],
+        "url": "https://github.com/eclipse-theia/theia/blob/dc92bc6f283977b44e8c993b4555f45d094b8833/packages/ai-ide/src/browser/coder-agent.ts"
+      }
+    ],
+    "verificationIndex": 215,
+    "focusPath": "packages/ai-ide"
+  },
+  "license": {
+    "detectedSpdx": "EPL-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

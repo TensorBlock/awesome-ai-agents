@@ -1,0 +1,60 @@
+{
+  "id": "github-itsomidkarami-kraft-ec617d05",
+  "name": "itsOmidKarami/kraft",
+  "description": "A local orchestrator that takes your coding agent from spec to pull request, stopping only when a decision is yours.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 167
+  },
+  "links": {
+    "primary": "https://github.com/itsOmidKarami/kraft",
+    "repo": "https://github.com/itsOmidKarami/kraft",
+    "docs": "https://github.com/itsOmidKarami/kraft/blob/fd26d2be688a12858b0f135732db8ef6521d0080/README.md",
+    "homepage": "https://kraft-sdlc.dev"
+  },
+  "repository": {
+    "databaseId": 1362455054,
+    "defaultBranch": "main",
+    "commit": "fd26d2be688a12858b0f135732db8ef6521d0080",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:06.793267+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "带Web看板的本地编码agent编排器"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 16,
+    "pushedAt": "2026-12-09T05:24:28Z",
+    "sampledAt": "2026-12-09T22:05:06.793267+00:00",
+    "release": {
+      "tagName": "v2.6.0",
+      "publishedAt": "2026-11-13T08:48:21Z"
+    }
+  }
+}

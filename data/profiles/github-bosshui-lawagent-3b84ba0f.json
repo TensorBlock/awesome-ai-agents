@@ -1,0 +1,66 @@
+{
+  "id": "github-bosshui-lawagent-3b84ba0f",
+  "name": "BossHUI/LawAgent",
+  "description": "Singapore legal agent system using LangChain and RAG for contract drafting, contract review, legal Q&A, and multi-turn dialogue.",
+  "category": "Legal & Compliance",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/legal--compliance.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/BossHUI/LawAgent",
+    "repo": "https://github.com/BossHUI/LawAgent",
+    "docs": "https://github.com/BossHUI/LawAgent/blob/d83ba7db98b5498918d88921e4296216e7464d99/README.md"
+  },
+  "repository": {
+    "databaseId": 1128873496,
+    "defaultBranch": "master",
+    "commit": "d83ba7db98b5498918d88921e4296216e7464d99",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:00.283451+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22law%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"law\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%B3%95%E5%BE%8B+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "法律 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 16,
+    "pushedAt": "2026-01-06T10:32:45Z",
+    "sampledAt": "2026-12-09T22:46:00.283451+00:00",
+    "release": null
+  }
+}

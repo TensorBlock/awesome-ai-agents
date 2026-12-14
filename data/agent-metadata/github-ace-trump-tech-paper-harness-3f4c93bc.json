@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ace-trump-tech-paper-harness-3f4c93bc",
+  "links": {
+    "docs": "https://github.com/ace-trump-tech/Paper-Harness/blob/21f7bad17c0950a29adc5b9f55f20096f4827c15/README.md"
+  },
+  "repository": {
+    "databaseId": 1250960348,
+    "defaultBranch": "main",
+    "commit": "21f7bad17c0950a29adc5b9f55f20096f4827c15",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.964647+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      18
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 120,
+    "pushedAt": "2026-10-17T23:48:01Z",
+    "sampledAt": "2026-12-09T22:45:35.964647+00:00",
+    "release": null
+  }
+}

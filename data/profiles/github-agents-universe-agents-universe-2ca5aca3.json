@@ -1,0 +1,67 @@
+{
+  "id": "github-agents-universe-agents-universe-2ca5aca3",
+  "name": "agents-universe/agents-universe",
+  "description": "Enterprise agent platform with shared project context, where agents maintain team knowledge and act through authorized tools.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/agents-universe/agents-universe",
+    "repo": "https://github.com/agents-universe/agents-universe",
+    "docs": "https://github.com/agents-universe/agents-universe/blob/5b7bcb3fcaef1751539e86341cc11f81a9cedfce/README.md",
+    "homepage": "https://agents-universe.com/"
+  },
+  "repository": {
+    "databaseId": 1364134430,
+    "defaultBranch": "main",
+    "commit": "5b7bcb3fcaef1751539e86341cc11f81a9cedfce",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.037766+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "机器人 智能体 in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1139,
+    "pushedAt": "2026-12-03T14:24:42Z",
+    "sampledAt": "2026-12-09T22:45:40.037766+00:00",
+    "release": null
+  }
+}

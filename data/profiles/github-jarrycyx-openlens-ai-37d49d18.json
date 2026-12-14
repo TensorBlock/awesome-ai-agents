@@ -1,0 +1,62 @@
+{
+  "id": "github-jarrycyx-openlens-ai-37d49d18",
+  "name": "jarrycyx/openlens-ai",
+  "description": "Autonomous multimodal research agent that reviews literature, designs experiments, analyzes datasets, and generates LaTeX reports.",
+  "category": "Science & ML Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/science--ml-research.md",
+    "line": 33
+  },
+  "links": {
+    "primary": "https://github.com/jarrycyx/openlens-ai",
+    "repo": "https://github.com/jarrycyx/openlens-ai",
+    "docs": "https://github.com/jarrycyx/openlens-ai/blob/0ba2d11a93427a1127565b6349a230c9620506f0/README.md",
+    "homepage": "https://openlens.icu/"
+  },
+  "repository": {
+    "databaseId": 1041853788,
+    "defaultBranch": "release",
+    "commit": "0ba2d11a93427a1127565b6349a230c9620506f0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.038158+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L203",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 280,
+    "pushedAt": "2026-09-09T09:02:39Z",
+    "sampledAt": "2026-12-09T22:05:07.038158+00:00",
+    "release": null
+  }
+}

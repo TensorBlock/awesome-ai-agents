@@ -1,0 +1,81 @@
+{
+  "id": "github-xlang-ai-openagents-ca749966",
+  "name": "xlang-ai/OpenAgents",
+  "description": "COLM 2024 OpenAgents: An Open Platform for Language Agents in the Wild.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 42
+  },
+  "links": {
+    "primary": "https://github.com/xlang-ai/OpenAgents",
+    "repo": "https://github.com/xlang-ai/OpenAgents",
+    "docs": "https://github.com/xlang-ai/OpenAgents/blob/ff2e46440699af1324eb25655b622c4a131265bb/README.md",
+    "homepage": "https://arxiv.org/abs/2310.10634"
+  },
+  "repository": {
+    "databaseId": 676028871,
+    "defaultBranch": "main",
+    "commit": "ff2e46440699af1324eb25655b622c4a131265bb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:59.986401+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L306",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L198",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2186",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2190",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2210",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "steel-dev/awesome-web-agents",
+        "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md#L172",
+        "sourceBlobSha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4868,
+    "pushedAt": "2026-10-27T16:19:29Z",
+    "sampledAt": "2026-12-09T22:05:59.986401+00:00",
+    "release": null
+  }
+}

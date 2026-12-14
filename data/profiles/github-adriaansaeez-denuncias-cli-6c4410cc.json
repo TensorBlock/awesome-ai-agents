@@ -1,0 +1,60 @@
+{
+  "id": "github-adriaansaeez-denuncias-cli-6c4410cc",
+  "name": "adriaansaeez/denuncias-cli",
+  "description": "CLI that helps agents prepare a Spanish National Police report for the user to review and confirm.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/adriaansaeez/denuncias-cli",
+    "repo": "https://github.com/adriaansaeez/denuncias-cli",
+    "docs": "https://github.com/adriaansaeez/denuncias-cli/blob/57dc0b7b3e2aba95f1a3c855c01a218ce4ff25b5/README.md"
+  },
+  "repository": {
+    "databaseId": 1489115438,
+    "defaultBranch": "main",
+    "commit": "57dc0b7b3e2aba95f1a3c855c01a218ce4ff25b5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.098732+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A0..4&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      4
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T22:37:09Z",
+    "sampledAt": "2026-12-09T22:45:36.098732+00:00",
+    "release": null
+  }
+}

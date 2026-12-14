@@ -1,0 +1,69 @@
+{
+  "id": "github-sagiyaacoby-orchivra-afd30654",
+  "name": "sagiyaacoby/Orchivra",
+  "description": "Structured AI agent orchestration - manage agents like a real team. Open source, self-hosted, MIT licensed.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 260
+  },
+  "links": {
+    "primary": "https://github.com/sagiyaacoby/Orchivra",
+    "repo": "https://github.com/sagiyaacoby/Orchivra",
+    "docs": "https://github.com/sagiyaacoby/Orchivra/blob/3cc99ecb6956b6929ec6f18da0086e8915e41abd/README.md"
+  },
+  "repository": {
+    "databaseId": 1182677200,
+    "defaultBranch": "main",
+    "commit": "3cc99ecb6956b6929ec6f18da0086e8915e41abd",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.660522+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L101",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L439",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "agent团队管理仪表盘"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 38,
+    "pushedAt": "2026-11-10T22:55:43Z",
+    "sampledAt": "2026-12-09T22:05:39.660522+00:00",
+    "release": {
+      "tagName": "v3.2.3",
+      "publishedAt": "2026-11-10T22:55:43Z"
+    }
+  }
+}

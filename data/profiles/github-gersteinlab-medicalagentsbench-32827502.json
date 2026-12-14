@@ -1,0 +1,70 @@
+{
+  "id": "github-gersteinlab-medicalagentsbench-32827502",
+  "name": "gersteinlab/MedicalAgentsBench",
+  "description": "Patterns MedAgentsBench: Benchmarking Thinking Models and Agent Frameworks for Complex Medical Reasoning.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 78
+  },
+  "links": {
+    "primary": "https://github.com/gersteinlab/MedicalAgentsBench",
+    "repo": "https://github.com/gersteinlab/MedicalAgentsBench",
+    "docs": "https://github.com/gersteinlab/MedicalAgentsBench/blob/2e0ee95748523e02d15051f9fbe2961538afdd92/README.md",
+    "homepage": "https://arxiv.org/abs/2503.07459"
+  },
+  "repository": {
+    "databaseId": 930723334,
+    "defaultBranch": "main",
+    "commit": "2e0ee95748523e02d15051f9fbe2961538afdd92",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.057853+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L496",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1195",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 86,
+    "pushedAt": "2026-10-27T18:17:11Z",
+    "sampledAt": "2026-12-09T22:04:59.057853+00:00",
+    "release": {
+      "tagName": "v1.0",
+      "publishedAt": "2026-03-10T20:54:46Z"
+    }
+  }
+}

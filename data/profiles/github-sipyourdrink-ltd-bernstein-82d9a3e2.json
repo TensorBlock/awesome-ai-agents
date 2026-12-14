@@ -1,0 +1,69 @@
+{
+  "id": "github-sipyourdrink-ltd-bernstein-82d9a3e2",
+  "name": "sipyourdrink-ltd/bernstein",
+  "description": "Open-source AI agent governance. Write the rules declaratively, Bernstein enforces them and produces the verifiable, replayable record. Free, Apache-2.0.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 100
+  },
+  "links": {
+    "primary": "https://github.com/sipyourdrink-ltd/bernstein",
+    "repo": "https://github.com/sipyourdrink-ltd/bernstein",
+    "docs": "https://github.com/sipyourdrink-ltd/bernstein/blob/e73f28468306e0c4b57a9d5a6448fc8488274a01/README.md",
+    "homepage": "https://bernstein.run"
+  },
+  "repository": {
+    "databaseId": 1188762020,
+    "defaultBranch": "main",
+    "commit": "e73f28468306e0c4b57a9d5a6448fc8488274a01",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:44.455981+00:00",
+    "sources": [
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L145",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L140",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L91",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1220,
+    "pushedAt": "2026-12-09T22:01:05Z",
+    "sampledAt": "2026-12-09T22:04:44.455981+00:00",
+    "release": {
+      "tagName": "v4.0.4",
+      "publishedAt": "2026-12-05T14:22:12Z"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "github-cheng-haha-gpt-policy-835ab982",
+  "name": "cheng-haha/GPT-Policy",
+  "description": "GPT-Policy: In-Context Robot Learning with VLM Agents.",
+  "category": "Robotics & Embodied Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/robotics--embodied.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/cheng-haha/GPT-Policy",
+    "repo": "https://github.com/cheng-haha/GPT-Policy",
+    "docs": "https://github.com/cheng-haha/GPT-Policy/blob/2ca201638e1139fe35973c8a2d209a894b389db1/README.md",
+    "homepage": "https://cheng-haha.github.io/GPT-Policy/"
+  },
+  "repository": {
+    "databaseId": 1365063764,
+    "defaultBranch": "main",
+    "commit": "2ca201638e1139fe35973c8a2d209a894b389db1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:07.015291+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      71
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 382,
+    "pushedAt": "2026-10-17T12:16:58Z",
+    "sampledAt": "2026-12-09T22:46:07.015291+00:00",
+    "release": null
+  }
+}

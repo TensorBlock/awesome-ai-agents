@@ -1,0 +1,64 @@
+{
+  "id": "github-embabel-embabel-agent-406a85b3",
+  "name": "embabel/embabel-agent",
+  "description": "Agent framework for the JVM. Pronounced Em-BAY-bel /ɛmˈbeɪbəl/.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 80
+  },
+  "links": {
+    "primary": "https://github.com/embabel/embabel-agent",
+    "repo": "https://github.com/embabel/embabel-agent",
+    "docs": "https://github.com/embabel/embabel-agent/blob/21b0452061c5cd560693b98e995a8cb4e6c15892/README.md",
+    "homepage": "https://hub.embabel.com"
+  },
+  "repository": {
+    "databaseId": 963665823,
+    "defaultBranch": "main",
+    "commit": "21b0452061c5cd560693b98e995a8cb4e6c15892",
+    "archived": false,
+    "isFork": false,
+    "language": "Kotlin"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.074761+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      35
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4583,
+    "pushedAt": "2026-12-09T12:57:08Z",
+    "sampledAt": "2026-12-09T22:46:29.074761+00:00",
+    "release": {
+      "tagName": "v1.5.5",
+      "publishedAt": "2026-12-06T20:50:02Z"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-soniqo-speech-core-50898ca0",
+  "links": {
+    "docs": "https://github.com/soniqo/speech-core/blob/cc2a5a438ea1fbc2cbd14164eed635d6a3835b74/README.md",
+    "homepage": "https://soniqo.audio/speech-core"
+  },
+  "repository": {
+    "databaseId": 1175907003,
+    "defaultBranch": "main",
+    "commit": "cc2a5a438ea1fbc2cbd14164eed635d6a3835b74",
+    "archived": false,
+    "isFork": false,
+    "language": "C++"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:28.645386+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      9,
+      24,
+      28,
+      31
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 102,
+    "pushedAt": "2026-12-04T10:06:36Z",
+    "sampledAt": "2026-12-09T22:48:28.645386+00:00",
+    "release": {
+      "tagName": "v0.0.14",
+      "publishedAt": "2026-09-02T17:34:13Z"
+    }
+  }
+}

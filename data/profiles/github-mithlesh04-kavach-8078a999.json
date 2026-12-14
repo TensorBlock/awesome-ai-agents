@@ -1,0 +1,66 @@
+{
+  "id": "github-mithlesh04-kavach-8078a999",
+  "name": "Mithlesh04/kavach",
+  "description": "Pre-alpha programming language whose functions and agents declare capabilities that the compiler checks, with agent guardrails.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 73
+  },
+  "links": {
+    "primary": "https://github.com/Mithlesh04/kavach",
+    "repo": "https://github.com/Mithlesh04/kavach",
+    "docs": "https://github.com/Mithlesh04/kavach/blob/51709b55512e8b0320c03a69f64ed72d2dc993c4/README.md",
+    "homepage": "https://kavachlang.com/"
+  },
+  "repository": {
+    "databaseId": 1451814729,
+    "defaultBranch": "main",
+    "commit": "51709b55512e8b0320c03a69f64ed72d2dc993c4",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:38.852202+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+guardrails%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent guardrails\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      14,
+      78
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12,
+    "pushedAt": "2026-12-09T18:09:35Z",
+    "sampledAt": "2026-12-09T22:47:38.852202+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-11-26T05:32:24Z"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-undertone0809-rudder-987cc043",
+  "links": {
+    "docs": "https://github.com/Undertone0809/rudder/blob/efdbd239dbca92e692b2397224b538d3c1391b65/README.md",
+    "homepage": "https://rudderhq.dev"
+  },
+  "repository": {
+    "databaseId": 1196009807,
+    "defaultBranch": "main",
+    "commit": "efdbd239dbca92e692b2397224b538d3c1391b65",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:53.682767+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L247",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "agent团队运营工作台(源自Paperclip)"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 296,
+    "pushedAt": "2026-12-07T15:09:08Z",
+    "sampledAt": "2026-12-09T22:05:53.682767+00:00",
+    "release": {
+      "tagName": "v0.7.24",
+      "publishedAt": "2026-11-21T17:24:54Z"
+    }
+  }
+}

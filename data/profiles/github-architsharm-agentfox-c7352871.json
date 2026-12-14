@@ -1,0 +1,64 @@
+{
+  "id": "github-architsharm-agentfox-c7352871",
+  "name": "architsharm/agentfox",
+  "description": "Control plane that maps AI agents from code, limits their tool access and checks model and tool calls at runtime.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 23
+  },
+  "links": {
+    "primary": "https://github.com/architsharm/agentfox",
+    "repo": "https://github.com/architsharm/agentfox",
+    "docs": "https://github.com/architsharm/agentfox/blob/d8377a469096bfbaed2bc05ff1b5f15870fe333b/README.md",
+    "homepage": "https://agentfox.tech"
+  },
+  "repository": {
+    "databaseId": 1338995790,
+    "defaultBranch": "main",
+    "commit": "d8377a469096bfbaed2bc05ff1b5f15870fe333b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.394499+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+guardrails%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent guardrails\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-12-07T21:45:47Z",
+    "sampledAt": "2026-12-09T22:45:49.394499+00:00",
+    "release": {
+      "tagName": "v0.5.4",
+      "publishedAt": "2026-11-22T03:58:45Z"
+    }
+  }
+}

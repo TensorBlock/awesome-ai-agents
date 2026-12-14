@@ -1,0 +1,63 @@
+{
+  "id": "github-skupriienko-stigmergy-guard-b1f078c4",
+  "name": "skupriienko/stigmergy-guard",
+  "description": "SRE & multi-agent runtime guard detecting silent deadlocks via stigmergic trace decay, negative-selection immune whitelisting of Self API/MCP payloads.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 101
+  },
+  "links": {
+    "primary": "https://github.com/skupriienko/stigmergy-guard",
+    "repo": "https://github.com/skupriienko/stigmergy-guard",
+    "docs": "https://github.com/skupriienko/stigmergy-guard/blob/54d8a0ec56b173bfadd3e0e3d7b0182c5b9704cd/README.md",
+    "homepage": "https://skupriienko.github.io/#ai-lab"
+  },
+  "repository": {
+    "databaseId": 1487348100,
+    "defaultBranch": "main",
+    "commit": "54d8a0ec56b173bfadd3e0e3d7b0182c5b9704cd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:25.012299+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      11,
+      15,
+      73
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-08T09:44:47Z",
+    "sampledAt": "2026-12-09T22:48:25.012299+00:00",
+    "release": null
+  }
+}

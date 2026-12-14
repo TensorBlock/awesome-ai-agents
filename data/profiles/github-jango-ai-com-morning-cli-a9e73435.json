@@ -1,0 +1,66 @@
+{
+  "id": "github-jango-ai-com-morning-cli-a9e73435",
+  "name": "Jango-AI-com/morning-cli",
+  "description": "Agent-native CLI for morning's REST API (formerly Green Invoice) — OAuth 2.0, JSON envelopes for AI agents, sandbox-first. Built by JangoAI.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 97
+  },
+  "links": {
+    "primary": "https://github.com/Jango-AI-com/morning-cli",
+    "repo": "https://github.com/Jango-AI-com/morning-cli",
+    "docs": "https://github.com/Jango-AI-com/morning-cli/blob/7ade7ecaa74903394f51961bfce14e16b0c65c91/README.md",
+    "homepage": "https://jango-ai.com"
+  },
+  "repository": {
+    "databaseId": 1206429226,
+    "defaultBranch": "main",
+    "commit": "7ade7ecaa74903394f51961bfce14e16b0c65c91",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:02.063047+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      14,
+      192,
+      287
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-08-15T11:06:07Z",
+    "sampledAt": "2026-12-09T22:47:02.063047+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-08-10T23:33:17Z"
+    }
+  }
+}

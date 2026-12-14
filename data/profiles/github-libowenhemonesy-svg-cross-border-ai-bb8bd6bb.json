@@ -1,0 +1,61 @@
+{
+  "id": "github-libowenhemonesy-svg-cross-border-ai-bb8bd6bb",
+  "name": "libowenhemonesy-svg/cross-border-ai",
+  "description": "Developer-preview AI workbench for cross-border e-commerce with LangGraph knowledge Q&A, note summarization and daily reports.",
+  "category": "Marketing & Sales",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/marketing--sales.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/libowenhemonesy-svg/cross-border-ai",
+    "repo": "https://github.com/libowenhemonesy-svg/cross-border-ai",
+    "docs": "https://github.com/libowenhemonesy-svg/cross-border-ai/blob/1ddbb09a8db4affd8b9aa2269ab7583b921c0a8a/README.md"
+  },
+  "repository": {
+    "databaseId": 1243975263,
+    "defaultBranch": "master",
+    "commit": "1ddbb09a8db4affd8b9aa2269ab7583b921c0a8a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:22.930578+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E5%AE%A2%E6%9C%8D+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "客服 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      41,
+      58
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 33,
+    "pushedAt": "2026-09-20T19:50:43Z",
+    "sampledAt": "2026-12-09T22:47:22.930578+00:00",
+    "release": null
+  }
+}

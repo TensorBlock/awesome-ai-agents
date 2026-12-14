@@ -1,0 +1,64 @@
+{
+  "id": "github-numman-ali-openskills-763459fc",
+  "name": "numman-ali/openskills",
+  "description": "Universal skills loader for AI coding agents - npm i -g openskills.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 132
+  },
+  "links": {
+    "primary": "https://github.com/numman-ali/openskills",
+    "repo": "https://github.com/numman-ali/openskills",
+    "docs": "https://github.com/numman-ali/openskills/blob/57d933a4f0d5c8659bd8b285f50fb9554360f0b3/README.md"
+  },
+  "repository": {
+    "databaseId": 1083829346,
+    "defaultBranch": "main",
+    "commit": "57d933a4f0d5c8659bd8b285f50fb9554360f0b3",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:51.386837+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10837,
+    "pushedAt": "2026-01-18T13:09:50Z",
+    "sampledAt": "2026-12-09T22:47:51.386837+00:00",
+    "release": {
+      "tagName": "v1.5.0",
+      "publishedAt": "2026-01-17T19:04:07Z"
+    }
+  }
+}

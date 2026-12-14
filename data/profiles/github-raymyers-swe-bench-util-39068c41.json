@@ -1,0 +1,61 @@
+{
+  "id": "github-raymyers-swe-bench-util-39068c41",
+  "name": "raymyers/swe-bench-util",
+  "description": "Scripts for working with SWE-Bench, the AI coding agent benchmark.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 182
+  },
+  "links": {
+    "primary": "https://github.com/raymyers/swe-bench-util",
+    "repo": "https://github.com/raymyers/swe-bench-util",
+    "docs": "https://github.com/raymyers/swe-bench-util/blob/eae119ab9b214864856178826e96e2643ddef801/README.md"
+  },
+  "repository": {
+    "databaseId": 773208360,
+    "defaultBranch": "main",
+    "commit": "eae119ab9b214864856178826e96e2643ddef801",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:08.794332+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      2,
+      4
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2024-04-06T13:14:12Z",
+    "sampledAt": "2026-12-09T22:48:08.794332+00:00",
+    "release": null
+  }
+}

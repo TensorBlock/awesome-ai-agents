@@ -1,0 +1,55 @@
+{
+  "id": "github-buberlo-aaf-gate-279a6bba",
+  "name": "buberlo/aaf-gate",
+  "description": "Deterministic policy gate, kill switch, call limits and tamper-evident audit for existing AI agent runtimes (Hermes Agent). Python stdlib.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 28
+  },
+  "links": {
+    "primary": "https://github.com/buberlo/aaf-gate",
+    "repo": "https://github.com/buberlo/aaf-gate",
+    "docs": "https://github.com/buberlo/aaf-gate/blob/f059c71d04650285b5c7b8a5adda0a3c98b6a1f6/README.md"
+  },
+  "repository": {
+    "databaseId": 1468015049,
+    "defaultBranch": "main",
+    "commit": "f059c71d04650285b5c7b8a5adda0a3c98b6a1f6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:41.338786+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-11-23T00:28:30Z",
+    "sampledAt": "2026-12-09T22:04:41.338786+00:00",
+    "release": null
+  }
+}

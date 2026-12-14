@@ -1,0 +1,59 @@
+{
+  "id": "github-whiteducksoftware-flock-4d5b787b",
+  "name": "whiteducksoftware/flock",
+  "description": "🐤🐧 A declarative and highly modular Blackboard Multi Agent System 🐓 🦆.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 88
+  },
+  "links": {
+    "primary": "https://github.com/whiteducksoftware/flock",
+    "repo": "https://github.com/whiteducksoftware/flock",
+    "docs": "https://github.com/whiteducksoftware/flock/blob/63ff5ab64220f63049dcc3c954f312e876d9b915/README.md",
+    "homepage": "https://whiteducksoftware.github.io/flock/"
+  },
+  "repository": {
+    "databaseId": 928541397,
+    "defaultBranch": "main",
+    "commit": "63ff5ab64220f63049dcc3c954f312e876d9b915",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:57.863829+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L77",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 128,
+    "pushedAt": "2026-11-03T08:10:34Z",
+    "sampledAt": "2026-12-09T22:05:57.863829+00:00",
+    "release": {
+      "tagName": "0.5.800",
+      "publishedAt": "2026-11-03T07:56:24Z"
+    }
+  }
+}

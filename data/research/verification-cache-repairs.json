@@ -1,0 +1,42 @@
+[
+  {
+    "blobSha": "8af4620dc00cda2bf070b3230d65308a00a4b013",
+    "repository": "MaxMiksa/Autonomous-Company",
+    "path": "examples/family-memory/app.js",
+    "pinnedCommit": "0ace207cec069ab1d52e2c2761afcab50fa285f4",
+    "beforeCacheSha256": "1e490ed4dced1c478c3c7b5f14a1d09aaca5942dfa88bf0ac07fd6cec0f6a301",
+    "afterCacheSha256": "491db8cd264d7650813a831200ecf04ed4d19db1971e6b675c0b76d78963f1dc",
+    "result": "Exact UTF-8 Git object bytes restored from pinned Git Blob API; prior cached representation did not match its advertised SHA",
+    "cause": "Prior text transformation suspected; exact earlier stage not established"
+  },
+  {
+    "blobSha": "c78415ca01c63d424d7cb3f60b327de44bf09d63",
+    "repository": "tintinweb/pi-subagents",
+    "path": "src/workflow/runtime.ts",
+    "pinnedCommit": "3ebbb5ff04600191ed0ce5438a8a2836aca7b36f",
+    "beforeCacheSha256": "efb90730e6e6c1ee6cd9a6729aadb98a8853f24ccb9b6c0cf068f199e4666539",
+    "afterCacheSha256": "57df289c3a6f0ead53ed056c8594daefa01252465ce1bdc84a9c984fa4e4e99d",
+    "result": "Exact UTF-8 Git object bytes restored from pinned Git Blob API; prior cached representation did not match its advertised SHA",
+    "cause": "Prior text transformation suspected; exact earlier stage not established"
+  },
+  {
+    "blobSha": "c95919c16dc32394e284bf0db1a956ab2d770be5",
+    "repository": "SanMuzZzZz/LuaN1aoAgent",
+    "path": "src/executor-sandbox-docker.ts",
+    "pinnedCommit": "78c1d38948c77788a89a8a49923bd200d0c6789c",
+    "beforeCacheSha256": "19ae0ce048679a8f11e2e0b52038219395fe64a7b3e2a8b48d1b18e136ee243f",
+    "afterCacheSha256": "7484e87f481f22494a1af15906c4ed8cb6214122bfea678e4c313765c94fcaab",
+    "result": "Exact UTF-8 Git object bytes restored from pinned Git Blob API; prior cached representation did not match its advertised SHA",
+    "cause": "Prior text transformation suspected; exact earlier stage not established"
+  },
+  {
+    "blobSha": "e37ff755e1c7c7112d77c2fd107d10bacce6ff9b",
+    "repository": "TheMorpheus407/RepoLens",
+    "path": "repolens.sh",
+    "pinnedCommit": "b9cc215a36309b5b0449e7d65c304791917140cf",
+    "beforeCacheSha256": "d8403105924e8e2ec810c470cd0d7f5c2ec9154bd35d48b6fb0033d23ec40cf3",
+    "afterCacheSha256": "98941e79a14abc20385b7e9aebae8c300b9df6bcf7ebe84a7ae1c93abc97d171",
+    "result": "Exact UTF-8 Git object bytes restored from pinned Git Blob API; prior cached representation did not match its advertised SHA",
+    "cause": "Prior text transformation suspected; exact earlier stage not established"
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "id": "github-trypromptly-llmstack-ede62a11",
+  "name": "trypromptly/LLMStack",
+  "description": "No-code multi-agent framework to build LLM Agents, workflows and applications with your data.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 292
+  },
+  "links": {
+    "primary": "https://github.com/trypromptly/LLMStack",
+    "repo": "https://github.com/trypromptly/LLMStack",
+    "docs": "https://github.com/trypromptly/LLMStack/blob/701348426fadd0536de8b72536216a9c0365f25b/README.md",
+    "homepage": "https://llmstack.trypromptly.com"
+  },
+  "repository": {
+    "databaseId": 675151062,
+    "defaultBranch": "main",
+    "commit": "701348426fadd0536de8b72536216a9c0365f25b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:53.575615+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1807",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2306,
+    "pushedAt": "2024-12-11T19:59:51Z",
+    "sampledAt": "2026-12-09T22:05:53.575615+00:00",
+    "release": {
+      "tagName": "v0.2.6",
+      "publishedAt": "2024-11-05T00:30:10Z"
+    }
+  }
+}

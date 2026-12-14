@@ -1,0 +1,61 @@
+{
+  "id": "github-ayanami0730-deep-research-bench-aff5abe8",
+  "name": "Ayanami0730/deep_research_bench",
+  "description": "DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 31
+  },
+  "links": {
+    "primary": "https://github.com/Ayanami0730/deep_research_bench",
+    "repo": "https://github.com/Ayanami0730/deep_research_bench",
+    "docs": "https://github.com/Ayanami0730/deep_research_bench/blob/f2735b5c3636759c22f9e936c0232de8bf545b67/README.md",
+    "homepage": "https://arxiv.org/pdf/2506.11763"
+  },
+  "repository": {
+    "databaseId": 1001385046,
+    "defaultBranch": "main",
+    "commit": "f2735b5c3636759c22f9e936c0232de8bf545b67",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:55.994599+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      57
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 861,
+    "pushedAt": "2026-09-29T11:17:31Z",
+    "sampledAt": "2026-12-09T22:45:55.994599+00:00",
+    "release": null
+  }
+}

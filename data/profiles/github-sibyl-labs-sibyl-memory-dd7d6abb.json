@@ -1,0 +1,65 @@
+{
+  "id": "github-sibyl-labs-sibyl-memory-dd7d6abb",
+  "name": "Sibyl-Labs/Sibyl-Memory",
+  "description": "Local-first agent memory SDK backed by SQLite with FTS5 search, plus CLI, MCP server, Hermes and LangGraph adapters.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 146
+  },
+  "links": {
+    "primary": "https://github.com/Sibyl-Labs/Sibyl-Memory",
+    "repo": "https://github.com/Sibyl-Labs/Sibyl-Memory",
+    "docs": "https://github.com/Sibyl-Labs/Sibyl-Memory/blob/0f686f14744faa463a7d44af01ecbc0cc1c4ff79/README.md",
+    "homepage": "https://sibyllabs.org/products/memory"
+  },
+  "repository": {
+    "databaseId": 1245104473,
+    "defaultBranch": "main",
+    "commit": "0f686f14744faa463a7d44af01ecbc0cc1c4ff79",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:24.016260+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      14,
+      37
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 200,
+    "pushedAt": "2026-11-30T18:03:25Z",
+    "sampledAt": "2026-12-09T22:48:24.016260+00:00",
+    "release": {
+      "tagName": "release-2026-11-14",
+      "publishedAt": "2026-11-15T03:56:50Z"
+    }
+  }
+}

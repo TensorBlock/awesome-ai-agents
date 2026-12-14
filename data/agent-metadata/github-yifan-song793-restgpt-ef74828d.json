@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-yifan-song793-restgpt-ef74828d",
+  "links": {
+    "docs": "https://github.com/Yifan-Song793/RestGPT/blob/d99012860cb45323975bf5780152d7aa44f390f5/README.md"
+  },
+  "repository": {
+    "databaseId": 683353578,
+    "defaultBranch": "main",
+    "commit": "d99012860cb45323975bf5780152d7aa44f390f5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:01.237761+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L284",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1400,
+    "pushedAt": "2024-06-07T13:22:15Z",
+    "sampledAt": "2026-12-09T22:06:01.237761+00:00",
+    "release": null
+  }
+}

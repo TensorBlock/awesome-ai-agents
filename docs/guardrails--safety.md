@@ -1,0 +1,130 @@
+## 🔐 Guardrails & Safety
+
+Define permissions, check inputs and outputs, and enforce runtime policies. [All categories](../README.md#browse-by-category) · [Submit a project](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml)
+
+Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
+
+- [acoyfellow/effect-contracts](https://github.com/acoyfellow/effect-contracts): Machine-checkable agent footprint claims, Alchemy Domain scope compiler, deterministic reconciler, and Ed25519 replayable receipts.
+- [addaix/hatchway](https://github.com/addaix/hatchway): A narrow, logged opening through which an outside agent reaches your tools: an SSH forced command that runs only an allowlist kept as data.
+- [affaan-m/agentshield](https://github.com/affaan-m/agentshield): Audits Claude Code configurations for exposed secrets, permission issues and risky integrations.
+- [Agent-Threat-Rule/agent-threat-rules](https://github.com/Agent-Threat-Rule/agent-threat-rules): Draft YAML rule format for detecting threats to AI agents, with a reference TypeScript engine.
+- [agentguard-ai/tealtiger](https://github.com/agentguard-ai/tealtiger): Powerful protection for AI agents - Open-source security and cost tracking for AI applications.
+- [agenticslabs-xyz/lurensic](https://github.com/agenticslabs-xyz/lurensic): Deception-based defence against AI-driven attacks.
+- [agentrhq/authsome](https://github.com/agentrhq/authsome): Manages OAuth and API credentials centrally and applies them to agent requests through an HTTP proxy.
+- [AhmadHassan-BTed/AutoSwarm-Shadow-Adapter](https://github.com/AhmadHassan-BTed/AutoSwarm-Shadow-Adapter): Zero-modification Human-in-the-Loop adapter for OpenOPC's agentic DAG runtime.
+- [AI45Lab/AgentDoG](https://github.com/AI45Lab/AgentDoG): A Diagnostic Guardrail Framework for AI Agent Safety and Security.
+- [aidongise-cell/prism-scanner](https://github.com/aidongise-cell/prism-scanner): Open-source security scanner for AI Agent skills, plugins & MCP servers. 39 detection rules. pip install prism-scanner.
+- [AISecurityConsortium/AIGoat](https://github.com/AISecurityConsortium/AIGoat): Local training application for exploring AI security concepts in a simulated online store.
+- [AISecurityLab/hackagent](https://github.com/AISecurityLab/hackagent): HackAgent is an open-source security toolkit to detect vulnerabilities of your AI Agents.
+- [akto-api-security/akto](https://github.com/akto-api-security/akto): Security platform that discovers, tests and applies guardrails to AI agents, MCP servers and GenAI apps across endpoints and cloud.
+- [alexgreensh/repo-forensics](https://github.com/alexgreensh/repo-forensics): Offline security scanner for AI-agent repos, skills, plugins, and MCP servers.
+- [aporthq/aport-agent-guardrails](https://github.com/aporthq/aport-agent-guardrails): Deterministic pre-action authorization for AI agents. Guardrails run before tool execution, so prompt injection cannot bypass policy checks.
+- [arajgor1/verified-action-protocol](https://github.com/arajgor1/verified-action-protocol): Experimental execution layer for agent actions: prepared plans, durable journal, read-back verification, reconciliation before retry.
+- [architsharm/agentfox](https://github.com/architsharm/agentfox): Control plane that maps AI agents from code, limits their tool access and checks model and tool calls at runtime.
+- [arcjet/arcjet-js](https://github.com/arcjet/arcjet-js): JavaScript packages for agent permissions, sensitive data redaction and runtime security checks.
+- [batrapulkit/squidbrake](https://github.com/batrapulkit/squidbrake): Change control layer between AI agents and their actions: routine work runs, risky changes await human approval, decisions are logged.
+- [berabuddies/Semia](https://github.com/berabuddies/Semia): Semia, security audit for AI agent skills.
+- [borjasolerme/Openbuy](https://github.com/borjasolerme/Openbuy): SDK for merchant checkouts that verifies a purchasing AI agent, applies spending guardrails and signs a receipt for each payment.
+- [buberlo/aaf-gate](https://github.com/buberlo/aaf-gate): Deterministic policy gate, kill switch, call limits and tamper-evident audit for existing AI agent runtimes (Hermes Agent). Python stdlib.
+- [caelum0x/ration](https://github.com/caelum0x/ration): Agentic multi-tenant spend controller for the Airwallex hackathon — Rust/C/Go, no web frontend.
+- [cisco-ai-defense/defenseclaw](https://github.com/cisco-ai-defense/defenseclaw): Security Governance for Agentic AI.
+- [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner): Security Scanner for Agent Skills.
+- [cloudbadal007/ontology-rag-firewall](https://github.com/cloudbadal007/ontology-rag-firewall): OWL/SHACL firewall for RAG pipelines: validates LLM-extracted contract clauses, blocks unsafe agent actions, and routes legal/procurement risks to human review.
+- [controlplaneio/sandbox-probe](https://github.com/controlplaneio/sandbox-probe): Agentic sandbox enumeration: find security issues, and seed escape automation.
+- [cordum-io/cordum](https://github.com/cordum-io/cordum): The action firewall for AI agents. Enforce policy and human approval before risky tool calls, shell commands, workflows, and production changes, with auditable evidence.
+- [CraftCamp1/mcp-config-guard](https://github.com/CraftCamp1/mcp-config-guard): Linter CLI, GitHub Action and editor extension auditing MCP configuration files and AI agent rule files for security and reliability issues.
+- [crescerelabs/sentience-governor](https://github.com/crescerelabs/sentience-governor): Local-first runtime governance for AI agents. Declare intent, catch out-of-scope actions, and audit them in a verifiable trail.
+- [Cygnux-Labs/Tracekit](https://github.com/Cygnux-Labs/Tracekit): Checks each agent tool call before it runs, holds risky calls for approval and signs actions into a tamper-evident log.
+- [DecapodLabs/decapod](https://github.com/DecapodLabs/decapod): decapodlabs.ai - Metacognition for AI agents. A repo-native agent-agnostic governance kernel for bounded, convergent, proof-backed work.
+- [deedglass/deedglass](https://github.com/deedglass/deedglass): Sits between AI agents and databases or health records, applying rules per tool call and comparing actual changes with agent reports.
+- [DeePunk42/SecLaw](https://github.com/DeePunk42/SecLaw): SecLaw is an OpenClaw plugin that provides real-time security auditing for AI Agent tool calls.
+- [denoland/clawpatrol](https://github.com/denoland/clawpatrol): Security firewall for agents.
+- [Dicklesworthstone/destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard): Rust hook that checks agent commands for potentially destructive Git and filesystem operations.
+- [DobermanCore/Doberman-Core](https://github.com/DobermanCore/Doberman-Core): Your AI's guard dog. Doberman sits at runtime, gating every input, output and tool call to stop unsafe or unintended actions before they execute.
+- [DoctorMozg/orno](https://github.com/DoctorMozg/orno): LLM agents under a runtime-enforced contract for CI pipelines.
+- [dortort/agent-bound](https://github.com/dortort/agent-bound): Access control framework for MCP servers with Android-style permissions.
+- [dortort/ai-tool-guard](https://github.com/dortort/ai-tool-guard): Policy enforcement middleware for AI SDK tool calls — guards, approvals, rate limiting, and observability.
+- [drtikov/microbrainsforagents](https://github.com/drtikov/microbrainsforagents): Deterministic pre-flight policy engine and tool router that inspects diffs and shell commands before coding agents execute them.
+- [Echolonius/boardcheck](https://github.com/Echolonius/boardcheck): Scans AI-agent job board listings locally and flags scam warning signs with a high risk, caution or clear verdict.
+- [eli-labz/Agent-Execution-Partnership](https://github.com/eli-labz/Agent-Execution-Partnership): Control plane that evaluates agent action proposals against policy, executes a bounded action, and verifies the outcome.
+- [eqtylab/mcp-guardian](https://github.com/eqtylab/mcp-guardian): Manage / Proxy / Secure your MCP Servers.
+- [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything): Reviews software projects and AI agent configurations for security and dependency risks.
+- [everafterlabs/jes](https://github.com/everafterlabs/jes): Guardrails library using a decision model to check agent prompts, retrieved content, tool calls and responses for injection.
+- [farnalabs/farna-control](https://github.com/farnalabs/farna-control): Self-hosted, air-gap capable Delivery Governance Platform.
+- [feralghost/model-watchdog](https://github.com/feralghost/model-watchdog): Auto-rollback for AI agent config changes. Zero dependencies, single Python file.
+- [fitzss/gitbills](https://github.com/fitzss/gitbills): CLI, MCP server and GitHub Action that preflights coding-agent diffs against security rules and AGENTS.md policy and verifies regression-test proofs.
+- [Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights): Local-first security scanner for AI agent skills, with threat-model checks, an MCP server, drift detection and posture reports.
+- [GaaraZhu/gate](https://github.com/GaaraZhu/gate): A deterministic privacy boundary between your data and AI.
+- [gabrieldonadel/fullstop](https://github.com/gabrieldonadel/fullstop): Disk space guard that blocks AI coding agent shell commands and freezes child processes before the disk fills.
+- [getscriptkitty/scriptkitty-source](https://github.com/getscriptkitty/scriptkitty-source): ScriptKitty: an undo button for what your AI agent did to your machine and your cloud.
+- [Git-on-my-level/agent-condom](https://github.com/Git-on-my-level/agent-condom): A self-hostable human firewall for AI agent fleets.
+- [gryszzz/open-thymos](https://github.com/gryszzz/open-thymos): Local-first desktop app and CLI runtime whose kernel makes AI agent actions authorized, auditable and replayable.
+- [guardana/guardana](https://github.com/guardana/guardana): Open-source AI security verification for model artifacts, live endpoints, MCP servers, and recorded agent traces. Reproducible evidence for release decisions.
+- [gy15901580825/Argus](https://github.com/gy15901580825/Argus): Evaluates AI agent security and reports results across multiple test scenarios.
+- [huggingface/safeagents](https://github.com/huggingface/safeagents): Safely run your agents using any coding harness.
+- [IliasAlmerekov/aegis-shellguard](https://github.com/IliasAlmerekov/aegis-shellguard): Roll back what your AI agent broke. Snapshots before destructive commands from Claude Code and Codex.
+- [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet): Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
+- [ltanon-ai/caddis](https://github.com/ltanon-ai/caddis): Binary between a coding agent and its tools that judges tool calls and logs decisions in an append-only ledger.
+- [mandarelabs/mandare](https://github.com/mandarelabs/mandare): Give your agents a budget they cannot talk their way out of.
+- [mauhpr/agentlint](https://github.com/mauhpr/agentlint): Local checker for coding agents that evaluates proposed file changes and shell commands, blocking secret writes and force-pushes.
+- [mcpware/IntentProbe](https://github.com/mcpware/IntentProbe): CPU activation probes for AI-agent guardrails and classification. One frozen local model pass, many independent heads. Open models, code and reproducible benchmarks.
+- [MetapriseAI/OrgKernel](https://github.com/MetapriseAI/OrgKernel): Trust layer giving AI agents Ed25519 identities, scoped execution tokens and SHA-256 hash-chained audit logs.
+- [microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit): AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.
+- [Mithlesh04/kavach](https://github.com/Mithlesh04/kavach): Pre-alpha programming language whose functions and agents declare capabilities that the compiler checks, with agent guardrails.
+- [momenbasel/CryptoGuard](https://github.com/momenbasel/CryptoGuard): AI agent safety layer for crypto transactions - blocks honeypots, blacklists, and rug pulls before they happen.
+- [moxno/privacyscrubber-mcp](https://github.com/moxno/privacyscrubber-mcp): Local MCP server that masks PII and secrets before agents see them, with guard tools for coding-agent file, exec and diff operations.
+- [msoedov/agentic_security](https://github.com/msoedov/agentic_security): Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪.
+- [MukundaKatta/agent-stack](https://github.com/MukundaKatta/agent-stack): The Agent Reliability Stack: fit, guard, snap, vet, cast. One landing page for all 11 npm + 6 PyPI packages.
+- [NavikkumarModi/AIActGuard](https://github.com/NavikkumarModi/AIActGuard): Middleware adding risk classification, audit trails, human-oversight gating and explainability capture to agents, with adapters for six agent frameworks.
+- [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails): NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.
+- [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector): Security scanner for AI agent skills combining static analysis with optional LLM evaluation before installation.
+- [openguardrails/openguardrails](https://github.com/openguardrails/openguardrails): AI agent guardrails for every builder. Local rules, a sandbox and a firewall for your agents, open source.
+- [Over9rowth/O9-RD-MAO-Governance](https://github.com/Over9rowth/O9-RD-MAO-Governance): Governance control plane for multi-agent coding workflows: a gate runner with spec checks and SHA-256 baseline locks, plus templates and prompts.
+- [OWASP/www-project-agent-memory-guard](https://github.com/OWASP/www-project-agent-memory-guard): Runtime defense against memory poisoning in AI agents (OWASP ASI06). Drop-in for LangChain, OpenAI Agents, AutoGen, CrewAI and mem0.
+- [perplexityai/numbat](https://github.com/perplexityai/numbat): Visibility into AI agent activity on endpoints, with on-device detection, optional pre-action blocking, and forensic reconstruction.
+- [pixiebrix/agent-browser-shield](https://github.com/pixiebrix/agent-browser-shield): Browser extension with 35+ rules for keeping your AI agent safe while browsing.
+- [preloop/preloop](https://github.com/preloop/preloop): The open-source AI agent control plane and software factory: govern every tool and model call.
+- [PrismorSec/prismor](https://github.com/PrismorSec/prismor): Runtime control plane for AI agents with observe or enforce modes, custom policies and a local dashboard.
+- [provared/provared](https://github.com/provared/provared): Proof of what an AI agent was allowed to do, and what it then did. Evidence, not a verdict.
+- [provos/ironcurtain](https://github.com/provos/ironcurtain): A secure* runtime for autonomous AI agents. Policy from plain-English constitutions. (*.
+- [rayhanadev/oxray](https://github.com/rayhanadev/oxray): Opinionated agent guardrails for TypeScript projects, powered by oxlint, oxfmt, oxclippy, and a small set of personal rules.
+- [recued/recued](https://github.com/recued/recued): Self-hosted gateway giving AI agents only granted tools over MCP, withholding account keys and holding write actions for approval.
+- [roboticforce/agent-guardrails](https://github.com/roboticforce/agent-guardrails): Hard policy enforcement for AI coding agents. Prevent destructive terraform, database, k8s, and cloud commands.
+- [runcycles/cycles-server](https://github.com/runcycles/cycles-server): Self-hosted runtime authority server for AI agents — budgets, risk, actions, tenant isolation.
+- [rwachtendorff/agent-cost-guard](https://github.com/rwachtendorff/agent-cost-guard): Zero-dependency Python circuit breaker for autonomous AI agents & MCP tool loops (hard USD/token caps, AB loop breaker, prompt-injection guard).
+- [ryanduguid/DrDebits](https://github.com/ryanduguid/DrDebits): Source-linked guardrail prompt guide for Australian tax and accounting AI work, with a gate tool checking drafts and agent tool results, plus evaluation cases.
+- [safetycard/safetycard](https://github.com/safetycard/safetycard): Agent skill that scores the built-in safeguards of AI agents and MCP servers against OWASP agentic risks.
+- [SaFo-Lab/AGrail4Agent](https://github.com/SaFo-Lab/AGrail4Agent): ACL 2025 The official code for "AGrail: A Lifelong Agent Guardrail with Effective and Adaptive Safety Detection".
+- [SentriusLLC/Sentrius](https://github.com/SentriusLLC/Sentrius): Zero trust platform that monitors and controls SSH, API and RDP sessions with AI agents and policy enforcement.
+- [sidclawhq/platform](https://github.com/sidclawhq/platform): The approval and accountability layer for agentic AI. Identity → Policy → Approval → Trace. Try: npx sidclaw-demo.
+- [sipyourdrink-ltd/bernstein](https://github.com/sipyourdrink-ltd/bernstein): Open-source AI agent governance. Write the rules declaratively, Bernstein enforces them and produces the verifiable, replayable record. Free, Apache-2.0.
+- [skupriienko/stigmergy-guard](https://github.com/skupriienko/stigmergy-guard): SRE & multi-agent runtime guard detecting silent deadlocks via stigmergic trace decay, negative-selection immune whitelisting of Self API/MCP payloads.
+- [snyk/agent-scan](https://github.com/snyk/agent-scan): Security scanner for AI agents, MCP servers and agent skills.
+- [solongate/agent-security](https://github.com/solongate/agent-security): Local-first, open-source security gateway for AI coding agents. Enforce tool-call policies, detect secrets, and audit actions on-device.
+- [speakeasy-api/gram](https://github.com/speakeasy-api/gram): Control plane for managing MCP servers, skills and assistants with permissions, threat detection and logged tool calls.
+- [splx-ai/agentic-radar](https://github.com/splx-ai/agentic-radar): A security scanner for your LLM agentic workflows.
+- [sudheervallandas/predict-then-compile](https://github.com/sudheervallandas/predict-then-compile): Alpha guardrail library whose deterministic compiler applies versioned YAML policy to predicted agent risk records.
+- [sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses): Beta input firewall for AI agents that locally scans text, code, PDFs, images, QR codes, audio and video.
+- [sunir/bashguard](https://github.com/sunir/bashguard): Bash command security interceptor for LLM agent sandboxing. AST-based detection via tree-sitter, pluggable rules, structured verdicts.
+- [superagent-ai/superagent](https://github.com/superagent-ai/superagent): SDK for identifying suspicious agent inputs and redacting personal information and secrets.
+- [systempromptio/systemprompt-template](https://github.com/systempromptio/systemprompt-template): Evaluation template for a Rust AI governance runtime covering identity, model access, MCP tool execution, policy and audit.
+- [Task-force-for-AI-agents-in-Healthcare/haarf](https://github.com/Task-force-for-AI-agents-in-Healthcare/haarf): ⚕️ the unified, lifecycle-centric regulatory framework specifically designed for autonomous AI agents in medical environments (270+ requirements, 3 risk categories).
+- [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard): A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.
+- [tenuo-ai/tenuo](https://github.com/tenuo-ai/tenuo): Task-scoped authorization for AI agents using signed warrants that specify allowed tools, argument constraints and expiry.
+- [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections): Defensive monitoring rules and queries for security teams investigating agent-related incidents.
+- [TikyParkinson/mcp-agent-guardrails-spring-boot-starter](https://github.com/TikyParkinson/mcp-agent-guardrails-spring-boot-starter): Spring Boot starter that runs MCP tool calls through audit, authorization, prompt-injection detection and rate-limiting guardrails.
+- [Titanium-Devops/jde](https://github.com/Titanium-Devops/jde): Decision engine that checks an agent's completion claims against task parts and tool-log receipts, usable as MCP server or in agent loops.
+- [Touchpoint-Labs/Gadfly](https://github.com/Touchpoint-Labs/Gadfly): A Socratic supervision layer for AI coding agents.
+- [uber/ADR](https://github.com/uber/ADR): ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.
+- [Val1-IT/Arvanta-Ledgerguard](https://github.com/Val1-IT/Arvanta-Ledgerguard): Checks proposed changes to business records against approval policies and verifies the resulting state.
+- [VectorInstitute/vigil](https://github.com/VectorInstitute/vigil): AI agent observability & enforcement at the kernel level, powered by BPF LSM hooks.
+- [venkat22022202/black-vault](https://github.com/venkat22022202/black-vault): API key proxy issuing per-agent tokens with rate limits, budget caps, model restrictions and instant revocation.
+- [vijaym2k6/SteerPlane](https://github.com/vijaym2k6/SteerPlane): Runtime guardrails for AI agents enforcing spend, step and time limits, loop detection, tool-call rules and a kill switch.
+- [votal-ai-hq/ai-red-teaming](https://github.com/votal-ai-hq/ai-red-teaming): Security evaluation framework for AI applications with a dashboard for reviewing test results.
+- [vssinghh/leaktap](https://github.com/vssinghh/leaktap): Stop AI coding agents from leaking your keys, on disk and on the wire. Single Rust CLI for SQLite/JSONL scrubbing and zero-cert MCP wiretapping.
+- [vulnify/vulnify-examples](https://github.com/vulnify/vulnify-examples): Runnable examples placing Vulnify's allow/review/block authorization in front of agent tool calls across LangGraph, CrewAI, Google ADK, OpenAI and Claude SDKs.
+- [XAGI-Lab/melra](https://github.com/XAGI-Lab/melra): Open-source local MCP runtime that checks AI-agent tool calls, gates risky actions on approval, verifies results, and avoids blind retries after timeouts.
+- [yagobski/agentleak](https://github.com/yagobski/agentleak): Privacy testing for LLM agents that audits execution traces across channels for leaked personal data and secrets.
+- [YugantM/hvtracker](https://github.com/YugantM/hvtracker): Tracks AI agents and MCP servers using public data on project activity, adoption and provenance.
+- [zamorofthat/elida](https://github.com/zamorofthat/elida): Session-aware reverse proxy for AI agents: OWASP LLM Top 10 security policies for SOC and SRE teams.
+- [Infisical/infisical](https://github.com/Infisical/infisical): Infisical Agent Vault brokers Agent-initiated API and MCP requests through a credential proxy, providing access-bundle-scoped services, time-bound sessions, host policy and encrypted session logs so Agents do not receive provider credentials directly.

@@ -1,0 +1,59 @@
+{
+  "id": "github-langchain-ai-langgraphjs-25c10ed9",
+  "name": "langchain-ai/langgraphjs",
+  "description": "Framework to build resilient language agents as graphs.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 141
+  },
+  "links": {
+    "primary": "https://github.com/langchain-ai/langgraphjs",
+    "repo": "https://github.com/langchain-ai/langgraphjs",
+    "docs": "https://github.com/langchain-ai/langgraphjs/blob/97b1400fbfa4a87c25db2b61b8c7658598d97fb3/README.md",
+    "homepage": "https://docs.langchain.com/oss/javascript/langgraph/"
+  },
+  "repository": {
+    "databaseId": 741100585,
+    "defaultBranch": "main",
+    "commit": "97b1400fbfa4a87c25db2b61b8c7658598d97fb3",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:12.270439+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3455,
+    "pushedAt": "2026-12-09T05:31:18Z",
+    "sampledAt": "2026-12-09T22:05:12.270439+00:00",
+    "release": {
+      "tagName": "@langchain/langgraph-cli@1.9.0",
+      "publishedAt": "2026-12-03T03:48:29Z"
+    }
+  }
+}

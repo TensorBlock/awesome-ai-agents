@@ -1,0 +1,59 @@
+{
+  "id": "github-zizka-ai-sl-zizkadb-f3870306",
+  "name": "ZIZKA-AI-SL/ZizkaDB",
+  "description": "Postgres-based audit trail database recording AI agent decisions with checksums and per-agent hash chains, plus session replay.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 90
+  },
+  "links": {
+    "primary": "https://github.com/ZIZKA-AI-SL/ZizkaDB",
+    "repo": "https://github.com/ZIZKA-AI-SL/ZizkaDB",
+    "docs": "https://github.com/ZIZKA-AI-SL/ZizkaDB/blob/2dc81db043b228f0eee3251e044d029495682a1e/README.md",
+    "homepage": "https://db.zizka.ai"
+  },
+  "repository": {
+    "databaseId": 1234280457,
+    "defaultBranch": "main",
+    "commit": "2dc81db043b228f0eee3251e044d029495682a1e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.182999+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L273",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 167,
+    "pushedAt": "2026-12-09T22:03:28Z",
+    "sampledAt": "2026-12-09T22:06:02.182999+00:00",
+    "release": {
+      "tagName": "v0.8.0",
+      "publishedAt": "2026-11-25T18:37:51Z"
+    }
+  }
+}

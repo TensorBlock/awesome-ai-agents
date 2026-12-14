@@ -1,0 +1,61 @@
+{
+  "id": "github-danbiocchi-hermes-vcc-engine-f277c446",
+  "name": "danbiocchi/hermes-vcc-engine",
+  "description": "Hermes Agent plugin building compaction summaries from fixed rules without a model call, keeping commands, errors and files.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 44
+  },
+  "links": {
+    "primary": "https://github.com/danbiocchi/hermes-vcc-engine",
+    "repo": "https://github.com/danbiocchi/hermes-vcc-engine",
+    "docs": "https://github.com/danbiocchi/hermes-vcc-engine/blob/91077fe9f6c1b400b9b43e503c1eb41460b4c7a8/README.md",
+    "homepage": "https://hermes-agent.nousresearch.com/docs/plugins/hermes-vcc-engine"
+  },
+  "repository": {
+    "databaseId": 1418173151,
+    "defaultBranch": "main",
+    "commit": "91077fe9f6c1b400b9b43e503c1eb41460b4c7a8",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:15.301154+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 37,
+    "pushedAt": "2026-12-07T06:05:19Z",
+    "sampledAt": "2026-12-09T22:46:15.301154+00:00",
+    "release": null
+  }
+}

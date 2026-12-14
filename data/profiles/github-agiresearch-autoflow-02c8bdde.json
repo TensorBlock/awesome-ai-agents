@@ -1,0 +1,62 @@
+{
+  "id": "github-agiresearch-autoflow-02c8bdde",
+  "name": "agiresearch/AutoFlow",
+  "description": "Research implementation that automatically generates workflows for LLM agents, evaluated on OpenAGI and TravelPlanner tasks with a workflow interpreter LLM.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/agiresearch/AutoFlow",
+    "repo": "https://github.com/agiresearch/AutoFlow",
+    "docs": "https://github.com/agiresearch/AutoFlow/blob/47203078a17e6612c79fe190d437ea58ae8c4d51/README.md"
+  },
+  "repository": {
+    "databaseId": 770617147,
+    "defaultBranch": "main",
+    "commit": "47203078a17e6612c79fe190d437ea58ae8c4d51",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:31.640365+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L232",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "论文研究实现，自动生成并由解释器LLM执行Agent工作流；类别归属不够精确，暂按通用Agent收录。",
+    "evidenceLines": [
+      1,
+      61,
+      91,
+      126
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 90,
+    "pushedAt": "2024-09-11T16:13:39Z",
+    "sampledAt": "2026-12-09T22:04:31.640365+00:00",
+    "release": null
+  }
+}

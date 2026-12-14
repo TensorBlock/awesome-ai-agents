@@ -1,0 +1,119 @@
+{
+  "id": "github-ldclabs-kip-d342f85e",
+  "name": "ldclabs/KIP",
+  "description": "KIP 2.0 Agent-memory protocol and tooling, including a TypeScript language toolkit and native MCP Memory Interface server that exposes observe/recall/revise/feedback/forget operations to Agent hosts over a configured Brain service.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 182
+  },
+  "links": {
+    "primary": "https://github.com/ldclabs/KIP",
+    "repo": "https://github.com/ldclabs/KIP",
+    "docs": "https://github.com/ldclabs/KIP/blob/70ba8f8d80c9ba3da93455fe3c8d0045b04e7f1f/README.md"
+  },
+  "repository": {
+    "databaseId": 998642310,
+    "defaultBranch": "main",
+    "commit": "70ba8f8d80c9ba3da93455fe3c8d0045b04e7f1f",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:19.256181+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "memory"
+        ],
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:32.013583+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T01:46:35.156934+00:00",
+    "notes": "The README documents the Agent integration and build/run entrypoint. The pinned kip-mcp package README defines the host-facing tools and local endpoint configuration; tools.ts contains their actual MCP schemas and intent-specific contracts. The repository distinguishes this interface implementation from the external Anda Brain service.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          1,
+          7,
+          14,
+          15,
+          19,
+          21,
+          22,
+          23,
+          24,
+          27
+        ],
+        "url": "https://github.com/ldclabs/KIP/blob/70ba8f8d80c9ba3da93455fe3c8d0045b04e7f1f/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "packages/kip-mcp/README.md",
+        "blobSha": "2d631f3a4ca15a6975e9b3ec60089d3430b2c226",
+        "lines": [
+          3,
+          7,
+          8,
+          9,
+          10,
+          17,
+          24,
+          27,
+          28,
+          34,
+          36,
+          42,
+          43
+        ],
+        "url": "https://github.com/ldclabs/KIP/blob/70ba8f8d80c9ba3da93455fe3c8d0045b04e7f1f/packages/kip-mcp/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "packages/kip-mcp/src/tools.ts",
+        "blobSha": "7b51757253d167e3260d9fa991c188b7012481de",
+        "lines": [
+          2,
+          8,
+          9,
+          14,
+          16,
+          18,
+          64,
+          66,
+          150,
+          204,
+          259
+        ],
+        "url": "https://github.com/ldclabs/KIP/blob/70ba8f8d80c9ba3da93455fe3c8d0045b04e7f1f/packages/kip-mcp/src/tools.ts"
+      }
+    ],
+    "verificationIndex": 721,
+    "focusPath": "packages/kip-mcp/src/tools.ts"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

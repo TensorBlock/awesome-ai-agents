@@ -1,0 +1,64 @@
+{
+  "id": "github-espressif-esp-claw-73209736",
+  "name": "espressif/esp-claw",
+  "description": "ESP-Claw, a \"Chat Coding\" AI agent framework for IoT devices.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 83
+  },
+  "links": {
+    "primary": "https://github.com/espressif/esp-claw",
+    "repo": "https://github.com/espressif/esp-claw",
+    "docs": "https://github.com/espressif/esp-claw/blob/50072775cfa20d7ce25a9b27591d9d7c8b9dbab5/README.md",
+    "homepage": "https://esp-claw.com/"
+  },
+  "repository": {
+    "databaseId": 1213212865,
+    "defaultBranch": "master",
+    "commit": "50072775cfa20d7ce25a9b27591d9d7c8b9dbab5",
+    "archived": false,
+    "isFork": false,
+    "language": "C"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:30.640135+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      36
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2448,
+    "pushedAt": "2026-11-12T08:50:27Z",
+    "sampledAt": "2026-12-09T22:46:30.640135+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-06-12T12:11:00Z"
+    }
+  }
+}

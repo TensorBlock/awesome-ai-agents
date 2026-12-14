@@ -1,0 +1,63 @@
+{
+  "id": "github-smallest-inc-mtva-bench-0092595f",
+  "name": "smallest-inc/mtva-bench",
+  "description": "MTVA-Bench, the Multi-Turn Voice Agent Benchmark: how well an LLM runs a real phone call, scored on quality, speed and cost.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 206
+  },
+  "links": {
+    "primary": "https://github.com/smallest-inc/mtva-bench",
+    "repo": "https://github.com/smallest-inc/mtva-bench",
+    "docs": "https://github.com/smallest-inc/mtva-bench/blob/51f33409ab417fbebe462489dd3fbe169f4bb3b0/README.md"
+  },
+  "repository": {
+    "databaseId": 1448516693,
+    "defaultBranch": "main",
+    "commit": "51f33409ab417fbebe462489dd3fbe169f4bb3b0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:25.578271+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      13,
+      110,
+      182
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-11-12T10:42:17Z",
+    "sampledAt": "2026-12-09T22:48:25.578271+00:00",
+    "release": null
+  }
+}

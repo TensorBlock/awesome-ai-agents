@@ -1,0 +1,70 @@
+{
+  "id": "github-agentlas-ai-agentlas-os-d3281f83",
+  "name": "agentlas-ai/Agentlas-OS",
+  "description": "Builds and checks reusable agent packages from a coding assistant and coordinates work across agents.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 14
+  },
+  "links": {
+    "primary": "https://github.com/agentlas-ai/Agentlas-OS",
+    "repo": "https://github.com/agentlas-ai/Agentlas-OS",
+    "docs": "https://github.com/agentlas-ai/Agentlas-OS/blob/53129ba36b6d5900c9459bec61d3909a70750e84/README.md",
+    "homepage": "https://agentlas.cloud"
+  },
+  "repository": {
+    "databaseId": 1258962324,
+    "defaultBranch": "main",
+    "commit": "53129ba36b6d5900c9459bec61d3909a70750e84",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:28.859531+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L72",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L47",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1413,
+    "pushedAt": "2026-12-07T01:30:18Z",
+    "sampledAt": "2026-12-09T22:04:28.859531+00:00",
+    "release": {
+      "tagName": "os-v1.2.102",
+      "publishedAt": "2026-12-04T14:26:08Z"
+    }
+  }
+}

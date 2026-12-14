@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-sonz-ai-sonzai-go-afa0b705",
+  "links": {
+    "docs": "https://github.com/sonz-ai/sonzai-go/blob/84cd717b204c9567b72dd166501cc0afd69f079f/README.md"
+  },
+  "repository": {
+    "databaseId": 1177463543,
+    "defaultBranch": "main",
+    "commit": "84cd717b204c9567b72dd166501cc0afd69f079f",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:44.256979+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "按代码库使用的Agent SDK，含Agent生命周期、记忆和会话接口",
+    "evidenceLines": [
+      7,
+      45,
+      102,
+      123,
+      125
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-10-03T07:25:33Z",
+    "sampledAt": "2026-12-09T22:05:44.256979+00:00",
+    "release": {
+      "tagName": "v1.8.0",
+      "publishedAt": "2026-07-10T08:58:06Z"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-we-are-singular-aml-808cea5d",
+  "name": "we-are-singular/aml",
+  "description": "Agent Markup Language - an asynchronous TypeScript and JSX runtime for composing provider-agnostic agent workflows.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 287
+  },
+  "links": {
+    "primary": "https://github.com/we-are-singular/aml",
+    "repo": "https://github.com/we-are-singular/aml",
+    "docs": "https://github.com/we-are-singular/aml/blob/9d8118f559cbfd1e18d16d7a9018f72cc569d81e/README.md",
+    "homepage": "http://agent-markup-language.com/"
+  },
+  "repository": {
+    "databaseId": 1314384305,
+    "defaultBranch": "main",
+    "commit": "9d8118f559cbfd1e18d16d7a9018f72cc569d81e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:56.990255+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15,
+    "pushedAt": "2026-12-08T03:40:41Z",
+    "sampledAt": "2026-12-09T22:05:56.990255+00:00",
+    "release": {
+      "tagName": "sandbox-v0.6.4",
+      "publishedAt": "2026-12-08T04:01:27Z"
+    }
+  }
+}

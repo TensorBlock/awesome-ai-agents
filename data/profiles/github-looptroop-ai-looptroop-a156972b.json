@@ -1,0 +1,60 @@
+{
+  "id": "github-looptroop-ai-looptroop-a156972b",
+  "name": "looptroop-ai/LoopTroop",
+  "description": "Local AI coding orchestration for repo-scale work: LLM-council planning, Ralph-loop recovery, isolated OpenCode worktrees, and human-gated PR delivery.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 189
+  },
+  "links": {
+    "primary": "https://github.com/looptroop-ai/LoopTroop",
+    "repo": "https://github.com/looptroop-ai/LoopTroop",
+    "docs": "https://github.com/looptroop-ai/LoopTroop/blob/17aec0741b282185dc411fb414cb07882320eedf/README.md",
+    "homepage": "https://www.looptroop.ovh/"
+  },
+  "repository": {
+    "databaseId": 1171667371,
+    "defaultBranch": "main",
+    "commit": "17aec0741b282185dc411fb414cb07882320eedf",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:13.568621+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "本地编码编排应用(工单到PR、人工把关)"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 185,
+    "pushedAt": "2026-12-09T11:10:16Z",
+    "sampledAt": "2026-12-09T22:05:13.568621+00:00",
+    "release": {
+      "tagName": "v0.6.5",
+      "publishedAt": "2026-11-24T09:46:27Z"
+    }
+  }
+}

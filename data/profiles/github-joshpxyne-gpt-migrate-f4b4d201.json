@@ -1,0 +1,74 @@
+{
+  "id": "github-joshpxyne-gpt-migrate-f4b4d201",
+  "name": "joshpxyne/gpt-migrate",
+  "description": "Migrates codebases between languages or frameworks and generates and runs tests against the migration.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 38
+  },
+  "links": {
+    "primary": "https://github.com/joshpxyne/gpt-migrate",
+    "repo": "https://github.com/joshpxyne/gpt-migrate",
+    "docs": "https://github.com/joshpxyne/gpt-migrate/blob/262cabb5e8dae57f03e80a7c06cf0edfbc67d410/README.md",
+    "homepage": "https://gpt-migrate.com"
+  },
+  "repository": {
+    "databaseId": 658136967,
+    "defaultBranch": "main",
+    "commit": "262cabb5e8dae57f03e80a7c06cf0edfbc67d410",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:29.227125+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1516",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1532",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L581",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "complete README documents a migration command, generated tests, and automated execution",
+    "evidenceLines": [
+      5,
+      46,
+      48,
+      50,
+      52
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6963,
+    "pushedAt": "2024-09-17T23:13:51Z",
+    "sampledAt": "2026-12-09T22:04:29.227125+00:00",
+    "release": null
+  }
+}

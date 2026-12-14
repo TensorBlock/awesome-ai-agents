@@ -1,0 +1,60 @@
+{
+  "id": "github-entropy-research-devon-0a26e4b1",
+  "name": "entropy-research/Devon",
+  "description": "Devon: An open-source pair programmer.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 29
+  },
+  "links": {
+    "primary": "https://github.com/entropy-research/Devon",
+    "repo": "https://github.com/entropy-research/Devon",
+    "docs": "https://github.com/entropy-research/Devon/blob/8f68f1d7467161562d64138aefee7d26c7e68130/README.md"
+  },
+  "repository": {
+    "databaseId": 772385740,
+    "defaultBranch": "main",
+    "commit": "8f68f1d7467161562d64138aefee7d26c7e68130",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:55.431934+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1213",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1226",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3449,
+    "pushedAt": "2025-05-26T05:47:27Z",
+    "sampledAt": "2026-12-09T22:04:55.431934+00:00",
+    "release": null
+  }
+}

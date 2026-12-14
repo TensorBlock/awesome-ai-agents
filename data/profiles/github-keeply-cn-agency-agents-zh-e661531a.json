@@ -1,0 +1,63 @@
+{
+  "id": "github-keeply-cn-agency-agents-zh-e661531a",
+  "name": "keeply-cn/agency-agents-zh",
+  "description": "Chinese localization of Agency Agents, offering AI agent personas for development, design, marketing, testing and operations.",
+  "category": "Marketing & Sales",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/marketing--sales.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/keeply-cn/agency-agents-zh",
+    "repo": "https://github.com/keeply-cn/agency-agents-zh",
+    "docs": "https://github.com/keeply-cn/agency-agents-zh/blob/62f180d0cf5421a3bc07144bc185047962835318/README.md"
+  },
+  "repository": {
+    "databaseId": 1177835090,
+    "defaultBranch": "main",
+    "commit": "62f180d0cf5421a3bc07144bc185047962835318",
+    "archived": false,
+    "isFork": false,
+    "language": "Shell"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:12.026212+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E8%BF%90%E7%BB%B4+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "运维 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      18,
+      125
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 95,
+    "pushedAt": "2026-03-12T13:28:45Z",
+    "sampledAt": "2026-12-09T22:47:12.026212+00:00",
+    "release": null
+  }
+}

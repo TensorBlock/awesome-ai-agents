@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ryoungj-toolemu-4d6ca91b",
+  "links": {
+    "docs": "https://github.com/ryoungj/ToolEmu/blob/ac4a7ab7ed8c7985d96231e214bd6b54304b7ddb/README.md",
+    "homepage": "https://toolemu.com/"
+  },
+  "repository": {
+    "databaseId": 696539801,
+    "defaultBranch": "main",
+    "commit": "ac4a7ab7ed8c7985d96231e214bd6b54304b7ddb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.911996+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L301",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 234,
+    "pushedAt": "2024-03-22T00:36:52Z",
+    "sampledAt": "2026-12-09T22:05:39.911996+00:00",
+    "release": null
+  }
+}

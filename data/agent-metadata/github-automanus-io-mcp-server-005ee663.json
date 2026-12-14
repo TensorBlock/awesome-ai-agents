@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-automanus-io-mcp-server-005ee663",
+  "links": {
+    "docs": "https://github.com/automanus-io/mcp-server/blob/dbb65d2777be54944bc637dd0cc62188ff860cd6/README.md",
+    "homepage": "https://www.youtube.com/watch?v=4Mdzehq4ghg&list=PLE9hy4A7ZTmq2HYJFWcv_5gtINfd142TM"
+  },
+  "repository": {
+    "databaseId": 1170780288,
+    "defaultBranch": "main",
+    "commit": "dbb65d2777be54944bc637dd0cc62188ff860cd6",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.840030+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22sales%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"sales\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15,
+    "pushedAt": "2026-03-11T11:33:48Z",
+    "sampledAt": "2026-12-09T22:45:52.840030+00:00",
+    "release": null
+  }
+}

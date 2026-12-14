@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aidongise-cell-prism-scanner-a45b1851",
+  "links": {
+    "docs": "https://github.com/aidongise-cell/prism-scanner/blob/4194331c9f750756bcdd8fd777a4d714ba557375/README.md",
+    "homepage": "https://github.com/aidongise-cell/prism-scanner#-prism-scanner"
+  },
+  "repository": {
+    "databaseId": 1182514122,
+    "defaultBranch": "main",
+    "commit": "4194331c9f750756bcdd8fd777a4d714ba557375",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:32.969299+00:00",
+    "sources": [
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L556",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 28,
+    "pushedAt": "2026-04-07T03:44:50Z",
+    "sampledAt": "2026-12-09T22:04:32.969299+00:00",
+    "release": {
+      "tagName": "v0.2.2",
+      "publishedAt": "2026-04-07T03:45:41Z"
+    }
+  }
+}

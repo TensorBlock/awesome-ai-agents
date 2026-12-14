@@ -1,0 +1,64 @@
+{
+  "id": "github-ag-ui-protocol-ag-ui-10a12acb",
+  "name": "ag-ui-protocol/ag-ui",
+  "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/ag-ui-protocol/ag-ui",
+    "repo": "https://github.com/ag-ui-protocol/ag-ui",
+    "docs": "https://github.com/ag-ui-protocol/ag-ui/blob/e7a89e1d02d1c4986125d56321c8984b70986b08/README.md",
+    "homepage": "https://ag-ui.com"
+  },
+  "repository": {
+    "databaseId": 979392131,
+    "defaultBranch": "main",
+    "commit": "e7a89e1d02d1c4986125d56321c8984b70986b08",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:29.816511+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L737",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L147",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 22792,
+    "pushedAt": "2026-12-09T12:44:51Z",
+    "sampledAt": "2026-12-09T22:04:29.816511+00:00",
+    "release": {
+      "tagName": "release/2026-12-08",
+      "publishedAt": "2026-12-08T11:07:16Z"
+    }
+  }
+}

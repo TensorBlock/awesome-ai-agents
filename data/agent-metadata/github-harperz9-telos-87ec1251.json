@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-harperz9-telos-87ec1251",
+  "links": {
+    "docs": "https://github.com/HarperZ9/telos/blob/ddaac3208aad80fc8aff88f8a4527243c766d78b/README.md",
+    "homepage": "https://harperz9.github.io/systems/telos.html"
+  },
+  "repository": {
+    "databaseId": 1279698454,
+    "defaultBranch": "main",
+    "commit": "ddaac3208aad80fc8aff88f8a4527243c766d78b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:02.420705+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4,
+    "pushedAt": "2026-12-03T08:25:09Z",
+    "sampledAt": "2026-12-09T22:05:02.420705+00:00",
+    "release": {
+      "tagName": "v0.9.0",
+      "publishedAt": "2026-10-03T19:50:49Z"
+    }
+  }
+}

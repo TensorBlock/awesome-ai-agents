@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-denario-ai-denario-0e2c81de",
+  "links": {
+    "docs": "https://github.com/Denario-AI/Denario/blob/f6cc751603f2caed7524cc22b31652243c7b7c97/README.md",
+    "homepage": "https://denario-ai.github.io/DenarioPaperPage/"
+  },
+  "repository": {
+    "databaseId": 961648315,
+    "defaultBranch": "master",
+    "commit": "f6cc751603f2caed7524cc22b31652243c7b7c97",
+    "archived": false,
+    "isFork": false,
+    "language": "TeX"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.578642+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      70
+    ]
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 626,
+    "pushedAt": "2026-10-02T14:08:18Z",
+    "sampledAt": "2026-12-09T22:46:18.578642+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2025-11-03T18:43:41Z"
+    }
+  }
+}

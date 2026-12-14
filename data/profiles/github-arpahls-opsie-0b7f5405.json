@@ -1,0 +1,64 @@
+{
+  "id": "github-arpahls-opsie-0b7f5405",
+  "name": "ARPAHLS/OPSIE",
+  "description": "An advanced Self-Centered Intelligence (SCI) prototype that represents a new paradigm in AI-human interaction.",
+  "category": "Personal Assistants",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/personal-assistants.md",
+    "line": 10
+  },
+  "links": {
+    "primary": "https://github.com/ARPAHLS/OPSIE",
+    "repo": "https://github.com/ARPAHLS/OPSIE",
+    "docs": "https://github.com/ARPAHLS/OPSIE/blob/15cd3031add4f78292d5f0fb9289c3a59af71bd9/README.md",
+    "homepage": "https://arpacorp.net"
+  },
+  "repository": {
+    "databaseId": 880376202,
+    "defaultBranch": "main",
+    "commit": "15cd3031add4f78292d5f0fb9289c3a59af71bd9",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.249814+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 31,
+    "pushedAt": "2026-05-21T11:55:02Z",
+    "sampledAt": "2026-12-09T22:45:49.249814+00:00",
+    "release": {
+      "tagName": "0.3.80_XP",
+      "publishedAt": "2026-05-12T13:22:01Z"
+    }
+  }
+}

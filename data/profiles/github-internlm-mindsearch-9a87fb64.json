@@ -1,0 +1,64 @@
+{
+  "id": "github-internlm-mindsearch-9a87fb64",
+  "name": "InternLM/MindSearch",
+  "description": "🔍 An LLM-based Multi-agent Framework of Web Search Engine (like Perplexity.ai Pro and SearchGPT).",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/InternLM/MindSearch",
+    "repo": "https://github.com/InternLM/MindSearch",
+    "docs": "https://github.com/InternLM/MindSearch/blob/7952c5f8a956fe6a44228a6a7d528a35340e7c87/README.md"
+  },
+  "repository": {
+    "databaseId": 834688418,
+    "defaultBranch": "main",
+    "commit": "7952c5f8a956fe6a44228a6a7d528a35340e7c87",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:06.402004+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L198",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6949,
+    "pushedAt": "2025-07-04T10:06:45Z",
+    "sampledAt": "2026-12-09T22:05:06.402004+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2024-11-05T02:51:16Z"
+    }
+  }
+}

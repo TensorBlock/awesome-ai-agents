@@ -1,0 +1,61 @@
+{
+  "id": "github-astrabert-llama-4-researcher-d3004003",
+  "name": "AstraBert/llama-4-researcher",
+  "description": "Uses Llama 4 and Linkup search to research a topic and draft an essay.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/AstraBert/llama-4-researcher",
+    "repo": "https://github.com/AstraBert/llama-4-researcher",
+    "docs": "https://github.com/AstraBert/llama-4-researcher/blob/e95a556e1ba2141e0d7925d653bd8542d52addaa/README.md",
+    "homepage": "https://llamaresearcher.com"
+  },
+  "repository": {
+    "databaseId": 961592467,
+    "defaultBranch": "main",
+    "commit": "e95a556e1ba2141e0d7925d653bd8542d52addaa",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.739696+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      82
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 193,
+    "pushedAt": "2025-07-06T09:13:01Z",
+    "sampledAt": "2026-12-09T22:45:52.739696+00:00",
+    "release": null
+  }
+}

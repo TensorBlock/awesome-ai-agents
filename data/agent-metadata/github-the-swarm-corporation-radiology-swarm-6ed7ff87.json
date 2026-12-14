@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-the-swarm-corporation-radiology-swarm-6ed7ff87",
+  "links": {
+    "docs": "https://github.com/The-Swarm-Corporation/radiology-swarm/blob/0bae90e892d98b954edfe46a98f1654ee3a35032/README.md",
+    "homepage": "https://swarms.ai/"
+  },
+  "repository": {
+    "databaseId": 898726461,
+    "defaultBranch": "main",
+    "commit": "0bae90e892d98b954edfe46a98f1654ee3a35032",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:38.601210+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      15,
+      19,
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2025-10-13T00:17:47Z",
+    "sampledAt": "2026-12-09T22:48:38.601210+00:00",
+    "release": null
+  }
+}

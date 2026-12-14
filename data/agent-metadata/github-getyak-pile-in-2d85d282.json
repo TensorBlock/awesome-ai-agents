@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-getyak-pile-in-2d85d282",
+  "links": {
+    "docs": "https://github.com/getyak/pile-in/blob/5b983c765a8202c01e8fd9945c29fb3756958544/README.md",
+    "homepage": "https://pilein.im/"
+  },
+  "repository": {
+    "databaseId": 1454990006,
+    "defaultBranch": "main",
+    "commit": "5b983c765a8202c01e8fd9945c29fb3756958544",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:40.193565+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 69,
+    "pushedAt": "2026-12-09T22:33:38Z",
+    "sampledAt": "2026-12-09T22:46:40.193565+00:00",
+    "release": null
+  }
+}

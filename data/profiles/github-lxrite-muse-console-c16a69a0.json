@@ -1,0 +1,64 @@
+{
+  "id": "github-lxrite-muse-console-c16a69a0",
+  "name": "lxrite/muse-console",
+  "description": "Proof-of-concept web console for accessing Muse from Meta cloud sandbox VMs used to run AI agents.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 60
+  },
+  "links": {
+    "primary": "https://github.com/lxrite/muse-console",
+    "repo": "https://github.com/lxrite/muse-console",
+    "docs": "https://github.com/lxrite/muse-console/blob/a4bd2b34413fdca26a5743327bfcd28218eb4052/README.md"
+  },
+  "repository": {
+    "databaseId": 1398916642,
+    "defaultBranch": "master",
+    "commit": "a4bd2b34413fdca26a5743327bfcd28218eb4052",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:28.024172+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 14,
+    "pushedAt": "2026-10-01T02:02:34Z",
+    "sampledAt": "2026-12-09T22:47:28.024172+00:00",
+    "release": {
+      "tagName": "latest",
+      "publishedAt": "2026-10-01T02:02:34Z"
+    }
+  }
+}

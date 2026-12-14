@@ -1,0 +1,60 @@
+{
+  "id": "github-ilhamnadhif-ternarycode-8f12403a",
+  "name": "ilhamnadhif/ternarycode",
+  "description": "Rust terminal workspace for coding agents with status display, an inbox, multi-account failover and a phone companion.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 160
+  },
+  "links": {
+    "primary": "https://github.com/ilhamnadhif/ternarycode",
+    "repo": "https://github.com/ilhamnadhif/ternarycode",
+    "docs": "https://github.com/ilhamnadhif/ternarycode/blob/a3f201e40c2827c7e13608b0ee3ea92ca7e1002a/README.md",
+    "homepage": "https://ilhamnadhif.github.io/ternarycode/"
+  },
+  "repository": {
+    "databaseId": 1452153997,
+    "defaultBranch": "main",
+    "commit": "a3f201e40c2827c7e13608b0ee3ea92ca7e1002a",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:05.978603+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent原生工作区应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15,
+    "pushedAt": "2026-12-09T06:49:49Z",
+    "sampledAt": "2026-12-09T22:05:05.978603+00:00",
+    "release": {
+      "tagName": "v0.3.59",
+      "publishedAt": "2026-12-09T07:04:52Z"
+    }
+  }
+}

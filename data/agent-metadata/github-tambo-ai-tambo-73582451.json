@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tambo-ai-tambo-73582451",
+  "links": {
+    "docs": "https://github.com/tambo-ai/tambo/blob/6e2c1bff3b68a00c094b6d876788cc8f33f7bb02/README.md",
+    "homepage": "https://tambo.co"
+  },
+  "repository": {
+    "databaseId": 815634288,
+    "defaultBranch": "main",
+    "commit": "6e2c1bff3b68a00c094b6d876788cc8f33f7bb02",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.508826+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L35",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L382",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "按代码库使用，自带Agent循环、工具定义和MCP支持",
+    "evidenceLines": [
+      45,
+      55,
+      57,
+      88
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11231,
+    "pushedAt": "2026-12-09T17:43:20Z",
+    "sampledAt": "2026-12-09T22:05:47.508826+00:00",
+    "release": {
+      "tagName": "web-v0.136.0",
+      "publishedAt": "2026-10-09T16:08:59Z"
+    }
+  }
+}

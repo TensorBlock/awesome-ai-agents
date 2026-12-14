@@ -1,0 +1,64 @@
+{
+  "id": "github-aayoawoyemi-ori-mnemos-0a9fc6fb",
+  "name": "aayoawoyemi/Ori-Mnemos",
+  "description": "Local-first persistent agentic memory powered by Recursive Memory Harness (RMH). Open source must win.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/aayoawoyemi/Ori-Mnemos",
+    "repo": "https://github.com/aayoawoyemi/Ori-Mnemos",
+    "docs": "https://github.com/aayoawoyemi/Ori-Mnemos/blob/236ecaf4eed766168cf8d1aae4f6d3aecbf683e5/README.md",
+    "homepage": "https://orimnemos.com"
+  },
+  "repository": {
+    "databaseId": 1162428497,
+    "defaultBranch": "main",
+    "commit": "236ecaf4eed766168cf8d1aae4f6d3aecbf683e5",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.514038+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 341,
+    "pushedAt": "2026-10-01T06:50:39Z",
+    "sampledAt": "2026-12-09T22:45:32.514038+00:00",
+    "release": {
+      "tagName": "v0.8.1",
+      "publishedAt": "2026-10-01T06:50:41Z"
+    }
+  }
+}

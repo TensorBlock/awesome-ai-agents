@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-nambok-mentedb-6878e107",
+  "links": {
+    "docs": "https://github.com/nambok/mentedb/blob/f9d1cfb4fbe5fd6638198731e7ee6abe8526138f/README.md",
+    "homepage": "https://mentedb.com"
+  },
+  "repository": {
+    "databaseId": 1201033913,
+    "defaultBranch": "main",
+    "commit": "f9d1cfb4fbe5fd6638198731e7ee6abe8526138f",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:46.724931+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      7,
+      332
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 128,
+    "pushedAt": "2026-12-09T19:38:57Z",
+    "sampledAt": "2026-12-09T22:47:46.724931+00:00",
+    "release": {
+      "tagName": "mentedb-v0.48.1",
+      "publishedAt": "2026-11-15T16:24:01Z"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-octotools-octotools-ae84a159",
+  "links": {
+    "docs": "https://github.com/octotools/octotools/blob/717f050b0103690e0c26fe220c8f87069e22ddbd/README.md",
+    "homepage": "https://octotools.github.io/"
+  },
+  "repository": {
+    "databaseId": 933392619,
+    "defaultBranch": "main",
+    "commit": "717f050b0103690e0c26fe220c8f87069e22ddbd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:53.554540+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      80,
+      82
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1501,
+    "pushedAt": "2026-12-08T19:19:51Z",
+    "sampledAt": "2026-12-09T22:47:53.554540+00:00",
+    "release": null
+  }
+}

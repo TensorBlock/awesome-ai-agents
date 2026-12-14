@@ -1,0 +1,65 @@
+{
+  "id": "github-wshm-dev-wshm-09d15596",
+  "name": "wshm-dev/wshm",
+  "description": "AI-powered repository agent for GitHub, GitLab, Gitea, Azure DevOps. Issue triage, PR analysis, merge queue, notifications, dashboard, backup. Self-hosted, multi-provider.",
+  "category": "Code Review & Testing Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/code-review--testing.md",
+    "line": 19
+  },
+  "links": {
+    "primary": "https://github.com/wshm-dev/wshm",
+    "repo": "https://github.com/wshm-dev/wshm",
+    "docs": "https://github.com/wshm-dev/wshm/blob/3c8a7ad36473b3ec9ef98d21567cefd122b73327/README.md",
+    "homepage": "https://wshm.dev"
+  },
+  "repository": {
+    "databaseId": 1186331671,
+    "defaultBranch": "main",
+    "commit": "3c8a7ad36473b3ec9ef98d21567cefd122b73327",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:55.923460+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+devops+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent devops in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      196,
+      209
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 96,
+    "pushedAt": "2026-11-07T02:41:04Z",
+    "sampledAt": "2026-12-09T22:48:55.923460+00:00",
+    "release": {
+      "tagName": "v0.33.1",
+      "publishedAt": "2026-11-07T00:55:59Z"
+    }
+  }
+}

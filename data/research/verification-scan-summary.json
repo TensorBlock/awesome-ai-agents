@@ -1,0 +1,37 @@
+{
+  "scanStartedAt": "2026-12-10T01:34:25+00:00",
+  "deadlineUtc": "2026-12-10T13:34:25+00:00",
+  "target": 3345,
+  "scanned": 3345,
+  "localEvidenceScanComplete": true,
+  "currentStatusRequestsComplete": true,
+  "currentStatusSuccess": 3345,
+  "currentStatusFailed": 0,
+  "editorialDecisions": 241,
+  "editoriallyUnreviewed": 3104,
+  "runtimeTests": 0,
+  "scanWorkers": 8,
+  "issueCounts": {
+    "blob-not-cached": 4479,
+    "blob-truncated": 3,
+    "empty-readme-cache": 1,
+    "fork-value-needs-comparison": 2,
+    "manifest-only-sample": 211,
+    "missing-pinned-commit": 8,
+    "no-selected-source-or-definition": 777,
+    "pack-contract-needs-inspection": 79,
+    "pinned-tree-unresolved": 305,
+    "primary-document-pin-unverified": 292,
+    "primary-readme-not-cached": 57,
+    "repository-renamed": 2,
+    "sampled-path-inventory": 2949,
+    "semantic-review-pending": 3104,
+    "skill-minimum-format-not-confirmed": 8
+  },
+  "cachedBlobIntegrityChecks": 3591,
+  "cachedBlobsVerified": 3587,
+  "cachedBlobProblems": {
+    "blob-truncated": 4
+  },
+  "scope": "Automated fixed-inventory evidence/cache/status scan, separate from semantic review; file selection is sampling, not proof of absent implementation"
+}

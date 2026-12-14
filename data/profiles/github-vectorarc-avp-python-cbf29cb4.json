@@ -1,0 +1,58 @@
+{
+  "id": "github-vectorarc-avp-python-cbf29cb4",
+  "name": "VectorArc/avp-python",
+  "description": "Python SDK for Agent Vector Protocol – transfer KV-cache between LLM agents instead of text.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 44
+  },
+  "links": {
+    "primary": "https://github.com/VectorArc/avp-python",
+    "repo": "https://github.com/VectorArc/avp-python",
+    "docs": "https://github.com/VectorArc/avp-python/blob/e71453a85b718317eaf85b3d0546f1080f9cc96e/README.md"
+  },
+  "repository": {
+    "databaseId": 1159600714,
+    "defaultBranch": "main",
+    "commit": "e71453a85b718317eaf85b3d0546f1080f9cc96e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:54.222725+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L175",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 30,
+    "pushedAt": "2026-04-26T15:30:38Z",
+    "sampledAt": "2026-12-09T22:05:54.222725+00:00",
+    "release": {
+      "tagName": "v0.6.2",
+      "publishedAt": "2026-04-26T15:30:57Z"
+    }
+  }
+}

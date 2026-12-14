@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-cerulion-inc-cerulion-bcedd58c",
+  "links": {
+    "docs": "https://github.com/cerulion-inc/cerulion/blob/bec3103fbb7b014c83d9290718694681b0d01b9a/README.md",
+    "homepage": "https://cerulion.com"
+  },
+  "repository": {
+    "databaseId": 826169557,
+    "defaultBranch": "main",
+    "commit": "bec3103fbb7b014c83d9290718694681b0d01b9a",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:05.095589+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      22
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 146,
+    "pushedAt": "2026-12-09T21:47:35Z",
+    "sampledAt": "2026-12-09T22:46:05.095589+00:00",
+    "release": {
+      "tagName": "v2.1.0",
+      "publishedAt": "2026-11-23T01:53:03Z"
+    }
+  }
+}

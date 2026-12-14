@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-luoyu100-pos-9e84b0d6",
+  "links": {
+    "docs": "https://github.com/luoyu100/PoS/blob/6818cfa6434dbc91fcf67f0b3eb12a91db47433f/README.md",
+    "homepage": "https://luoyu100.github.io/projects/progression-of-states/project/"
+  },
+  "repository": {
+    "databaseId": 1369212367,
+    "defaultBranch": "master",
+    "commit": "6818cfa6434dbc91fcf67f0b3eb12a91db47433f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:28.023181+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      9,
+      29
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 39,
+    "pushedAt": "2026-10-02T02:08:36Z",
+    "sampledAt": "2026-12-09T22:47:28.023181+00:00",
+    "release": null
+  }
+}

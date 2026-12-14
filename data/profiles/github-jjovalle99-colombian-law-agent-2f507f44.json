@@ -1,0 +1,105 @@
+{
+  "id": "github-jjovalle99-colombian-law-agent-2f507f44",
+  "name": "jjovalle99/colombian-law-agent",
+  "description": "Colombian-law assistant with LangGraph tool execution, document retrieval, and a deployable application endpoint.",
+  "category": "Legal & Compliance",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/legal--compliance.md",
+    "line": 37
+  },
+  "links": {
+    "primary": "https://github.com/jjovalle99/colombian-law-agent",
+    "repo": "https://github.com/jjovalle99/colombian-law-agent",
+    "docs": "https://github.com/jjovalle99/colombian-law-agent/blob/4020a42f5aeead561b0e8a8797538764c2977209/README.md"
+  },
+  "repository": {
+    "databaseId": 775801719,
+    "defaultBranch": "master",
+    "commit": "4020a42f5aeead561b0e8a8797538764c2977209",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:05.678707+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "law"
+        ],
+        "url": "https://github.com/search?q=%22law%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"law\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:20.787600+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.287762+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Colombian-law assistant with LangGraph tool execution, document retrieval, and a deployable application endpoint.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          4
+        ],
+        "url": "https://github.com/jjovalle99/colombian-law-agent/blob/4020a42f5aeead561b0e8a8797538764c2977209/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          51
+        ],
+        "url": "https://github.com/jjovalle99/colombian-law-agent/blob/4020a42f5aeead561b0e8a8797538764c2977209/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "pyproject.toml",
+        "blobSha": "aa3d1fdd01b16cfc93f5255e82fb23055867312c",
+        "lines": [
+          18
+        ],
+        "url": "https://github.com/jjovalle99/colombian-law-agent/blob/4020a42f5aeead561b0e8a8797538764c2977209/pyproject.toml"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "app/app.py",
+        "blobSha": "cb78324f3d7dfc25be520cfddb9424d958c52863",
+        "lines": [
+          38,
+          49
+        ],
+        "url": "https://github.com/jjovalle99/colombian-law-agent/blob/4020a42f5aeead561b0e8a8797538764c2977209/app/app.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "scripts/create_qdrant_collections.py",
+        "blobSha": "150e1c349cd55e31cf1de0a799bc37cbb75e35ad",
+        "lines": [
+          136
+        ],
+        "url": "https://github.com/jjovalle99/colombian-law-agent/blob/4020a42f5aeead561b0e8a8797538764c2977209/scripts/create_qdrant_collections.py"
+      }
+    ],
+    "verificationIndex": 542
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

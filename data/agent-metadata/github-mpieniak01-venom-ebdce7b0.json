@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-mpieniak01-venom-ebdce7b0",
+  "links": {
+    "docs": "https://github.com/mpieniak01/Venom/blob/1d7227e1d945fcfe1e14c78e9ff53392b541eddb/README.md"
+  },
+  "repository": {
+    "databaseId": 1111151742,
+    "defaultBranch": "main",
+    "commit": "1d7227e1d945fcfe1e14c78e9ff53392b541eddb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:42.681208+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      10,
+      23,
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 156,
+    "pushedAt": "2026-12-08T22:05:43Z",
+    "sampledAt": "2026-12-09T22:47:42.681208+00:00",
+    "release": {
+      "tagName": "v1.10.0",
+      "publishedAt": "2026-12-06T22:39:07Z"
+    }
+  }
+}

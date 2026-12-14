@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-getpaseo-paseo-c9a81d0b",
+  "links": {
+    "docs": "https://github.com/getpaseo/paseo/blob/eb589c51c1cf8c9e4f721ec2f723c8c2b8b0aed0/README.md",
+    "homepage": "https://paseo.sh"
+  },
+  "repository": {
+    "databaseId": 1075381375,
+    "defaultBranch": "main",
+    "commit": "eb589c51c1cf8c9e4f721ec2f723c8c2b8b0aed0",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.696947+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L372",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "多端agentic开发环境应用"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 27644,
+    "pushedAt": "2026-12-09T22:02:24Z",
+    "sampledAt": "2026-12-09T22:04:59.696947+00:00",
+    "release": {
+      "tagName": "v0.20.3",
+      "publishedAt": "2026-12-09T07:10:15Z"
+    }
+  }
+}

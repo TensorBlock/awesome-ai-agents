@@ -1,0 +1,62 @@
+{
+  "id": "github-proroklab-agile-mapf-a0749b12",
+  "name": "proroklab/agile-mapf",
+  "description": "Concrete Multi-Agent Path Planning Enabling Kinodynamically Aggressive Maneuvers (npj Robotics 2026).",
+  "category": "Robotics & Embodied Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/robotics--embodied.md",
+    "line": 23
+  },
+  "links": {
+    "primary": "https://github.com/proroklab/agile-mapf",
+    "repo": "https://github.com/proroklab/agile-mapf",
+    "docs": "https://github.com/proroklab/agile-mapf/blob/8eda15f0b8384f195ccb65a2eac910bf2aa094c8/README.md",
+    "homepage": "http://proroklab.github.io/agile-mapf"
+  },
+  "repository": {
+    "databaseId": 1178645709,
+    "defaultBranch": "mapfx",
+    "commit": "8eda15f0b8384f195ccb65a2eac910bf2aa094c8",
+    "archived": false,
+    "isFork": false,
+    "language": "C++"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:04.455602+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      186
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 53,
+    "pushedAt": "2026-09-04T13:30:12Z",
+    "sampledAt": "2026-12-09T22:48:04.455602+00:00",
+    "release": null
+  }
+}

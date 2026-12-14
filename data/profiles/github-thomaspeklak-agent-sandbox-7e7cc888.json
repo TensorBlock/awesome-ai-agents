@@ -1,0 +1,65 @@
+{
+  "id": "github-thomaspeklak-agent-sandbox-7e7cc888",
+  "name": "thomaspeklak/agent-sandbox",
+  "description": "Sandbox for agents with podman.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 98
+  },
+  "links": {
+    "primary": "https://github.com/thomaspeklak/agent-sandbox",
+    "repo": "https://github.com/thomaspeklak/agent-sandbox",
+    "docs": "https://github.com/thomaspeklak/agent-sandbox/blob/ce6373fb4d4b728a333704185b38101f22ca5232/README.md",
+    "homepage": "https://thomaspeklak.github.io/agent-sandbox/"
+  },
+  "repository": {
+    "databaseId": 1167984810,
+    "defaultBranch": "main",
+    "commit": "ce6373fb4d4b728a333704185b38101f22ca5232",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:41.592121+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 31,
+    "pushedAt": "2026-11-24T16:09:37Z",
+    "sampledAt": "2026-12-09T22:48:41.592121+00:00",
+    "release": {
+      "tagName": "v0.28.0",
+      "publishedAt": "2026-10-29T15:58:03Z"
+    }
+  }
+}

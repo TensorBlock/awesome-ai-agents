@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bindbrain-bindai-3f6dd955",
+  "links": {
+    "docs": "https://github.com/BindBrain/BindAI/blob/513b62aced0aa66258b939c11adb5dee4cdac19b/README.md"
+  },
+  "repository": {
+    "databaseId": 1314784774,
+    "defaultBranch": "refactor/packages",
+    "commit": "513b62aced0aa66258b939c11adb5dee4cdac19b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:40.729592+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "按代码库使用的Agent框架，有Agent.builder()和agent.run示例。",
+    "evidenceLines": [
+      5,
+      7,
+      107,
+      119,
+      159
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-10-27T01:45:45Z",
+    "sampledAt": "2026-12-09T22:04:40.729592+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-09-12T12:49:29Z"
+    }
+  }
+}

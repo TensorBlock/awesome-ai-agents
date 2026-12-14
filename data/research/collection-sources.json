@@ -1,0 +1,124 @@
+{
+  "retrieved_at": "2026-12-09",
+  "sources": [
+    {
+      "repo": "kyrolabs/awesome-agents",
+      "path": "README.md",
+      "blob_sha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3",
+      "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/kyrolabs__awesome-agents.md"
+    },
+    {
+      "repo": "slavakurilyak/awesome-ai-agents",
+      "path": "README.md",
+      "blob_sha": "22c92fe39fcb0ea3e8eedf682d8a48e0160d7732",
+      "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/slavakurilyak__awesome-ai-agents.md"
+    },
+    {
+      "repo": "aloth/awesome-ai-agents",
+      "path": "README.md",
+      "blob_sha": "2e3fb48757718f8379990c253a3ebafcf4f5c958",
+      "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/aloth__awesome-ai-agents.md"
+    },
+    {
+      "repo": "T-AI-Labs/awesome-agents",
+      "path": "README.md",
+      "blob_sha": "be471e7dc794c16580a686e1165785030c738868",
+      "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/T-AI-Labs__awesome-agents.md"
+    },
+    {
+      "repo": "kaushikb11/awesome-llm-agents",
+      "path": "README.md",
+      "blob_sha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e",
+      "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/kaushikb11__awesome-llm-agents.md"
+    },
+    {
+      "repo": "korchasa/awesome-ai-agents",
+      "path": "README.md",
+      "blob_sha": "54bb94292e1404cba08bf038ccaa9495eb37637e",
+      "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/korchasa__awesome-ai-agents.md"
+    },
+    {
+      "repo": "e2b-dev/awesome-ai-agents",
+      "path": "README.md",
+      "blob_sha": "2f684bb381f2e16d63dc683db75c295bfe9eb277",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/e2b-dev__awesome-ai-agents.md"
+    },
+    {
+      "repo": "awesome-llms-labs/awesome-ai-agents",
+      "path": "README.md",
+      "blob_sha": "fbd4d584c1132e454a523fe92c63382267689ec9",
+      "url": "https://github.com/Awesome-llms-labs/awesome-ai-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/awesome-llms-labs__awesome-ai-agents.md"
+    },
+    {
+      "repo": "tioraicom/awesome-ai-agents",
+      "path": "README.md",
+      "blob_sha": "11de2ebb933afff12e6321dbc808eb7811375f5f",
+      "url": "https://github.com/tioraicom/awesome-ai-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/tioraicom__awesome-ai-agents.md"
+    },
+    {
+      "repo": "steel-dev/awesome-web-agents",
+      "path": "README.md",
+      "blob_sha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a",
+      "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/steel-dev__awesome-web-agents.md"
+    },
+    {
+      "repo": "aowang-ai/awesome-finance-agents",
+      "path": "README.md",
+      "blob_sha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2",
+      "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/aowang-ai__awesome-finance-agents.md"
+    },
+    {
+      "repo": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+      "path": "README.md",
+      "blob_sha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa",
+      "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md",
+      "cache": ".cache/source-readmes/AgenticHealthAI__Awesome-AI-Agents-for-Healthcare.md"
+    },
+    {
+      "repo": "ysymyth/awesome-language-agents",
+      "path": "README.md",
+      "blob_sha": "769568ace793782617f5128984dedde28f1c08f8",
+      "url": "https://github.com/ysymyth/awesome-language-agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/ysymyth__awesome-language-agents.md"
+    },
+    {
+      "repo": "ANative-Lab/Awesome-Self-Evolving-Agents",
+      "path": "README.md",
+      "blob_sha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18",
+      "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md",
+      "cache": ".cache/source-readmes/ANative-Lab__Awesome-Self-Evolving-Agents.md"
+    },
+    {
+      "repo": "ojwiya/awesome-ai-agents-now",
+      "path": "README.md",
+      "blob_sha": "c68262be87a577db2f020ccccc9e2883458d8a15",
+      "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md",
+      "cache": ".cache/source-readmes/ojwiya__awesome-ai-agents-now.md"
+    },
+    {
+      "repo": "Damitoyinbo/open-source-ai-agents-directory",
+      "path": "README.md",
+      "blob_sha": "f539a30c926e1d7066db3b9b25593f08d525e26a",
+      "url": "https://github.com/Damitoyinbo/open-source-ai-agents-directory/blob/main/README.md",
+      "cache": ".cache/source-readmes/Damitoyinbo__open-source-ai-agents-directory.md"
+    },
+    {
+      "repo": "slavakurilyak/awesome-ai-agents",
+      "path": "awesome-agents.json",
+      "blob_sha": "381d65a2ed46f5663fbd5c7d159c58cc52664143",
+      "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+      "cache": ".cache/source-readmes/slava-dataset.json"
+    }
+  ]
+}

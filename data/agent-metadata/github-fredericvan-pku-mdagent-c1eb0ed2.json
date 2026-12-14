@@ -1,0 +1,102 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-fredericvan-pku-mdagent-c1eb0ed2",
+  "links": {
+    "docs": "https://github.com/FredericVAN/PKU_MDAgent/blob/1a7fcafb2d6cc39dcbd285e6d1fc349c4c94bb48/README.md",
+    "homepage": "https://www.nature.com/articles/s41598-025-92337-6"
+  },
+  "repository": {
+    "databaseId": 941871819,
+    "defaultBranch": "main",
+    "commit": "1a7fcafb2d6cc39dcbd285e6d1fc349c4c94bb48",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:36.910100+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "README gives Chainlit and CLI launch instructions for materials simulation. The actual workflow constructs planner, LAMMPS worker and evaluator agents, defines a bounded group chat, and starts it with the user's task. Materials-science simulation is the primary task; correct the prior generic coding classification and replace the paper-title description.",
+    "evidenceLines": [
+      1,
+      5,
+      30,
+      145
+    ],
+    "reviewedAt": "2026-12-10T01:19:22.991023+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          26,
+          30,
+          31,
+          281,
+          304,
+          328,
+          332,
+          368
+        ],
+        "url": "https://github.com/FredericVAN/PKU_MDAgent/blob/1a7fcafb2d6cc39dcbd285e6d1fc349c4c94bb48/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "mdagent_autogen.py",
+        "blobSha": "69eb97841fbb701c8458847a5c1cabe036860b86",
+        "lines": [
+          299,
+          329,
+          359,
+          535,
+          538,
+          539,
+          542,
+          656
+        ],
+        "url": "https://github.com/FredericVAN/PKU_MDAgent/blob/1a7fcafb2d6cc39dcbd285e6d1fc349c4c94bb48/mdagent_autogen.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "mdagent_chainlit.py",
+        "blobSha": "12d4c5d0b15911a6d326011deef40b0455ba14d2",
+        "lines": [
+          9,
+          91,
+          92,
+          93
+        ],
+        "url": "https://github.com/FredericVAN/PKU_MDAgent/blob/1a7fcafb2d6cc39dcbd285e6d1fc349c4c94bb48/mdagent_chainlit.py"
+      }
+    ],
+    "verificationIndex": 2123
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 40,
+    "pushedAt": "2026-09-16T08:02:05Z",
+    "sampledAt": "2026-12-09T22:46:36.910100+00:00",
+    "release": null
+  }
+}

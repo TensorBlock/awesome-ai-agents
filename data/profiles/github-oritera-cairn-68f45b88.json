@@ -1,0 +1,58 @@
+{
+  "id": "github-oritera-cairn-68f45b88",
+  "name": "oritera/Cairn",
+  "description": "Cairn is a general-purpose AI state-space search engine, validated first on autonomous penetration testing. Sometimes misspelled as Carin.",
+  "category": "Security Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/security-agents.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/oritera/Cairn",
+    "repo": "https://github.com/oritera/Cairn",
+    "docs": "https://github.com/oritera/Cairn/blob/8e7e0ea67552383851dfcabfba0c4e9c8d007878/README.md"
+  },
+  "repository": {
+    "databaseId": 1214783544,
+    "defaultBranch": "main",
+    "commit": "8e7e0ea67552383851dfcabfba0c4e9c8d007878",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:29.625963+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L809",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7045,
+    "pushedAt": "2026-09-07T15:23:06Z",
+    "sampledAt": "2026-12-09T22:05:29.625963+00:00",
+    "release": {
+      "tagName": "v0.2.1",
+      "publishedAt": "2026-05-10T06:50:18Z"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aws-samples-sample-aws-self-hosted-sandbox-0647c10c",
+  "links": {
+    "docs": "https://github.com/aws-samples/sample-aws-self-hosted-sandbox/blob/0756479ac36a23417e8ecaa867c71552da31f880/README.md"
+  },
+  "repository": {
+    "databaseId": 1271762224,
+    "defaultBranch": "main",
+    "commit": "0756479ac36a23417e8ecaa867c71552da31f880",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.814593+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      1
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT-0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12,
+    "pushedAt": "2026-11-09T08:13:54Z",
+    "sampledAt": "2026-12-09T22:45:52.814593+00:00",
+    "release": null
+  }
+}

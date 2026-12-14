@@ -1,0 +1,84 @@
+{
+  "id": "github-steel-dev-steel-browser-96f07fcc",
+  "name": "steel-dev/steel-browser",
+  "description": "Browser API managing sessions, pages and processes for AI agents, connectable via Puppeteer, Playwright or Selenium.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 156
+  },
+  "links": {
+    "primary": "https://github.com/steel-dev/steel-browser",
+    "repo": "https://github.com/steel-dev/steel-browser",
+    "docs": "https://github.com/steel-dev/steel-browser/blob/915655c578f9e16d76f2a2a3a777915c419585fd/README.md",
+    "homepage": "https://steel.dev"
+  },
+  "repository": {
+    "databaseId": 882026761,
+    "defaultBranch": "main",
+    "commit": "915655c578f9e16d76f2a2a3a777915c419585fd",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.146338+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L307",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L695",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "steel-dev/awesome-web-agents",
+        "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md#L37",
+        "sourceBlobSha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a"
+      },
+      {
+        "repository": "steel-dev/awesome-web-agents",
+        "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md#L240",
+        "sourceBlobSha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://steel.dev/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8082,
+    "pushedAt": "2026-12-09T19:47:54Z",
+    "sampledAt": "2026-12-09T22:05:47.146338+00:00",
+    "release": {
+      "tagName": "v0.5.7-beta",
+      "publishedAt": "2026-12-04T23:06:47Z"
+    }
+  }
+}

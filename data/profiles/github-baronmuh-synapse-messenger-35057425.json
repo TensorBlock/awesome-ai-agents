@@ -1,0 +1,59 @@
+{
+  "id": "github-baronmuh-synapse-messenger-35057425",
+  "name": "baronmuh/synapse-messenger",
+  "description": "Self-hosted messaging platform where agents delegate tasks and request human approval.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 59
+  },
+  "links": {
+    "primary": "https://github.com/baronmuh/synapse-messenger",
+    "repo": "https://github.com/baronmuh/synapse-messenger",
+    "docs": "https://github.com/baronmuh/synapse-messenger/blob/cb06a09bdda1f5b42dc392b3f4be755019f1aaa5/README.md"
+  },
+  "repository": {
+    "databaseId": 1327249736,
+    "defaultBranch": "main",
+    "commit": "cb06a09bdda1f5b42dc392b3f4be755019f1aaa5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:40.186537+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "自托管agent间消息协作平台"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-08-14T01:15:34Z",
+    "sampledAt": "2026-12-09T22:04:40.186537+00:00",
+    "release": {
+      "tagName": "v3.1.8",
+      "publishedAt": "2026-08-14T01:03:35Z"
+    }
+  }
+}

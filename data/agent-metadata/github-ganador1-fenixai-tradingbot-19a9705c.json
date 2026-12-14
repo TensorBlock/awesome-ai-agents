@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ganador1-fenixai-tradingbot-19a9705c",
+  "links": {
+    "docs": "https://github.com/Ganador1/FenixAI_tradingBot/blob/bd7373d59bee48addea51989796df27f69193a34/README.md",
+    "homepage": "https://ko-fi.com/ganador"
+  },
+  "repository": {
+    "databaseId": 1006834070,
+    "defaultBranch": "main",
+    "commit": "bd7373d59bee48addea51989796df27f69193a34",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:38.735654+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      22
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 162,
+    "pushedAt": "2026-08-08T17:55:36Z",
+    "sampledAt": "2026-12-09T22:46:38.735654+00:00",
+    "release": null
+  }
+}

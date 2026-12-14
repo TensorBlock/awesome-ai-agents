@@ -1,0 +1,55 @@
+{
+  "id": "github-plasma-ai-fractal-d10c8f1d",
+  "name": "plasma-ai/fractal",
+  "description": "Hierarchical agent loops with recursive self-organization.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 68
+  },
+  "links": {
+    "primary": "https://github.com/plasma-ai/fractal",
+    "repo": "https://github.com/plasma-ai/fractal",
+    "docs": "https://github.com/plasma-ai/fractal/blob/5e1c65c0a5dc367d3d4f223a997b5f010d568722/README.md"
+  },
+  "repository": {
+    "databaseId": 1285643489,
+    "defaultBranch": "main",
+    "commit": "5e1c65c0a5dc367d3d4f223a997b5f010d568722",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:32.710528+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L152",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 803,
+    "pushedAt": "2026-12-09T01:30:40Z",
+    "sampledAt": "2026-12-09T22:05:32.710528+00:00",
+    "release": null
+  }
+}

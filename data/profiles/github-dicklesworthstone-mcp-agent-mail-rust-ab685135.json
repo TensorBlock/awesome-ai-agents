@@ -1,0 +1,63 @@
+{
+  "id": "github-dicklesworthstone-mcp-agent-mail-rust-ab685135",
+  "name": "Dicklesworthstone/mcp_agent_mail_rust",
+  "description": "Rust MCP server providing mail-like coordination for AI coding agents, with a Git-backed archive, SQLite indexing, TUI and web UI.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 64
+  },
+  "links": {
+    "primary": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust",
+    "repo": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust",
+    "docs": "https://github.com/Dicklesworthstone/mcp_agent_mail_rust/blob/5ba7865e268c9cde29a5659b0c85c564a34d476e/README.md"
+  },
+  "repository": {
+    "databaseId": 1150296802,
+    "defaultBranch": "main",
+    "commit": "5ba7865e268c9cde29a5659b0c85c564a34d476e",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:21.358909+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 310,
+    "pushedAt": "2026-12-09T04:37:13Z",
+    "sampledAt": "2026-12-09T22:46:21.358909+00:00",
+    "release": {
+      "tagName": "v0.3.41",
+      "publishedAt": "2026-11-21T10:38:43Z"
+    }
+  }
+}

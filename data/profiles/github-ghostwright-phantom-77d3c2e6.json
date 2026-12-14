@@ -1,0 +1,61 @@
+{
+  "id": "github-ghostwright-phantom-77d3c2e6",
+  "name": "ghostwright/phantom",
+  "description": "An AI co-worker with its own computer. Self-evolving, persistent memory, MCP server, secure credential collection, email identity. Built on the Claude Agent SDK.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 20
+  },
+  "links": {
+    "primary": "https://github.com/ghostwright/phantom",
+    "repo": "https://github.com/ghostwright/phantom",
+    "docs": "https://github.com/ghostwright/phantom/blob/f8c7ab42d885936ee54abc785528000260f4acc5/README.md",
+    "homepage": "https://ghostwright.dev/phantom"
+  },
+  "repository": {
+    "databaseId": 1192303694,
+    "defaultBranch": "main",
+    "commit": "f8c7ab42d885936ee54abc785528000260f4acc5",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:40.195580+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      30
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1502,
+    "pushedAt": "2026-06-16T21:26:09Z",
+    "sampledAt": "2026-12-09T22:46:40.195580+00:00",
+    "release": null
+  }
+}

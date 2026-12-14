@@ -1,0 +1,61 @@
+{
+  "id": "github-agentscope-ai-java-agentscope-java-056a4b04",
+  "name": "agentscope-ai-java/agentscope-java",
+  "description": "Build distributed, production-grade, long-running agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 19
+  },
+  "links": {
+    "primary": "https://github.com/agentscope-ai-java/agentscope-java",
+    "repo": "https://github.com/agentscope-ai-java/agentscope-java",
+    "docs": "https://github.com/agentscope-ai-java/agentscope-java/blob/edd39e9e96c7bb97a7081c1dfed6f72d2c71e39c/README.md",
+    "homepage": "https://java.agentscope.io/"
+  },
+  "repository": {
+    "databaseId": 1369766052,
+    "defaultBranch": "master",
+    "commit": "edd39e9e96c7bb97a7081c1dfed6f72d2c71e39c",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.038325+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      56
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-09-22T13:07:48Z",
+    "sampledAt": "2026-12-09T22:45:40.038325+00:00",
+    "release": null
+  }
+}

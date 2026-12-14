@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kalil0321-the-browser-arena-8bdcb4f4",
+  "links": {
+    "docs": "https://github.com/kalil0321/the-browser-arena/blob/7bd0dcb8a4060927ee8fed5e550def2cc10824d8/README.md"
+  },
+  "repository": {
+    "databaseId": 1088386789,
+    "defaultBranch": "main",
+    "commit": "7bd0dcb8a4060927ee8fed5e550def2cc10824d8",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:12.579530+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      28,
+      22
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-12-07T22:15:08Z",
+    "sampledAt": "2026-12-09T22:47:12.579530+00:00",
+    "release": null
+  }
+}

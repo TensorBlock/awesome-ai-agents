@@ -1,0 +1,67 @@
+{
+  "id": "github-ryanduguid-drdebits-6c1eb558",
+  "name": "ryanduguid/DrDebits",
+  "description": "Source-linked guardrail prompt guide for Australian tax and accounting AI work, with a gate tool checking drafts and agent tool results, plus evaluation cases.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 95
+  },
+  "links": {
+    "primary": "https://github.com/ryanduguid/DrDebits",
+    "repo": "https://github.com/ryanduguid/DrDebits",
+    "docs": "https://github.com/ryanduguid/DrDebits/blob/e78436e41135d0758589ae91c396c9df4229de18/README.md",
+    "homepage": "https://duguid.com.au/tools/refusals/#drdebits"
+  },
+  "repository": {
+    "databaseId": 1335524931,
+    "defaultBranch": "main",
+    "commit": "e78436e41135d0758589ae91c396c9df4229de18",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.910951+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L409",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "可载入Claude Code并校验Claude Code/Codex工具结果的护栏与门禁工具",
+    "evidenceLines": [
+      18,
+      28,
+      48,
+      66,
+      225
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4,
+    "pushedAt": "2026-12-08T20:49:54Z",
+    "sampledAt": "2026-12-09T22:05:39.910951+00:00",
+    "release": {
+      "tagName": "v0.9.0",
+      "publishedAt": "2026-12-08T05:34:19Z"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-openagents-org-openagents-5dea2dff",
+  "links": {
+    "docs": "https://github.com/openagents-org/openagents/blob/47faa5045d45ab35ff376019f2a675ef62ade331/README.md",
+    "homepage": "https://openagents.org"
+  },
+  "repository": {
+    "databaseId": 946278572,
+    "defaultBranch": "develop",
+    "commit": "47faa5045d45ab35ff376019f2a675ef62ade331",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:27.615142+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L72",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L132",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "人与agent协作工作区"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4534,
+    "pushedAt": "2026-12-09T19:53:18Z",
+    "sampledAt": "2026-12-09T22:05:27.615142+00:00",
+    "release": {
+      "tagName": "launcher-v1.1.19",
+      "publishedAt": "2026-12-03T05:42:03Z"
+    }
+  }
+}

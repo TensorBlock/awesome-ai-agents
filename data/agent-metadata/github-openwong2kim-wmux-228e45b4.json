@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-openwong2kim-wmux-228e45b4",
+  "links": {
+    "docs": "https://github.com/openwong2kim/wmux/blob/1590bdf8b5c85fb2614b3079ccde4eaec73890df/README.md",
+    "homepage": "https://wmux.app"
+  },
+  "repository": {
+    "databaseId": 1186822753,
+    "defaultBranch": "main",
+    "commit": "1590bdf8b5c85fb2614b3079ccde4eaec73890df",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:29.623440+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L164",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "多agent桌面终端应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 478,
+    "pushedAt": "2026-12-09T05:12:00Z",
+    "sampledAt": "2026-12-09T22:05:29.623440+00:00",
+    "release": {
+      "tagName": "v4.19.0",
+      "publishedAt": "2026-12-09T00:34:56Z"
+    }
+  }
+}

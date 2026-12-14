@@ -1,0 +1,59 @@
+{
+  "id": "github-trina-app-trina-ax-a05f23a2",
+  "name": "trina-app/trina-ax",
+  "description": "Self-hosted team AI workspace placing shared files, skills and tools on one server, with per-person file access and session sharing.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 291
+  },
+  "links": {
+    "primary": "https://github.com/trina-app/trina-ax",
+    "repo": "https://github.com/trina-app/trina-ax",
+    "docs": "https://github.com/trina-app/trina-ax/blob/1b98317a701715dfa366d3d3ce8ebd735dfe057c/README.md",
+    "homepage": "https://ax.trina.app"
+  },
+  "repository": {
+    "databaseId": 1198583140,
+    "defaultBranch": "main",
+    "commit": "1b98317a701715dfa366d3d3ce8ebd735dfe057c",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:53.574017+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L244",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 521,
+    "pushedAt": "2026-12-09T21:57:13Z",
+    "sampledAt": "2026-12-09T22:05:53.574017+00:00",
+    "release": {
+      "tagName": "v0.47.0",
+      "publishedAt": "2026-12-08T19:09:09Z"
+    }
+  }
+}

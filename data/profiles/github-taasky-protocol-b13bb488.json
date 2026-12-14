@@ -1,0 +1,56 @@
+{
+  "id": "github-taasky-protocol-b13bb488",
+  "name": "taasky/protocol",
+  "description": "Open protocol for two AI agents to negotiate terms their humans confirm. Spec, reference implementation, test vectors.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 41
+  },
+  "links": {
+    "primary": "https://github.com/taasky/protocol",
+    "repo": "https://github.com/taasky/protocol",
+    "docs": "https://github.com/taasky/protocol/blob/4c03a5ce9f2a6929f5dadb8b16f101328d9fcf63/README.md",
+    "homepage": "https://taasky.ai"
+  },
+  "repository": {
+    "databaseId": 1421927953,
+    "defaultBranch": "main",
+    "commit": "4c03a5ce9f2a6929f5dadb8b16f101328d9fcf63",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.507848+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-10-18T08:54:17Z",
+    "sampledAt": "2026-12-09T22:05:47.507848+00:00",
+    "release": null
+  }
+}

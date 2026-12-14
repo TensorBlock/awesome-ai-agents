@@ -1,0 +1,59 @@
+{
+  "id": "github-batrapulkit-squidbrake-4deeece7",
+  "name": "batrapulkit/squidbrake",
+  "description": "Change control layer between AI agents and their actions: routine work runs, risky changes await human approval, decisions are logged.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 25
+  },
+  "links": {
+    "primary": "https://github.com/batrapulkit/squidbrake",
+    "repo": "https://github.com/batrapulkit/squidbrake",
+    "docs": "https://github.com/batrapulkit/squidbrake/blob/baa873f3bf6aece8c27967860dd454bbe4ddf0e0/README.md",
+    "homepage": "https://squidbrake.com"
+  },
+  "repository": {
+    "databaseId": 1395292991,
+    "defaultBranch": "main",
+    "commit": "baa873f3bf6aece8c27967860dd454bbe4ddf0e0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:39.769131+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 20,
+    "pushedAt": "2026-11-28T15:55:10Z",
+    "sampledAt": "2026-12-09T22:04:39.769131+00:00",
+    "release": {
+      "tagName": "v0.14.32",
+      "publishedAt": "2026-11-24T10:55:23Z"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-gersteinlab-locagent-7acd0f0b",
+  "name": "gersteinlab/LocAgent",
+  "description": "ACL 2025 Graph-guided agentic framework for code localization.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 34
+  },
+  "links": {
+    "primary": "https://github.com/gersteinlab/LocAgent",
+    "repo": "https://github.com/gersteinlab/LocAgent",
+    "docs": "https://github.com/gersteinlab/LocAgent/blob/4935b557326c154bad8e8dcf3747cc8d32d1f387/README.md"
+  },
+  "repository": {
+    "databaseId": 947067609,
+    "defaultBranch": "master",
+    "commit": "4935b557326c154bad8e8dcf3747cc8d32d1f387",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:42.300860+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      18
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 646,
+    "pushedAt": "2026-08-12T08:44:46Z",
+    "sampledAt": "2026-12-09T22:46:42.300860+00:00",
+    "release": null
+  }
+}

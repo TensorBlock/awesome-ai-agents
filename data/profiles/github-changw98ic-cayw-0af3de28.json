@@ -1,0 +1,66 @@
+{
+  "id": "github-changw98ic-cayw-0af3de28",
+  "name": "changw98ic/CAYW",
+  "description": "Rust agent runtime where the model writes Luau scripts to orchestrate tool calls under permissions, approvals, and budgets, with TUI and web clients.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 56
+  },
+  "links": {
+    "primary": "https://github.com/changw98ic/CAYW",
+    "repo": "https://github.com/changw98ic/CAYW",
+    "docs": "https://github.com/changw98ic/CAYW/blob/2c9cf3a0c6b6eccdf36498dd1738a9e554be69c4/README.md"
+  },
+  "repository": {
+    "databaseId": 1424185117,
+    "defaultBranch": "dev",
+    "commit": "2c9cf3a0c6b6eccdf36498dd1738a9e554be69c4",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:44.524604+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "README定位为可组合模型、工具和插件来构建Agent应用的运行时，也有直接运行的TUI入口。",
+    "evidenceLines": [
+      5,
+      20,
+      22,
+      30,
+      76
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-08T15:57:28Z",
+    "sampledAt": "2026-12-09T22:04:44.524604+00:00",
+    "release": {
+      "tagName": "v0.1.1",
+      "publishedAt": "2026-11-29T15:42:15Z"
+    }
+  }
+}

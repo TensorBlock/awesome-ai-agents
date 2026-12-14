@@ -1,0 +1,62 @@
+{
+  "id": "github-notharshhaa-devops-skills-a97034d4",
+  "name": "NotHarshhaa/devops-skills",
+  "description": "A collection of reusable DevOps Agent Skills for incident response, infrastructure auditing, Kubernetes, Terraform, CI/CD, observability, security, and platform engineering.",
+  "category": "DevOps & SRE",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/devops--sre.md",
+    "line": 29
+  },
+  "links": {
+    "primary": "https://github.com/NotHarshhaa/devops-skills",
+    "repo": "https://github.com/NotHarshhaa/devops-skills",
+    "docs": "https://github.com/NotHarshhaa/devops-skills/blob/3605f9452e331d984a2a119e5a00763ecdff23e5/README.md"
+  },
+  "repository": {
+    "databaseId": 1298160753,
+    "defaultBranch": "master",
+    "commit": "3605f9452e331d984a2a119e5a00763ecdff23e5",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:51.607214+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+devops+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent devops in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      6,
+      113
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 25,
+    "pushedAt": "2026-09-19T07:41:19Z",
+    "sampledAt": "2026-12-09T22:47:51.607214+00:00",
+    "release": null
+  }
+}

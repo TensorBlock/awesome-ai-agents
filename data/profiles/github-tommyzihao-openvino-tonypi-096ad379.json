@@ -1,0 +1,61 @@
+{
+  "id": "github-tommyzihao-openvino-tonypi-096ad379",
+  "name": "TommyZihao/openvino_tonypi",
+  "description": "Agent on OpenVINO-deployed local LLMs that turns spoken instructions into action sequences for a TonyPi humanoid robot.",
+  "category": "Robotics & Embodied Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/robotics--embodied.md",
+    "line": 26
+  },
+  "links": {
+    "primary": "https://github.com/TommyZihao/openvino_tonypi",
+    "repo": "https://github.com/TommyZihao/openvino_tonypi",
+    "docs": "https://github.com/TommyZihao/openvino_tonypi/blob/d81aa903210c9f3c5e588a250e6181649fea6c3c/README.md"
+  },
+  "repository": {
+    "databaseId": 850320904,
+    "defaultBranch": "main",
+    "commit": "d81aa903210c9f3c5e588a250e6181649fea6c3c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:42.181678+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "机器人 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 159,
+    "pushedAt": "2025-06-01T03:13:30Z",
+    "sampledAt": "2026-12-09T22:48:42.181678+00:00",
+    "release": null
+  }
+}

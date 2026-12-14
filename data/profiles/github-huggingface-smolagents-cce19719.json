@@ -1,0 +1,99 @@
+{
+  "id": "github-huggingface-smolagents-cce19719",
+  "name": "huggingface/smolagents",
+  "description": "Lightweight library for tool-using agents that can express actions as code.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 115
+  },
+  "links": {
+    "primary": "https://github.com/huggingface/smolagents",
+    "repo": "https://github.com/huggingface/smolagents",
+    "docs": "https://github.com/huggingface/smolagents/blob/d4b50abb3d5a1d3aff391876276d145c36418370/README.md",
+    "homepage": "https://huggingface.co/docs/smolagents"
+  },
+  "repository": {
+    "databaseId": 898968194,
+    "defaultBranch": "main",
+    "commit": "d4b50abb3d5a1d3aff391876276d145c36418370",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:04.383865+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L67",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L83",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L114",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L30",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L343",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L51",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L155",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://huggingface.co/docs/smolagents/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 30741,
+    "pushedAt": "2026-12-09T15:44:54Z",
+    "sampledAt": "2026-12-09T22:05:04.383865+00:00",
+    "release": {
+      "tagName": "v1.26.0",
+      "publishedAt": "2026-05-29T05:09:47Z"
+    }
+  }
+}

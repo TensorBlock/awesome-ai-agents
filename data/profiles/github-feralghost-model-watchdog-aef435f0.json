@@ -1,0 +1,60 @@
+{
+  "id": "github-feralghost-model-watchdog-aef435f0",
+  "name": "feralghost/model-watchdog",
+  "description": "Auto-rollback for AI agent config changes. Zero dependencies, single Python file.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 54
+  },
+  "links": {
+    "primary": "https://github.com/feralghost/model-watchdog",
+    "repo": "https://github.com/feralghost/model-watchdog",
+    "docs": "https://github.com/feralghost/model-watchdog/blob/656c6c6dd992543a6edb9ef2a5a602c0c9b36ace/README.md"
+  },
+  "repository": {
+    "databaseId": 1182477207,
+    "defaultBranch": "master",
+    "commit": "656c6c6dd992543a6edb9ef2a5a602c0c9b36ace",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:57.034261+00:00",
+    "sources": [
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L481",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L485",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-03-15T15:20:12Z",
+    "sampledAt": "2026-12-09T22:04:57.034261+00:00",
+    "release": null
+  }
+}

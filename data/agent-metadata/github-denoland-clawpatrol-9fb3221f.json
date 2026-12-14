@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-denoland-clawpatrol-9fb3221f",
+  "links": {
+    "docs": "https://github.com/denoland/clawpatrol/blob/0e6674ccd19e6e2c10f6469550feb4e702b489df/README.md",
+    "homepage": "https://clawpatrol.dev"
+  },
+  "repository": {
+    "databaseId": 1223425250,
+    "defaultBranch": "main",
+    "commit": "0e6674ccd19e6e2c10f6469550feb4e702b489df",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.579742+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1109,
+    "pushedAt": "2026-11-20T20:37:12Z",
+    "sampledAt": "2026-12-09T22:46:18.579742+00:00",
+    "release": {
+      "tagName": "v0.5.15",
+      "publishedAt": "2026-11-20T21:10:06Z"
+    }
+  }
+}

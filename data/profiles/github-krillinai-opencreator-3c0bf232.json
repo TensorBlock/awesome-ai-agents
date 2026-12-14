@@ -1,0 +1,165 @@
+{
+  "id": "github-krillinai-opencreator-3c0bf232",
+  "name": "krillinai/OpenCreator",
+  "description": "A desktop/Web coding-Agent workbench built around the Codex CLI/app-server, with project-scoped threads, queued runs, approvals, steering, Skills, and MCP integration.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 316
+  },
+  "links": {
+    "primary": "https://github.com/krillinai/OpenCreator",
+    "repo": "https://github.com/krillinai/OpenCreator",
+    "docs": "https://github.com/krillinai/OpenCreator/blob/27776a28fe33deec428a5a87625039eced2ddd05/README.md"
+  },
+  "repository": {
+    "databaseId": 904490600,
+    "defaultBranch": "master",
+    "commit": "27776a28fe33deec428a5a87625039eced2ddd05",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:16.215231+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "media"
+        ],
+        "url": "https://github.com/search?q=%22video%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"video\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:42.923842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T03:08:18.391243+00:00",
+    "notes": "The pinned README documents a user-installed desktop/Web workspace and explicitly says Codex CLI/app-server supplies the Agent loop. The frontend run service posts the user's thread prompt to `/runs`; the pinned daemon route validates it and calls RunManager.startRun, whose run manager prepares the actual prompt and calls startCodexAppServer with the Codex binary, thread ID, MCP servers and tools before awaiting its result. Include OpenCreator as a workbench/platform around the Codex coding Agent, not as an independent Agent engine or a general content Agent; narrow coverage to the run manager path.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          9,
+          12,
+          36,
+          41,
+          47,
+          59,
+          63,
+          299,
+          301,
+          345,
+          377,
+          381,
+          382,
+          387,
+          388,
+          389,
+          439,
+          443,
+          454
+        ],
+        "url": "https://github.com/krillinai/OpenCreator/blob/27776a28fe33deec428a5a87625039eced2ddd05/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "apps/web/src/services/run-service.ts",
+        "blobSha": "fb9259c62eb52df06863c6858587d0cfa4067027",
+        "lines": [
+          13,
+          14,
+          16,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          39,
+          42,
+          44,
+          47,
+          50,
+          53
+        ],
+        "url": "https://github.com/krillinai/OpenCreator/blob/27776a28fe33deec428a5a87625039eced2ddd05/apps/web/src/services/run-service.ts"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "apps/daemon/src/api/routes.runs.ts",
+        "blobSha": "6d05fca787d213948972a899718dd4a4c60a5a23",
+        "lines": [
+          32,
+          33,
+          39,
+          40,
+          42,
+          47,
+          69,
+          79,
+          80,
+          83,
+          86,
+          87
+        ],
+        "url": "https://github.com/krillinai/OpenCreator/blob/27776a28fe33deec428a5a87625039eced2ddd05/apps/daemon/src/api/routes.runs.ts"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "apps/daemon/src/runs/manager.ts",
+        "blobSha": "c267ceb7417d43d77259a41c9d2accb59612aaa3",
+        "lines": [
+          272,
+          273,
+          275,
+          279,
+          280,
+          281,
+          709,
+          712,
+          1025,
+          1030,
+          1034,
+          1036,
+          1040,
+          1043,
+          1047,
+          1144,
+          1146,
+          1148,
+          1149,
+          1151,
+          1335,
+          1336,
+          1338,
+          1340
+        ],
+        "url": "https://github.com/krillinai/OpenCreator/blob/27776a28fe33deec428a5a87625039eced2ddd05/apps/daemon/src/runs/manager.ts"
+      }
+    ],
+    "verificationIndex": 673,
+    "focusPath": "apps/daemon/src/runs/manager.ts"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-imeanai-webcanvas-e0be4259",
+  "links": {
+    "docs": "https://github.com/iMeanAI/WebCanvas/blob/b9f289128614cd99b97abd0bb9bfc3a45f0847e0/README.md",
+    "homepage": "https://www.imean.ai/web-canvas"
+  },
+  "repository": {
+    "databaseId": 811207186,
+    "defaultBranch": "main",
+    "commit": "b9f289128614cd99b97abd0bb9bfc3a45f0847e0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:05.979971+00:00",
+    "sources": [
+      {
+        "repository": "steel-dev/awesome-web-agents",
+        "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md#L208",
+        "sourceBlobSha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 281,
+    "pushedAt": "2025-07-07T10:55:58Z",
+    "sampledAt": "2026-12-09T22:05:05.979971+00:00",
+    "release": null
+  }
+}

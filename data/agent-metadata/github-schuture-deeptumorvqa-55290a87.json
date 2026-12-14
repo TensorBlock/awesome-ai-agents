@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-schuture-deeptumorvqa-55290a87",
+  "links": {
+    "docs": "https://github.com/Schuture/DeepTumorVQA/blob/1df7460db6b95a4fc550bf34d75571057e1d4c4b/README.md"
+  },
+  "repository": {
+    "databaseId": 976814909,
+    "defaultBranch": "v2",
+    "commit": "1df7460db6b95a4fc550bf34d75571057e1d4c4b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:40.325491+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L471",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1193",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "包含明确的工具调用Agent评测设置和ReAct评测框架",
+    "evidenceLines": [
+      7,
+      29,
+      82,
+      156,
+      158
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 55,
+    "pushedAt": "2026-05-19T05:10:53Z",
+    "sampledAt": "2026-12-09T22:05:40.325491+00:00",
+    "release": null
+  }
+}

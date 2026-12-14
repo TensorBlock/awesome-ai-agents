@@ -1,0 +1,66 @@
+{
+  "id": "github-more-io-claude-apple-bridges-9f446a65",
+  "name": "more-io/claude-apple-bridges",
+  "description": "Swift CLI tools giving Claude Code access to Apple Reminders, Calendar, Contacts, Notes, Mail and tmux.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 119
+  },
+  "links": {
+    "primary": "https://github.com/more-io/claude-apple-bridges",
+    "repo": "https://github.com/more-io/claude-apple-bridges",
+    "docs": "https://github.com/more-io/claude-apple-bridges/blob/9214447a1cc740ecf6b9ca015df49a71f6d1d228/README.md",
+    "homepage": "https://github.com/more-io/claude-apple-bridges"
+  },
+  "repository": {
+    "databaseId": 1164020883,
+    "defaultBranch": "main",
+    "commit": "9214447a1cc740ecf6b9ca015df49a71f6d1d228",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:42.678716+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      9,
+      41
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-12-07T11:34:55Z",
+    "sampledAt": "2026-12-09T22:47:42.678716+00:00",
+    "release": {
+      "tagName": "v1.16.0",
+      "publishedAt": "2026-12-07T11:34:17Z"
+    }
+  }
+}

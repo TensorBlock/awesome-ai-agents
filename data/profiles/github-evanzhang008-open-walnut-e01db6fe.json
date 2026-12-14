@@ -1,0 +1,60 @@
+{
+  "id": "github-evanzhang008-open-walnut-e01db6fe",
+  "name": "EvanZhang008/open-walnut",
+  "description": "Web workspace where a lead agent and project managers coordinate Claude Code sessions, tasks and notes.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 121
+  },
+  "links": {
+    "primary": "https://github.com/EvanZhang008/open-walnut",
+    "repo": "https://github.com/EvanZhang008/open-walnut",
+    "docs": "https://github.com/EvanZhang008/open-walnut/blob/7233f3d2e749fced8d1486c16974c0ce710ce001/README.md",
+    "homepage": "https://openwalnut.dev"
+  },
+  "repository": {
+    "databaseId": 1165269890,
+    "defaultBranch": "main",
+    "commit": "7233f3d2e749fced8d1486c16974c0ce710ce001",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:55.433129+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "管理Claude Code会话的Web/桌面应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 143,
+    "pushedAt": "2026-12-09T19:40:23Z",
+    "sampledAt": "2026-12-09T22:04:55.433129+00:00",
+    "release": {
+      "tagName": "v0.6.47",
+      "publishedAt": "2026-12-09T10:22:01Z"
+    }
+  }
+}

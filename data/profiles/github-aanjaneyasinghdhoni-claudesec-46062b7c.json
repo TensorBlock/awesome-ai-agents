@@ -1,0 +1,63 @@
+{
+  "id": "github-aanjaneyasinghdhoni-claudesec-46062b7c",
+  "name": "aanjaneyasinghdhoni/ClaudeSec",
+  "description": "Real-time AI agent observability dashboard — visualises OpenTelemetry traces as a communication graph with built-in security threat detection.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/aanjaneyasinghdhoni/ClaudeSec",
+    "repo": "https://github.com/aanjaneyasinghdhoni/ClaudeSec",
+    "docs": "https://github.com/aanjaneyasinghdhoni/ClaudeSec/blob/fee67855bf7627d95a33f36d01874ddbc1e97902/README.md"
+  },
+  "repository": {
+    "databaseId": 1200870817,
+    "defaultBranch": "master",
+    "commit": "fee67855bf7627d95a33f36d01874ddbc1e97902",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.511683+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      8
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 20,
+    "pushedAt": "2026-11-07T14:19:46Z",
+    "sampledAt": "2026-12-09T22:45:32.511683+00:00",
+    "release": {
+      "tagName": "v2.0.2",
+      "publishedAt": "2026-08-16T23:13:34Z"
+    }
+  }
+}

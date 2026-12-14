@@ -1,0 +1,63 @@
+{
+  "id": "github-lumiogames-lgui-8f8af7ce",
+  "name": "LumioGames/LGUI",
+  "description": "Game UI framework for AI agents with FairyGUI-format interfaces, TypeScript MVC code, browser preview and Unity export.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 149
+  },
+  "links": {
+    "primary": "https://github.com/LumioGames/LGUI",
+    "repo": "https://github.com/LumioGames/LGUI",
+    "docs": "https://github.com/LumioGames/LGUI/blob/89962da4da4e98aec1d17f848e84836c3696945d/README.md",
+    "homepage": "https://lumiogames.github.io/LGUI/"
+  },
+  "repository": {
+    "databaseId": 1422083811,
+    "defaultBranch": "main",
+    "commit": "89962da4da4e98aec1d17f848e84836c3696945d",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:28.022770+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      32,
+      34,
+      117
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 190,
+    "pushedAt": "2026-12-09T15:11:43Z",
+    "sampledAt": "2026-12-09T22:47:28.022770+00:00",
+    "release": null
+  }
+}

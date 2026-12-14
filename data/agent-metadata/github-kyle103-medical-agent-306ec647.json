@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kyle103-medical-agent-306ec647",
+  "links": {
+    "docs": "https://github.com/kyle103/medical_agent/blob/976bbfc05c0911cfe185314f0ccb0c3ae0cbe82e/README.md"
+  },
+  "repository": {
+    "databaseId": 1208339379,
+    "defaultBranch": "master",
+    "commit": "976bbfc05c0911cfe185314f0ccb0c3ae0cbe82e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.822097+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      44,
+      36
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 23,
+    "pushedAt": "2026-09-14T11:51:23Z",
+    "sampledAt": "2026-12-09T22:47:18.822097+00:00",
+    "release": null
+  }
+}

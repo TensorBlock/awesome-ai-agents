@@ -1,0 +1,60 @@
+{
+  "id": "github-ramarlina-agx-f98dfd35",
+  "name": "ramarlina/agx",
+  "description": "Local workspace running coding agents across tickets, repositories and pull requests, shipped as a CLI, web dashboard and macOS app.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 252
+  },
+  "links": {
+    "primary": "https://github.com/ramarlina/agx",
+    "repo": "https://github.com/ramarlina/agx",
+    "docs": "https://github.com/ramarlina/agx/blob/e674cec110883774508aee1ee1ca355827563725/README.md",
+    "homepage": "https://www.runagx.com"
+  },
+  "repository": {
+    "databaseId": 1148288640,
+    "defaultBranch": "main",
+    "commit": "e674cec110883774508aee1ee1ca355827563725",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:36.774035+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "运行编码agent的本地工作区"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 34,
+    "pushedAt": "2026-05-06T05:35:18Z",
+    "sampledAt": "2026-12-09T22:05:36.774035+00:00",
+    "release": {
+      "tagName": "app-v2.4.11",
+      "publishedAt": "2026-04-28T02:10:57Z"
+    }
+  }
+}

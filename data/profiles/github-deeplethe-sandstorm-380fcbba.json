@@ -1,0 +1,64 @@
+{
+  "id": "github-deeplethe-sandstorm-380fcbba",
+  "name": "deeplethe/sandstorm",
+  "description": "Run thousands of AI agent sandboxes on the cheapest machines.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 35
+  },
+  "links": {
+    "primary": "https://github.com/deeplethe/sandstorm",
+    "repo": "https://github.com/deeplethe/sandstorm",
+    "docs": "https://github.com/deeplethe/sandstorm/blob/47f013b20230957bab6e7c19c831fa9c27b5a209/README.md"
+  },
+  "repository": {
+    "databaseId": 1235832354,
+    "defaultBranch": "dev",
+    "commit": "47f013b20230957bab6e7c19c831fa9c27b5a209",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:49.600022+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L279",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6093,
+    "pushedAt": "2026-12-09T11:26:40Z",
+    "sampledAt": "2026-12-09T22:04:49.600022+00:00",
+    "release": {
+      "tagName": "v0.6.0",
+      "publishedAt": "2026-11-01T20:30:42Z"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-mikegt4-agent-tree-b17dd0f0",
+  "links": {
+    "docs": "https://github.com/MikeGT4/agent-tree/blob/6c5f26509e23f3019c6eaafe6ba34135de7cd929/README.md",
+    "homepage": "https://www.digitalroots.de/en/leistungen/software/agent-tree/"
+  },
+  "repository": {
+    "databaseId": 1429657973,
+    "defaultBranch": "main",
+    "commit": "6c5f26509e23f3019c6eaafe6ba34135de7cd929",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:19.017471+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 31,
+    "pushedAt": "2026-12-04T12:32:20Z",
+    "sampledAt": "2026-12-09T22:05:19.017471+00:00",
+    "release": {
+      "tagName": "v0.7.24",
+      "publishedAt": "2026-12-04T12:20:23Z"
+    }
+  }
+}

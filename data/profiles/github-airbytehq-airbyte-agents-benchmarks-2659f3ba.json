@@ -1,0 +1,60 @@
+{
+  "id": "github-airbytehq-airbyte-agents-benchmarks-2659f3ba",
+  "name": "airbytehq/airbyte-agents-benchmarks",
+  "description": "Airbyte Agents benchmark harness and results.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/airbytehq/airbyte-agents-benchmarks",
+    "repo": "https://github.com/airbytehq/airbyte-agents-benchmarks",
+    "docs": "https://github.com/airbytehq/airbyte-agents-benchmarks/blob/46cb34aaf090df84d63843fcbfa9a209b43cf404/README.md"
+  },
+  "repository": {
+    "databaseId": 1229347449,
+    "defaultBranch": "main",
+    "commit": "46cb34aaf090df84d63843fcbfa9a209b43cf404",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:39.701696+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-11-24T13:19:38Z",
+    "sampledAt": "2026-12-09T22:45:39.701696+00:00",
+    "release": null
+  }
+}

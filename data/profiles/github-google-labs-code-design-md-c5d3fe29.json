@@ -1,0 +1,64 @@
+{
+  "id": "github-google-labs-code-design-md-c5d3fe29",
+  "name": "google-labs-code/design.md",
+  "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 24
+  },
+  "links": {
+    "primary": "https://github.com/google-labs-code/design.md",
+    "repo": "https://github.com/google-labs-code/design.md",
+    "docs": "https://github.com/google-labs-code/design.md/blob/326ec860e51fce0241ce4d750df0fe880a374759/README.md",
+    "homepage": "https://stitch.withgoogle.com/docs/design-md/specification"
+  },
+  "repository": {
+    "databaseId": 1207222725,
+    "defaultBranch": "main",
+    "commit": "326ec860e51fce0241ce4d750df0fe880a374759",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:46.111114+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 29841,
+    "pushedAt": "2026-12-09T18:21:59Z",
+    "sampledAt": "2026-12-09T22:46:46.111114+00:00",
+    "release": {
+      "tagName": "0.4.0",
+      "publishedAt": "2026-07-27T21:15:16Z"
+    }
+  }
+}

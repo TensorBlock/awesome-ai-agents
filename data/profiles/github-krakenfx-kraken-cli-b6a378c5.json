@@ -1,0 +1,67 @@
+{
+  "id": "github-krakenfx-kraken-cli-b6a378c5",
+  "name": "krakenfx/kraken-cli",
+  "description": "Kraken trading CLI with a built-in MCP server and 59 agent skills, connecting to Claude, Cursor, Codex and other agents.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 106
+  },
+  "links": {
+    "primary": "https://github.com/krakenfx/kraken-cli",
+    "repo": "https://github.com/krakenfx/kraken-cli",
+    "docs": "https://github.com/krakenfx/kraken-cli/blob/671cdd7f1483409f7b45554725f2a07ac5abd33f/README.md",
+    "homepage": "https://kraken.com/kraken-cli"
+  },
+  "repository": {
+    "databaseId": 1174829564,
+    "defaultBranch": "main",
+    "commit": "671cdd7f1483409f7b45554725f2a07ac5abd33f",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:10.651939+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L149",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "明确面向Agent的交易CLI，含MCP服务与agent skills；属金融工具接入而非任务Agent",
+    "evidenceLines": [
+      9,
+      12,
+      37,
+      46,
+      52
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 919,
+    "pushedAt": "2026-10-29T10:32:10Z",
+    "sampledAt": "2026-12-09T22:05:10.651939+00:00",
+    "release": {
+      "tagName": "v0.5.1",
+      "publishedAt": "2026-10-29T11:09:03Z"
+    }
+  }
+}

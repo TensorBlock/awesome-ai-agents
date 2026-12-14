@@ -1,0 +1,66 @@
+{
+  "id": "github-neuml-txtai-0cd067b7",
+  "name": "neuml/txtai",
+  "description": "Python AI framework combining embeddings search, pipelines, workflows and smolagents-based agents that connect these components to solve problems.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 184
+  },
+  "links": {
+    "primary": "https://github.com/neuml/txtai",
+    "repo": "https://github.com/neuml/txtai",
+    "docs": "https://github.com/neuml/txtai/blob/23dfe44051a7b44b0df94fc9cc30bdbf5da0901b/README.md",
+    "homepage": "https://neuml.github.io/txtai"
+  },
+  "repository": {
+    "databaseId": 286301447,
+    "defaultBranch": "master",
+    "commit": "23dfe44051a7b44b0df94fc9cc30bdbf5da0901b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:23.915426+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L756",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "作为代码库使用的框架，README有明确的Agent模块",
+    "evidenceLines": [
+      30,
+      47,
+      133,
+      137
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 13822,
+    "pushedAt": "2026-12-09T01:48:49Z",
+    "sampledAt": "2026-12-09T22:05:23.915426+00:00",
+    "release": {
+      "tagName": "v9.15.0",
+      "publishedAt": "2026-11-23T10:29:07Z"
+    }
+  }
+}

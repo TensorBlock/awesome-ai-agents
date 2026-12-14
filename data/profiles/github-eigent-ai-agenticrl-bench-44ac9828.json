@@ -1,0 +1,61 @@
+{
+  "id": "github-eigent-ai-agenticrl-bench-44ac9828",
+  "name": "eigent-ai/agenticrl-bench",
+  "description": "Testing agents on real agentic-RL work, from debugging to training.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 62
+  },
+  "links": {
+    "primary": "https://github.com/eigent-ai/agenticrl-bench",
+    "repo": "https://github.com/eigent-ai/agenticrl-bench",
+    "docs": "https://github.com/eigent-ai/agenticrl-bench/blob/f63c9b3b8ea9e291a89bcbad4ad5213c4d16c66e/README.md",
+    "homepage": "https://agenticrl-bench.env-lab.ai/"
+  },
+  "repository": {
+    "databaseId": 1446978184,
+    "defaultBranch": "main",
+    "commit": "f63c9b3b8ea9e291a89bcbad4ad5213c4d16c66e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.485860+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 34,
+    "pushedAt": "2026-12-07T13:41:33Z",
+    "sampledAt": "2026-12-09T22:46:29.485860+00:00",
+    "release": null
+  }
+}

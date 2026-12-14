@@ -1,0 +1,64 @@
+{
+  "id": "github-elie-laloum-outpost-469e5105",
+  "name": "elie-laloum/outpost",
+  "description": "TypeScript library for reusable coding-agent sandboxes, Git workspaces and typed workflows.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 35
+  },
+  "links": {
+    "primary": "https://github.com/elie-laloum/outpost",
+    "repo": "https://github.com/elie-laloum/outpost",
+    "docs": "https://github.com/elie-laloum/outpost/blob/10ec962a1f7fb204d4380511ebacd44008d9d252/README.md",
+    "homepage": "https://elie-laloum.github.io/outpost/"
+  },
+  "repository": {
+    "databaseId": 1383116756,
+    "defaultBranch": "main",
+    "commit": "10ec962a1f7fb204d4380511ebacd44008d9d252",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.073150+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 29,
+    "pushedAt": "2026-12-04T09:44:14Z",
+    "sampledAt": "2026-12-09T22:46:29.073150+00:00",
+    "release": {
+      "tagName": "v14.3.1",
+      "publishedAt": "2026-11-12T17:56:42Z"
+    }
+  }
+}

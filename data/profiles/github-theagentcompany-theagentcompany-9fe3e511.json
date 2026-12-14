@@ -1,0 +1,66 @@
+{
+  "id": "github-theagentcompany-theagentcompany-9fe3e511",
+  "name": "TheAgentCompany/TheAgentCompany",
+  "description": "An agent benchmark with tasks in a simulated software company.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 222
+  },
+  "links": {
+    "primary": "https://github.com/TheAgentCompany/TheAgentCompany",
+    "repo": "https://github.com/TheAgentCompany/TheAgentCompany",
+    "docs": "https://github.com/TheAgentCompany/TheAgentCompany/blob/98b68ef82a47690c316f42fddb05baafaab56851/README.md",
+    "homepage": "https://the-agent-company.com"
+  },
+  "repository": {
+    "databaseId": 770272502,
+    "defaultBranch": "main",
+    "commit": "98b68ef82a47690c316f42fddb05baafaab56851",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:38.601921+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      25,
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 835,
+    "pushedAt": "2025-11-17T20:31:16Z",
+    "sampledAt": "2026-12-09T22:48:38.601921+00:00",
+    "release": {
+      "tagName": "1.0.0",
+      "publishedAt": "2024-12-20T02:40:53Z"
+    }
+  }
+}

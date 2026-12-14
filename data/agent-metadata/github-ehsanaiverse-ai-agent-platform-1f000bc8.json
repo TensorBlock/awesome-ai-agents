@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ehsanaiverse-ai-agent-platform-1f000bc8",
+  "links": {
+    "docs": "https://github.com/ehsanaiverse/ai-agent-platform/blob/2747dc55bfa8bc2dbb8134bd28332cbd26a908a4/README.md"
+  },
+  "repository": {
+    "databaseId": 1422222354,
+    "defaultBranch": "main",
+    "commit": "2747dc55bfa8bc2dbb8134bd28332cbd26a908a4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.485605+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+support+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent support in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      41
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T22:35:32Z",
+    "sampledAt": "2026-12-09T22:46:29.485605+00:00",
+    "release": null
+  }
+}

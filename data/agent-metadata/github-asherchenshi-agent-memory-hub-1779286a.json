@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-asherchenshi-agent-memory-hub-1779286a",
+  "links": {
+    "docs": "https://github.com/AsherChenShi/agent-memory-hub/blob/9249e048a4c549dd38df15225d0c40825f347708/README.md"
+  },
+  "repository": {
+    "databaseId": 1275293310,
+    "defaultBranch": "main",
+    "commit": "9249e048a4c549dd38df15225d0c40825f347708",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:50.844400+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 111,
+    "pushedAt": "2026-12-09T02:45:28Z",
+    "sampledAt": "2026-12-09T22:45:50.844400+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-12-06T05:17:09Z"
+    }
+  }
+}

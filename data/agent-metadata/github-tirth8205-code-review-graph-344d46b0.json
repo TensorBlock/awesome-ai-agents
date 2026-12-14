@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tirth8205-code-review-graph-344d46b0",
+  "links": {
+    "docs": "https://github.com/tirth8205/code-review-graph/blob/bbdda4b9e4b4818a9f04d7ef96ac0e50da13f208/README.md",
+    "homepage": "https://code-review-graph.com"
+  },
+  "repository": {
+    "databaseId": 1167788341,
+    "defaultBranch": "staging",
+    "commit": "bbdda4b9e4b4818a9f04d7ef96ac0e50da13f208",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.234043+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L198",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 33100,
+    "pushedAt": "2026-11-16T21:54:55Z",
+    "sampledAt": "2026-12-09T22:05:51.234043+00:00",
+    "release": {
+      "tagName": "v2.4.0",
+      "publishedAt": "2026-11-11T13:59:13Z"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-dataojitori-horon-2c7d5a95",
+  "name": "Dataojitori/horon",
+  "description": "A self-evolving brain for your AI. Teach it how you work, and let it take over your job.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 45
+  },
+  "links": {
+    "primary": "https://github.com/Dataojitori/horon",
+    "repo": "https://github.com/Dataojitori/horon",
+    "docs": "https://github.com/Dataojitori/horon/blob/bda480f48b084b28f9b075bc9d2028c13fde6587/README.md"
+  },
+  "repository": {
+    "databaseId": 1280301451,
+    "defaultBranch": "master",
+    "commit": "bda480f48b084b28f9b075bc9d2028c13fde6587",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:15.396359+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      40
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 246,
+    "pushedAt": "2026-12-08T09:52:41Z",
+    "sampledAt": "2026-12-09T22:46:15.396359+00:00",
+    "release": null
+  }
+}

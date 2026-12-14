@@ -1,0 +1,66 @@
+{
+  "id": "github-e2b-dev-surf-8325c104",
+  "name": "e2b-dev/surf",
+  "description": "Surf is a computer use AI agent powered by OpenAI that interacts with a E2B's virtual desktop environment through natural language instructions.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/e2b-dev/surf",
+    "repo": "https://github.com/e2b-dev/surf",
+    "docs": "https://github.com/e2b-dev/surf/blob/d66db293ac513a98abe1fd5c58a69b5130e4a996/README.md",
+    "homepage": "https://surf.e2b.dev"
+  },
+  "repository": {
+    "databaseId": 946818510,
+    "defaultBranch": "main",
+    "commit": "d66db293ac513a98abe1fd5c58a69b5130e4a996",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.197464+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://e2b.dev/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      4
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 887,
+    "pushedAt": "2026-10-13T19:25:59Z",
+    "sampledAt": "2026-12-09T22:46:26.197464+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-craftcamp1-mcp-config-guard-af3ee6d1",
+  "name": "CraftCamp1/mcp-config-guard",
+  "description": "Linter CLI, GitHub Action and editor extension auditing MCP configuration files and AI agent rule files for security and reliability issues.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 35
+  },
+  "links": {
+    "primary": "https://github.com/CraftCamp1/mcp-config-guard",
+    "repo": "https://github.com/CraftCamp1/mcp-config-guard",
+    "docs": "https://github.com/CraftCamp1/mcp-config-guard/blob/6d750bd6a01137bf5151b1a22bf19259442c2143/README.md",
+    "homepage": "https://craftcamp1.github.io/mcp-config-guard/"
+  },
+  "repository": {
+    "databaseId": 1484458461,
+    "defaultBranch": "main",
+    "commit": "6d750bd6a01137bf5151b1a22bf19259442c2143",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:47.740702+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-06T16:45:53Z",
+    "sampledAt": "2026-12-09T22:04:47.740702+00:00",
+    "release": {
+      "tagName": "v1.1.2",
+      "publishedAt": "2026-12-06T06:50:28Z"
+    }
+  }
+}

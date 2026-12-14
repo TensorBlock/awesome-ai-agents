@@ -1,0 +1,64 @@
+{
+  "id": "github-conductor-oss-conductor-4509c925",
+  "name": "conductor-oss/conductor",
+  "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 62
+  },
+  "links": {
+    "primary": "https://github.com/conductor-oss/conductor",
+    "repo": "https://github.com/conductor-oss/conductor",
+    "docs": "https://github.com/conductor-oss/conductor/blob/27989da47c041249ee5fbf83799ba46b9865f1f8/README.md",
+    "homepage": "https://docs.conductor-oss.org/"
+  },
+  "repository": {
+    "databaseId": 728981719,
+    "defaultBranch": "main",
+    "commit": "27989da47c041249ee5fbf83799ba46b9865f1f8",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:11.395342+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 32566,
+    "pushedAt": "2026-12-09T22:28:50Z",
+    "sampledAt": "2026-12-09T22:46:11.395342+00:00",
+    "release": {
+      "tagName": "v3.34.10",
+      "publishedAt": "2026-12-04T05:03:52Z"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-chutingyean-agent-cockpit-178559e4",
+  "name": "chutingyean/Agent-Cockpit",
+  "description": "Local whiteboard and MCP server where research agents record plans, runs and claims, with dependency checks flagging broken evidence.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 24
+  },
+  "links": {
+    "primary": "https://github.com/chutingyean/Agent-Cockpit",
+    "repo": "https://github.com/chutingyean/Agent-Cockpit",
+    "docs": "https://github.com/chutingyean/Agent-Cockpit/blob/a968c6bc2568a5036981f896939234aaac29c1cd/README.md"
+  },
+  "repository": {
+    "databaseId": 1434795869,
+    "defaultBranch": "main",
+    "commit": "a968c6bc2568a5036981f896939234aaac29c1cd",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:07.680059+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 527,
+    "pushedAt": "2026-11-06T06:54:12Z",
+    "sampledAt": "2026-12-09T22:46:07.680059+00:00",
+    "release": null
+  }
+}

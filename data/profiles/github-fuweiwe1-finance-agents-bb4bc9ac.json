@@ -1,0 +1,63 @@
+{
+  "id": "github-fuweiwe1-finance-agents-bb4bc9ac",
+  "name": "fuweiwe1/Finance_Agents",
+  "description": "Electron desktop workbench for A-share analysis with real-time quotes, candlestick charts, agent chat, and conversation tracing.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 21
+  },
+  "links": {
+    "primary": "https://github.com/fuweiwe1/Finance_Agents",
+    "repo": "https://github.com/fuweiwe1/Finance_Agents",
+    "docs": "https://github.com/fuweiwe1/Finance_Agents/blob/0678b25cc8b6c090f96437e4b935e59673c35f60/README.md"
+  },
+  "repository": {
+    "databaseId": 1334697523,
+    "defaultBranch": "main",
+    "commit": "0678b25cc8b6c090f96437e4b935e59673c35f60",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:37.150422+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      42
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 75,
+    "pushedAt": "2026-08-29T14:28:24Z",
+    "sampledAt": "2026-12-09T22:46:37.150422+00:00",
+    "release": {
+      "tagName": "v0.2.1",
+      "publishedAt": "2026-08-29T14:02:34Z"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "github-ray-r-ren-agent-apprenticeship-5c589727",
+  "name": "ray-r-ren/agent-apprenticeship",
+  "description": "Workflow loops where apprentice agents complete tasks, receive mentor or human evaluation, and produce reusable lessons and data.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 181
+  },
+  "links": {
+    "primary": "https://github.com/ray-r-ren/agent-apprenticeship",
+    "repo": "https://github.com/ray-r-ren/agent-apprenticeship",
+    "docs": "https://github.com/ray-r-ren/agent-apprenticeship/blob/cfbd7a384adfb9f70546a01e34cd7f78aedba980/README.md"
+  },
+  "repository": {
+    "databaseId": 1274547830,
+    "defaultBranch": "main",
+    "commit": "cfbd7a384adfb9f70546a01e34cd7f78aedba980",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:08.793390+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      8,
+      16
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1566,
+    "pushedAt": "2026-10-21T08:36:28Z",
+    "sampledAt": "2026-12-09T22:48:08.793390+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-07-03T11:34:15Z"
+    }
+  }
+}

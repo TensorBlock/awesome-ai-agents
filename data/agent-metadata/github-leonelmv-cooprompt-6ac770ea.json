@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-leonelmv-cooprompt-6ac770ea",
+  "links": {
+    "docs": "https://github.com/LeonelMV/cooprompt/blob/65851822260836a9a14f5c0fcbcfda494e53cac0/README.md",
+    "homepage": "https://leonelmv.github.io/cooprompt/"
+  },
+  "repository": {
+    "databaseId": 1446194152,
+    "defaultBranch": "main",
+    "commit": "65851822260836a9a14f5c0fcbcfda494e53cac0",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.357493+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "团队协作的编码agent桌面客户端"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-11-26T04:08:38Z",
+    "sampledAt": "2026-12-09T22:05:16.357493+00:00",
+    "release": null
+  }
+}

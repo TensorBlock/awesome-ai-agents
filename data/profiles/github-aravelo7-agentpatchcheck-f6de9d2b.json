@@ -1,0 +1,60 @@
+{
+  "id": "github-aravelo7-agentpatchcheck-f6de9d2b",
+  "name": "aravelo7/AgentPatchCheck",
+  "description": "Coding Agent Runtime & Evaluation Harness for controlled repository-level software repair.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 28
+  },
+  "links": {
+    "primary": "https://github.com/aravelo7/AgentPatchCheck",
+    "repo": "https://github.com/aravelo7/AgentPatchCheck",
+    "docs": "https://github.com/aravelo7/AgentPatchCheck/blob/43fbcfbcfe9f322e8645b0ab72a677ba36c5c76f/README.md"
+  },
+  "repository": {
+    "databaseId": 1325212154,
+    "defaultBranch": "main",
+    "commit": "43fbcfbcfe9f322e8645b0ab72a677ba36c5c76f",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.394004+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 38,
+    "pushedAt": "2026-09-12T11:00:53Z",
+    "sampledAt": "2026-12-09T22:45:49.394004+00:00",
+    "release": null
+  }
+}

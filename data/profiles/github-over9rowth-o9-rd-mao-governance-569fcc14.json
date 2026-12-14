@@ -1,0 +1,62 @@
+{
+  "id": "github-over9rowth-o9-rd-mao-governance-569fcc14",
+  "name": "Over9rowth/O9-RD-MAO-Governance",
+  "description": "Governance control plane for multi-agent coding workflows: a gate runner with spec checks and SHA-256 baseline locks, plus templates and prompts.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 82
+  },
+  "links": {
+    "primary": "https://github.com/Over9rowth/O9-RD-MAO-Governance",
+    "repo": "https://github.com/Over9rowth/O9-RD-MAO-Governance",
+    "docs": "https://github.com/Over9rowth/O9-RD-MAO-Governance/blob/bd8839a7692227dd9fc21ab837fa436fa9515715/README.md"
+  },
+  "repository": {
+    "databaseId": 1443123599,
+    "defaultBranch": "main",
+    "commit": "bd8839a7692227dd9fc21ab837fa436fa9515715",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:32.591451+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "用门禁脚本约束编码Agent工作流，属Agent专用治理护栏",
+    "evidenceLines": [
+      3,
+      19,
+      22,
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 70,
+    "pushedAt": "2026-11-03T11:07:11Z",
+    "sampledAt": "2026-12-09T22:05:32.591451+00:00",
+    "release": null
+  }
+}

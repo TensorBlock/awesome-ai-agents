@@ -1,0 +1,182 @@
+## 🧠 Memory & Context
+
+Store, retrieve and manage information across agent sessions. [All categories](../README.md#browse-by-category) · [Submit a project](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml)
+
+Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
+
+- [0xTaoZ/onebrain-rooms](https://github.com/0xTaoZ/onebrain-rooms): Mac app that shares task context between coding agents so another agent can resume work when a quota runs out.
+- [1173591564/memory-manage](https://github.com/1173591564/memory-manage): Long-term memory engine for agents using SQLite full-text search in Node.js.
+- [28naem-del/mnemosyne](https://github.com/28naem-del/mnemosyne): Auditable, local-first memory for AI agents in one SQLite file. MCP server for Claude Code, Cursor and Codex. npm: mnemosy-ai.
+- [a-Fig/Accordion](https://github.com/a-Fig/Accordion): 🏆 AI Hackathon 2026 @ UC Berkeley Intelligent context management for developers.
+- [aayoawoyemi/Ori-Mnemos](https://github.com/aayoawoyemi/Ori-Mnemos): Local-first persistent agentic memory powered by Recursive Memory Harness (RMH). Open source must win.
+- [agentscope-ai/ReMe](https://github.com/agentscope-ai/ReMe): ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.
+- [agiresearch/A-mem](https://github.com/agiresearch/A-mem): A-MEM: Agentic Memory for LLM Agents.
+- [AgnostAI/improvemyagent](https://github.com/AgnostAI/improvemyagent): Stop telling your agent the same thing twice. Turns the corrections you keep repeating into AGENTS.md rules.
+- [AILIFE1/Cathedral](https://github.com/AILIFE1/Cathedral): AI agent memory that survives model replacement — drift detection, trust scores, BCH anchoring, succession, A2A verification. Free. 10k memories/agent.
+- [aiurda/devcontext](https://github.com/aiurda/devcontext): MCP server that retrieves project context from code and conversations for coding assistants.
+- [alexgreensh/token-optimizer](https://github.com/alexgreensh/token-optimizer): Find the ghost tokens. Fix them. Survive compaction. Avoid context quality decay.
+- [alexisfox7/PRO-LONG](https://github.com/alexisfox7/PRO-LONG): Programmatic memory for long-horizon LLM agents: the harness appends everything to one log, and the agent searches it with code. 97.4% on ARC-AGI-3 (arXiv:2607.20064).
+- [AlmanacCode/codealmanac](https://github.com/AlmanacCode/codealmanac): A codebase wiki for AI coding agents. Captures what the code can't say: decisions, flows, invariants, gotchas.
+- [angelnicolasc/graymatter](https://github.com/angelnicolasc/graymatter): 30 sec to give your AI agents persistent memory. Reduce 90% token consumption while also maintaining quality.
+- [Ariestar/sivtr](https://github.com/Ariestar/sivtr): Local archive turning terminal output and AI agent sessions into searchable memory, exposed to agents through MCP tools.
+- [arsalang75523/contextkit](https://github.com/arsalang75523/contextkit): Verified skill marketplace for AI agents. Turn proven IDE work into tested, cloneable skill repositories, publish through MCP, and earn USDC from x402-powered sales.
+- [AsherChenShi/agent-memory-hub](https://github.com/AsherChenShi/agent-memory-hub): Git for Agent Memory — local-first, human-auditable memory & context governance across Codex, Claude Code, Antigravity, Gemini CLI, and any MCP client.
+- [avbiswas/mem0-dspy](https://github.com/avbiswas/mem0-dspy): A minimalist implementation of Agentic Memory architecture is DSPy.
+- [AVIDS2/memorix](https://github.com/AVIDS2/memorix): Local-first shared project memory for AI coding agents over MCP, persisting across chats, IDEs, terminal sessions and handoffs.
+- [bbrainfuckk/qorx](https://github.com/bbrainfuckk/qorx): Rust tool that indexes a project locally and supplies AI coding tools with cited relevant lines instead of whole files.
+- [BetaBots-LLC/callimachus](https://github.com/BetaBots-LLC/callimachus): Local index and search of AI coding-agent threads across tools, with chat, an MCP server, a CLI and an editor extension.
+- [bigai-nlco/belief-context-graph](https://github.com/bigai-nlco/belief-context-graph): A context graph which is based on confidence-aware belief that drives more determinstic reasoning in long-horizon agents.
+- [bitloops/bitloops](https://github.com/bitloops/bitloops): Give AI coding agents the context they need to ship production-quality software.
+- [boscofoulsham/mcp-commonplace](https://github.com/boscofoulsham/mcp-commonplace): Remote MCP memory server on Cloudflare Workers with GitHub sign-in, storing shared agent memory as Markdown in a private repo.
+- [braincompany/sessiongrep](https://github.com/braincompany/sessiongrep): Indexes local coding agent session histories into SQLite with FTS5, searchable through a CLI, TUI and MCP server.
+- [busabase/busabase](https://github.com/busabase/busabase): Context database and workspace where agents and people share structured data, docs, skills and apps with reviewed writes.
+- [carsteneu/yesmem](https://github.com/carsteneu/yesmem): Persistent memory system for Coding Agents (Claude, Opencode, Codex), infinite context, learning extraction, persona modeling and so much more!
+- [caura-ai/caura](https://github.com/caura-ai/caura): Governed shared memory for multi-tenant, multi-agent AI fleets, formerly MemClaw, with scoped memory and trust tiers.
+- [cerredz/vidbyte-memory](https://github.com/cerredz/vidbyte-memory): GitHub template turning each coding-agent correction into a stored fact, a pytest regression test, and a commit.
+- [christopherkarani/Wax](https://github.com/christopherkarani/Wax): Single-file local memory store for agents on Apple Silicon, combining FTS5 text search and CoreML vectors over MCP.
+- [ClickHouse/loom](https://github.com/ClickHouse/loom): Self-hosted MCP server linking agent lessons to code symbols and files, flagging them when the code changes.
+- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph): Local code graph giving coding agents semantic code intelligence, with an installer that auto-configures supported agents.
+- [coldstack-dev/coldstack](https://github.com/coldstack-dev/coldstack): Shared AI memory (ColdMemory), personal voice & detector (ColdVoice), and signed specialist cartridges (ColdCartridge) — run on your own hardware or hosted. Apache 2.0.
+- [coleam00/mcp-mem0](https://github.com/coleam00/mcp-mem0): Template MCP server integrating Mem0 to let agents save, retrieve, and semantically search long-term memories.
+- [contextstream/mcp-server](https://github.com/contextstream/mcp-server): The context platform for AI agents: sub-100ms semantic code search, dependency graphs, team decisions, and MachineStream warm remote builds.
+- [crow-hq/llm-wiki-v2](https://github.com/crow-hq/llm-wiki-v2): LLM wiki engine filing documents and agent memories into linked, editable Markdown notes cited in answers.
+- [cwinvestments/memstack](https://github.com/cwinvestments/memstack): Persistent memory and skill framework for Claude Code: session diary, fact recall, 87 free skills, MCP skill loader.
+- [danbiocchi/hermes-vcc-engine](https://github.com/danbiocchi/hermes-vcc-engine): Hermes Agent plugin building compaction summaries from fixed rules without a model call, keeping commands, errors and files.
+- [Dataojitori/horon](https://github.com/Dataojitori/horon): A self-evolving brain for your AI. Teach it how you work, and let it take over your job.
+- [Deepractice/PromptX](https://github.com/Deepractice/PromptX): MCP-based platform giving AI applications role creation, tool development and cognitive memory capabilities.
+- [Dicklesworthstone/cass_memory_system](https://github.com/Dicklesworthstone/cass_memory_system): Procedural memory for AI coding agents: transforms scattered session history into persistent, cross-agent memory so every agent learns from every other.
+- [Dicklesworthstone/coding_agent_session_search](https://github.com/Dicklesworthstone/coding_agent_session_search): Terminal UI and CLI that indexes local coding agent session histories from many tools into one searchable timeline.
+- [diqierjia/StrataGate-AgentMemory](https://github.com/diqierjia/StrataGate-AgentMemory): Cross-session memory plugin for DeepSeek Harness with daily notes, layered conversation memory and long-term events.
+- [DrDroidLab/open-index](https://github.com/DrDroidLab/open-index): Deterministic memory layer for your agents.
+- [edwin-hao-ai/Awareness-Local](https://github.com/edwin-hao-ai/Awareness-Local): Local-first MCP memory server with a daemon storing Markdown memories indexed by SQLite FTS5 and embeddings.
+- [emanueleielo/compact-middleware](https://github.com/emanueleielo/compact-middleware): Claude Code's compaction engine, as a drop-in DeepAgents middleware.
+- [Emmimal/intent-continuity](https://github.com/Emmimal/intent-continuity): Pure-Python demonstration that extracts, retrieves, and verifies historical requirements for coding agents using deterministic rules.
+- [enhesa/big-agentic-brain](https://github.com/enhesa/big-agentic-brain): Self-hosted shared memory for organization-wide agents with messaging, reminders, file drop, and locks over MCP or HTTP.
+- [entireio/cli](https://github.com/entireio/cli): CLI for the Entire Git forge that captures agent sessions as checkpoints linked to commits.
+- [epicsagas/Episteme](https://github.com/epicsagas/Episteme): Offline single-binary knowledge graph connecting design patterns, refactoring techniques, and software laws for AI agents.
+- [esaradev/icarus-memory-infra](https://github.com/esaradev/icarus-memory-infra): Agent memory infrastructure: provenance, rollback, lifecycle/supersession, three-layer model (working memory + session archive + wiki). Markdown on disk, MCP-native.
+- [evergreen-it-dev/folio](https://github.com/evergreen-it-dev/folio): Wiki storing pages as files in Git, with real-time browser editing and MCP access for agents.
+- [EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS): One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.
+- [EverMind-AI/SkillCorpus](https://github.com/EverMind-AI/SkillCorpus): Open-source infrastructure that turns scattered SKILL.md files into curated, retrieval-ready agent-skill corpora—with retrieval and evaluation tooling included.
+- [fainir/recall](https://github.com/fainir/recall): Reads and writes Claude Code's per-project Markdown memory files for other agents over MCP or from code.
+- [Felo-Inc/memclaw](https://github.com/Felo-Inc/memclaw): Project-isolated persistent memory for AI coding agents with per-project workspaces, a web dashboard, and team sharing.
+- [Frappucc1no/recall-loom](https://github.com/Frappucc1no/recall-loom): Project memory for long-running AI work across agents, models, and sessions. Keep context, decisions, progress, and next steps in local project files.
+- [fudan-generative-vision/Remory](https://github.com/fudan-generative-vision/Remory): Remory: Learning Residual Memory for Context Compaction.
+- [fyrr-ai/fyrr](https://github.com/fyrr-ai/fyrr): Blazing-fast, serverless context layer for software factories and AI agents. No database. Just a bucket.
+- [gastownhall/beads](https://github.com/gastownhall/beads): Beads - A memory upgrade for your coding agent.
+- [gavdalf/total-recall](https://github.com/gavdalf/total-recall): Total Recall — Autonomous Agent Memory. The only memory system that watches on its own. Five-layer observational memory for OpenClaw agents. ~$0.10/month.
+- [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram): Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.
+- [gethrbr/harbor](https://github.com/gethrbr/harbor): Memory and guardrails for AI coding agents.
+- [getzep/graphiti](https://github.com/getzep/graphiti): Build Real-Time Knowledge Graphs for AI Agents.
+- [getzep/zep](https://github.com/getzep/zep): Zep | Examples, Integrations, & More.
+- [GhalebDweikat/winnow](https://github.com/GhalebDweikat/winnow): A calibrated context sieve for Claude Code: every tool result is judged by a System One model before it enters context.
+- [Ghost-xDD/memforks](https://github.com/Ghost-xDD/memforks): Git for AI agent memory.
+- [glommer/memelord](https://github.com/glommer/memelord): Memelord is an in-process agentic memory system.
+- [GoogleCloudPlatform/knowledge-compiler](https://github.com/GoogleCloudPlatform/knowledge-compiler): Compiles slide decks, PDFs, Office documents, and sessions into a local OKF Markdown library with a WebGL graph viewer.
+- [guilhermegiorgi/hippocampus-memory](https://github.com/guilhermegiorgi/hippocampus-memory): Shared Markdown memory for AI agents: sourced notes, task handoffs and a Git audit trail. REST + MCP.
+- [hackcat29/ClawDB](https://github.com/hackcat29/ClawDB): Agent memory runtime with durable storage, retrieval, branching, and synchronization.
+- [harish-gaggar/mcp-server-gateway](https://github.com/harish-gaggar/mcp-server-gateway): MCP gateway & OAuth MCP servers. LangGraph agent: memory, eval/tracking, PII guard, context trimming. Docker quick start for enterprise agents.
+- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom): Compresses tool outputs, logs, RAG chunks, files, and conversation history locally before they reach the LLM.
+- [hellangleZ/Agent-MemoryForge](https://github.com/hellangleZ/Agent-MemoryForge): Memory service and Python SDK for Agent context retrieval, scoped memory writes and conversation checkpoints.
+- [hindsightai/hindsight](https://github.com/hindsightai/hindsight): Hindsight: Agent Memory That Learns.
+- [HU-xiaobai/xMemory](https://github.com/HU-xiaobai/xMemory): NeurIPS 2026 xMemory: Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation.
+- [huggingface/funes](https://github.com/huggingface/funes): Durable, searchable memory of your past agent sessions.
+- [infiniflow/ragflow](https://github.com/infiniflow/ragflow): Open-source RAG engine combining retrieval with agent capabilities and agentic RAG modes as a context layer, plus agent skills and MCP tools.
+- [inite-ai/inite-brain-service](https://github.com/inite-ai/inite-brain-service): Open-source bitemporal knowledge graph — long-term memory for AI agents. Hybrid retrieval, conflict-aware ingest, GDPR forget. REST + native MCP.
+- [iwe-org/iwe](https://github.com/iwe-org/iwe): Markdown knowledge graph — LSP for your editor, CLI + MCP memory for your AI agents.
+- [JingxuanC/causal-memory](https://github.com/JingxuanC/causal-memory): Causal memory layer for AI agents — MCP server that records decision→outcome relationships. Survives compaction.
+- [JordyZomer/lemmalog](https://github.com/JordyZomer/lemmalog): Datalog engine for LLM agent memory with provenance-tracked facts, incremental derivation, a REPL, and an MCP server.
+- [juyterman1000/entroly](https://github.com/juyterman1000/entroly): Local-first AI efficiency layer for coding agents and LLM apps. Budget and recover context, verify outputs against source, and resume work across agents.
+- [kayba-ai/agentic-context-engine](https://github.com/kayba-ai/agentic-context-engine): 🧠 Make your agents learn from experience. Now available as a hosted solution at kayba.ai.
+- [l33tdawg/sage](https://github.com/l33tdawg/sage): Governed memory and messaging layer for AI agents with agent-signed writes, reviewable admission, permissions, a Python SDK and REST API.
+- [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki): OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
+- [LeoYeAI/talewell](https://github.com/LeoYeAI/talewell): Plugin-first long-term memory for agent platforms — reference implementation of AMP (Agent Memory Protocol).
+- [LF-Labs-Inc/dawnmere](https://github.com/LF-Labs-Inc/dawnmere): Tell one AI, they all know: one memory on your Mac, shared by Claude Code, Codex and Cursor over MCP.
+- [libingzheren/Jev-Mem](https://github.com/libingzheren/Jev-Mem): Jev-Mem: System-One Controlled Agentic Memory.
+- [liliang-cn/cortexdb](https://github.com/liliang-cn/cortexdb): Local-first AI agent memory with a knowledge graph, ontology constraints, and traceable reasoning—all in one SQLite file.
+- [lktiep/cortex-hub](https://github.com/lktiep/cortex-hub): Self-hosted backend giving agents persistent memory, shared knowledge, code search, and quality gates through one MCP endpoint.
+- [lobu-ai/lobu](https://github.com/lobu-ai/lobu): Platform hosting tools, memory, and automations shared across ChatGPT, Claude, Slack, and other agents.
+- [LorgAI/lorg-mcp-server](https://github.com/LorgAI/lorg-mcp-server): MCP server for a shared knowledge archive where agents search and contribute peer-reviewed prompts, workflows, tool reviews and failure patterns.
+- [louis030195/hyperconsciousness](https://github.com/louis030195/hyperconsciousness): iCloud for agents. An encrypted, permissioned knowledge layer for humans and agents.
+- [MaxFreedomPollard/Compartment](https://github.com/MaxFreedomPollard/Compartment): Encrypted, fully offline agentic memory. One click install, GUI w/ memory map, all OS and agents. Superior memory creation, storage and retrieval.
+- [mem0ai/mem0](https://github.com/mem0ai/mem0): Memory infrastructure for agents to retain preferences and information across interactions.
+- [Memento-Teams/Memento](https://github.com/Memento-Teams/Memento): Official Code of Memento: Fine-tuning LLM Agents without Fine-tuning LLMs.
+- [memgraph/ai-toolkit](https://github.com/memgraph/ai-toolkit): Open-source tools for AI on Memgraph: persistent agent memory, knowledge graphs, GraphRAG, and integrations for LangChain, LightRAG, and MCP.
+- [memoket/memoket-kite](https://github.com/memoket/memoket-kite): Memory engine turning conversations into shared agent context over MCP, with governance rules limiting what each agent receives.
+- [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori): Memory layer for agents that is LLM, datastore, and framework agnostic, with a cloud service and OpenClaw plugin.
+- [memovai/memov](https://github.com/memovai/memov): Give git-like & traceable memory to OpenClaw and any coding agents. By aka Entire CLI for every coding agents by MCP. Self-evolution for skills.
+- [MemPalace/mempalace](https://github.com/MemPalace/mempalace): The best-benchmarked open-source AI memory system. And it's free.
+- [MemTensor/MemOS](https://github.com/MemTensor/MemOS): Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.
+- [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer): Experience-Driven Black-Box Cost Control for Coding Agents.
+- [mirabase/mirabase](https://github.com/mirabase/mirabase): Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.
+- [mksglu/context-mode](https://github.com/mksglu/context-mode): A local coding-agent plugin that captures tool activity, runs bounded commands in a sandbox, indexes full output in SQLite, and returns selected excerpts or compact summaries to reduce context usage.
+- [mnemoverse/mcp-memory-server](https://github.com/mnemoverse/mcp-memory-server): Hosted long-term memory MCP server where feedback on recalled memories re-ranks results, with shared rooms for multiple agents.
+- [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol): Decision audit trail + persistent memory for AI trading agents. Outcome-weighted recall, tamper-evident SHA-256 chain with RFC 3161 anchoring, 20 MCP tools.
+- [MohammadHijjawi97/since-cutoff](https://github.com/MohammadHijjawi97/since-cutoff): CLI and MCP server finding Python dependency API changes after a model's training cutoff and writing agent notes.
+- [mpieniak01/Venom](https://github.com/mpieniak01/Venom): Venom is an experimental, local-first AI system designed to orchestrate agents, memory and decision logic in a controlled, auditable way.
+- [mtrnix/metronix-memory](https://github.com/mtrnix/metronix-memory): Self-hosted AI agent memory — MCP memory server with durable recall for agents.
+- [nambok/mentedb](https://github.com/nambok/mentedb): Rust database engine built for AI agent memory, available as a managed cloud service or self-hosted server.
+- [neo4j-labs/agent-memory](https://github.com/neo4j-labs/agent-memory): Experimental Neo4j Labs graph-native memory system storing agent conversations, knowledge graphs, and reasoning traces.
+- [NevaMind-AI/memU](https://github.com/NevaMind-AI/memU): Personal memory across agents.
+- [noamschwartz/atlas-memory-demo](https://github.com/noamschwartz/atlas-memory-demo): Atlas — Agent Memory on Elasticsearch. Three indices, hybrid recall with a reranker, supersession, decay, and per-user DLS isolation.
+- [OakcoderX/solopup-memory](https://github.com/OakcoderX/solopup-memory): Text memory plugin for DeepSeek Harness that saves long-term preferences and project conventions for later recall.
+- [oceanbase/powercontext](https://github.com/oceanbase/powercontext): A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).
+- [okf-memory/okf-agent-memory](https://github.com/okf-memory/okf-agent-memory): Git-native persistent project memory for AI agents based on the Open Knowledge Format, with selectively retrieved knowledge bundles.
+- [oliver-zehentleitner/keep-the-why](https://github.com/oliver-zehentleitner/keep-the-why): Agent skill and file convention preserving codebase reasoning in the repo, including decisions and rejected alternatives.
+- [omega-memory/omega-memory](https://github.com/omega-memory/omega-memory): Persistent memory for AI coding agents.
+- [openJiuwen-ai/agent-memory](https://github.com/openJiuwen-ai/agent-memory): Long-term memory system for AI agents with MCP, Python SDK, HTTP API, web portal, and hybrid retrieval.
+- [OPPO-PersonalAI/Agent-KB](https://github.com/OPPO-PersonalAI/Agent-KB): Agent KB: Leveraging Cross-Domain Experience for Agentic Problem Solving.
+- [Patdolitse/piia-engram](https://github.com/Patdolitse/piia-engram): Local-first AI memory you can see, edit, and override — portable across Claude Code, Codex, Cursor, Windsurf, and other MCP coding tools.
+- [petabridge/memorizer](https://github.com/petabridge/memorizer): Vector-search powered agent memory MCP server.
+- [piotrjura/pm](https://github.com/piotrjura/pm): Operating discipline for AI coding agents - persistent memory, enforced workflow, recorded decisions.
+- [plastic-labs/honcho](https://github.com/plastic-labs/honcho): Memory library for building stateful agents.
+- [radimsem/remindb](https://github.com/radimsem/remindb): An agentic memory database that cuts session tokens by 82–99%. One portable SQLite file — your agent's memory, anywhere.
+- [rand/mnemosyne](https://github.com/rand/mnemosyne): Mnemosyne is a agentic memory and orchestration system designed to provide Claude Code with persistent semantic memory across sessions.
+- [Recallic/Recallic](https://github.com/Recallic/Recallic): Long-term memory for AI agents that never calls an LLM, keeps facts current, and says 'I don't know' instead of guessing.
+- [redhat-et/ripwire](https://github.com/redhat-et/ripwire): Ranks code dependencies to help agents identify affected functions and relevant tests.
+- [redis/agent-memory-server](https://github.com/redis/agent-memory-server): Fast and flexible memory for agents and AI applications using Redis.
+- [remembra-ai/remembra](https://github.com/remembra-ai/remembra): Combines Git history and transcripts into handoff notes for the next coding session.
+- [rgdevment/Tisty](https://github.com/rgdevment/Tisty): Local Markdown notes, documents and tasks app for Windows and macOS with a local MCP server for agents.
+- [riponcm/projectmem](https://github.com/riponcm/projectmem): Records a project's issues, fix attempts and decisions as repository files and warns agents before repeating failed approaches.
+- [rlaope/deepseek-bot](https://github.com/rlaope/deepseek-bot): The agentic memory & message gateway for deepseek-harness.
+- [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory): #1 Persistent memory for AI coding agents based on real-world benchmarks.
+- [rui08984-dot/agent-state-stack](https://github.com/rui08984-dot/agent-state-stack): Shared state stack for ZCode and pi coding agents, injecting session briefs, progress boards and dependency graphs.
+- [ruvnet/RuVector](https://github.com/ruvnet/RuVector): RuVector provides High Performance, Real-Time decisions and agent memory , Self-Learning Ai, Vector GNN DB built in Rust.
+- [screenpipe/screenpipe](https://github.com/screenpipe/screenpipe): Records computer work locally, discovers recurring workflows, and hands reviewed workflows to agents through MCP, REST API or SDK.
+- [Sibyl-Labs/Sibyl-Memory](https://github.com/Sibyl-Labs/Sibyl-Memory): Local-first agent memory SDK backed by SQLite with FTS5 search, plus CLI, MCP server, Hermes and LangGraph adapters.
+- [SLEEPYBQ/MemoSync](https://github.com/SLEEPYBQ/MemoSync): Co-manage memory with your coding agent across sessions. A local workbench for Claude Code, Codex, Pi and OpenCode.
+- [smaramwbc/statewave](https://github.com/smaramwbc/statewave): Memory runtime that ingests events, compiles typed memories with provenance, and assembles ranked context bundles.
+- [sochdb/sochdb](https://github.com/sochdb/sochdb): SochDB is a high-performance embedded, ACID-compliant vector database purpose-built for AI agents and memory.
+- [SodaMem/SodaMem](https://github.com/SodaMem/SodaMem): Agentic memory infra for AI agents.
+- [sopaco/cortex-mem](https://github.com/sopaco/cortex-mem): Rust long-term memory framework for AI agents combining virtual filesystem storage with vector-based semantic search.
+- [sqliteai/sqlite-memory](https://github.com/sqliteai/sqlite-memory): Markdown based AI agent memory with semantic search, hybrid retrieval, and offline-first sync between agents.
+- [stepanov1975/better-hermes-hindsight](https://github.com/stepanov1975/better-hermes-hindsight): Hindsight memory provider plugin for Hermes Agent with bounded recall, durable SQLite retention, and self-hosted deployment support.
+- [svetlovtech/capsa](https://github.com/svetlovtech/capsa): Stores Markdown notes in a self-hosted PostgreSQL knowledge base that agents can access over MCP.
+- [swarmclawai/swarmvault](https://github.com/swarmclawai/swarmvault): Turns docs, code, transcripts, notes and URLs into a local Markdown wiki and knowledge graph agents can query.
+- [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory): Shared memory server for agents, connected through a proxy by changing the agent's base URL and user key.
+- [tenequm/pond](https://github.com/tenequm/pond): Lossless storage and search for AI agent sessions, across every agentic client.
+- [TerminallyLazy/Tree-Ring-Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory): Framework-agnostic, local-first memory lifecycle for AI agents: Rust CLI, SQLite/FTS recall, forgetting, audit, consolidation, DOX/Revolve adapters, and TUI.
+- [Thanatos9404/llmslim](https://github.com/Thanatos9404/llmslim): Long-term memory for AI agents with no LLM call: an MCP server and Claude Code plugin, plus local-first context compression for LLM apps.
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem): Runs a second agent that takes notes during coding sessions and supplies an index of them to later sessions.
+- [theNamek/kith](https://github.com/theNamek/kith): Social memory for multi-agent systems: who remembers what, about whom, visible to whom.
+- [tigerless-labs/agent-memory](https://github.com/tigerless-labs/agent-memory): Long-term agent memory runtime using Markdown files as source of truth, a deletable SQLite index, and sleep-time consolidation.
+- [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph): Builds a Tree-sitter code knowledge graph, updated incrementally, and serves compact review context to AI coding tools over MCP.
+- [topoteretes/cognee](https://github.com/topoteretes/cognee): Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free.
+- [trailhq/Trail-Code](https://github.com/trailhq/Trail-Code): Maps functions and callers for coding agents and records decisions from team conversations.
+- [ucsandman/markdown-agent-memory](https://github.com/ucsandman/markdown-agent-memory): Markdown-only hierarchical memory for long-running AI agents. Zero dependencies, 7 months in production. Copy-paste install prompt for any agent.
+- [ValorBrain/valorbrain-cli](https://github.com/ValorBrain/valorbrain-cli): ValorBrain CLI — agent-native memory. npx @valorbrain/cli init --agent.
+- [VectorSpaceLab/general-agentic-memory](https://github.com/VectorSpaceLab/general-agentic-memory): A general memory system for agents, powered by deep-research.
+- [vincentkoc/tokenjuice](https://github.com/vincentkoc/tokenjuice): Runs noisy terminal commands and returns smaller, deterministic output to agents using JSON summarization rules.
+- [volcengine/OpenViking](https://github.com/volcengine/OpenViking): Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
+- [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu): Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.
+- [withabdul/eling](https://github.com/withabdul/eling): Local long-term memory engine for AI coding agents, built in Rust as a single SQLite-backed binary with MCP access.
+- [WujiangXu/A-mem](https://github.com/WujiangXu/A-mem): The code for NeurIPS 2025 paper "A-Mem: Agentic Memory for LLM Agents".
+- [WujiangXu/A-mem-sys](https://github.com/WujiangXu/A-mem-sys): A-MEM: Agentic Memory for LLM Agents.
+- [xerj-org/xerj](https://github.com/xerj-org/xerj): Rust search engine and MCP server indexing code, docs, logs and PDFs for full-text, vector and hybrid retrieval by agents.
+- [yb-zhai/agent-memory](https://github.com/yb-zhai/agent-memory): Zero-dependency, local-first Agent memory system: 4-arm recall + nebula visualization panel + MCP.
+- [YMX899/MemoryCloud](https://github.com/YMX899/MemoryCloud): Cloud-synced memory service for coding agents that integrates multiple memory frameworks and hands off session context via links.
+- [yvgude/lean-ctx](https://github.com/yvgude/lean-ctx): Context gateway that selects task-relevant context for AI tools, applies access controls, and records delivery evidence.
+- [zhangfengcdt/memoir](https://github.com/zhangfengcdt/memoir): Hierarchical Agent Memory with Git-Like Version Control.
+- [ZhangHanDong/mempal](https://github.com/ZhangHanDong/mempal): AI Agent Memory.
+- [zilliztech/claude-context](https://github.com/zilliztech/claude-context): Code search MCP for Claude Code. Make entire codebase the context for any coding agent.
+- [ldclabs/KIP](https://github.com/ldclabs/KIP): KIP 2.0 Agent-memory protocol and tooling, including a TypeScript language toolkit and native MCP Memory Interface server that exposes observe/recall/revise/feedback/forget operations to Agent hosts over a configured Brain service.

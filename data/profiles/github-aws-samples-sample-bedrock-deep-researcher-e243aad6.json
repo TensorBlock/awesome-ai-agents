@@ -1,0 +1,60 @@
+{
+  "id": "github-aws-samples-sample-bedrock-deep-researcher-e243aad6",
+  "name": "aws-samples/sample-bedrock-deep-researcher",
+  "description": "Researcher Agent to write blog posts/ articles using Amazon Bedrock and websearch.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/aws-samples/sample-bedrock-deep-researcher",
+    "repo": "https://github.com/aws-samples/sample-bedrock-deep-researcher",
+    "docs": "https://github.com/aws-samples/sample-bedrock-deep-researcher/blob/cf9e6b74ae4981d1186ee83352d404b7bf9d9a1b/README.md"
+  },
+  "repository": {
+    "databaseId": 940116423,
+    "defaultBranch": "main",
+    "commit": "cf9e6b74ae4981d1186ee83352d404b7bf9d9a1b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.814716+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      17
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT-0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 118,
+    "pushedAt": "2026-02-05T21:01:02Z",
+    "sampledAt": "2026-12-09T22:45:52.814716+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dev-rathankumar-coolbreeze-ai-public-d3e8fbeb",
+  "links": {
+    "docs": "https://github.com/dev-rathankumar/coolbreeze-ai-public/blob/3b06b33c48c052ced07d7cdfc6d5f1047cc71dbe/README.md"
+  },
+  "repository": {
+    "databaseId": 1286053963,
+    "defaultBranch": "main",
+    "commit": "3b06b33c48c052ced07d7cdfc6d5f1047cc71dbe",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.581190+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      6
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-07-02T13:45:00Z",
+    "sampledAt": "2026-12-09T22:46:18.581190+00:00",
+    "release": null
+  }
+}

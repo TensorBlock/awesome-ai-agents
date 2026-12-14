@@ -1,0 +1,84 @@
+{
+  "id": "github-wanikua-become-ceo-7a07995d",
+  "name": "wanikua/become-ceo",
+  "description": "Discord team of OpenClaw agents for engineering, finance, marketing, DevOps, and legal, coordinated by a chief-of-staff agent.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 40
+  },
+  "links": {
+    "primary": "https://github.com/wanikua/become-ceo",
+    "repo": "https://github.com/wanikua/become-ceo",
+    "docs": "https://github.com/wanikua/become-ceo/blob/6cee0a45bbdfafcb3b73ba9ec2b069b09af79bae/README.md"
+  },
+  "repository": {
+    "databaseId": 1169276096,
+    "defaultBranch": "main",
+    "commit": "6cee0a45bbdfafcb3b73ba9ec2b069b09af79bae",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:52.923988+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+devops+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent devops in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22marketing%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"marketing\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      25,
+      47,
+      49
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 71,
+    "pushedAt": "2026-03-13T07:39:39Z",
+    "sampledAt": "2026-12-09T22:48:52.923988+00:00",
+    "release": {
+      "tagName": "v1.1.0",
+      "publishedAt": "2026-02-28T16:04:22Z"
+    }
+  }
+}

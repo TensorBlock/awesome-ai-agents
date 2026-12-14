@@ -1,0 +1,59 @@
+{
+  "id": "github-cznorth-winkterm-d55f2b1c",
+  "name": "Cznorth/winkterm",
+  "description": "AI terminal where the assistant shares your PTY session and writes commands into the input line for approval.",
+  "category": "DevOps & SRE",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/devops--sre.md",
+    "line": 19
+  },
+  "links": {
+    "primary": "https://github.com/Cznorth/winkterm",
+    "repo": "https://github.com/Cznorth/winkterm",
+    "docs": "https://github.com/Cznorth/winkterm/blob/5ce85168d6a04863193c9de872cdc2c601bbcdc4/README.md",
+    "homepage": "https://cznorth.github.io/winkterm/"
+  },
+  "repository": {
+    "databaseId": 1208954328,
+    "defaultBranch": "master",
+    "commit": "5ce85168d6a04863193c9de872cdc2c601bbcdc4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:47.680989+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 32,
+    "pushedAt": "2026-10-11T10:09:19Z",
+    "sampledAt": "2026-12-09T22:04:47.680989+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-07-19T17:00:43Z"
+    }
+  }
+}

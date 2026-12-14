@@ -1,0 +1,66 @@
+{
+  "id": "github-xxxxxccc-devops-bot-59c437fd",
+  "name": "xxxxxccc/devops-bot",
+  "description": "Chat-driven AI coding agent — discuss requirements in group chat, get automated code changes and pull requests.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 65
+  },
+  "links": {
+    "primary": "https://github.com/xxxxxccc/devops-bot",
+    "repo": "https://github.com/xxxxxccc/devops-bot",
+    "docs": "https://github.com/xxxxxccc/devops-bot/blob/942075fe767a2e76ef5494176a52d3c44ccc007d/README.md"
+  },
+  "repository": {
+    "databaseId": 1168993471,
+    "defaultBranch": "main",
+    "commit": "942075fe767a2e76ef5494176a52d3c44ccc007d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:57.744443+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+devops+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent devops in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      274,
+      40,
+      113
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 48,
+    "pushedAt": "2026-04-10T09:20:12Z",
+    "sampledAt": "2026-12-09T22:48:57.744443+00:00",
+    "release": {
+      "tagName": "v0.0.72",
+      "publishedAt": "2026-04-10T09:20:49Z"
+    }
+  }
+}

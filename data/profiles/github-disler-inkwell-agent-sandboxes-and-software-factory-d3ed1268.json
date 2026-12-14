@@ -1,0 +1,60 @@
+{
+  "id": "github-disler-inkwell-agent-sandboxes-and-software-factory-d3ed1268",
+  "name": "disler/inkwell-agent-sandboxes-and-software-factory",
+  "description": "Inkwell: a small app, the Super Simple Software Factory that builds it, and the rebootable sandbox system that runs both on a throwaway VM.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 25
+  },
+  "links": {
+    "primary": "https://github.com/disler/inkwell-agent-sandboxes-and-software-factory",
+    "repo": "https://github.com/disler/inkwell-agent-sandboxes-and-software-factory",
+    "docs": "https://github.com/disler/inkwell-agent-sandboxes-and-software-factory/blob/92f1701810993b8303562265ba04c727468fe070/README.md"
+  },
+  "repository": {
+    "databaseId": 1323045821,
+    "defaultBranch": "main",
+    "commit": "92f1701810993b8303562265ba04c727468fe070",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:22.422953+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 180,
+    "pushedAt": "2026-08-09T18:12:39Z",
+    "sampledAt": "2026-12-09T22:46:22.422953+00:00",
+    "release": null
+  }
+}

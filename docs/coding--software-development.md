@@ -1,0 +1,68 @@
+## 💻 Coding & Software Development
+
+Write code, implement features and maintain software projects. [All categories](../README.md#browse-by-category) · [Submit a project](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml)
+
+Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
+
+- [100monkeys-ai/zaru-cli](https://github.com/100monkeys-ai/zaru-cli): Terminal assistant that asks permission before editing files, running commands or fetching web pages.
+- [Aider-AI/aider](https://github.com/Aider-AI/aider): Terminal pair-programming assistant that works with LLMs on new and existing codebases.
+- [aiongo/mini-coding-agent-eino](https://github.com/aiongo/mini-coding-agent-eino): Local Go coding agent that calls tools through the CloudWeGo Eino framework.
+- [AMD-AGI/Apex](https://github.com/AMD-AGI/Apex): Pipeline that orchestrates third-party AI coding agents to optimize GPU kernels and re-benchmark end-to-end workloads.
+- [amirrezasalimi/friday](https://github.com/amirrezasalimi/friday): Friday is a developer assistant can make whole nodejs project for you with unlimited prompts.
+- [andrew-yangy/gru-ai](https://github.com/andrew-yangy/gru-ai): Autonomous AI agent team for one-man companies. Context engineering + harness engineering drive a pipeline that brainstorms, builds, reviews, and ships.
+- [arjunkshah/loopy](https://github.com/arjunkshah/loopy): Autonomous software engineer. Researches, plans, builds, commits, fixes bugs, loops until done.
+- [aws-samples/remote-swe-agents](https://github.com/aws-samples/remote-swe-agents): Autonomous SWE agent working in the cloud!
+- [brainless/nocodo](https://github.com/brainless/nocodo): Experimental Rust application engine that turns a plain-language description into a relational SQLite database design and builds it.
+- [bytedance/trae-agent](https://github.com/bytedance/trae-agent): Trae Agent is an LLM-based agent for general purpose software engineering tasks.
+- [cairn-dev/cairn](https://github.com/cairn-dev/cairn): A background agent system for automating end-to-end software engineering tasks, direct from your github repos.
+- [ccwbb78/mimo-code-Multimodal-integration](https://github.com/ccwbb78/mimo-code-Multimodal-integration): Multimodal bridge that sends images to a MiMo vision model and passes text descriptions to the text-only reasoning model.
+- [CelaenoIndustry/OpenSepia](https://github.com/CelaenoIndustry/OpenSepia): Autonomous AI dev team — 9 Claude agents run as an agile team: plan sprints, write code, review, test, deploy. Runs 24/7 via cron.
+- [cheikh2shift/godex](https://github.com/cheikh2shift/godex): AI coding agent with more freedom.
+- [codefuse-ai/codefuse-chatbot](https://github.com/codefuse-ai/codefuse-chatbot): An intelligent assistant serving the entire software development lifecycle, powered by a Multi-Agent Framework, working with DevOps Toolkits, Code&Doc Repo RAG, etc.
+- [coleam00/dark-factory-experiment](https://github.com/coleam00/dark-factory-experiment): Experiment where AI workflows triage, implement, review and merge issues for a YouTube transcript chat web application.
+- [context-machine-lab/sleepless-agent](https://github.com/context-machine-lab/sleepless-agent): Daemon running Claude Code tasks submitted through Slack in isolated workspaces, with automatic pull request creation.
+- [DerekYRC/mini-claude-code](https://github.com/DerekYRC/mini-claude-code): Java teaching project that demonstrates how coding agents handle permissions, hooks, subagents and context limits.
+- [disler/inkwell-agent-sandboxes-and-software-factory](https://github.com/disler/inkwell-agent-sandboxes-and-software-factory): Inkwell: a small app, the Super Simple Software Factory that builds it, and the rebootable sandbox system that runs both on a throwaway VM.
+- [dog-qiuqiu/invincat](https://github.com/dog-qiuqiu/invincat): Terminal AI coding assistant with approval-gated edits and shell commands, long-term memory, scheduled tasks and a WeCom bridge.
+- [Doriandarko/claude-engineer](https://github.com/Doriandarko/claude-engineer): Self-improving assistant framework letting Claude generate and manage its own tools, with CLI and web interface.
+- [ennucore/clippinator](https://github.com/ennucore/clippinator): AI programming assistant.
+- [entropy-research/Devon](https://github.com/entropy-research/Devon): Devon: An open-source pair programmer.
+- [exiw-ai/proofloop](https://github.com/exiw-ai/proofloop): AI orchestrator that runs until done. Define what "done" means, go to sleep, wake up to verified results. Supports OpenCode, Codex, Claude Code,.
+- [eylonmiz/react-agent](https://github.com/eylonmiz/react-agent): The open-source React.js Autonomous LLM Agent.
+- [fjrdomingues/autopilot](https://github.com/fjrdomingues/autopilot): Code Autopilot, a tool that uses GPT to read a codebase, create context and solve tasks.
+- [genlayerlabs/yeagerai-agent](https://github.com/genlayerlabs/yeagerai-agent): Terminal agent that creates, prototypes and tests LangChain agents and tools on the fly.
+- [gersteinlab/LocAgent](https://github.com/gersteinlab/LocAgent): ACL 2025 Graph-guided agentic framework for code localization.
+- [ggwhite/4x](https://github.com/ggwhite/4x): Agentic AI development loop that splits Design, Code, Review, and Test into isolated roles with deterministic guardrails.
+- [gimlet-ai/tddGPT](https://github.com/gimlet-ai/tddGPT): AutoGPT for Web App Development.
+- [huangd1999/AgentCoder](https://github.com/huangd1999/AgentCoder): AgentCoder: multi-agent code generation framework.
+- [joshpxyne/gpt-migrate](https://github.com/joshpxyne/gpt-migrate): Migrates codebases between languages or frameworks and generates and runs tests against the migration.
+- [krishagarwal314/CodeJury](https://github.com/krishagarwal314/CodeJury): Terminal-first, knowledge-grounded multi-agent software delivery pipeline: scope requirements, implement changes, run tests, and gate pull requests with deterministic QA and ensemble code review.
+- [kuafuai/DevOpsGPT](https://github.com/kuafuai/DevOpsGPT): Combines LLMs with DevOps tools to convert natural language requirements into working software.
+- [lawrencewzen/hero-coding](https://github.com/lawrencewzen/hero-coding): Minimal harness for autonomous coding agents that turns user stories dropped in an inbox into git commits.
+- [lealone/Lealone](https://github.com/lealone/Lealone): Java platform with an agent mode that builds applications from prompts and defines services and workflows via SQL-like statements.
+- [openai/symphony](https://github.com/openai/symphony): An experimental Elixir service that polls a configured issue tracker, prioritizes eligible work, and dispatches isolated repository tasks to Codex-backed agents while tracking concurrency, retries, and blocked issues.
+- [OpenBMB/RepoAgent](https://github.com/OpenBMB/RepoAgent): An LLM-powered repository agent designed to assist developers and teams in generating documentation and understanding repositories quickly.
+- [plandex-ai/plandex](https://github.com/plandex-ai/plandex): Open source AI coding agent. Designed for large projects and real world tasks.
+- [Primordial-Order/Tianshu-harness](https://github.com/Primordial-Order/Tianshu-harness): TypeScript coding agent runtime that manages goals, state, evidence, permissions, and stop conditions outside chat history.
+- [Pythagora-io/gpt-pilot](https://github.com/Pythagora-io/gpt-pilot): The first real AI developer.
+- [rasbt/mini-coding-agent](https://github.com/rasbt/mini-coding-agent): Minimal and readable coding agent harness implementation in Python to explain the core components of coding agents.
+- [samholt/L2MAC](https://github.com/samholt/L2MAC): 🚀 The LLM Automatic Computer Framework: L2MAC.
+- [seahyinghang8/blinky](https://github.com/seahyinghang8/blinky): An open-source debugging agent in VSCode.
+- [semanser/codel](https://github.com/semanser/codel): ✨ Fully autonomous AI Agent that can perform complicated tasks and projects using terminal, browser, and editor.
+- [Skyltliu/LocoAgent](https://github.com/Skyltliu/LocoAgent): A lightweight coding agent 🧑‍💻 built from scratch, with tool calling, session persistence, workspace context, memory, and multi-provider LLM support 🛠️.
+- [smol-ai/developer](https://github.com/smol-ai/developer): the first library to let you embed a developer agent in your own app!
+- [stitionai/devika](https://github.com/stitionai/devika): Devika is the first open-source implementation of an Agentic Software Engineer. Initially started as an open-source alternative to Devin.
+- [tanbiralam/claude-code](https://github.com/tanbiralam/claude-code): Unofficial repository whose README describes the contents as leaked source code for the Claude Code CLI.
+- [The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge): Pocket Flow-based agent that crawls a GitHub repository, identifies core abstractions and generates beginner-friendly tutorials.
+- [totalumlabs/ai-app-builder-open](https://github.com/totalumlabs/ai-app-builder-open): Interface for generating Next.js applications from prompts, using the Totalum API for generation and hosting.
+- [TrafficGuard/typedai](https://github.com/TrafficGuard/typedai): TypeScript AI platform with AI chat, Autonomous agents, Software developer agents, chatbots and more.
+- [TransformerOptimus/SuperCoder](https://github.com/TransformerOptimus/SuperCoder): Open Source Autonomous Software Development System.
+- [Tura-AI/tura](https://github.com/Tura-AI/tura): Build agent that uses 80% less token and delivers better results.
+- [vitalops/openvibe](https://github.com/vitalops/openvibe): Python Imeplementation of Opencode.
+- [wk42worldworld/cybercode](https://github.com/wk42worldworld/cybercode): Desktop coding agent with persistent memory, computer control, and remote access through Telegram or Feishu.
+- [xai-org/grok-build](https://github.com/xai-org/grok-build): SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.
+- [xeol-io/bumpgen](https://github.com/xeol-io/bumpgen): bumpgen is an AI agent that upgrades npm packages.
+- [xxxxxccc/devops-bot](https://github.com/xxxxxccc/devops-bot): Chat-driven AI coding agent — discuss requirements in group chat, get automated code changes and pull requests.
+- [Zfinix/aster](https://github.com/Zfinix/aster): An open-source agent harness for software work.
+- [carlosplanchon/spidercreator](https://github.com/carlosplanchon/spidercreator): Experimental agent that browses sites, plans and tests scraper candidates, and generates reusable Playwright spiders.
+- [nikivdev/code](https://github.com/nikivdev/code): Flow's developer CLI exposes a focused `f agents` interface that lists and runs Flow-aware and configured OpenCode/Gen coding agents, with project and task context plus reusable agent-instruction profiles.

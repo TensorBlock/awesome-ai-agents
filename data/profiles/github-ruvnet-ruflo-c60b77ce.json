@@ -1,0 +1,93 @@
+{
+  "id": "github-ruvnet-ruflo-c60b77ce",
+  "name": "ruvnet/ruflo",
+  "description": "Adds shared agent definitions, hooks, memory and an MCP server to Claude Code and Codex projects.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 71
+  },
+  "links": {
+    "primary": "https://github.com/ruvnet/ruflo",
+    "repo": "https://github.com/ruvnet/ruflo",
+    "docs": "https://github.com/ruvnet/ruflo/blob/90fa7ec505558065ac6f72bc372d19727f07040e/README.md",
+    "homepage": "https://cognitum.one/ruPro"
+  },
+  "repository": {
+    "databaseId": 995029641,
+    "defaultBranch": "main",
+    "commit": "90fa7ec505558065ac6f72bc372d19727f07040e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.909996+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L379",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L65",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L140",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:>=250"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 83770,
+    "pushedAt": "2026-12-09T20:38:40Z",
+    "sampledAt": "2026-12-09T22:05:39.909996+00:00",
+    "release": {
+      "tagName": "v3.85.3",
+      "publishedAt": "2026-12-09T21:11:17Z"
+    }
+  }
+}

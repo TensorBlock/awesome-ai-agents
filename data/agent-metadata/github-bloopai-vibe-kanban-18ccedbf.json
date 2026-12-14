@@ -1,0 +1,68 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bloopai-vibe-kanban-18ccedbf",
+  "links": {
+    "docs": "https://github.com/BloopAI/vibe-kanban/blob/09576b3e6589abe3ee11d090fc1abd506bc39272/README.md",
+    "homepage": "https://www.vibekanban.com/"
+  },
+  "repository": {
+    "databaseId": 1002125012,
+    "defaultBranch": "main",
+    "commit": "09576b3e6589abe3ee11d090fc1abd506bc39272",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:40.731780+00:00",
+    "sources": [
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L147",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L366",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent看板工作台"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 28955,
+    "pushedAt": "2026-12-05T10:39:54Z",
+    "sampledAt": "2026-12-09T22:04:40.731780+00:00",
+    "release": {
+      "tagName": "v0.1.48.1796459290",
+      "publishedAt": "2026-12-05T09:47:15Z"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-privatris-agentleak-3debe09e",
+  "links": {
+    "docs": "https://github.com/Privatris/AgentLeak/blob/34b7fe226acc43d38fd906f2eb0d92afd2e9acc2/README.md",
+    "homepage": "https://www.agentleak.org"
+  },
+  "repository": {
+    "databaseId": 1122458704,
+    "defaultBranch": "main",
+    "commit": "34b7fe226acc43d38fd906f2eb0d92afd2e9acc2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:03.608922+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      15,
+      30
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 45,
+    "pushedAt": "2026-12-08T05:48:38Z",
+    "sampledAt": "2026-12-09T22:48:03.608922+00:00",
+    "release": null
+  }
+}

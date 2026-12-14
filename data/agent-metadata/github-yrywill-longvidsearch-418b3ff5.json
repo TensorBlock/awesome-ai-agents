@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-yrywill-longvidsearch-418b3ff5",
+  "links": {
+    "docs": "https://github.com/yrywill/LongVidSearch/blob/4aa5620e06ca1bc5cc7cfce2b3e3ed0a5ae82d4e/README.md",
+    "homepage": "https://longvidsearch.github.io"
+  },
+  "repository": {
+    "databaseId": 1150820629,
+    "defaultBranch": "main",
+    "commit": "4aa5620e06ca1bc5cc7cfce2b3e3ed0a5ae82d4e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:49:01.130012+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      34
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15,
+    "pushedAt": "2026-04-01T15:16:34Z",
+    "sampledAt": "2026-12-09T22:49:01.130012+00:00",
+    "release": null
+  }
+}

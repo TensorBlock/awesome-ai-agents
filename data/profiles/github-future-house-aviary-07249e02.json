@@ -1,0 +1,64 @@
+{
+  "id": "github-future-house-aviary-07249e02",
+  "name": "Future-House/aviary",
+  "description": "A language agent gym with challenging scientific tasks.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 91
+  },
+  "links": {
+    "primary": "https://github.com/Future-House/aviary",
+    "repo": "https://github.com/Future-House/aviary",
+    "docs": "https://github.com/Future-House/aviary/blob/24c8c5fd3a6d5ddaad356d85a8f7e894e642c08e/README.md",
+    "homepage": "https://futurehouse.gitbook.io/futurehouse-cookbook/aviary"
+  },
+  "repository": {
+    "databaseId": 848437422,
+    "defaultBranch": "main",
+    "commit": "24c8c5fd3a6d5ddaad356d85a8f7e894e642c08e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:37.150144+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 291,
+    "pushedAt": "2026-12-09T07:15:47Z",
+    "sampledAt": "2026-12-09T22:46:37.150144+00:00",
+    "release": {
+      "tagName": "v0.37.0",
+      "publishedAt": "2026-09-15T23:06:45Z"
+    }
+  }
+}

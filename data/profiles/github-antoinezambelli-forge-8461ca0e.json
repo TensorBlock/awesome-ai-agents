@@ -1,0 +1,63 @@
+{
+  "id": "github-antoinezambelli-forge-8461ca0e",
+  "name": "antoinezambelli/forge",
+  "description": "A Python framework for self-hosted LLM tool-calling and multi-step agentic workflows.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 31
+  },
+  "links": {
+    "primary": "https://github.com/antoinezambelli/forge",
+    "repo": "https://github.com/antoinezambelli/forge",
+    "docs": "https://github.com/antoinezambelli/forge/blob/077a1bb9cc7fa7f9c08e254eddd4077bff1d72c2/README.md"
+  },
+  "repository": {
+    "databaseId": 1159381774,
+    "defaultBranch": "main",
+    "commit": "077a1bb9cc7fa7f9c08e254eddd4077bff1d72c2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:47.664514+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2271,
+    "pushedAt": "2026-12-08T08:55:45Z",
+    "sampledAt": "2026-12-09T22:45:47.664514+00:00",
+    "release": {
+      "tagName": "v0.11.0",
+      "publishedAt": "2026-12-08T08:56:35Z"
+    }
+  }
+}

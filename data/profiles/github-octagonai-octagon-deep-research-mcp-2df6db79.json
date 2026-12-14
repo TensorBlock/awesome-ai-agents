@@ -1,0 +1,64 @@
+{
+  "id": "github-octagonai-octagon-deep-research-mcp-2df6db79",
+  "name": "OctagonAI/octagon-deep-research-mcp",
+  "description": "MCP server exposing Octagon deep research agents to MCP clients such as Claude Desktop and Cursor.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 37
+  },
+  "links": {
+    "primary": "https://github.com/OctagonAI/octagon-deep-research-mcp",
+    "repo": "https://github.com/OctagonAI/octagon-deep-research-mcp",
+    "docs": "https://github.com/OctagonAI/octagon-deep-research-mcp/blob/c44ec1ce412ba9ab4a853dae4d6ad7367f7efc31/README.md",
+    "homepage": "https://docs.octagonagents.com/guide/agents/deep-research-agent.html"
+  },
+  "repository": {
+    "databaseId": 995088142,
+    "defaultBranch": "main",
+    "commit": "c44ec1ce412ba9ab4a853dae4d6ad7367f7efc31",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:53.554422+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      17,
+      191
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 94,
+    "pushedAt": "2026-02-09T21:48:47Z",
+    "sampledAt": "2026-12-09T22:47:53.554422+00:00",
+    "release": null
+  }
+}

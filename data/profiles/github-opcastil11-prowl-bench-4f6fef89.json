@@ -1,0 +1,55 @@
+{
+  "id": "github-opcastil11-prowl-bench-4f6fef89",
+  "name": "opcastil11/prowl-bench",
+  "description": "Open-source benchmark runner for the Prowl Agent Discovery Network.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 161
+  },
+  "links": {
+    "primary": "https://github.com/opcastil11/prowl-bench",
+    "repo": "https://github.com/opcastil11/prowl-bench",
+    "docs": "https://github.com/opcastil11/prowl-bench/blob/8d1c8e10974c02b69f41af07bfe216382d223465/README.md"
+  },
+  "repository": {
+    "databaseId": 1182011285,
+    "defaultBranch": "main",
+    "commit": "8d1c8e10974c02b69f41af07bfe216382d223465",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:27.613757+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7,
+    "pushedAt": "2026-12-04T11:31:25Z",
+    "sampledAt": "2026-12-09T22:05:27.613757+00:00",
+    "release": null
+  }
+}

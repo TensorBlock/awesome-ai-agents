@@ -1,0 +1,56 @@
+{
+  "id": "github-zhadyz-ai-soc-1c330c5b",
+  "name": "zhadyz/AI_SOC",
+  "description": "Open-source AI-augmented Security Operations Center using LLMs + Multi-Agent Orchestration | Foundation-Sec-8B | Wazuh | TheHive | RAG.",
+  "category": "Security Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/security-agents.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/zhadyz/AI_SOC",
+    "repo": "https://github.com/zhadyz/AI_SOC",
+    "docs": "https://github.com/zhadyz/AI_SOC/blob/bfa03a36c28e89c1992606ec03f1abb0184c4505/README.md",
+    "homepage": "https://research.onyxlab.ai/"
+  },
+  "repository": {
+    "databaseId": 1075754636,
+    "defaultBranch": "master",
+    "commit": "bfa03a36c28e89c1992606ec03f1abb0184c4505",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.180425+00:00",
+    "sources": [
+      {
+        "repository": "Damitoyinbo/open-source-ai-agents-directory",
+        "url": "https://github.com/Damitoyinbo/open-source-ai-agents-directory/blob/main/README.md#L148",
+        "sourceBlobSha": "f539a30c926e1d7066db3b9b25593f08d525e26a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 176,
+    "pushedAt": "2026-09-21T04:28:27Z",
+    "sampledAt": "2026-12-09T22:06:02.180425+00:00",
+    "release": null
+  }
+}

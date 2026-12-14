@@ -1,0 +1,55 @@
+{
+  "id": "github-quantaalpha-quantaalpha-d4b4f843",
+  "name": "QuantaAlpha/QuantaAlpha",
+  "description": "Framework for generating and testing quantitative research hypotheses about market factors.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 46
+  },
+  "links": {
+    "primary": "https://github.com/QuantaAlpha/QuantaAlpha",
+    "repo": "https://github.com/QuantaAlpha/QuantaAlpha",
+    "docs": "https://github.com/QuantaAlpha/QuantaAlpha/blob/b7ceb27b1001261d7a95b209a963664ae1f8ab23/README.md"
+  },
+  "repository": {
+    "databaseId": 1143925975,
+    "defaultBranch": "main",
+    "commit": "b7ceb27b1001261d7a95b209a963664ae1f8ab23",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:35.757048+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L322",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1713,
+    "pushedAt": "2026-06-29T16:55:22Z",
+    "sampledAt": "2026-12-09T22:05:35.757048+00:00",
+    "release": null
+  }
+}

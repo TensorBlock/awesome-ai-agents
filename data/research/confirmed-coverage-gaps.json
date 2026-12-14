@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-09",
+  "entries": [
+    {
+      "repo": "HolmesGPT/holmesgpt",
+      "summary": "Agent for production-incident investigation using live observability tools.",
+      "kind": "devops-agent",
+      "readmeUrl": "https://github.com/HolmesGPT/holmesgpt/blob/master/README.md",
+      "readmeBlobSha": "429e5ee2e68758b0f072d487f4beec76e93fd13e",
+      "scope": "primary README excerpt reviewed; not executed",
+      "disposition": "included after systematic expansion; see expansion-audit.json",
+      "originalDisposition": "confirmed discovery gap; not yet added to the active directory"
+    },
+    {
+      "repo": "tgoai/tgo",
+      "summary": "Customer-service platform with Agent orchestration, tool integration, and human handoff.",
+      "kind": "agent-platform",
+      "readmeUrl": "https://github.com/tgoai/tgo/blob/main/README.md",
+      "readmeBlobSha": "c1b71d85c9114f548fd774f9313493f115e03788",
+      "scope": "primary README excerpt reviewed; not executed",
+      "disposition": "included after systematic expansion; see expansion-audit.json",
+      "originalDisposition": "confirmed discovery gap; not yet added to the active directory"
+    },
+    {
+      "repo": "jd-opensource/joyagent-jdgenie",
+      "summary": "Multi-agent product for completing tasks and producing reports.",
+      "kind": "agent-application",
+      "readmeUrl": "https://github.com/jd-opensource/joyagent-jdgenie/blob/data_agent/README.md",
+      "readmeBlobSha": "d53eff2b4b63605f892625e6a409b68066895243",
+      "scope": "primary README excerpt reviewed; not executed",
+      "disposition": "included after systematic expansion; see expansion-audit.json",
+      "originalDisposition": "confirmed discovery gap; not yet added to the active directory"
+    },
+    {
+      "repo": "mvanhorn/last30days-skill",
+      "summary": "Installable research skill for multiple Agent hosts.",
+      "kind": "agent-pack",
+      "readmeUrl": "https://github.com/mvanhorn/last30days-skill/blob/main/README.md",
+      "readmeBlobSha": "3e6f52c2eb9152ab549c6faf926ed1fb8dbce9df",
+      "scope": "primary README excerpt reviewed; not executed",
+      "disposition": "included after systematic expansion; see expansion-audit.json",
+      "originalDisposition": "confirmed discovery gap; not yet added to the active directory"
+    },
+    {
+      "repo": "GarethManning/education-agent-skills",
+      "summary": "Installable education skills and specialist-agent plugins.",
+      "kind": "agent-pack",
+      "readmeUrl": "https://github.com/GarethManning/education-agent-skills/blob/main/README.md",
+      "readmeBlobSha": "58c471f683eb7ff66cca536d56cc274d6864d34f",
+      "scope": "primary README excerpt reviewed; not executed",
+      "disposition": "included after systematic expansion; see expansion-audit.json",
+      "originalDisposition": "confirmed discovery gap; not yet added to the active directory"
+    }
+  ]
+}

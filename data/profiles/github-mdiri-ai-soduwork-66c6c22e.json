@@ -1,0 +1,60 @@
+{
+  "id": "github-mdiri-ai-soduwork-66c6c22e",
+  "name": "mdiri-ai/SoduWork",
+  "description": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 200
+  },
+  "links": {
+    "primary": "https://github.com/mdiri-ai/SoduWork",
+    "repo": "https://github.com/mdiri-ai/SoduWork",
+    "docs": "https://github.com/mdiri-ai/SoduWork/blob/f0076670ea2da8dfc0b86bf71b1de538ed552599/README.md",
+    "homepage": "https://www.soduwork.ai"
+  },
+  "repository": {
+    "databaseId": 1437869585,
+    "defaultBranch": "main",
+    "commit": "f0076670ea2da8dfc0b86bf71b1de538ed552599",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:17.432525+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L69",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "团队与agent的自托管Hub/管理台/客户端"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10370,
+    "pushedAt": "2026-12-09T11:28:18Z",
+    "sampledAt": "2026-12-09T22:05:17.432525+00:00",
+    "release": {
+      "tagName": "v1.13.22",
+      "publishedAt": "2026-12-04T08:45:26Z"
+    }
+  }
+}

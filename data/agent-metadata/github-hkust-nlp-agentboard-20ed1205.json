@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-hkust-nlp-agentboard-20ed1205",
+  "links": {
+    "docs": "https://github.com/hkust-nlp/AgentBoard/blob/bb7255e2daf1989069a186dad9e53f70680961db/README.md"
+  },
+  "repository": {
+    "databaseId": 740383610,
+    "defaultBranch": "main",
+    "commit": "bb7255e2daf1989069a186dad9e53f70680961db",
+    "archived": false,
+    "isFork": false,
+    "language": "SAS"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.257225+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L292",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 454,
+    "pushedAt": "2024-05-20T13:44:42Z",
+    "sampledAt": "2026-12-09T22:05:03.257225+00:00",
+    "release": null
+  }
+}

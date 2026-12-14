@@ -1,0 +1,67 @@
+{
+  "id": "github-tikyparkinson-mcp-agent-guardrails-spring-boot-starter-670ce483",
+  "name": "TikyParkinson/mcp-agent-guardrails-spring-boot-starter",
+  "description": "Spring Boot starter that runs MCP tool calls through audit, authorization, prompt-injection detection and rate-limiting guardrails.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 115
+  },
+  "links": {
+    "primary": "https://github.com/TikyParkinson/mcp-agent-guardrails-spring-boot-starter",
+    "repo": "https://github.com/TikyParkinson/mcp-agent-guardrails-spring-boot-starter",
+    "docs": "https://github.com/TikyParkinson/mcp-agent-guardrails-spring-boot-starter/blob/1ab52716559d85bf63398cf2caddbd90bfa40a01/README.md",
+    "homepage": "https://central.sonatype.com/artifact/io.github.tikyparkinson/mcp-guardrails-spring-boot-starter"
+  },
+  "repository": {
+    "databaseId": 1311024416,
+    "defaultBranch": "develop",
+    "commit": "1ab52716559d85bf63398cf2caddbd90bfa40a01",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:41.594828+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+guardrails%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent guardrails\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      13,
+      9,
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-12-08T22:05:49Z",
+    "sampledAt": "2026-12-09T22:48:41.594828+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-12-01T06:38:30Z"
+    }
+  }
+}

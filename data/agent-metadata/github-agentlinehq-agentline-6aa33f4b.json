@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agentlinehq-agentline-6aa33f4b",
+  "links": {
+    "docs": "https://github.com/AgentLineHQ/AgentLine/blob/9ed61a710d80d11f4d5076d026a8baad4b42ac98/README.md",
+    "homepage": "https://agentline.cloud"
+  },
+  "repository": {
+    "databaseId": 1276292165,
+    "defaultBranch": "main",
+    "commit": "9ed61a710d80d11f4d5076d026a8baad4b42ac98",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.031884+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary usage is a configurable phone and voice runtime platform serving agents",
+    "evidenceLines": [
+      27,
+      32,
+      33,
+      34,
+      69,
+      70,
+      75
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 65,
+    "pushedAt": "2026-10-21T10:46:53Z",
+    "sampledAt": "2026-12-09T22:45:40.031884+00:00",
+    "release": null
+  }
+}

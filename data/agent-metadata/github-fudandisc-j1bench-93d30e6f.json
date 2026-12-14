@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-fudandisc-j1bench-93d30e6f",
+  "links": {
+    "docs": "https://github.com/FudanDISC/J1Bench/blob/61a6ea5515e11229c13353e73b0629e39dcc6076/README.md",
+    "homepage": "https://j1bench.github.io/"
+  },
+  "repository": {
+    "databaseId": 1006041227,
+    "defaultBranch": "main",
+    "commit": "61a6ea5515e11229c13353e73b0629e39dcc6076",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:37.149508+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17,
+    "pushedAt": "2026-04-07T12:29:48Z",
+    "sampledAt": "2026-12-09T22:46:37.149508+00:00",
+    "release": null
+  }
+}

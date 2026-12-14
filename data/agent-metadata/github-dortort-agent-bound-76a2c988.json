@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dortort-agent-bound-76a2c988",
+  "links": {
+    "docs": "https://github.com/dortort/agent-bound/blob/d46337d285fff82dfb89196f4793a87aed9a5308/README.md"
+  },
+  "repository": {
+    "databaseId": 1151201469,
+    "defaultBranch": "main",
+    "commit": "d46337d285fff82dfb89196f4793a87aed9a5308",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.029363+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-12-09T20:26:33Z",
+    "sampledAt": "2026-12-09T22:04:52.029363+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-12-07T14:17:14Z"
+    }
+  }
+}

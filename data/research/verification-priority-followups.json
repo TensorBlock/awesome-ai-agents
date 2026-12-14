@@ -1,0 +1,836 @@
+{
+  "pending": [
+    {
+      "index": 6,
+      "repositoryId": 1488632299,
+      "repo": "aachtenberg/aws-agent-core",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "尚未做语义审阅；需读固定版本README与项目入口/实现，确认是否为Agent项目。",
+          "attempts": [],
+          "priorityReason": "未审"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "repositoryId": 1247497691,
+      "repo": "aashishrisal/advocate-mesh",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README称18-Agent法律生态；固定树含index.html，但HTML正文未读取，无法区分可用界面与展示页。",
+          "attempts": [
+            "已读缓存README和局部固定树；index.html blob未缓存，尚未联网补取"
+          ],
+          "priorityReason": "页面可能包含实际用户交互"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "repositoryId": 1488681344,
+      "repo": "abdullah-test-account/nigehban",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README称其为巴基斯坦法律前端；固定版本tree与实际UI/API/模型调用代码未取得，无法确认是否有已实现Agent行为。",
+          "attempts": [
+            "已读缓存README；本地无固定tree，尚未联网补取"
+          ],
+          "priorityReason": "需要检查实现/展示数据边界"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "repositoryId": 1490448666,
+      "repo": "Abol133fazl/car_prefrence_voice_agent",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "未取得固定版本README和source tree；需要先确认项目用途，再读其voice agent入口。",
+          "attempts": [
+            "本地README/tree缓存均缺失，尚未联网补取"
+          ],
+          "priorityReason": "身份/用途尚未确认"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "repositoryId": 1487802065,
+      "repo": "AdminNull0/superlinked-sre",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README描述SRE triage与Cloudflare Worker AI route；需取得固定commit的Worker/engine实现并核实fail-closed路由实际行为。",
+          "attempts": [
+            "已读README；没有固定树/Worker blob缓存，尚未联网补取"
+          ],
+          "priorityReason": "README宣称有可用Agent route"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "repositoryId": 1187887227,
+      "repo": "AGI-expert/AGIeX",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "需读取固定commit的src/main.js、src/brain/agent.js及research pipeline，区分实际多阶段Agent研究流程与一般训练/代币激励。",
+          "attempts": [
+            "已读README与部分树；上述实现blob缺失，尚未联网补取"
+          ],
+          "priorityReason": "核心能力由缺失的Agent实现决定"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "repositoryId": 704783308,
+      "repo": "ahmedfahim21/Learnify",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "需检查固定版本question/doubt入口与模型/tool流程，区分普通lecture RAG问答与具备任务编排的学习Agent。",
+          "attempts": [
+            "已读README及package/database配置；相关前后端route/agent源未读，尚未联网补取"
+          ],
+          "priorityReason": "学习问答/Agent边界"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "repositoryId": 1409449860,
+      "repo": "AhmedTahaAtiya/universal-modder-unrestricted",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README承认是上游universal-modder fork，主要变化为移除反作弊/游戏范围限制；需比较上游实际代码和固定版本技能，确认是否有独立实现/维护价值。",
+          "attempts": [
+            "已读README和固定树路径；尚未做上游diff或读取代表性SKILL.md"
+          ],
+          "priorityReason": "Fork重复收录风险，README还声明绕过反作弊"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "repositoryId": 1487244329,
+      "repo": "ai-campus-index/campus-commons",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README称有12个skills和Agent workflows；需取固定tree、代表性定义及用户安装/调用说明，判断是可交付技能包还是索引展示。",
+          "attempts": [
+            "已读README；本地tree缺失，尚未联网补取"
+          ],
+          "priorityReason": "用户交付/pack边界"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "repositoryId": 1388797404,
+      "repo": "aicodedecode/awesome-muse-skills",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README称有自创和导入技能集合；需查固定tree及原创SKILL.md和安装/复制流程，区分真实skill包与awesome catalog/第三方导入索引。",
+          "attempts": [
+            "已读README与局部无路径候选树；没有代表性SKILL.md缓存，尚未联网补取"
+          ],
+          "priorityReason": "大型技能目录、原创/导入比例影响定位"
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "repositoryId": 1270007263,
+      "repo": "AIP-PUB/ACPs-community",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "仅读到文件链接型README；需要读readme_en.md/readme_cn.md并确认仓库是协议标准、社区目录还是Agent实现/互操作组件。",
+          "attempts": [
+            "检查本地固定树和README链接；正文实现未读取，尚未联网补取"
+          ],
+          "priorityReason": "初看像协议/社区项目，范围需依据内容确认"
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "repositoryId": 1135669200,
+      "repo": "airobot-comm/airobot-assistant",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README描述Android桌面机器人客户端连接Xiaozhi Agent并转发语音/卡片；需读取固定版本Agent adapter、WebSocket/tool协议源码，核实哪些平台实际实现（README列Coze/Dify为计划）。",
+          "attempts": [
+            "已读README与根树；Android业务源码未缓存，尚未联网补取"
+          ],
+          "priorityReason": "README明确区分已支持与roadmap平台"
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "repositoryId": 1390422533,
+      "repo": "AIShie-Education/AIShie-Agent-Runtime",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README详细声称有Go控制面与Node runner，但固定tree当前仅见README/examples；需定位并读取真实runtime/runner源文件，不能仅以配置样例证明host runtime。",
+          "attempts": [
+            "已读README和局部tree；实现模块路径尚未取得，尚未联网补取"
+          ],
+          "priorityReason": "强Agent runtime候选，源实现优先级高"
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "repositoryId": 1372586851,
+      "repo": "AIShie-Education/AIShie-Core",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README称Go backend正在按里程碑构建、PostgreSQL层已完成；需检查核心迁移/SQL并确认当前可用的Agent专属数据与调用面。",
+          "attempts": [
+            "已读README并查看目录候选；迁移/源blob未读，尚未联网补取"
+          ],
+          "priorityReason": "明确开发状态及Agent基础设施实现范围"
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "repositoryId": 1490382026,
+      "repo": "AKH678/Multi-Agent-Customer-Support-System",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README与pyproject表明LangGraph客服Agent并有Gradio/eval入口；需读取固定版本主graph、tools和关键测试确认实现与README描述一致。",
+          "attempts": [
+            "已读README及pyproject/graph路径名；关键source blob缺失，尚未联网补取"
+          ],
+          "priorityReason": "高置信Agent候选，缺的是实现核验"
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "repositoryId": 659030774,
+      "repo": "AkshitIreddy/Interactive-LLM-Powered-NPCs",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README描述游戏NPC语音交互，但固定tree含Rust workspace/runtime-host路径，与README技术栈可能不同；需读取当前commit入口与运行组件确认真实产品。",
+          "attempts": [
+            "已读README和非递归树样本；关键NPC/runtime源未读，尚未联网补取"
+          ],
+          "priorityReason": "README与当前树存在潜在版本/用途不一致"
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "repositoryId": 1382217118,
+      "repo": "alanhuangyoo/OpenJev",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README介绍面向Agent的System-One决策模型与概率输出；需读完整用法/模型接口/发布包，判定属于Agent专用组件还是不在目录范围的一般基础模型。",
+          "attempts": [
+            "已读README开头和pyproject路径；模型/接口源未读取，尚未联网补取"
+          ],
+          "priorityReason": "模型组件与Agent基础设施收录边界"
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "repositoryId": 1490524821,
+      "repo": "Alex31524/Agent",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README声称Windows自主编码Agent会操作编辑器、执行代码并修复错误；需读固定tree与入口/控制代码核实Agent能力、用户确认与系统操作范围。",
+          "attempts": [
+            "已读README声称；本地无固定tree/blob，尚未联网补取"
+          ],
+          "priorityReason": "真实Agent及高权限操作实现需核对"
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "repositoryId": 1231550533,
+      "repo": "alexclowe/awesome-copilot-cowork-plugins",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README称包从release下载并可在M365 Copilot Cowork sideload，tree只有README/license；需验证固定release实际zip清单和manifest/skill内容，并确认与声明同源的Claude Cowork仓库的重复关系。",
+          "attempts": [
+            "已读README和非递归根树；尚未取得release资产/manifest，未联网补取"
+          ],
+          "priorityReason": "二进制交付和重复来源会影响收录"
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "repositoryId": 1213738495,
+      "repo": "Alien-Intelligence/ai-sre",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README未在本地缓存；固定tree显示.ai-sre包含Claude命令配置，但需读取README、用户交付指引和角色/命令定义，区分使用者Agent pack与内部开发配置。",
+          "attempts": [
+            "已查看局部固定树与.claude路径；README/定义blob未读，尚未联网补取"
+          ],
+          "priorityReason": "`.claude`内容可能只是项目内部开发配置"
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "repositoryId": 1315771979,
+      "repo": "AML-memory/agent-memory-leaderboard",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README描述Agent Memory评测平台和排行榜；需读取固定版本api_config.py或评测端点实现，确认仓库交付了Agent专属benchmark/eval能力而不是纯赛事结果页。",
+          "attempts": [
+            "已读README和局部树；api_config.py blob未缓存，尚未联网补取"
+          ],
+          "priorityReason": "Agent专属evaluation基础设施候选"
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "repositoryId": 1147838400,
+      "repo": "anbeime/skill",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "仓库实际含大量SKILL.md和自动更新技能索引；需确认其交付给用户的安装/选择/使用路径，并限定OpenClaw root skill与其他混合来源skill的宿主/格式声明。",
+          "attempts": [
+            "已读README本地技能列表、root SKILL.md及main.py updater；未找到统一用户安装/运行合同"
+          ],
+          "priorityReason": "本地原创包与聚合索引混合，避免泛化兼容性"
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "repositoryId": 1239998307,
+      "repo": "Anbu-00001/CivicMesh",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README缓存只显示CivicMesh标题；需读完整README、固定tree及应用入口才能确认是否有可用Agent而非页面/演示。",
+          "attempts": [
+            "检查缓存README与局部tree；应用源未读，尚未联网补取"
+          ],
+          "priorityReason": "项目用途目前未确认"
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "repositoryId": 1490262549,
+      "repo": "anderson-sarmiento-briceno/Agente_registro_Contratos",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README称合同邮箱登记Agent；固定tree缺失，需检查邮件触发入口、提取/核验/人工确认服务代码。",
+          "attempts": [
+            "已读README；本地无tree，尚未联网补取"
+          ],
+          "priorityReason": "法律数据登记自动化Agent候选"
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "repositoryId": 1452188891,
+      "repo": "andrefellipe/multi-cloud-agentic-sre",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README称Azure/EKS多云SRE Agent且PR需人工合并；需读固定版本runner/incident pipeline与评测脚本，核实真正执行能力及`.claude`配置是否仅为开发 harness。",
+          "attempts": [
+            "已读README和部分tree；核心实现未读取，尚未联网补取"
+          ],
+          "priorityReason": "项目定位可能混合Agent产品与内部AI-DLC配置"
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "repositoryId": 1484061574,
+      "repo": "AndresDvst/dayana",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README描述Dayana桌面语音Agent和审批界面；本地无tree，需读取固定版本agent_backend及入口/工具调用实现，并区分仓库demo与可分发release。",
+          "attempts": [
+            "已读README；本地tree与agent source未缓存，尚未联网补取"
+          ],
+          "priorityReason": "Agent候选且尚无release，功能/交付待核实"
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "repositoryId": 1281332115,
+      "repo": "ANFAIA/SkillNet",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README描述SkillNet LMS、grounded tutor、A2A/MCP adapters及视频skill；需检查固定版本Tutor/Agent orchestration及skill/MCP实现，限定收录到真实Agent组件而非普通LMS。",
+          "attempts": [
+            "已读README与局部tree、A2TL skill路径；核心Tutor实现未读，尚未联网补取"
+          ],
+          "priorityReason": "大仓库中Agent平台与普通LMS边界"
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "repositoryId": 857871627,
+      "repo": "anirudhj2000/customer-support-ai-agent",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README只有演示文稿和live URL；需检查完整固定tree/源码或实际公开GitHub实现，确认该仓库是否提供可复用Agent代码。",
+          "attempts": [
+            "已读README和局部tree；未见source，尚未取完整tree/联网补取"
+          ],
+          "priorityReason": "当前GitHub仓库可能只是demo入口"
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "repositoryId": 1405180210,
+      "repo": "anonympins/libertide",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README描述可语音驱动桌面辅助Agent；需读取固定版本src/agent_backend.rs与automation/tool execution path，确认是任务Agent还是传统声控辅助工具。",
+          "attempts": [
+            "已读README及tree路径；agent backend/main source blob缺失，尚未联网补取"
+          ],
+          "priorityReason": "智能语音和OS automation确切边界"
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "repositoryId": 1215335995,
+      "repo": "anothervibecoder-s/claudecode-harness",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README指示用户复制CLAUDE_EXAMPLE.md并配置Stop hooks；需读模板正文确认是足够具体的Claude Code workflow/harness pack，还是仅高层空白模板。",
+          "attempts": [
+            "已读README和固定tree路径；CLAUDE_EXAMPLE.md blob未读，尚未联网补取"
+          ],
+          "priorityReason": "用户交付pack资格取决于模板实质"
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "repositoryId": 1170382072,
+      "repo": "AnsonLai/AgentSkills.legal-Multi-Contract-Analyzer",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README描述Gemini合同批处理、自动skills选择和redlining；需读取固定版本skills-ai.js与main.js分析调用链，确认Agent编排/工具行为还是普通模型单次文档处理。",
+          "attempts": [
+            "已读README与main.js/constants片段、固定树路径；skills-ai.js blob缺失，尚未联网补取"
+          ],
+          "priorityReason": "Legal skill terminology may describe prompt/rule engine rather than Agent"
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "repositoryId": 1483005591,
+      "repo": "antoniocodemaster/AI-Customer-Support-Agent",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-early-pending.json",
+          "missingEvidence": "README称TypeScript客服Agent支持RAG、order/status查询和ticket tools，但固定tree不存在；需取固定commit完整树与server/src/agent/runAgent.ts、tools.ts确认真实实现。",
+          "attempts": [
+            "已读README；本地固定tree/blob缺失，尚未联网补取"
+          ],
+          "priorityReason": "README给出清晰工具Agent主张，源码可决定include"
+        }
+      ]
+    },
+    {
+      "index": 316,
+      "repositoryId": 1143633223,
+      "repo": "GoogleChrome/modern-web-guidance-src",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "priority-top-next-root-pending.json",
+          "missingEvidence": "The pinned source repository contains a valid user-facing guides/modern-web-guidance/SKILL.md and the actual query/install CLI. Its publish-skills.ts explicitly publishes that product to GoogleChrome/modern-web-guidance, which is already listed as repository ID 1189825116. Resolve whether this source/authoring repository warrants a distinct component listing rather than duplicating the same delivered Skill. If considering an independent authoring/evaluation-tool scope, inspect those specific entrypoints before deciding; do not infer absence of Agent capability from the source/distribution split.",
+          "attempts": [
+            "Read pinned README, src/cli/modern-web.ts, src/core/skills-config.ts and src/build/publish-skills.ts.",
+            "Fetched the guides subtree at f3aee6312e6bd3fee517c075ea5142696855213f, confirmed the actual Skill path/blob, verified Git blob SHA 5c5eb79cd0cc5ae0ff6147568943cbb817770e51 and required metadata/body.",
+            "Confirmed the existing distribution-repository entry in the generated catalog."
+          ],
+          "priorityReason": null
+        }
+      ]
+    },
+    {
+      "index": 628,
+      "repositoryId": 449649393,
+      "repo": "keploy/keploy",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-priority-mid-2-pending.json",
+          "missingEvidence": "README advertises AI expansion of API test coverage based on existing recordings and Swagger/OpenAPI schemas, and links to app.keploy.io, but the evidence does not establish a user-facing Agent workflow in this repository. At the frozen commit, the full non-truncated recursive Git tree has 5,151 entries and no utgen/test-generation implementation path; the pinned CLI `test` command is documented in `cli/test.go` as running recorded testcases and assertions. Need evidence linking the described AI test generation to a supported Agent entry point and an implemented generation-to-execution/repair loop, or a deliberately user-installable test-agent component. Do not infer absence of such an external service solely from the source tree.",
+          "attempts": [
+            "Read the frozen README AI coverage section and quickstart: AI expands cases from recordings and Swagger/OpenAPI (R80-88); users separately run `keploy record` and `keploy test` to capture and replay cases (R104-131).",
+            "Inspected pinned `cli/test.go`: its Cobra command describes execution of recorded testcases and assertions; it invokes replay service rather than an AI generator.",
+            "Fetched the frozen commit tree SHA and recursively enumerated its complete 5,151-entry tree; GitHub reported `truncated:false`. There is no `utgen` path in this pinned commit, unlike current-default-branch search results, which were not used as frozen evidence.",
+            "The pinned `pkg/agent/runtime_hooks.go` is an eBPF runtime-hook/capture component. It does not resolve whether the separately linked app.keploy.io AI coverage feature is an Agent, so that wording is not used as an exclusion basis."
+          ],
+          "priorityReason": "The documented AI test-generation capability may fit a testing-agent category, but the repository also uses “Agent” for its traffic-capture runtime. Separate the SaaS AI feature from the eBPF CLI agent and establish an actual Agent workflow before deciding."
+        }
+      ]
+    },
+    {
+      "index": 699,
+      "repositoryId": 144849757,
+      "repo": "labring/sealos",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-priority-mid-2-pending.json",
+          "missingEvidence": "README at the frozen commit describes a downloadable Sealos Desktop Ops Agent and gives the deploy/review workflow, and its linked sealox/sealox-releases repository has current macOS/Windows/Linux installer artifacts. However, the candidate repository's pinned source does not establish that shipped Ops Agent implementation: the only inspected desktop component named Assistant is a placeholder that opens an 'under active development' notice, and no Agent planning/deployment/operations implementation is present in the cached desktop source tree. The linked release is external to the candidate repository, so the frozen-decision validator cannot treat it as a documented-binary release for labring/sealos. Need evidence tying the official released desktop binary to the described Ops Agent behavior or an in-scope implementation path.",
+          "attempts": [
+            "Read frozen README product description, Ops Agent workflow and download/get-started instructions (lines 13, 30-36, 50-52, 71-78).",
+            "Inspected the candidate's pinned frontend/desktop/src tree and fetched components/desktop_content/assistant.tsx; that component only shows a Sealos Copilot button and reports under_active_development on click.",
+            "Fetched the README-linked sealox/sealox-releases latest release metadata: v0.10.12 includes uploaded Sealos installers for macOS, Windows and Linux. The release is in the external sealox/sealox-releases repository, not labring/sealos; it verifies an official desktop distribution exists but does not establish the candidate's shipped Ops Agent implementation."
+          ],
+          "priorityReason": "High-attention desktop Agent claim with explicit install steps and an official linked release, but product documentation, released binary and pinned candidate source do not yet align at implementation level."
+        }
+      ]
+    },
+    {
+      "index": 712,
+      "repositoryId": 1481995051,
+      "repo": "lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-mid-700-pending.json",
+          "missingEvidence": "Need inspect a complete pinned tree and candidate code/config paths; README is an article about clinical agentic-AI billing and does not establish a software deliverable.",
+          "attempts": [],
+          "priorityReason": "Resolve whether repo contains code/project beyond promotional article, then determine semantic scope."
+        }
+      ]
+    },
+    {
+      "index": 720,
+      "repositoryId": 1052193341,
+      "repo": "lclarice/autoct",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-mid-700-pending.json",
+          "missingEvidence": "Need a verified user run/example entrypoint and enough data/scripts context for the paper implementation; sampled src/lfe/impl/agent.py is real DSPy/ReAct-style Agent code.",
+          "attempts": [],
+          "priorityReason": "Distinguish a usable research prototype from fragments/results; inspect README commands, scripts, and project setup."
+        }
+      ]
+    },
+    {
+      "index": 722,
+      "repositoryId": 1279037294,
+      "repo": "leaderiop/SpecForge",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-mid-700-pending.json",
+          "missingEvidence": "Need actual executable SpecForge CLI/MCP implementation evidence and a documented user workflow. The tree includes Rust source and many project-local .claude roles/skills, which alone do not establish shipped Agent tooling.",
+          "attempts": [],
+          "priorityReason": "Inspect cargo source and user-facing CLI/MCP entrypoints; separate product capabilities from internal repo instructions."
+        }
+      ]
+    },
+    {
+      "index": 723,
+      "repositoryId": 1075412927,
+      "repo": "leadpoet/leadpoet",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-mid-700-pending.json",
+          "missingEvidence": "Need inspect the pinned Agent runner/participant implementation and its invocation; README describes a Bittensor research lab and public sales Agent but purpose is ambiguous.",
+          "attempts": [],
+          "priorityReason": "Determine whether this is a usable Agent application/infrastructure or primarily experiment operations."
+        }
+      ]
+    },
+    {
+      "index": 724,
+      "repositoryId": 1195984423,
+      "repo": "lechmazur/buyout_game",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-mid-700-pending.json",
+          "missingEvidence": "Need complete recursive pinned tree and runner/participant paths. The existing cached tree excerpt is README-only and cannot prove implementation absence.",
+          "attempts": [
+            "Inspected available cached path listing; it contains README.md only, but completeness/truncation is not established, so this remains a gap rather than absence evidence."
+          ],
+          "priorityReason": "Fetch full tree and inspect any game/Agent runner before classifying as benchmark/results-only."
+        }
+      ]
+    },
+    {
+      "index": 725,
+      "repositoryId": 950989854,
+      "repo": "lechmazur/pgg_bench",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-mid-700-pending.json",
+          "missingEvidence": "Need complete recursive pinned tree and game/Agent runner paths. The existing cached tree excerpt is README-only and cannot prove implementation absence.",
+          "attempts": [
+            "Inspected available cached path listing; it contains README.md only, but completeness/truncation is not established, so this remains a gap rather than absence evidence."
+          ],
+          "priorityReason": "Fetch full tree and inspect runnable game/evaluation code before deciding whether benchmark is usable."
+        }
+      ]
+    },
+    {
+      "index": 728,
+      "repositoryId": 1408112954,
+      "repo": "leeleelee3264/spyhop",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-mid-700-pending.json",
+          "missingEvidence": "Need official GitHub release snapshot with uploaded artifact identity/URL/size plus documentation showing installation/use; current pinned source tree has README/LICENSE but no verified distribution payload.",
+          "attempts": [
+            "Inspected pinned tree paths and README/Homebrew claims; no release API snapshot is present in the evidence cache."
+          ],
+          "priorityReason": "Fetch official release metadata/assets and verify binary source and delivery."
+        }
+      ]
+    },
+    {
+      "index": 729,
+      "repositoryId": 1331754319,
+      "repo": "leenkcool/humanasllm",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-mid-700-pending.json",
+          "missingEvidence": "Need inspect server task-routing implementation and actual dispatch-human SKILL.md definition; README advertises human-in-the-loop routing and skill generation but execution contract has not been traced.",
+          "attempts": [],
+          "priorityReason": "Inspect routes/services and generated skill for concrete Agent-specific human task dispatch; then scope category."
+        }
+      ]
+    },
+    {
+      "index": 1404,
+      "repositoryId": 286278573,
+      "repo": "rkandas/RobotArmMLAgentUnity",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-late-pending-1400.json",
+          "missingEvidence": "A pinned Unity scene or documented setup/run sequence that actually attaches RobotControllerAgent to the robot and starts the configured ML-Agents training behavior. The project contains an Agent implementation and PPO trainer config, but the README only names the inverse-kinematics project and links no working tutorial; the Agent script GUID is absent from the AI.unity and Training.unity scenes.",
+          "attempts": [
+            "Read the pinned README and found only the project purpose and a 3D model credit, with no Unity launch or training steps.",
+            "Fetched the pinned RobotControllerAgent.cs, trainer_config.yaml, AI.unity, Training.unity, and RobotControllerAgent.cs.meta blobs and inspected their contents.",
+            "Checked the script GUID against both named scenes; neither scene references the agent script. Enumerated Assets/Scenes/RobotArmMLAgent/ and found lighting assets only."
+          ],
+          "priorityReason": "Implementation behavior is agent-like, but the observed Unity project does not establish that the behavior is wired into a usable scene or how a user launches it; verify intended setup before admission."
+        }
+      ]
+    },
+    {
+      "index": 1850,
+      "repositoryId": 413918947,
+      "repo": "vercel/turborepo",
+      "previousStatus": "held",
+      "previousCategory": null,
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "held-priority-mid-pending.json",
+          "missingEvidence": "The pinned repo contains a valid skills/turborepo/SKILL.md and skills/add/SKILL.md, while its only user-facing README calls Turborepo a build system for coding agents and links to general setup docs without explaining how to install/load those skills. The actual Agent-specific Rust code detects the invoking Agent and adds an x-ai-agent request header; pinned API-client callsites apply that header to requests, but do not show an Agent-facing build feature. Need establish whether the root skills are intentionally shipped as public user-loadable packs or are repository guidance, and whether anything beyond telemetry/client attribution is a user-visible Agent-specific capability.",
+          "attempts": [
+            "Read frozen README and both pinned SKILL.md files; ran the minimum metadata/body check successfully for the skill definitions.",
+            "Fetched and inspected the pinned turborepo-ai-agents/src/lib.rs plus the API-client callsites: detection identifies Agent environment, and API requests receive an x-ai-agent header.",
+            "Found no README installation/load instructions or root skill-pack manifest documenting those two Skills as a user-facing deliverable."
+          ],
+          "priorityReason": "The wording “build system for coding agents,” a real Agent-detection crate, and two valid root Skills create a high-priority boundary question between generic developer tooling, metadata-only integration and a user-delivered Agent pack."
+        }
+      ]
+    },
+    {
+      "index": 3134,
+      "repositoryId": 352933140,
+      "repo": "ToolJet/ToolJet",
+      "previousStatus": "included",
+      "previousCategory": "Platforms & Builders",
+      "state": "pending-deep-review",
+      "notes": [
+        {
+          "sourceBatch": "listed-priority-late-pending.json",
+          "missingEvidence": "Pinned public source confirms dynamic CE/EE provider loading, and the workflows module registers AgentNodeService, but its CE implementation and WorkflowExecutionsService are explicit unimplemented stubs. The `server/ee` submodule points to ToolJet/ee-server at 7299340f96e105d0b043377262815f55c91c5d15; GitHub API returned 404 for that commit, so its Agent Builder/MCP execution path and official distribution could not be inspected.",
+          "attempts": [
+            "Read the pinned README: documents ToolJet MCP for coding agents and an Enterprise Agent Builder.",
+            "Read pinned server/src/modules/workflows/module.ts and AgentNodeService: confirmed provider registration; CE AgentNodeService.executeAgentNode throws Method not implemented.",
+            "Read pinned server/src/modules/app/sub-module.ts and constants/index.ts: providers dynamically load from the edition path; CE uses src/modules and EE/Cloud use ee.",
+            "Read pinned .gitmodules: server/ee points to https://github.com/ToolJet/ee-server.git.",
+            "Queried ToolJet/ee-server commit 7299340f96e105d0b043377262815f55c91c5d15 through GitHub API; received HTTP 404 (private/unavailable identity unresolved)."
+          ],
+          "priorityReason": "High: the README advertises an agent builder and a direct MCP entry for coding agents, but public source delegates the runtime to the inaccessible EE submodule; confirm the exact EE delivery implementation before classifying."
+        }
+      ]
+    }
+  ],
+  "unreadableDraftInputs": []
+}

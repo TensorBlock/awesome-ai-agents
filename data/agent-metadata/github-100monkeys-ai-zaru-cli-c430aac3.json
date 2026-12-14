@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-100monkeys-ai-zaru-cli-c430aac3",
+  "links": {
+    "docs": "https://github.com/100monkeys-ai/zaru-cli/blob/dbe708166fe9f62c349f2d9a48c979617d354d13/README.md",
+    "homepage": "https://myzaru.com/"
+  },
+  "repository": {
+    "databaseId": 1357414766,
+    "defaultBranch": "main",
+    "commit": "dbe708166fe9f62c349f2d9a48c979617d354d13",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:29.227911+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-10-21T09:25:32Z",
+    "sampledAt": "2026-12-09T22:04:29.227911+00:00",
+    "release": null
+  }
+}

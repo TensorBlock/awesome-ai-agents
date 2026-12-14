@@ -1,0 +1,139 @@
+{
+  "id": "github-nikivdev-code-d3370e6f",
+  "name": "nikivdev/code",
+  "description": "Flow's developer CLI exposes a focused `f agents` interface that lists and runs Flow-aware and configured OpenCode/Gen coding agents, with project and task context plus reusable agent-instruction profiles.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 68
+  },
+  "links": {
+    "primary": "https://github.com/nikivdev/code",
+    "repo": "https://github.com/nikivdev/code",
+    "docs": "https://github.com/nikivdev/code/blob/a747e741ae92c09071d0ae946ab48488adcff1ce/readme.md"
+  },
+  "repository": {
+    "databaseId": 53133861,
+    "defaultBranch": "main",
+    "commit": "a747e741ae92c09071d0ae946ab48488adcff1ce",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:25.276041+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "path": "README.md",
+        "blob_sha": "54bb94292e1404cba08bf038ccaa9495eb37637e",
+        "line": 515,
+        "labels": [
+          "Awesome AI Agents",
+          "Task Automation & Workflow Orchestration",
+          "Job Automation Tools"
+        ],
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "path": "README.md",
+        "blob_sha": "54bb94292e1404cba08bf038ccaa9495eb37637e",
+        "line": 429,
+        "labels": [
+          "Awesome AI Agents",
+          "Agent Integration & Deployment Tools",
+          "AI Developer Toolkit"
+        ],
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T02:30:58.703291+00:00",
+    "notes": "README points users to the CLI's AI workflows. Pinned `src/agents.rs` implements the user-facing `f agents` commands, dispatches into Flow-aware and Gen/OpenCode agents, and documents listing, running, prompting and activating rules profiles. The listing is scoped to this actual coding-agent CLI component.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "readme.md",
+        "lines": [
+          83,
+          85,
+          88,
+          90,
+          117
+        ],
+        "url": "https://github.com/nikivdev/code/blob/a747e741ae92c09071d0ae946ab48488adcff1ce/readme.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/agents.rs",
+        "blobSha": "c3997099d3ef858913dc692967e2b53afa746674",
+        "lines": [
+          1,
+          3,
+          4,
+          27,
+          28,
+          30,
+          33,
+          90,
+          94,
+          96,
+          99,
+          100,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          870,
+          871,
+          875,
+          926,
+          927,
+          928,
+          1004,
+          1006,
+          1007
+        ],
+        "url": "https://github.com/nikivdev/code/blob/a747e741ae92c09071d0ae946ab48488adcff1ce/src/agents.rs"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/agent_setup.rs",
+        "blobSha": "1759715c1177bd317c55d8494196644799597599",
+        "lines": [
+          1,
+          10,
+          13,
+          17,
+          107,
+          114,
+          154,
+          161,
+          173,
+          180,
+          189
+        ],
+        "url": "https://github.com/nikivdev/code/blob/a747e741ae92c09071d0ae946ab48488adcff1ce/src/agent_setup.rs"
+      }
+    ],
+    "verificationIndex": 1095,
+    "focusPath": "src/agents.rs"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

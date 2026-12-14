@@ -1,0 +1,226 @@
+[
+  {
+    "slug": "coding--software-development",
+    "file": "coding--software-development.md",
+    "name": "Coding & Software Development",
+    "kind": "agent",
+    "emoji": "💻"
+  },
+  {
+    "slug": "code-review--testing",
+    "file": "code-review--testing.md",
+    "name": "Code Review & Testing Agents",
+    "kind": "agent",
+    "emoji": "🔎"
+  },
+  {
+    "slug": "devops--sre",
+    "file": "devops--sre.md",
+    "name": "DevOps & SRE",
+    "kind": "agent",
+    "emoji": "🛠️"
+  },
+  {
+    "slug": "security-agents",
+    "file": "security-agents.md",
+    "name": "Security Agents",
+    "kind": "agent",
+    "emoji": "🛡️"
+  },
+  {
+    "slug": "browser--web-agents",
+    "file": "browser--web-agents.md",
+    "name": "Browser & Web Agents",
+    "kind": "agent",
+    "emoji": "🌐"
+  },
+  {
+    "slug": "desktop--mobile-agents",
+    "file": "desktop--mobile-agents.md",
+    "name": "Desktop & Mobile Agents",
+    "kind": "agent",
+    "emoji": "🖥️"
+  },
+  {
+    "slug": "research--deep-research",
+    "file": "research--deep-research.md",
+    "name": "Research & Deep Research",
+    "kind": "agent",
+    "emoji": "🔬"
+  },
+  {
+    "slug": "data-analysis--analytics",
+    "file": "data-analysis--analytics.md",
+    "name": "Data Analysis & Analytics",
+    "kind": "agent",
+    "emoji": "📊"
+  },
+  {
+    "slug": "science--ml-research",
+    "file": "science--ml-research.md",
+    "name": "Science & ML Research",
+    "kind": "agent",
+    "emoji": "🧪"
+  },
+  {
+    "slug": "finance--trading",
+    "file": "finance--trading.md",
+    "name": "Finance & Trading",
+    "kind": "agent",
+    "emoji": "💹"
+  },
+  {
+    "slug": "content--media",
+    "file": "content--media.md",
+    "name": "Content & Media",
+    "kind": "agent",
+    "emoji": "🎨"
+  },
+  {
+    "slug": "marketing--sales",
+    "file": "marketing--sales.md",
+    "name": "Marketing & Sales",
+    "kind": "agent",
+    "emoji": "📣"
+  },
+  {
+    "slug": "customer-support",
+    "file": "customer-support.md",
+    "name": "Customer Support",
+    "kind": "agent",
+    "emoji": "🎧"
+  },
+  {
+    "slug": "personal-assistants",
+    "file": "personal-assistants.md",
+    "name": "Personal Assistants",
+    "kind": "agent",
+    "emoji": "👤"
+  },
+  {
+    "slug": "workflow-automation",
+    "file": "workflow-automation.md",
+    "name": "Workflow Automation",
+    "kind": "agent",
+    "emoji": "⚙️"
+  },
+  {
+    "slug": "voice--realtime",
+    "file": "voice--realtime.md",
+    "name": "Voice & Realtime Agents",
+    "kind": "agent",
+    "emoji": "🎙️"
+  },
+  {
+    "slug": "games--simulation",
+    "file": "games--simulation.md",
+    "name": "Games & Simulation",
+    "kind": "agent",
+    "emoji": "🎮"
+  },
+  {
+    "slug": "robotics--embodied",
+    "file": "robotics--embodied.md",
+    "name": "Robotics & Embodied Agents",
+    "kind": "agent",
+    "emoji": "🤖"
+  },
+  {
+    "slug": "healthcare--life-sciences",
+    "file": "healthcare--life-sciences.md",
+    "name": "Healthcare & Life Sciences",
+    "kind": "agent",
+    "emoji": "🏥"
+  },
+  {
+    "slug": "education--learning",
+    "file": "education--learning.md",
+    "name": "Education & Learning",
+    "kind": "agent",
+    "emoji": "📚"
+  },
+  {
+    "slug": "legal--compliance",
+    "file": "legal--compliance.md",
+    "name": "Legal & Compliance",
+    "kind": "agent",
+    "emoji": "⚖️"
+  },
+  {
+    "slug": "general-purpose-agents",
+    "file": "general-purpose-agents.md",
+    "name": "General-Purpose Agents",
+    "kind": "agent",
+    "emoji": "✨"
+  },
+  {
+    "slug": "frameworks--sdks",
+    "file": "frameworks--sdks.md",
+    "name": "Frameworks & SDKs",
+    "kind": "framework",
+    "emoji": "🏗️"
+  },
+  {
+    "slug": "multi-agent-orchestration",
+    "file": "multi-agent-orchestration.md",
+    "name": "Multi-Agent Orchestration",
+    "kind": "framework",
+    "emoji": "🔀"
+  },
+  {
+    "slug": "platforms--builders",
+    "file": "platforms--builders.md",
+    "name": "Platforms & Builders",
+    "kind": "platform",
+    "emoji": "🧱"
+  },
+  {
+    "slug": "memory--context",
+    "file": "memory--context.md",
+    "name": "Memory & Context",
+    "kind": "infrastructure",
+    "emoji": "🧠"
+  },
+  {
+    "slug": "sandboxes--execution",
+    "file": "sandboxes--execution.md",
+    "name": "Sandboxes & Execution",
+    "kind": "infrastructure",
+    "emoji": "📦"
+  },
+  {
+    "slug": "tools--integrations",
+    "file": "tools--integrations.md",
+    "name": "Agent Tools & Integrations",
+    "kind": "infrastructure",
+    "emoji": "🔧"
+  },
+  {
+    "slug": "evaluation--benchmarks",
+    "file": "evaluation--benchmarks.md",
+    "name": "Evaluation & Benchmarks",
+    "kind": "infrastructure",
+    "emoji": "📏"
+  },
+  {
+    "slug": "observability",
+    "file": "observability.md",
+    "name": "Observability",
+    "kind": "infrastructure",
+    "emoji": "📈"
+  },
+  {
+    "slug": "guardrails--safety",
+    "file": "guardrails--safety.md",
+    "name": "Guardrails & Safety",
+    "kind": "infrastructure",
+    "emoji": "🔐"
+  },
+  {
+    "slug": "protocols--interoperability",
+    "file": "protocols--interoperability.md",
+    "name": "Protocols & Interoperability",
+    "kind": "infrastructure",
+    "emoji": "🔗"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-memoket-memoket-kite-82e83d5d",
+  "links": {
+    "docs": "https://github.com/memoket/memoket-kite/blob/1502885a3fde8dd6c58587752eecc66e77ada586/README.md",
+    "homepage": "https://memoket.ai"
+  },
+  "repository": {
+    "databaseId": 1331565713,
+    "defaultBranch": "main",
+    "commit": "1502885a3fde8dd6c58587752eecc66e77ada586",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:35.579204+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      18
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 241,
+    "pushedAt": "2026-12-09T06:48:14Z",
+    "sampledAt": "2026-12-09T22:47:35.579204+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-08-13T08:30:47Z"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-frontierscholar-frontierscholar-cb771e51",
+  "links": {
+    "docs": "https://github.com/FrontierScholar/FrontierScholar/blob/324f20474f604ce8eb2d81f3dcdaa2ac1e0c32b1/README.md",
+    "homepage": "https://frontier-scholar.com/"
+  },
+  "repository": {
+    "databaseId": 1445601942,
+    "defaultBranch": "main",
+    "commit": "324f20474f604ce8eb2d81f3dcdaa2ac1e0c32b1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:37.148686+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 56,
+    "pushedAt": "2026-11-16T09:26:01Z",
+    "sampledAt": "2026-12-09T22:46:37.148686+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-danielxu0208-rsi-eval-a116dd25",
+  "links": {
+    "docs": "https://github.com/Danielxu0208/rsi_eval/blob/740a0fa6b179ceeeb900509e06f7332787e067c7/README.md"
+  },
+  "repository": {
+    "databaseId": 1415560203,
+    "defaultBranch": "main",
+    "commit": "740a0fa6b179ceeeb900509e06f7332787e067c7",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:15.421487+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 471,
+    "pushedAt": "2026-10-30T13:22:18Z",
+    "sampledAt": "2026-12-09T22:46:15.421487+00:00",
+    "release": null
+  }
+}

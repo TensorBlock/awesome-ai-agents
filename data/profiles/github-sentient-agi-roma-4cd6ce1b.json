@@ -1,0 +1,66 @@
+{
+  "id": "github-sentient-agi-roma-4cd6ce1b",
+  "name": "sentient-agi/ROMA",
+  "description": "Recursive-Open-Meta-Agent v0.1 (Beta). A meta-agent framework to build high-performance multi-agent systems.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 233
+  },
+  "links": {
+    "primary": "https://github.com/sentient-agi/ROMA",
+    "repo": "https://github.com/sentient-agi/ROMA",
+    "docs": "https://github.com/sentient-agi/ROMA/blob/a6e3bb4f9e0694375fa627fa4b8bf8cae50592a6/README.md"
+  },
+  "repository": {
+    "databaseId": 982374393,
+    "defaultBranch": "main",
+    "commit": "a6e3bb4f9e0694375fa627fa4b8bf8cae50592a6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:22.070700+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      7,
+      77,
+      82
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5201,
+    "pushedAt": "2026-02-16T21:30:31Z",
+    "sampledAt": "2026-12-09T22:48:22.070700+00:00",
+    "release": {
+      "tagName": "v0.2.0-beta",
+      "publishedAt": "2025-10-22T00:43:44Z"
+    }
+  }
+}

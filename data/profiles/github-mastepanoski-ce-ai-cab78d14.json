@@ -1,0 +1,64 @@
+{
+  "id": "github-mastepanoski-ce-ai-cab78d14",
+  "name": "mastepanoski/ce-ai",
+  "description": "Cross-host operational companion for Compound Engineering across AI coding agents. Fleet version governance, project adoption, agent guardrails, and advisory workflow observation.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 111
+  },
+  "links": {
+    "primary": "https://github.com/mastepanoski/ce-ai",
+    "repo": "https://github.com/mastepanoski/ce-ai",
+    "docs": "https://github.com/mastepanoski/ce-ai/blob/0dc9bc9bb675ed6edfd48b2e2a760cba257dd109/README.md"
+  },
+  "repository": {
+    "databaseId": 1341219133,
+    "defaultBranch": "main",
+    "commit": "0dc9bc9bb675ed6edfd48b2e2a760cba257dd109",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:32.623470+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+guardrails%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent guardrails\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-11-14T20:02:03Z",
+    "sampledAt": "2026-12-09T22:47:32.623470+00:00",
+    "release": {
+      "tagName": "v3.12.0",
+      "publishedAt": "2026-11-14T20:02:20Z"
+    }
+  }
+}

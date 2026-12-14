@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-griptape-ai-griptape-02770953",
+  "links": {
+    "docs": "https://github.com/griptape-ai/griptape/blob/bb7c8c21cc07125197a28ac1c689eb25aa64d1ab/README.md",
+    "homepage": "https://www.griptape.ai"
+  },
+  "repository": {
+    "databaseId": 588992876,
+    "defaultBranch": "main",
+    "commit": "bb7c8c21cc07125197a28ac1c689eb25aa64d1ab",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:45.701927+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2595,
+    "pushedAt": "2026-12-09T01:14:11Z",
+    "sampledAt": "2026-12-09T22:46:45.701927+00:00",
+    "release": {
+      "tagName": "v1.14.0",
+      "publishedAt": "2026-11-30T18:42:16Z"
+    }
+  }
+}

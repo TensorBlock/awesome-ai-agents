@@ -1,0 +1,99 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-filip-michalsky-salesgpt-4e3b53d8",
+  "links": {
+    "docs": "https://github.com/filip-michalsky/SalesGPT/blob/7cd1d4f9fae2a5610fac76e1c0edc38a2fafd388/README.md",
+    "homepage": "https://salesgpt.vercel.app"
+  },
+  "repository": {
+    "databaseId": 632145927,
+    "defaultBranch": "main",
+    "commit": "7cd1d4f9fae2a5610fac76e1c0edc38a2fafd388",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:35.501030+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22sales%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"sales\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "README describes context-aware sales conversations with tools and documents package installation plus a run.py entry. The CLI enables tools and advances sales-agent steps; the sales controller invokes its executor using conversation-stage state. Retain the sales Agent classification.",
+    "evidenceLines": [
+      3,
+      18,
+      37,
+      51
+    ],
+    "reviewedAt": "2026-12-10T01:16:54.120299+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          22,
+          24,
+          25,
+          237,
+          292
+        ],
+        "url": "https://github.com/filip-michalsky/SalesGPT/blob/7cd1d4f9fae2a5610fac76e1c0edc38a2fafd388/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "run.py",
+        "blobSha": "efc677da0a4eb2c394b90bb9aa5c4aaf22c8dd58",
+        "lines": [
+          58,
+          61,
+          90,
+          95
+        ],
+        "url": "https://github.com/filip-michalsky/SalesGPT/blob/7cd1d4f9fae2a5610fac76e1c0edc38a2fafd388/run.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "salesgpt/agents.py",
+        "blobSha": "c4864fd34bdf0762124975c3739209800d11c97c",
+        "lines": [
+          301,
+          302,
+          313,
+          314,
+          327
+        ],
+        "url": "https://github.com/filip-michalsky/SalesGPT/blob/7cd1d4f9fae2a5610fac76e1c0edc38a2fafd388/salesgpt/agents.py"
+      }
+    ],
+    "verificationIndex": 2105
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2839,
+    "pushedAt": "2024-09-17T00:03:26Z",
+    "sampledAt": "2026-12-09T22:46:35.501030+00:00",
+    "release": {
+      "tagName": "v0.1.2",
+      "publishedAt": "2024-03-25T01:48:46Z"
+    }
+  }
+}

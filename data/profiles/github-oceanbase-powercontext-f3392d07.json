@@ -1,0 +1,65 @@
+{
+  "id": "github-oceanbase-powercontext-f3392d07",
+  "name": "oceanbase/powercontext",
+  "description": "A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Traceable, Fine-grained access control, Governed).",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 123
+  },
+  "links": {
+    "primary": "https://github.com/oceanbase/powercontext",
+    "repo": "https://github.com/oceanbase/powercontext",
+    "docs": "https://github.com/oceanbase/powercontext/blob/3adfede585e2bddff1d95d174a2625eba94ef771/README.md",
+    "homepage": "https://powercontext.oceanbase.io"
+  },
+  "repository": {
+    "databaseId": 1093180734,
+    "defaultBranch": "master",
+    "commit": "3adfede585e2bddff1d95d174a2625eba94ef771",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:53.554297+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2086,
+    "pushedAt": "2026-12-09T16:01:29Z",
+    "sampledAt": "2026-12-09T22:47:53.554297+00:00",
+    "release": {
+      "tagName": "powercontext-v1.6.2",
+      "publishedAt": "2026-12-07T15:08:26Z"
+    }
+  }
+}

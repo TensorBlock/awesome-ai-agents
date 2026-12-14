@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tenequm-pond-dadedf10",
+  "links": {
+    "docs": "https://github.com/tenequm/pond/blob/b17bae65670357c04dd5951127eb2697216f9849/README.md",
+    "homepage": "https://pond.locker"
+  },
+  "repository": {
+    "databaseId": 1231878142,
+    "defaultBranch": "main",
+    "commit": "b17bae65670357c04dd5951127eb2697216f9849",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:49.983911+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L270",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 114,
+    "pushedAt": "2026-12-09T21:45:47Z",
+    "sampledAt": "2026-12-09T22:05:49.983911+00:00",
+    "release": {
+      "tagName": "v0.21.1",
+      "publishedAt": "2026-11-23T19:38:47Z"
+    }
+  }
+}

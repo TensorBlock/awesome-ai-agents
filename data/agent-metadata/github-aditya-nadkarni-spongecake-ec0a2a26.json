@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aditya-nadkarni-spongecake-ec0a2a26",
+  "links": {
+    "docs": "https://github.com/aditya-nadkarni/spongecake/blob/5b048d1618c510bc8665db35f1fd097a01a30b83/README.md"
+  },
+  "repository": {
+    "databaseId": 944787249,
+    "defaultBranch": "main",
+    "commit": "5b048d1618c510bc8665db35f1fd097a01a30b83",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.098240+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      36
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 179,
+    "pushedAt": "2025-04-25T22:24:49Z",
+    "sampledAt": "2026-12-09T22:45:36.098240+00:00",
+    "release": null
+  }
+}

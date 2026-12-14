@@ -1,0 +1,61 @@
+{
+  "id": "github-msftlabs-msftlabs-sre-agent-demo-9b389552",
+  "name": "MSFTLabs/msftlabs-sre-agent-demo",
+  "description": "Self Contained Lab for Learning about SRE Agent.",
+  "category": "DevOps & SRE",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/devops--sre.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/MSFTLabs/msftlabs-sre-agent-demo",
+    "repo": "https://github.com/MSFTLabs/msftlabs-sre-agent-demo",
+    "docs": "https://github.com/MSFTLabs/msftlabs-sre-agent-demo/blob/e455f6a9a7a10acf41e7457b50e89311cb61238e/README.md"
+  },
+  "repository": {
+    "databaseId": 1190703411,
+    "defaultBranch": "main",
+    "commit": "e455f6a9a7a10acf41e7457b50e89311cb61238e",
+    "archived": false,
+    "isFork": false,
+    "language": "C#"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:43.369583+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-08-20T14:48:13Z",
+    "sampledAt": "2026-12-09T22:47:43.369583+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-gimlet-ai-tddgpt-808a0b2a",
+  "links": {
+    "docs": "https://github.com/gimlet-ai/tddGPT/blob/98c88187a669886fbb5a03aa81952d84172e1d67/README.md"
+  },
+  "repository": {
+    "databaseId": 672200179,
+    "defaultBranch": "main",
+    "commit": "98c88187a669886fbb5a03aa81952d84172e1d67",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:42.153499+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 143,
+    "pushedAt": "2023-12-06T11:28:43Z",
+    "sampledAt": "2026-12-09T22:46:42.153499+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-edinetdb-dexter-jp-1ca98e26",
+  "name": "edinetdb/dexter-jp",
+  "description": "Autonomous research agent for Japanese stocks that plans, cross-checks EDINET DB and J-Quants data, and writes reports.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 19
+  },
+  "links": {
+    "primary": "https://github.com/edinetdb/dexter-jp",
+    "repo": "https://github.com/edinetdb/dexter-jp",
+    "docs": "https://github.com/edinetdb/dexter-jp/blob/dfb0fd92537a6004c587ee9d70baa8a4aad89a88/README.md",
+    "homepage": "https://edinetdb.jp"
+  },
+  "repository": {
+    "databaseId": 1192710260,
+    "defaultBranch": "main",
+    "commit": "dfb0fd92537a6004c587ee9d70baa8a4aad89a88",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.269828+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L199",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 318,
+    "pushedAt": "2026-10-08T23:11:37Z",
+    "sampledAt": "2026-12-09T22:04:52.269828+00:00",
+    "release": {
+      "tagName": "v1.1.0-jp",
+      "publishedAt": "2026-09-23T08:48:48Z"
+    }
+  }
+}

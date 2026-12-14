@@ -1,0 +1,64 @@
+{
+  "id": "github-1996fanrui-agents-sandbox-3da38c3a",
+  "name": "1996fanrui/agents-sandbox",
+  "description": "Run AI agents(Claude Code, Codex, OpenClaw, etc.) with Full Power in Isolated Local Sandbox. Zero cost, Zero risk to your host.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 7
+  },
+  "links": {
+    "primary": "https://github.com/1996fanrui/agents-sandbox",
+    "repo": "https://github.com/1996fanrui/agents-sandbox",
+    "docs": "https://github.com/1996fanrui/agents-sandbox/blob/f53c0c0413c579962cd2ad2c50e5edd8f9e2494d/README.md",
+    "homepage": "https://agents-sandbox.com"
+  },
+  "repository": {
+    "databaseId": 1189902126,
+    "defaultBranch": "main",
+    "commit": "f53c0c0413c579962cd2ad2c50e5edd8f9e2494d",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.541482+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      34
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 24,
+    "pushedAt": "2026-05-04T00:00:18Z",
+    "sampledAt": "2026-12-09T22:45:32.541482+00:00",
+    "release": {
+      "tagName": "v0.4.3",
+      "publishedAt": "2026-05-04T00:00:19Z"
+    }
+  }
+}

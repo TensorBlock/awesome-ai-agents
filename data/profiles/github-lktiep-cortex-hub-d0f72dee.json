@@ -1,0 +1,67 @@
+{
+  "id": "github-lktiep-cortex-hub-d0f72dee",
+  "name": "lktiep/cortex-hub",
+  "description": "Self-hosted backend giving agents persistent memory, shared knowledge, code search, and quality gates through one MCP endpoint.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 97
+  },
+  "links": {
+    "primary": "https://github.com/lktiep/cortex-hub",
+    "repo": "https://github.com/lktiep/cortex-hub",
+    "docs": "https://github.com/lktiep/cortex-hub/blob/918e04eb8066c891a435bae4f9b93d6b368467e0/README.md",
+    "homepage": "https://hub.jackle.dev"
+  },
+  "repository": {
+    "databaseId": 1185330435,
+    "defaultBranch": "master",
+    "commit": "918e04eb8066c891a435bae4f9b93d6b368467e0",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:25.661427+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      13,
+      14,
+      116,
+      156
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 106,
+    "pushedAt": "2026-11-25T10:49:36Z",
+    "sampledAt": "2026-12-09T22:47:25.661427+00:00",
+    "release": {
+      "tagName": "v1.4.0",
+      "publishedAt": "2026-10-24T08:42:05Z"
+    }
+  }
+}

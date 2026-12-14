@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aporthq-aport-agent-guardrails-83cb5753",
+  "links": {
+    "docs": "https://github.com/aporthq/aport-agent-guardrails/blob/10d3e370845e3fe9c537bffd20b3b0377ccdc158/README.md",
+    "homepage": "https://aport.io/frameworks"
+  },
+  "repository": {
+    "databaseId": 1158144354,
+    "defaultBranch": "main",
+    "commit": "10d3e370845e3fe9c537bffd20b3b0377ccdc158",
+    "archived": false,
+    "isFork": false,
+    "language": "Shell"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.824582+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L147",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+guardrails%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent guardrails\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 30,
+    "pushedAt": "2026-12-04T03:04:46Z",
+    "sampledAt": "2026-12-09T22:04:36.824582+00:00",
+    "release": {
+      "tagName": "v1.0.36",
+      "publishedAt": "2026-10-02T13:00:46Z"
+    }
+  }
+}

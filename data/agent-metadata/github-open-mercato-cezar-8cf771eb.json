@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-open-mercato-cezar-8cf771eb",
+  "links": {
+    "docs": "https://github.com/open-mercato/cezar/blob/215538b00dfaef950f8ea42306d958965bd9c904/README.md",
+    "homepage": "https://cezar.run"
+  },
+  "repository": {
+    "databaseId": 1243317327,
+    "defaultBranch": "main",
+    "commit": "215538b00dfaef950f8ea42306d958965bd9c904",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:54.197985+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      25,
+      26,
+      62
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1235,
+    "pushedAt": "2026-12-09T15:11:30Z",
+    "sampledAt": "2026-12-09T22:47:54.197985+00:00",
+    "release": {
+      "tagName": "v0.20.0",
+      "publishedAt": "2026-11-15T06:26:26Z"
+    }
+  }
+}

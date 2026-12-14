@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-supermemoryai-preprint-16358654",
+  "links": {
+    "docs": "https://github.com/supermemoryai/preprint/blob/b2e06f1a36d365deab81c5611f87da0fa4f60c19/README.md"
+  },
+  "repository": {
+    "databaseId": 1249519439,
+    "defaultBranch": "main",
+    "commit": "b2e06f1a36d365deab81c5611f87da0fa4f60c19",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:33.715716+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      7,
+      64
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 29,
+    "pushedAt": "2026-12-09T01:03:17Z",
+    "sampledAt": "2026-12-09T22:48:33.715716+00:00",
+    "release": {
+      "tagName": "v0.1.2",
+      "publishedAt": "2026-05-26T02:01:41Z"
+    }
+  }
+}

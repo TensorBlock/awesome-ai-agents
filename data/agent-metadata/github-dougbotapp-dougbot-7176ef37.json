@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dougbotapp-dougbot-7176ef37",
+  "links": {
+    "docs": "https://github.com/DougBotAPP/DougBot/blob/92a56f8731d39edab73fee9d56077c698d4799e7/README.md",
+    "homepage": "https://dougbot.app"
+  },
+  "repository": {
+    "databaseId": 1468279699,
+    "defaultBranch": "main",
+    "commit": "92a56f8731d39edab73fee9d56077c698d4799e7",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:23.028163+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 63,
+    "pushedAt": "2026-12-09T22:32:26Z",
+    "sampledAt": "2026-12-09T22:46:23.028163+00:00",
+    "release": {
+      "tagName": "dougbot-desktop-v0.8.34",
+      "publishedAt": "2026-12-09T17:46:22Z"
+    }
+  }
+}

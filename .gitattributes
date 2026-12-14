@@ -1,0 +1,2 @@
+# Keep verified snapshot bytes unchanged across platforms and checkouts.
+* -text

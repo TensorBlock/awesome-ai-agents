@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-blackmoden-trading-agents-java-78f75371",
+  "links": {
+    "docs": "https://github.com/BlackmodeN/trading-agents-java/blob/1a13d92b9d00b81a4461618f4b90754cb70ed429/README.md"
+  },
+  "repository": {
+    "databaseId": 135266049,
+    "defaultBranch": "master",
+    "commit": "1a13d92b9d00b81a4461618f4b90754cb70ed429",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:40.730316+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L248",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 284,
+    "pushedAt": "2026-07-29T14:53:59Z",
+    "sampledAt": "2026-12-09T22:04:40.730316+00:00",
+    "release": null
+  }
+}

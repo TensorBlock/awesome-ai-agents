@@ -1,0 +1,64 @@
+{
+  "id": "github-ariestar-sivtr-ffe8a137",
+  "name": "Ariestar/sivtr",
+  "description": "Local archive turning terminal output and AI agent sessions into searchable memory, exposed to agents through MCP tools.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 21
+  },
+  "links": {
+    "primary": "https://github.com/Ariestar/sivtr",
+    "repo": "https://github.com/Ariestar/sivtr",
+    "docs": "https://github.com/Ariestar/sivtr/blob/1998f295dfb3b8bcd2f3b1c704f2655a9a3eba3a/README.md",
+    "homepage": "https://sivtr.pages.dev/"
+  },
+  "repository": {
+    "databaseId": 1215961903,
+    "defaultBranch": "main",
+    "commit": "1998f295dfb3b8bcd2f3b1c704f2655a9a3eba3a",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.396099+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      56
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 261,
+    "pushedAt": "2026-12-09T09:24:15Z",
+    "sampledAt": "2026-12-09T22:45:49.396099+00:00",
+    "release": {
+      "tagName": "v0.13.0",
+      "publishedAt": "2026-12-04T08:23:31Z"
+    }
+  }
+}

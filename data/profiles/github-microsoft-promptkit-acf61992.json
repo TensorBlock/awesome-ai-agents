@@ -1,0 +1,66 @@
+{
+  "id": "github-microsoft-promptkit-acf61992",
+  "name": "microsoft/PromptKit",
+  "description": "Composable, version-controlled prompt library of personas, reasoning protocols, output formats and task templates.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 115
+  },
+  "links": {
+    "primary": "https://github.com/microsoft/PromptKit",
+    "repo": "https://github.com/microsoft/PromptKit",
+    "docs": "https://github.com/microsoft/PromptKit/blob/074dc8dc51e08f0f9890c652a9d0b17584f7ef41/README.md"
+  },
+  "repository": {
+    "databaseId": 1185570110,
+    "defaultBranch": "main",
+    "commit": "074dc8dc51e08f0f9890c652a9d0b17584f7ef41",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:36.564502+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      14,
+      75,
+      59,
+      60
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 119,
+    "pushedAt": "2026-10-28T23:24:27Z",
+    "sampledAt": "2026-12-09T22:47:36.564502+00:00",
+    "release": {
+      "tagName": "v0.6.1",
+      "publishedAt": "2026-04-07T01:46:10Z"
+    }
+  }
+}

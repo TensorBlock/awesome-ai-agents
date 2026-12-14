@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-guardana-guardana-202de1ad",
+  "links": {
+    "docs": "https://github.com/guardana/guardana/blob/3114ee6a74cc017fe695a274db66f4804d9fba86/README.md",
+    "homepage": "https://guardana.dev"
+  },
+  "repository": {
+    "databaseId": 1304960085,
+    "defaultBranch": "main",
+    "commit": "3114ee6a74cc017fe695a274db66f4804d9fba86",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:45.333339+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      89
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 239,
+    "pushedAt": "2026-12-08T19:56:16Z",
+    "sampledAt": "2026-12-09T22:46:45.333339+00:00",
+    "release": {
+      "tagName": "v1.6.1",
+      "publishedAt": "2026-12-08T20:07:27Z"
+    }
+  }
+}

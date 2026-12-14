@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-srpadmanabhuni-agentest-07a109e2",
+  "links": {
+    "docs": "https://github.com/srpadmanabhuni/agentest/blob/74a1c45f218b27f561d21270bd65f553d04e3ac0/README.md",
+    "homepage": "https://srpadmanabhuni.github.io/agentest/"
+  },
+  "repository": {
+    "databaseId": 1431300415,
+    "defaultBranch": "main",
+    "commit": "74a1c45f218b27f561d21270bd65f553d04e3ac0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:46.462575+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 71,
+    "pushedAt": "2026-12-09T15:38:10Z",
+    "sampledAt": "2026-12-09T22:05:46.462575+00:00",
+    "release": {
+      "tagName": "v3.9.0",
+      "publishedAt": "2026-12-06T05:05:07Z"
+    }
+  }
+}

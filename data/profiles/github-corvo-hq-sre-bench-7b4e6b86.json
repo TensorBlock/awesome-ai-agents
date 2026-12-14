@@ -1,0 +1,60 @@
+{
+  "id": "github-corvo-hq-sre-bench-7b4e6b86",
+  "name": "Corvo-hq/sre-bench",
+  "description": "Live-fault benchmark for AI SRE agents on a multi-hop microservice system.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 49
+  },
+  "links": {
+    "primary": "https://github.com/Corvo-hq/sre-bench",
+    "repo": "https://github.com/Corvo-hq/sre-bench",
+    "docs": "https://github.com/Corvo-hq/sre-bench/blob/6d3189bdc059dc812d687af596ceea007b48bea2/README.md"
+  },
+  "repository": {
+    "databaseId": 1483941580,
+    "defaultBranch": "main",
+    "commit": "6d3189bdc059dc812d687af596ceea007b48bea2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:12.347391+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      43
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-07T10:45:42Z",
+    "sampledAt": "2026-12-09T22:46:12.347391+00:00",
+    "release": null
+  }
+}

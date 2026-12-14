@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-googlecloudplatform-bigquery-agent-analytics-sdk-923a484b",
+  "links": {
+    "docs": "https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK/blob/b468d53910df640aacc24adcf36bdc8645b36a0e/README.md",
+    "homepage": "https://adk.dev/integrations/bigquery-agent-analytics/"
+  },
+  "repository": {
+    "databaseId": 1206373064,
+    "defaultBranch": "main",
+    "commit": "b468d53910df640aacc24adcf36bdc8645b36a0e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:46.113450+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 74,
+    "pushedAt": "2026-12-09T16:07:34Z",
+    "sampledAt": "2026-12-09T22:46:46.113450+00:00",
+    "release": {
+      "tagName": "v0.8.0",
+      "publishedAt": "2026-12-03T09:20:01Z"
+    }
+  }
+}

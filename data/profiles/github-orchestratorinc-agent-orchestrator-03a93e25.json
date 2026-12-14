@@ -1,0 +1,81 @@
+{
+  "id": "github-orchestratorinc-agent-orchestrator-03a93e25",
+  "name": "OrchestratorInc/agent-orchestrator",
+  "description": "Local desktop workspace giving each task its own agent, branch and worktree, following changes through CI, review and merge.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 236
+  },
+  "links": {
+    "primary": "https://github.com/OrchestratorInc/agent-orchestrator",
+    "repo": "https://github.com/OrchestratorInc/agent-orchestrator",
+    "docs": "https://github.com/OrchestratorInc/agent-orchestrator/blob/4a52a5ff8d4d2735e55abd10e39476cc9ae5f469/README.md",
+    "homepage": "https://orchestrator.inc"
+  },
+  "repository": {
+    "databaseId": 1156994049,
+    "defaultBranch": "main",
+    "commit": "4a52a5ff8d4d2735e55abd10e39476cc9ae5f469",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:29.625117+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L186",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/README.md#L113",
+        "sourceBlobSha": "22c92fe39fcb0ea3e8eedf682d8a48e0160d7732"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L60",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent舰队桌面工作区"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15701,
+    "pushedAt": "2026-12-09T22:00:04Z",
+    "sampledAt": "2026-12-09T22:05:29.625117+00:00",
+    "release": {
+      "tagName": "v0.15.10",
+      "publishedAt": "2026-12-06T15:01:46Z"
+    }
+  }
+}

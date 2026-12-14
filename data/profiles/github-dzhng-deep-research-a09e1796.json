@@ -1,0 +1,61 @@
+{
+  "id": "github-dzhng-deep-research-a09e1796",
+  "name": "dzhng/deep-research",
+  "description": "Minimal research assistant that iteratively generates search queries and follow-ups with configurable breadth and depth.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 20
+  },
+  "links": {
+    "primary": "https://github.com/dzhng/deep-research",
+    "repo": "https://github.com/dzhng/deep-research",
+    "docs": "https://github.com/dzhng/deep-research/blob/1f8f3e285bbc23e80b98a66a64effab9069f3ad4/README.md"
+  },
+  "repository": {
+    "databaseId": 926861272,
+    "defaultBranch": "main",
+    "commit": "1f8f3e285bbc23e80b98a66a64effab9069f3ad4",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:51.822186+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L287",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19982,
+    "pushedAt": "2026-04-11T23:58:25Z",
+    "sampledAt": "2026-12-09T22:04:51.822186+00:00",
+    "release": null
+  }
+}

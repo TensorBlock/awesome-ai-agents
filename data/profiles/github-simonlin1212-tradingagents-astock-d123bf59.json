@@ -1,0 +1,59 @@
+{
+  "id": "github-simonlin1212-tradingagents-astock-d123bf59",
+  "name": "simonlin1212/TradingAgents-astock",
+  "description": "Research-oriented TradingAgents fork adapted to A-shares across data sources, analyst roles and trading rules.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 49
+  },
+  "links": {
+    "primary": "https://github.com/simonlin1212/TradingAgents-astock",
+    "repo": "https://github.com/simonlin1212/TradingAgents-astock",
+    "docs": "https://github.com/simonlin1212/TradingAgents-astock/blob/3a9171182304e87042743dde245c64922e04ed96/README.md",
+    "homepage": "https://arxiv.org/pdf/2412.20138"
+  },
+  "repository": {
+    "databaseId": 1237174940,
+    "defaultBranch": "main",
+    "commit": "3a9171182304e87042743dde245c64922e04ed96",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.646235+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L238",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4199,
+    "pushedAt": "2026-10-30T23:03:45Z",
+    "sampledAt": "2026-12-09T22:05:43.646235+00:00",
+    "release": {
+      "tagName": "v0.5.22",
+      "publishedAt": "2026-10-30T23:03:48Z"
+    }
+  }
+}

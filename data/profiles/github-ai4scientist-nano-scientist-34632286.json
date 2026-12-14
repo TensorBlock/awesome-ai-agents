@@ -1,0 +1,60 @@
+{
+  "id": "github-ai4scientist-nano-scientist-34632286",
+  "name": "AI4Scientist/nano-scientist",
+  "description": "Produces technical reports with an automated review step and a user-defined budget.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/AI4Scientist/nano-scientist",
+    "repo": "https://github.com/AI4Scientist/nano-scientist",
+    "docs": "https://github.com/AI4Scientist/nano-scientist/blob/7132192f6e0328a65867afc01f071b13be0c5c01/README.md"
+  },
+  "repository": {
+    "databaseId": 897101612,
+    "defaultBranch": "main",
+    "commit": "7132192f6e0328a65867afc01f071b13be0c5c01",
+    "archived": false,
+    "isFork": false,
+    "language": "TeX"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.031696+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 132,
+    "pushedAt": "2026-06-03T22:19:21Z",
+    "sampledAt": "2026-12-09T22:45:40.031696+00:00",
+    "release": null
+  }
+}

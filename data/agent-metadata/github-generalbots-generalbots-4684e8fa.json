@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-generalbots-generalbots-4684e8fa",
+  "links": {
+    "docs": "https://github.com/generalbots/generalbots/blob/45de15e97a9955f1621209b1406df12cca9e7abb/README.md",
+    "homepage": "https://generalbots.org"
+  },
+  "repository": {
+    "databaseId": 129746296,
+    "defaultBranch": "main",
+    "commit": "45de15e97a9955f1621209b1406df12cca9e7abb",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.386924+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      55
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 102,
+    "pushedAt": "2026-12-09T21:33:57Z",
+    "sampledAt": "2026-12-09T22:46:41.386924+00:00",
+    "release": {
+      "tagName": "gblite-v1.1.0",
+      "publishedAt": "2026-12-02T20:30:42Z"
+    }
+  }
+}

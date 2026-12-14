@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-elevenlabs-cli-7bf6e172",
+  "links": {
+    "docs": "https://github.com/elevenlabs/cli/blob/ead96c88e9463d2993fecdb68d0d3d807c0874d5/README.md",
+    "homepage": "https://www.elevenlabs.io"
+  },
+  "repository": {
+    "databaseId": 1080679975,
+    "defaultBranch": "main",
+    "commit": "ead96c88e9463d2993fecdb68d0d3d807c0874d5",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.072724+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      193
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 116,
+    "pushedAt": "2026-12-09T15:56:55Z",
+    "sampledAt": "2026-12-09T22:46:29.072724+00:00",
+    "release": {
+      "tagName": "v1.17.1",
+      "publishedAt": "2026-12-09T15:56:55Z"
+    }
+  }
+}

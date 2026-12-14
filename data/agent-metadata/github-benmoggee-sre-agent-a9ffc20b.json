@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-benmoggee-sre-agent-a9ffc20b",
+  "links": {
+    "docs": "https://github.com/benmoggee/sre-agent/blob/80a561e50a609a8fa8170fc97e7b8eebb79c71b8/README.md"
+  },
+  "repository": {
+    "databaseId": 1174413564,
+    "defaultBranch": "main",
+    "commit": "80a561e50a609a8fa8170fc97e7b8eebb79c71b8",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:57.153679+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      59
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 39,
+    "pushedAt": "2026-03-06T12:19:39Z",
+    "sampledAt": "2026-12-09T22:45:57.153679+00:00",
+    "release": null
+  }
+}

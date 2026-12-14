@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ai4finance-foundation-finrobot-438adb25",
+  "links": {
+    "docs": "https://github.com/AI4Finance-Foundation/FinRobot/blob/bfb851af2d50aec9f7828ce23655b25b523fe5fe/README.md",
+    "homepage": "https://finrobot.ai"
+  },
+  "repository": {
+    "databaseId": 763842651,
+    "defaultBranch": "master",
+    "commit": "bfb851af2d50aec9f7828ce23655b25b523fe5fe",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:32.968751+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L186",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      },
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L303",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      },
+      {
+        "repository": "Damitoyinbo/open-source-ai-agents-directory",
+        "url": "https://github.com/Damitoyinbo/open-source-ai-agents-directory/blob/main/README.md#L64",
+        "sourceBlobSha": "f539a30c926e1d7066db3b9b25593f08d525e26a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8558,
+    "pushedAt": "2026-12-08T11:20:26Z",
+    "sampledAt": "2026-12-09T22:04:32.968751+00:00",
+    "release": {
+      "tagName": "desktop-v0.1.0",
+      "publishedAt": "2026-07-07T07:49:05Z"
+    }
+  }
+}

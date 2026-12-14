@@ -1,0 +1,70 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kmeanskaran-nyaynidhi-8a93751d",
+  "links": {
+    "docs": "https://github.com/kmeanskaran/nyaynidhi/blob/8a84eefc0ddbf1bdcc051e8612f210985e1fea8f/README.md"
+  },
+  "repository": {
+    "databaseId": 799108127,
+    "defaultBranch": "main",
+    "commit": "8a84eefc0ddbf1bdcc051e8612f210985e1fea8f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:15.082715+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "legal"
+        ],
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:22.299936+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.288245+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: AI Agent who advices your legal queries with the help of BNS, Juvenile, and many other sections. Helps user in legal matters, assist legal…",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/kmeanskaran/nyaynidhi/blob/8a84eefc0ddbf1bdcc051e8612f210985e1fea8f/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/agents_utils/agents.py",
+        "blobSha": "46ba5392aad7c77d7e07f6dd21f8aa3c3a79c29e",
+        "lines": [
+          105,
+          110
+        ],
+        "url": "https://github.com/kmeanskaran/nyaynidhi/blob/8a84eefc0ddbf1bdcc051e8612f210985e1fea8f/src/agents_utils/agents.py"
+      }
+    ],
+    "verificationIndex": 662
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

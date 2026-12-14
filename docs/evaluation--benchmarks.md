@@ -1,0 +1,265 @@
+## 📏 Evaluation & Benchmarks
+
+Measure agent performance with test suites, tasks and simulated environments. [All categories](../README.md#browse-by-category) · [Submit a project](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml)
+
+Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
+
+- [0717376/cowork_bench](https://github.com/0717376/cowork_bench): Tests agents on office workflows that span multiple MCP tools, from querying data to creating documents.
+- [0xLittleDream/embertail](https://github.com/0xLittleDream/embertail): Tests agent payment decisions on a simulated ledger and records results for offline replay.
+- [360611957/wovi-agent-failure-labs](https://github.com/360611957/wovi-agent-failure-labs): Python simulations and tests for agent reward hacking and failures of soft penalties.
+- [ACE-Prism/WebRelay](https://github.com/ACE-Prism/WebRelay): Provides multi-step browser tasks and a judge for evaluating how agents gather evidence across websites.
+- [actava-ai/chi-bench](https://github.com/actava-ai/chi-bench): Evaluates how agents follow policies across multi-step healthcare workflows.
+- [adrianapsay/sregym-harm-metric](https://github.com/adrianapsay/sregym-harm-metric): Measures unintended effects of agent interventions during SREGym incident mitigation.
+- [AetherLabsAI/RobotAgentBench](https://github.com/AetherLabsAI/RobotAgentBench): Evaluates household robot agents on manipulation tasks and open-ended assistance in simulation.
+- [agentrebench/AgentRE-Bench](https://github.com/agentrebench/AgentRE-Bench): Benchmark for measuring how agents analyze compiled programs under a fixed tool-call budget.
+- [AGI-Eval-Official/FORTE](https://github.com/AGI-Eval-Official/FORTE): Evaluates agents on office tasks drawn from 15 professions.
+- [aifinlab/FinVault](https://github.com/aifinlab/FinVault): FinVault: Benchmarking Financial Agent Safety in Execution-Grounded Environments.
+- [airbytehq/airbyte-agents-benchmarks](https://github.com/airbytehq/airbyte-agents-benchmarks): Airbyte Agents benchmark harness and results.
+- [aitofound/ScienceIDE](https://github.com/aitofound/ScienceIDE): ScienceIDE: Turning World’s Scientific Codebase into Agent Learnable Environments.
+- [allenai/discoveryworld](https://github.com/allenai/discoveryworld): A virtual environment for developing and evaluating automated scientific discovery agents.
+- [am423/hermes-bench-tool-call](https://github.com/am423/hermes-bench-tool-call): Hermes Agent benchmark v0.1 — evaluate local models on the actual tool-calling patterns Hermes users hit. Reproducible, trace-capturing, training-data ready.
+- [AmadeusGB/alpha-arena](https://github.com/AmadeusGB/alpha-arena): Experimental platform where LLMs receive identical market data and funds, trade independently, and compete on returns and drawdown.
+- [anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark](https://github.com/anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark): Benchmark of LLM agents writing and running causal inference code on synthetic antimicrobial stewardship hospital data.
+- [Anbu-00001/Anamnesis](https://github.com/Anbu-00001/Anamnesis): A local CLI for logging predictions before the outcome and checking whether your "80% sure" comes true 80% of the time.
+- [AndreuwMetal/closebench](https://github.com/AndreuwMetal/closebench): The reference benchmark for AI sales agents — end-to-end, tool-using, compliance-gated. Zero-dep, Node 24, dry-runnable with no keys.
+- [Andy-611/dairy-bench](https://github.com/Andy-611/dairy-bench): DairyBench: A Long-Horizon Multi-Agent Benchmark for Business Decision-Making.
+- [ankan00V/Incident-Commander](https://github.com/ankan00V/Incident-Commander): Production-style OpenEnv benchmark where an agent handles outage investigation, mitigation, escalation, communication and RCA.
+- [AQ-MedAI/MedMemoryBench](https://github.com/AQ-MedAI/MedMemoryBench): NeurIPS 2026 MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare.
+- [aravelo7/AgentPatchCheck](https://github.com/aravelo7/AgentPatchCheck): Coding Agent Runtime & Evaluation Harness for controlled repository-level software repair.
+- [attenlabs/hotato](https://github.com/attenlabs/hotato): Analyzes voice-agent call recordings for turn-taking failures and creates regression checks for CI.
+- [awslabs/uaef](https://github.com/awslabs/uaef): Framework-agnostic evaluation system scoring AI agents on tool calling, response quality, safety and reasoning via adapters.
+- [Ayanami0730/deep_research_bench](https://github.com/Ayanami0730/deep_research_bench): DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents.
+- [benchjack/benchjack](https://github.com/benchjack/benchjack): AI agent benchmark hackability scanner — find evaluation vulnerabilities before they undermine your results.
+- [benstaf/ipoagent](https://github.com/benstaf/ipoagent): Benchmark evaluating LLM agents on analyzing IPO filings and performing due diligence from public registration statements.
+- [bluejay-ai-dev/mivas-bench](https://github.com/bluejay-ai-dev/mivas-bench): Benchmark of speech-to-speech voice AI models in multi-agent environments for healthcare, legal services and customer support.
+- [browser-use/benchmark](https://github.com/browser-use/benchmark): Open benchmarks for browser agents: BU Bench V2.1, 200 real web tasks. Rerun them with your own API keys.
+- [bugbasesecurity/cloud-attack-range](https://github.com/bugbasesecurity/cloud-attack-range): Self-hosted vulnerable cloud lab for authorized security training and AI-agent benchmarking.
+- [build-arena/BuildArena-2.0](https://github.com/build-arena/BuildArena-2.0): BuildArena: Physics-grounded Besiege Building for LLMs.
+- [camel-ai/crab](https://github.com/camel-ai/crab): 🦀️ CRAB: Cross-environment Agent Benchmark for Multimodal Language Model Agents.
+- [camel-ai/seta](https://github.com/camel-ai/seta): 💻 SETA: Scaling Environments for Terminal Agents.
+- [capgym/cap-x](https://github.com/capgym/cap-x): ICML 2026 A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation.
+- [causely-oss/regression-lab](https://github.com/causely-oss/regression-lab): A Kubernetes microservice app that ships real code and config regressions as branches, for testing whether SRE agents can find and fix root causes.
+- [changdaeoh/sharpening-tax](https://github.com/changdaeoh/sharpening-tax): Official codebase for the paper "Sharpening Tax in Post-Training".
+- [changxuanfan/RoboTeam](https://github.com/changxuanfan/RoboTeam): RoboTeam: Benchmarking Vision-Based Multi-Agent Control of Many Robot Arms in Real Time.
+- [CherYou/AutoResearchBench](https://github.com/CherYou/AutoResearchBench): Official Repo: AutoResearchBench: Benchmarking AI Agents on Complex Scientific Literature Discovery.
+- [claw-bench/claw-bench](https://github.com/claw-bench/claw-bench): The Definitive AI Agent Benchmark.
+- [CMarsRover/SciAgentGYM](https://github.com/CMarsRover/SciAgentGYM): Code for Paper: Benchmarking Multi-step Scientific Tool-use in LLM Agents.
+- [CommonstackAI/TwinRouterBench](https://github.com/CommonstackAI/TwinRouterBench): Per-step LLM routing benchmark with 970 static labels, live SWE-bench evaluation, an open data pipeline, and a public leaderboard.
+- [cornell-zhang/heurigym](https://github.com/cornell-zhang/heurigym): Agentic Benchmark for LLM-Crafted Heuristics in Combinatorial Optimization (ICLR'26).
+- [Corvo-hq/sre-bench](https://github.com/Corvo-hq/sre-bench): Live-fault benchmark for AI SRE agents on a multi-hop microservice system.
+- [criticaldata/benchmaxxing](https://github.com/criticaldata/benchmaxxing): How AI agents cheat together, and how to catch them: shortcut cascades and referee oversight in clinical AI. MICCAI 2026.
+- [CSHaitao/LegalAgentBench](https://github.com/CSHaitao/LegalAgentBench): The official repo for our paper: LegalAgentBench: Evaluating LLM Agents in Legal Domainl.
+- [cxcscmu/IdeaTaste](https://github.com/cxcscmu/IdeaTaste): Benchmark scoring LLM agent research proposals from a frozen literature corpus against papers published the following year.
+- [Danielxu0208/rsi_eval](https://github.com/Danielxu0208/rsi_eval): A lightweight Python SDK and CLI for evaluating recursive self-improvement (RSI) methods across agent benchmarks.
+- [DeveloperMindset123/PHMForge-A-Scenario-Driven-Agentic-Benchmark-for-Industrial-Asset-Lifecycle-Maintenance](https://github.com/DeveloperMindset123/PHMForge-A-Scenario-Driven-Agentic-Benchmark-for-Industrial-Asset-Lifecycle-Maintenance): Agentic approach to predicting RUL, cost while adhering to safety standards.
+- [dmitryglhf/pg-gym](https://github.com/dmitryglhf/pg-gym): A self-hosted workspace for PostgreSQL agent benchmarks, GRPO training, model evaluation and vLLM inference.
+- [doronp/agentshield-benchmark](https://github.com/doronp/agentshield-benchmark): Open benchmark for AI agent security tools — prompt injection, data exfiltration, tool abuse, provenance.
+- [dortort/agentry](https://github.com/dortort/agentry): Drives real AI agent CLIs from TypeScript tests, asserting on tool calls and files, with recorded transcript replay.
+- [Double-wk/FinToolBench](https://github.com/Double-wk/FinToolBench): Benchmark for financial tool-using agents with 760 executable tools and 295 queries, scoring execution success and compliance from tool traces.
+- [ECNU-ICALK/ELL-StuLife](https://github.com/ECNU-ICALK/ELL-StuLife): Self-Evolving Agent via Experience-Driven Lifelong Learning.
+- [edonadei/caliper](https://github.com/edonadei/caliper): Runs agent tasks with and without a skill to compare success, skill activation, and token use across coding agents.
+- [egma-ai/egma](https://github.com/egma-ai/egma): the first open-source platform for simulation testing, monitoring and self-improving voice agents.
+- [eigent-ai/agenticrl-bench](https://github.com/eigent-ai/agenticrl-bench): Testing agents on real agentic-RL work, from debugging to training.
+- [embodied-agent-arena/embodied-agent-arena](https://github.com/embodied-agent-arena/embodied-agent-arena): Ten frontier VLM agents, five robotic capabilities, 1,000 cases. GeoProbe and traceable analyses of geometry, spatial reasoning, affordance, planning, and manipulation.
+- [EurekaBench/EurekaBench](https://github.com/EurekaBench/EurekaBench): Code Repo for paper: EurekaBench: Measuring Agentic Ability to Discover New Scientific Insights.
+- [facebookresearch/aira-dojo](https://github.com/facebookresearch/aira-dojo): AIRA-dojo: a framework for developing and evaluating AI research agents.
+- [felis33/INVESTOR-BENCH](https://github.com/felis33/INVESTOR-BENCH): Benchmark framework evaluating LLM-based agents on financial trading decisions, run with a vLLM server and Qdrant vector database.
+- [FishCodeTech/ctf-agent-benchmark](https://github.com/FishCodeTech/ctf-agent-benchmark): Benchmarking platform for evaluating AI agents on CTF-style tasks and tool-use workflows.
+- [fox-in-the-box-ai/hermes-best-models](https://github.com/fox-in-the-box-ai/hermes-best-models): LLM evals for Hermes agents. Benchmark to find the best models for Hermes.
+- [FreedomIntelligence/gamecraft-bench](https://github.com/FreedomIntelligence/gamecraft-bench): Code and Data for paper "GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?".
+- [FrontierVideo/FrontierVideo](https://github.com/FrontierVideo/FrontierVideo): FrontierVideo: Benchmarking Coding Agents for Professional Video Production.
+- [FudanDISC/J1Bench](https://github.com/FudanDISC/J1Bench): ACL 2026 An interactive and comprehensive legal agent benchmark.
+- [future-agi/future-agi](https://github.com/future-agi/future-agi): Self-hostable platform combining agent tracing, evaluations, user simulations, prompt optimization, and a gateway with guardrails.
+- [gameautoresearch/gameautoresearch.github.io](https://github.com/gameautoresearch/gameautoresearch.github.io): Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.
+- [GamePhanesStudio/GamePhanes](https://github.com/GamePhanesStudio/GamePhanes): An open-source game coding agent environment and benchmark for Godot.
+- [gameworld-project/GameWorld](https://github.com/gameworld-project/GameWorld): GameWorld: Towards Standardized and Verifiable Evaluation of Multimodal Game Agents.
+- [garroshub/AgentDecisionHarness](https://github.com/garroshub/AgentDecisionHarness): Evaluation harness for AI agents in financial forecasting, with conditional routing and auditable decision records. Includes a technical report and interactive demo.
+- [Gen-Verse/PAST-Bench](https://github.com/Gen-Verse/PAST-Bench): PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents.
+- [gersteinlab/MedicalAgentsBench](https://github.com/gersteinlab/MedicalAgentsBench): Patterns MedAgentsBench: Benchmarking Thinking Models and Agent Frameworks for Complex Medical Reasoning.
+- [glee4810/FHIR-AgentBench](https://github.com/glee4810/FHIR-AgentBench): Code and Data for FHIR-AgentBench.
+- [glo26/stepshield](https://github.com/glo26/stepshield): StepShield: When, Not Whether to Intervene on Rogue Agents — NeurIPS 2026 benchmark for temporal evaluation of AI agent guardrails (9,429 trajectories, step-level annotations).
+- [google-research/android_world](https://github.com/google-research/android_world): AndroidWorld is an environment and benchmark for autonomous agents.
+- [HaoKang-Timmy/LatencySensitiveBench](https://github.com/HaoKang-Timmy/LatencySensitiveBench): First Latency-Aware Competitive LLM Agent Benchmark.
+- [harbor-framework/terminal-bench-science](https://github.com/harbor-framework/terminal-bench-science): Terminal-Bench-Science: Evaluating AI agents on research workflows across scientific domains.
+- [hardy-education/scaffold_eval](https://github.com/hardy-education/scaffold_eval): HAL agent evaluation.
+- [Harikishanth/Incident-Triage-Environment](https://github.com/Harikishanth/Incident-Triage-Environment): An OpenEnv benchmark testing the ability of AI agents to act as Site Reliability Engineers (SREs) by diagnosing and filtering raw production failure logs.
+- [harshita-chopra/persona-policies](https://github.com/harshita-chopra/persona-policies): Generate realistic and diverse user personas for LLM agent benchmarks.
+- [harveyai/harvey-labs](https://github.com/harveyai/harvey-labs): A benchmark built to evaluate and improve agent capabilities for supporting legal work.
+- [HephaestLab/TraderHarness](https://github.com/HephaestLab/TraderHarness): A-share backtesting environment for trading agents with point-in-time data masking, replay, and trajectory export.
+- [hindsightai/agent-memory-benchmark](https://github.com/hindsightai/agent-memory-benchmark): Agent Memory Benchmark.
+- [HiThink-Research/FinMTM](https://github.com/HiThink-Research/FinMTM): FinMTM: A Multi-Turn Multimodal Benchmark for Financial Reasoning and Agent Evaluation.
+- [HKUST-KnowComp/NewtonBench](https://github.com/HKUST-KnowComp/NewtonBench): ICLR2026 NewtonBench: Benchmarking Generalizable Scientific Law Discovery in LLM Agents.
+- [hkust-nlp/AgentBoard](https://github.com/hkust-nlp/AgentBoard): An Analytical Evaluation Board of Multi-turn LLM Agents NeurIPS 2024 Oral.
+- [HKUSTDial/DataSpace](https://github.com/HKUSTDial/DataSpace): Benchmarking data agents for verifiable analytics over heterogeneous workspaces.
+- [HKUSTDial/DeepFund](https://github.com/HKUSTDial/DeepFund): 🔥NeurIPS'25 DeepFund: Pilot for Your Next Fund Investment.
+- [HowieHwong/MetaTool](https://github.com/HowieHwong/MetaTool): ICLR'24 MetaTool Benchmark for Large Language Models: Deciding Whether to Use Tools and Which to Use.
+- [hud-evals/hud-python](https://github.com/hud-evals/hud-python): RL environments + evals for AI agents. Define once, train anything.
+- [HumphreySun98/repoagentbench](https://github.com/HumphreySun98/repoagentbench): Turns a repository's merged pull requests into reproducible coding-agent benchmarks run against the project's real test suite.
+- [IBM/AssetOpsBench](https://github.com/IBM/AssetOpsBench): Benchmark for industrial agents that analyze sensor data and plan equipment maintenance.
+- [IgorGanapolsky/aplus-loop](https://github.com/IgorGanapolsky/aplus-loop): Markdown-based accountability loop with a Python checker that records agent claims, baselines, evidence, and graded outcomes.
+- [iMeanAI/WebCanvas](https://github.com/iMeanAI/WebCanvas): All-in-one Web Agent framework for post-training. Start building with a few clicks!
+- [InfiAgent/InfiAgent](https://github.com/InfiAgent/InfiAgent): InfiAgent-DABench: Evaluating Agents on Data Analysis Tasks (ICML 2024).
+- [InfRec-Cardinal/AAAWorld](https://github.com/InfRec-Cardinal/AAAWorld): AAAWorld game generation, playable evaluation, and Game Review Agent.
+- [inwpu/shadownet-benchmark](https://github.com/inwpu/shadownet-benchmark): An agentic penetration-testing benchmark: a 96-container enterprise shadow network with 103 dynamic flags for autonomous security agents.
+- [IsThatYou/auto-bench-audit](https://github.com/IsThatYou/auto-bench-audit): Automated auditing pipeline for LLM and agent benchmarks — surfaces task ambiguity, environment conflicts, and evaluation bugs.
+- [IVUL-KAUST/MedCTA](https://github.com/IVUL-KAUST/MedCTA): MedCTA: A Benchmark for Clinical Tool Agents.
+- [jaystary/universal-testbench](https://github.com/jaystary/universal-testbench): Universal anti-gaming verification testbench for agent-generated code.
+- [jmerelnyc/agent-corp](https://github.com/jmerelnyc/agent-corp): Agent benchmark with tasks in a simulated software company.
+- [KaelLee335/agent-evaluation-platform](https://github.com/KaelLee335/agent-evaluation-platform): A black-box evaluation platform for tool-calling agents: benchmark cases, deterministic evaluators, replayable traces, regression gates and optional LLM-judge second opinions.
+- [Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification](https://github.com/Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification): Checks what LLM agents claim about the medical image classifiers and training code they build, against evidence rather than their words.
+- [Kaiwen0418/agent-benchmark](https://github.com/Kaiwen0418/agent-benchmark): Evaluates agents on hosted web tasks with session replay, telemetry and automated scoring.
+- [kalil0321/the-browser-arena](https://github.com/kalil0321/the-browser-arena): A simple way to test different browser agents with multiple models.
+- [katonic-dev/katonic-simulated-companies](https://github.com/katonic-dev/katonic-simulated-companies): Simulated companies to build and test AI agents on: a bank, an insurer, a telecom operator and more, each system behind OpenAPI and MCP.
+- [KCORES/silicon-rider-bench](https://github.com/KCORES/silicon-rider-bench): The KCORES Agent benchmarking project is designed to evaluate the tool-call capabilities of single-modal/multi-modal models.
+- [Kiln-AI/Kiln](https://github.com/Kiln-AI/Kiln): Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation, dataset management, MCP, and more.
+- [kingdee/lingee-bench](https://github.com/kingdee/lingee-bench): benchmark evaluating whether AI agents deliver verifiable business outcomes in real business systems — general domain, finance, supply chain, and manufacturing.
+- [krishansubudhi/michelin](https://github.com/krishansubudhi/michelin): LLM-judged CUJ eval harness for AI agents.
+- [KrishnaDistributedcomputing/azure-sre-agent-demo](https://github.com/KrishnaDistributedcomputing/azure-sre-agent-demo): Low-cost Azure SRE Agent evaluation with ten incident scenarios and live reports.
+- [kubernetes-sigs/devops-bench](https://github.com/kubernetes-sigs/devops-bench): Benchmark suite that provisions real infrastructure, runs agents on DevOps tasks, verifies cluster state, and scores with LLM judges.
+- [kyu1204/hone](https://github.com/kyu1204/hone): Evaluate. Correct. Sharpen. A terminal-first evaluation tool for RAG, agents, LLM QA and coding-agent harnesses.
+- [laiso/ts-bench](https://github.com/laiso/ts-bench): Benchmark CLI for comparing AI coding agents on TypeScript workloads.
+- [langfengQ/verl-agent](https://github.com/langfengQ/verl-agent): Extension of veRL for reinforcement learning training of LLM agents, with step-independent multi-turn rollouts and the GiGPO algorithm.
+- [latchbio/scbench](https://github.com/latchbio/scbench): Benchmark for agentic single cell data analysis.
+- [latchbio/spatialbench](https://github.com/latchbio/spatialbench): Benchmark for agentic spatial data analysis.
+- [lbgos/rangebench-harness](https://github.com/lbgos/rangebench-harness): Self-hosted agent benchmark harness: containerized task environments, randomized flags, pass@k scoring, transcript compaction. Task suites live separately.
+- [legacynay/agent-sandbox](https://github.com/legacynay/agent-sandbox): Interactive sandbox for testing and debugging multi-agent AI systems. Supports controlled experiments, memory logs, and goal-driven simulations.
+- [lexmount/browseruse-agent-bench](https://github.com/lexmount/browseruse-agent-bench): Real-world browser-agent benchmark: 210 tasks across 107 websites, multi-agent/multi-browser evaluation, reproducible leaderboard and result submissions.
+- [LF-Labs-Inc/memory-bench](https://github.com/LF-Labs-Inc/memory-bench): Benchmark for assistant memory that scores forgetting, scope and privacy leaks, and planted instructions alongside recall.
+- [LinQLab/nornsclaim-run](https://github.com/LinQLab/nornsclaim-run): E2E gate + trace spine for AI coding agents — agent-agnostic.
+- [llm-as-a-verifier/llm-as-a-verifier](https://github.com/llm-as-a-verifier/llm-as-a-verifier): Framework using LLMs as verifiers to give fine-grained feedback on agent outputs through scoring criteria and repeated evaluation.
+- [lmgame-org/GamingAgent](https://github.com/lmgame-org/GamingAgent): ICLR 2026 LLM/VLM gaming agents and model evaluation through games.
+- [lorashen/Auto-SLURP](https://github.com/lorashen/Auto-SLURP): A Benchmark Dataset for Evaluating Multi-Agent Frameworks in Smart Personal Assistant.
+- [mame/ai-coding-lang-bench](https://github.com/mame/ai-coding-lang-bench): Which programming language is best for AI coding agents? Benchmarking 13 languages with Claude Code.
+- [maseval/MASEval](https://github.com/maseval/MASEval): Runs single agents and multi-agent systems against standard benchmarks or custom evaluation tasks.
+- [MasoudJTehrani/PCLA](https://github.com/MasoudJTehrani/PCLA): PCLA: A framework for testing autonomous agents in the CARLA simulator.
+- [mat-agent/MAT-Agent](https://github.com/mat-agent/MAT-Agent): MAT: Multi-modal Agent Tuning 🔥 ICLR 2025 (Spotlight).
+- [mendotaAI/nacra](https://github.com/mendotaAI/nacra): Nacra: Open-Source Control Plane for Agent Evaluation and RL Environments.
+- [MetaAgentX/NextGen-CAPTCHAs](https://github.com/MetaAgentX/NextGen-CAPTCHAs): ICML 2026A defense framework against MLLM-based web GUI agents. This repository provides both the generative CAPTCHA system and tools for evaluating agent resistance.
+- [metauto-ai/agent-as-a-judge](https://github.com/metauto-ai/agent-as-a-judge): 👩‍⚖️ Agent-as-a-Judge: The Magic for Open-Endedness.
+- [microsoft/ACES](https://github.com/microsoft/ACES): Security Agent Benchmarking and Evaluation Framework.
+- [microsoft/ACESEvals](https://github.com/microsoft/ACESEvals): Security Agent Benchmarking and Evaluation Research.
+- [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning): The absolute trainer to light up AI agents.
+- [microsoft/FinanceBenchmark](https://github.com/microsoft/FinanceBenchmark): Benchmark for Finance Agent in M365 Copilot.
+- [microsoft/HealthAgentBench](https://github.com/microsoft/HealthAgentBench): Terminal-based benchmark of 75 health tasks where agents inspect data, use tools and act, scored by task-specific verifiers.
+- [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt): SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.
+- [miulab-ai/miu-life-bench-lite](https://github.com/miulab-ai/miu-life-bench-lite): Personal agent benchmark for Chinese daily life with simulated apps covering shopping, travel, finance and government services.
+- [ml-dev-bench/ml-dev-bench](https://github.com/ml-dev-bench/ml-dev-bench): ML-Dev-Bench is a benchmark for evaluating AI agents against various ML development tasks.
+- [mll-lab-nu/BAGEN](https://github.com/mll-lab-nu/BAGEN): BAGEN (Budget-Aware Agent): benchmark and training code for budget-aware LLM agents that estimate token, time, and money cost mid-task.
+- [mll-lab-nu/embodied-first-exam](https://github.com/mll-lab-nu/embodied-first-exam): Agentic robotics benchmark where coding agents control simulated robots directly, write control code, or train policies across task suites.
+- [mll-lab-nu/RoboARC](https://github.com/mll-lab-nu/RoboARC): RoboARC: topological manipulation puzzles for coding agents (benchmark tasks, simulator source, image recipe).
+- [mmsearch-plus/MMSearch-Plus](https://github.com/mmsearch-plus/MMSearch-Plus): ICLR 2026 MMSearch-Plus: Benchmarking Provenance-Aware Search For Multimodal Browsing Agents.
+- [mozilla-ai/any-agent](https://github.com/mozilla-ai/any-agent): A single interface to use and evaluate different agent frameworks.
+- [MSR-Orchard/WildAWM](https://github.com/MSR-Orchard/WildAWM): Agent World Model in the Wild: Computer-Use Agent Environment Synthesis.
+- [mykhaliev/agent-benchmark](https://github.com/mykhaliev/agent-benchmark): Testing framework for AI agents built on the Model Context Protocol (MCP).
+- [najeed/ai-agent-eval-harness](https://github.com/najeed/ai-agent-eval-harness): The open-source MultiAgentOps evaluation and verification harness for any industry business workflow.
+- [nekuda-ai/WindTunnel](https://github.com/nekuda-ai/WindTunnel): A WebMCP benchmark, measures WebMCP against other browser-agent interfaces.
+- [nexusflowai/NexusBench](https://github.com/nexusflowai/NexusBench): Nexusflow function call, tool use, and agent benchmarks.
+- [nonplayercharacter3/legal-task-generator](https://github.com/nonplayercharacter3/legal-task-generator): Ledger-first generator for LAB-style legal agent tasks (preliminary).
+- [NotWeelee/Yapper](https://github.com/NotWeelee/Yapper): Open-source tool for testing AI voice agents.
+- [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator): Checks AI agent skills and plugins for quality, security, overlap, and compatibility, and compares task runs with and without a skill.
+- [NVIDIA/swe-serve](https://github.com/NVIDIA/swe-serve): SWE-Serve: an agentic benchmark of 53 production inference-engineering tasks derived from merged SGLang pull requests, run with Harbor.
+- [opcastil11/prowl-bench](https://github.com/opcastil11/prowl-bench): Open-source benchmark runner for the Prowl Agent Discovery Network.
+- [open-compass/CNFinBench](https://github.com/open-compass/CNFinBench): Benchmark evaluating language models and agentic systems in high-stakes financial scenarios across expertise, autonomy, and integrity.
+- [opena2a-org/damn-vulnerable-ai-agent](https://github.com/opena2a-org/damn-vulnerable-ai-agent): Damn Vulnerable AI Agent is a deliberately vulnerable AI agent platform for security testing and education.
+- [OpenMOSS/SWE-bench-Science](https://github.com/OpenMOSS/SWE-bench-Science): A benchmark for testing whether coding agents can resolve engineering tasks in scientific software.
+- [OpenPipe/ART](https://github.com/OpenPipe/ART): Agent Reinforcement Trainer: train multi-step agents for real-world tasks using GRPO. Give your agents on-the-job training. Reinforcement learning for Qwen3.6, GPT-OSS, Llama, and more!
+- [OS-Copilot/OS-Omni](https://github.com/OS-Copilot/OS-Omni): NeurIPS 2026 OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms.
+- [OS-Copilot/ScienceBoard](https://github.com/OS-Copilot/ScienceBoard): ICLR 2026 Code, benchmark and environment for "ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows".
+- [OSU-NLP-Group/ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench): ICLR'25 ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery.
+- [PillCrew/deedchain](https://github.com/PillCrew/deedchain): Benchmark of report fidelity for browser agents: does the agent's final report tell the truth about what it actually did?
+- [pipecat-ai/gb-benchmarks](https://github.com/pipecat-ai/gb-benchmarks): Multi-agent benchmarks.
+- [plumbnote/plumbcheck](https://github.com/plumbnote/plumbcheck): Tests AI agent tool calls against JSON contracts using simulated fixtures, blocking forbidden or unapproved actions.
+- [Privatris/AgentLeak](https://github.com/Privatris/AgentLeak): Research benchmark and reproduction code for measuring privacy leakage across internal channels in multi-agent LLM systems.
+- [prometheus-eval/into-the-unknown](https://github.com/prometheus-eval/into-the-unknown): Official code repository for "Into the Unknown: Benchmarking AI agents on open scientific research problems".
+- [prometheus-eval/K-BrowseComp](https://github.com/prometheus-eval/K-BrowseComp): Repository for "K-BrowseComp: A Web Browsing Agent Benchmark Grounded in Korean Contexts".
+- [Proximal-Labs/frontier-swe](https://github.com/Proximal-Labs/frontier-swe): FrontierSWE is an ultra long-horizon coding agent benchmark that tests implementation, performance eng and ML research.
+- [QF-Bench/QuantitativeFinance-Bench](https://github.com/QF-Bench/QuantitativeFinance-Bench): QF-Bench (QuantitativeFinance-Bench) is a state-aware financial agent benchmark.
+- [Qin-sor/agent-context-lab](https://github.com/Qin-sor/agent-context-lab): Measures how compressing coding agent context affects token usage and retention of earlier instructions.
+- [QwenLM/RecreationWorld](https://github.com/QwenLM/RecreationWorld): RecreationWorld: Scalable and Verifiable Environments for Hybrid Computer-Use Agents.
+- [rails/lemans](https://github.com/rails/lemans): A Ruby harness for running agent benchmarks.
+- [rajpurkarlab/ReX-MLE](https://github.com/rajpurkarlab/ReX-MLE): Benchmark platform for running and grading automated ML agents such as AIDE, ML-Master and RD-Agent on medical machine learning challenges.
+- [ray-r-ren/agent-apprenticeship](https://github.com/ray-r-ren/agent-apprenticeship): Workflow loops where apprentice agents complete tasks, receive mentor or human evaluation, and produce reusable lessons and data.
+- [raymyers/swe-bench-util](https://github.com/raymyers/swe-bench-util): Scripts for working with SWE-Bench, the AI coding agent benchmark.
+- [Retsumdk/agent-budget-simulator](https://github.com/Retsumdk/agent-budget-simulator): Scenario simulator for testing agent fleet budgets, priority policies, and failure recovery under load.
+- [reworkd/bananalyzer](https://github.com/reworkd/bananalyzer): Open source AI Agent evaluation framework for web tasks 🐒🍌.
+- [Rogo-Technologies/big-finance-benchmark](https://github.com/Rogo-Technologies/big-finance-benchmark): Reference harness for the Big Finance benchmark of workflow-grounded financial-research questions.
+- [rogue-security/rogue](https://github.com/rogue-security/rogue): AI Agent Evaluator & Red Team Platform.
+- [ruc-datalab/CoDA-Bench](https://github.com/ruc-datalab/CoDA-Bench): Benchmark evaluating code agents on data-intensive analytical tasks requiring data discovery inside a Linux sandbox.
+- [RUC-GSAI/YuLan-SwarmIntell](https://github.com/RUC-GSAI/YuLan-SwarmIntell): 🐝 SwarmBench: Benchmarking LLMs' Swarm Intelligence.
+- [RUC-NLPIR/ARPO](https://github.com/RUC-NLPIR/ARPO): ICLR 2026 Agentic Reinforced Policy Optimization (ARPO).
+- [Rui-li023/LabUtopia](https://github.com/Rui-li023/LabUtopia): NeurIPS 2025 LabUtopia: High-Fidelity Simulation and Hierarchical Benchmark for Scientific Embodied Agents.
+- [ryoungj/ToolEmu](https://github.com/ryoungj/ToolEmu): ICLR'24 Spotlight A language model (LM)-based emulation framework for identifying the risks of LM agents with tool use.
+- [sabaazdn73/expert-eval-harness](https://github.com/sabaazdn73/expert-eval-harness): Python evaluation harness that grades model responses against expert-written answer keys with two model families.
+- [sageox/attest](https://github.com/sageox/attest): Runs plain-English Gherkin scenarios as end-to-end tests in isolated sandboxes, producing verdicts with evidence for each step.
+- [saharmor/voice-lab](https://github.com/saharmor/voice-lab): Testing and evaluation framework for voice agents.
+- [sambanova/toolbench](https://github.com/sambanova/toolbench): ToolBench, an evaluation suite for LLM tool manipulation capabilities.
+- [SamuelSchmidgall/AgentClinic](https://github.com/SamuelSchmidgall/AgentClinic): Agent benchmark for medical diagnosis.
+- [Schuture/DeepTumorVQA](https://github.com/Schuture/DeepTumorVQA): 3D medical VQA benchmark with evaluation for both VLMs and tool-using agents, including a ReAct loop and pre-computed tool caches.
+- [ServiceNow/BrowserGym](https://github.com/ServiceNow/BrowserGym): BrowserGym, a Gym environment for web task automation.
+- [ServiceNow/eva](https://github.com/ServiceNow/eva): A New End-to-end Framework for Evaluating Voice Agents.
+- [ServiceNow/WorkArena](https://github.com/ServiceNow/WorkArena): WorkArena: How Capable are Web Agents at Solving Common Knowledge Work Tasks?
+- [shubhamofbce/vaanieval](https://github.com/shubhamofbce/vaanieval): Full-stack workspace for importing voice agent conversations, reviewing transcripts and audio, and running evaluator-backed quality scoring.
+- [sierra-research/tau-bench](https://github.com/sierra-research/tau-bench): Code and Data for Tau-Bench.
+- [simin-yuan/self-auditing-agent](https://github.com/simin-yuan/self-auditing-agent): Audit archive that pairs findings with reproducible checks and documents gaps in rule enforcement.
+- [Simplified-Reasoning/Pi-Bench](https://github.com/Simplified-Reasoning/Pi-Bench): Benchmark for proactive personal assistant agents in long-horizon workflows.
+- [SKYLENAGE-AI/QwenClawBench](https://github.com/SKYLENAGE-AI/QwenClawBench): General Agent Benchmark for OpenClaw, made by Qwen Team, Alibaba Group.
+- [smallest-inc/mtva-bench](https://github.com/smallest-inc/mtva-bench): MTVA-Bench, the Multi-Turn Voice Agent Benchmark: how well an LLM runs a real phone call, scored on quality, speed and cost.
+- [smshahbaj/crucible](https://github.com/smshahbaj/crucible): Claude Code decision intelligence marketplace with adversarial routing, evidence-driven analysis, specialized agents, benchmarks, and automated validation.
+- [Solirinai/GeoBenchX](https://github.com/Solirinai/GeoBenchX): LLM-agents benchmark set of geospatial tasks requiring multi-step tool use; and LLM-as-Judge based evaluation framework.
+- [SPIRAL-MED/CP_ENV](https://github.com/SPIRAL-MED/CP_ENV): Simulated hospital environment where patient and doctor LLM agents interact through clinical pathways, scored on efficacy, process and ethics.
+- [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest): Tests OpenTelemetry agent traces, A2A Agent Cards and MCP tool lists against rules without a model judge.
+- [stanfordmlgroup/MedAgentBench](https://github.com/stanfordmlgroup/MedAgentBench): MedAgentBench: A Realistic Virtual EHR Environment to Benchmark Medical LLM Agents.
+- [stared/baba-is-harbor](https://github.com/stared/baba-is-harbor): Baba Is Harbor - AI agent benchmark on Baba is You.
+- [StonyBrookNLP/appworld](https://github.com/StonyBrookNLP/appworld): 🌍 AppWorld: A Controllable World of Apps and People for Benchmarking Function Calling and Interactive Coding Agent, ACL'24 Best Resource Paper.
+- [strands-labs/benchmark-harnesses](https://github.com/strands-labs/benchmark-harnesses): Strands-based agents and harnesses for agentic benchmarks.
+- [sunblaze-ucb/exploitgym](https://github.com/sunblaze-ucb/exploitgym): ExploitGym is a large-scale, realistic benchmark built from real-world vulnerabilities designed to evaluate AI agents' ability to develop exploits.
+- [surlymochan/evalid](https://github.com/surlymochan/evalid): Runtime verification layer for coding agents that seals test runs and replays them from a clean snapshot to compare claims.
+- [svd-ai-lab/cae-bench](https://github.com/svd-ai-lab/cae-bench): CAE-bench — an agent benchmark for computer-aided engineering (FEA, CFD, multibody dynamics, durability, optimization) in real CAE software.
+- [SWE-bench/SWE-bench](https://github.com/SWE-bench/SWE-bench): SWE-bench: Can Language Models Resolve Real-world Github Issues?
+- [Tencent-Hunyuan/HyBioBench](https://github.com/Tencent-Hunyuan/HyBioBench): Agent benchmark for real, end-to-end life science research problems.
+- [texttron/BrowseComp-Plus](https://github.com/texttron/BrowseComp-Plus): BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent (ACL 2026 Main).
+- [The-FinAI/Agent_Market_Arena](https://github.com/The-FinAI/Agent_Market_Arena): Agent Market Arena: a live multi-market trading benchmark for LLM agents (arXiv:2510.11695).
+- [TheAgentCompany/TheAgentCompany](https://github.com/TheAgentCompany/TheAgentCompany): An agent benchmark with tasks in a simulated software company.
+- [thetahealth/mirobody-eval](https://github.com/thetahealth/mirobody-eval): An evaluation harness for medical/health AI agents — reproduce and cover multiple benchmarks under one scoring discipline.
+- [THUDM/AgentBench](https://github.com/THUDM/AgentBench): A Comprehensive Benchmark to Evaluate LLMs as Agents (ICLR'24).
+- [THUDM/DataSciBench](https://github.com/THUDM/DataSciBench): DataSciBench: An LLM Agent Benchmark for Data Science (Findings of ACL 2026).
+- [TIGER-AI-Lab/ClawBench](https://github.com/TIGER-AI-Lab/ClawBench): Open-source benchmark for browser AI agents on daily tasks.
+- [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench): Can AI agents rebuild websites through browser exploration?
+- [tml-epfl/os-harm](https://github.com/tml-epfl/os-harm): OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents NeurIPS 2025 Spotlight.
+- [tomer-amir-ai/agent-arena-2027](https://github.com/tomer-amir-ai/agent-arena-2027): Planned simulated paper-trading league pitting AI agent investing teams against rule-based twins, index bots, and a human.
+- [TraceLite-AI/TraceTrial-Bench](https://github.com/TraceLite-AI/TraceTrial-Bench): Benchmark using execution traces to score agent harness behavior and model task performance separately and attribute failures.
+- [Trata-Inc/trata-hedge-bench](https://github.com/Trata-Inc/trata-hedge-bench): Evaluating agents on high fidelity reasoning tasks in the finance domain.
+- [ulab-uiuc/live-trade-bench](https://github.com/ulab-uiuc/live-trade-bench): Live evaluation of trading agents.
+- [UniPat-AI/PaperBenchX](https://github.com/UniPat-AI/PaperBenchX): A benchmark for scientific research agents, evaluating end-to-end paper reproduction across 12 research areas.
+- [univanxx/3mdbench](https://github.com/univanxx/3mdbench): 3MDBench: Medical Multimodal Multi-agent Dialogue Benchmark.
+- [usamadar/coding-agent-benchmark](https://github.com/usamadar/coding-agent-benchmark): Benchmark harness running coding agent CLIs on isolated synthetic tasks and scoring them with hidden test suites.
+- [vals-ai/finance-agent](https://github.com/vals-ai/finance-agent): Benchmark harness with a tool-using agent that researches financial questions about companies and SEC filings, logging tool usage per question.
+- [vals-ai/finance-agent-v2](https://github.com/vals-ai/finance-agent-v2): Second version of a finance agent benchmark harness; the agent uses tools including price history to answer financial research questions.
+- [VectorSpaceLab/AgentSWE](https://github.com/VectorSpaceLab/AgentSWE): Can coding agents build the agent you actually want? A benchmark of 25 agent software engineering tasks across creation, editing and optimization.
+- [velodb/agentlogsbench](https://github.com/velodb/agentlogsbench): Benchmark for AI Agent Observability.
+- [voicetestdev/voicetest](https://github.com/voicetestdev/voicetest): Test harness for voice agents. Import from Retell, VAPI, Bland, LiveKit. Run autonomous simulations. Evaluate with LLM judges.
+- [wangrunji0408/SinkingStarBench](https://github.com/wangrunji0408/SinkingStarBench): An LLM coding agent benchmark based on *Order of the Sinking Star*.
+- [weavebench/WeaveBench](https://github.com/weavebench/WeaveBench): EMNLP 2026 WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces.
+- [weaviate/query-agent-benchmarking](https://github.com/weaviate/query-agent-benchmarking): Tools for various benchmarking scenarios of Weaviate's Query Agent.
+- [web-arena-x/webarena](https://github.com/web-arena-x/webarena): Code repo for "WebArena: A Realistic Web Environment for Building Autonomous Agents".
+- [Wendystar0628/AI-All-Round-Bench](https://github.com/Wendystar0628/AI-All-Round-Bench): Timed challenge benchmarks for AI coding agents, with a platform handling timing, isolation, and scoring across themed topics.
+- [wenhuahuo/BABY](https://github.com/wenhuahuo/BABY): BABY - Build Agent Benchmarks for Yourself.
+- [wquguru/nof0](https://github.com/wquguru/nof0): Open-source AI trading arena. A full reproduction of NOF1 Alpha Arena for running and comparing LLM agents.
+- [wshi83/MedAgentGym](https://github.com/wshi83/MedAgentGym): ICLR'26 MedAgentGYM: Training LLM Agents for Code-Based Medical Reasoning at Scale.
+- [XiaoMi/MobileBench](https://github.com/XiaoMi/MobileBench): Mobile-Bench: An Evaluation Benchmark for LLM-based Mobile Agents.
+- [XinmingTu/BenchGuard](https://github.com/XinmingTu/BenchGuard): BenchGuard is an automated auditing framework for scientific agent benchmarks.
+- [xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld): NeurIPS 2024 OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments.
+- [xlang-ai/OSWorld-V2](https://github.com/xlang-ai/OSWorld-V2): OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks.
+- [xwzhang221/rua-arena](https://github.com/xwzhang221/rua-arena): RUA-Arena: Benchmarking Recursive Self-Improvement Harnesses for Robot-Use Agents.
+- [Yanlewen/TradeTrap](https://github.com/Yanlewen/TradeTrap): 🧨 TradeTrap: Are LLM-based Trading Agents Truly Reliable and Faithful?
+- [yash-kalathiya/domain-adaptive-harness](https://github.com/yash-kalathiya/domain-adaptive-harness): Domain-adaptive agent harness and evaluation for legal intake and financial question answering.
+- [yeyuxin777/baoyan-agent-benchmark](https://github.com/yeyuxin777/baoyan-agent-benchmark): Benchmark evaluating agent configurations on Chinese graduate admissions advising and application planning with per-task rubrics.
+- [yhzhu99/MedAgentBoard](https://github.com/yhzhu99/MedAgentBoard): NeurIPS 2025 MedAgentBoard: Benchmarking Multi-Agent Collaboration with Conventional Methods for Diverse Medical Tasks.
+- [yjyddq/RiOSWorld](https://github.com/yjyddq/RiOSWorld): NeurIPS 2025 Official repository of RiOSWorld: Benchmarking the Risk of Multimodal Computer-Use Agents.
+- [yrywill/LongVidSearch](https://github.com/yrywill/LongVidSearch): An Agentic Benchmark for Multi-hop Evidence Retrieval Planning in Long Videos.
+- [Yui010206/Ego2Web](https://github.com/Yui010206/Ego2Web): CVPR 2026 Ego2Web: A Web Agent Benchmark Grounded in Egocentric Videos.
+- [YusanX/pde-agent-bench](https://github.com/YusanX/pde-agent-bench): PDEAgentBench: An automated benchmark framework for evaluating Code Agents on optimizing scientific PDE solvers.
+- [YuyaoGe/doc2harness](https://github.com/YuyaoGe/doc2harness): Official Code for the paper "Doc2Harness: Benchmarking LLMs on Long-Horizon Harness Engineering of Coding Agents ".
+- [zenml-io/kitaru](https://github.com/zenml-io/kitaru): Instill trust in your agent evals.
+- [zheng977/MutiAgent4Fraud](https://github.com/zheng977/MutiAgent4Fraud): ICLR 2026 "When AI Agents Collude Online: Financial Fraud Risks by Collaborative LLM Agents on Social Platforms".
+- [RLE-Bench/RLE-Bench](https://github.com/RLE-Bench/RLE-Bench): A coding-agent qualification benchmark for robotics-engineering tasks, with pinned task families and a runner that launches isolated agent policies under task-specific resource settings.

@@ -1,0 +1,66 @@
+{
+  "id": "github-withastro-flue-b1a4604c",
+  "name": "withastro/flue",
+  "description": "The sandbox agent framework.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 290
+  },
+  "links": {
+    "primary": "https://github.com/withastro/flue",
+    "repo": "https://github.com/withastro/flue",
+    "docs": "https://github.com/withastro/flue/blob/901e2a9511949b7b26001a7f0417624ee1a68f5a/README.md",
+    "homepage": "https://www.flueframework.com"
+  },
+  "repository": {
+    "databaseId": 1152451571,
+    "defaultBranch": "main",
+    "commit": "901e2a9511949b7b26001a7f0417624ee1a68f5a",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:54.560596+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      3,
+      38
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8732,
+    "pushedAt": "2026-12-09T21:22:29Z",
+    "sampledAt": "2026-12-09T22:48:54.560596+00:00",
+    "release": {
+      "tagName": "@flue/cli@2.2.2",
+      "publishedAt": "2026-09-28T20:38:48Z"
+    }
+  }
+}

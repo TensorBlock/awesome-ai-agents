@@ -1,0 +1,64 @@
+{
+  "id": "github-acodercat-cave-agent-79836fb4",
+  "name": "acodercat/cave-agent",
+  "description": "Stateful runtime management for LLM agents—inject, manipulate, and retrieve Python objects across turns.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 10
+  },
+  "links": {
+    "primary": "https://github.com/acodercat/cave-agent",
+    "repo": "https://github.com/acodercat/cave-agent",
+    "docs": "https://github.com/acodercat/cave-agent/blob/112bf28e317649f6cec205cd238673e61e51774e/README.md",
+    "homepage": "https://caveagent.dev"
+  },
+  "repository": {
+    "databaseId": 921101366,
+    "defaultBranch": "master",
+    "commit": "112bf28e317649f6cec205cd238673e61e51774e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.497807+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      27
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 226,
+    "pushedAt": "2026-09-15T13:29:42Z",
+    "sampledAt": "2026-12-09T22:45:36.497807+00:00",
+    "release": {
+      "tagName": "v0.8.0",
+      "publishedAt": "2026-08-01T04:08:29Z"
+    }
+  }
+}

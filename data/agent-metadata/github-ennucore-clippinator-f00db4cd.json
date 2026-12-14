@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ennucore-clippinator-f00db4cd",
+  "links": {
+    "docs": "https://github.com/ennucore/clippinator/blob/1f18e9f4add3cd0d056d30e202c8d94b10ece054/README.md"
+  },
+  "repository": {
+    "databaseId": 628956046,
+    "defaultBranch": "master",
+    "commit": "1f18e9f4add3cd0d056d30e202c8d94b10ece054",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:55.431432+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L949",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L965",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 411,
+    "pushedAt": "2024-05-05T12:31:29Z",
+    "sampledAt": "2026-12-09T22:04:55.431432+00:00",
+    "release": null
+  }
+}

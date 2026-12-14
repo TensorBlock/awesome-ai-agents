@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-jarvisustc-doctoragent-rl-22d7b804",
+  "links": {
+    "docs": "https://github.com/JarvisUSTC/DoctorAgent-RL/blob/4e3791c4cbf268a81eaf59df9ba3cd49335805ad/README.md"
+  },
+  "repository": {
+    "databaseId": 990118900,
+    "defaultBranch": "main",
+    "commit": "4e3791c4cbf268a81eaf59df9ba3cd49335805ad",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.038459+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L478",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L964",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 107,
+    "pushedAt": "2026-01-23T09:41:12Z",
+    "sampledAt": "2026-12-09T22:05:07.038459+00:00",
+    "release": null
+  }
+}

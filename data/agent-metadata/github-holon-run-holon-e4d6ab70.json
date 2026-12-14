@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-holon-run-holon-e4d6ab70",
+  "links": {
+    "docs": "https://github.com/holon-run/holon/blob/ad0919ff336525e74fa2f361de9488afed43c757/README.md",
+    "homepage": "https://holon.run"
+  },
+  "repository": {
+    "databaseId": 1118865410,
+    "defaultBranch": "main",
+    "commit": "ad0919ff336525e74fa2f361de9488afed43c757",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.307016+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L92",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "自托管always-on Agent工作台，非SDK"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 209,
+    "pushedAt": "2026-12-09T21:06:55Z",
+    "sampledAt": "2026-12-09T22:05:03.307016+00:00",
+    "release": {
+      "tagName": "v0.63.0",
+      "publishedAt": "2026-11-30T23:19:30Z"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "github-intelligent-internet-ii-researcher-85de6691",
+  "name": "Intelligent-Internet/ii-researcher",
+  "description": "II-Researcher: a new open-source framework designed to aid building search / research agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 119
+  },
+  "links": {
+    "primary": "https://github.com/Intelligent-Internet/ii-researcher",
+    "repo": "https://github.com/Intelligent-Internet/ii-researcher",
+    "docs": "https://github.com/Intelligent-Internet/ii-researcher/blob/59525d92114f70176c86eab85a095a83b6c84371/README.md",
+    "homepage": "https://www.ii.inc/web/blog/post/ii-researcher"
+  },
+  "repository": {
+    "databaseId": 956421280,
+    "defaultBranch": "main",
+    "commit": "59525d92114f70176c86eab85a095a83b6c84371",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:57.888866+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      51,
+      61
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 505,
+    "pushedAt": "2026-07-02T11:16:27Z",
+    "sampledAt": "2026-12-09T22:46:57.888866+00:00",
+    "release": {
+      "tagName": "v0.1.5",
+      "publishedAt": "2025-05-09T08:13:09Z"
+    }
+  }
+}

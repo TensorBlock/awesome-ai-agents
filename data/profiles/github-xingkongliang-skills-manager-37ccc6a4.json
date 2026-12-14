@@ -1,0 +1,104 @@
+{
+  "id": "github-xingkongliang-skills-manager-37ccc6a4",
+  "name": "xingkongliang/skills-manager",
+  "description": "Desktop app that keeps AI agent skills in one central library and deploys them across coding tools using presets.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 183
+  },
+  "links": {
+    "primary": "https://github.com/xingkongliang/skills-manager",
+    "repo": "https://github.com/xingkongliang/skills-manager",
+    "docs": "https://github.com/xingkongliang/skills-manager/blob/c907d45c125e26739428e9597a896f6b8cff8ad5/README.md",
+    "homepage": "https://skillsmanager.dev"
+  },
+  "repository": {
+    "databaseId": 1170291083,
+    "defaultBranch": "main",
+    "commit": "c907d45c125e26739428e9597a896f6b8cff8ad5",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:58.202528+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+skills%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent skills\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "Cited primary purpose and sampled implementation/definition support the existing listing.",
+    "evidenceLines": [
+      8,
+      69
+    ],
+    "reviewedAt": "2026-12-10T00:31:09.426273+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          8
+        ],
+        "url": "https://github.com/xingkongliang/skills-manager/blob/c907d45c125e26739428e9597a896f6b8cff8ad5/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          79
+        ],
+        "url": "https://github.com/xingkongliang/skills-manager/blob/c907d45c125e26739428e9597a896f6b8cff8ad5/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "skills/manage-skills/SKILL.md",
+        "blobSha": "856e4822bcc76fed4dc169191167d299b3ea787a",
+        "lines": [
+          2,
+          8
+        ],
+        "url": "https://github.com/xingkongliang/skills-manager/blob/c907d45c125e26739428e9597a896f6b8cff8ad5/skills/manage-skills/SKILL.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/components/AgentIcon.tsx",
+        "blobSha": "11186f4dd7cb76921564107d03c2273d3f9b8cb0",
+        "lines": [
+          30
+        ],
+        "url": "https://github.com/xingkongliang/skills-manager/blob/c907d45c125e26739428e9597a896f6b8cff8ad5/src/components/AgentIcon.tsx"
+      }
+    ],
+    "verificationIndex": 3267
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8048,
+    "pushedAt": "2026-12-08T22:37:45Z",
+    "sampledAt": "2026-12-09T22:48:58.202528+00:00",
+    "release": {
+      "tagName": "v1.44.0",
+      "publishedAt": "2026-11-12T20:53:50Z"
+    }
+  }
+}

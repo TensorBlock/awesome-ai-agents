@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-marker-inc-korea-ecommerce-multi-agent-25185a75",
+  "links": {
+    "docs": "https://github.com/Marker-Inc-Korea/ecommerce-multi-agent/blob/7448eccbe99d28bea25ad47be68044ccc87d4a23/README.md"
+  },
+  "repository": {
+    "databaseId": 994619108,
+    "defaultBranch": "main",
+    "commit": "7448eccbe99d28bea25ad47be68044ccc87d4a23",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:31.644036+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      8,
+      66
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2025-06-02T08:26:14Z",
+    "sampledAt": "2026-12-09T22:47:31.644036+00:00",
+    "release": null
+  }
+}

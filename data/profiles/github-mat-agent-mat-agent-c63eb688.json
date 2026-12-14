@@ -1,0 +1,55 @@
+{
+  "id": "github-mat-agent-mat-agent-c63eb688",
+  "name": "mat-agent/MAT-Agent",
+  "description": "MAT: Multi-modal Agent Tuning 🔥 ICLR 2025 (Spotlight).",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 135
+  },
+  "links": {
+    "primary": "https://github.com/mat-agent/MAT-Agent",
+    "repo": "https://github.com/mat-agent/MAT-Agent",
+    "docs": "https://github.com/mat-agent/MAT-Agent/blob/121e1a425a0c464ed43f25576e7caf2885e4c827/README.md"
+  },
+  "repository": {
+    "databaseId": 913177752,
+    "defaultBranch": "main",
+    "commit": "121e1a425a0c464ed43f25576e7caf2885e4c827",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.846996+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L161",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 98,
+    "pushedAt": "2025-12-18T07:52:24Z",
+    "sampledAt": "2026-12-09T22:05:16.846996+00:00",
+    "release": null
+  }
+}

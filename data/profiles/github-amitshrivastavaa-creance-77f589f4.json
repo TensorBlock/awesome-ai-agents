@@ -1,0 +1,56 @@
+{
+  "id": "github-amitshrivastavaa-creance-77f589f4",
+  "name": "amitshrivastavaa/creance",
+  "description": "A React UI kit for supervising AI agents: approvals, live runs, diff review and taking back control. 109 components, light and dark themes, MIT.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 20
+  },
+  "links": {
+    "primary": "https://github.com/amitshrivastavaa/creance",
+    "repo": "https://github.com/amitshrivastavaa/creance",
+    "docs": "https://github.com/amitshrivastavaa/creance/blob/c8bfae4e79bf992d2c55b4a154cd63f062999d2e/README.md",
+    "homepage": "https://creance.pages.dev"
+  },
+  "repository": {
+    "databaseId": 1410894587,
+    "defaultBranch": "main",
+    "commit": "c8bfae4e79bf992d2c55b4a154cd63f062999d2e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.184856+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-10-14T13:06:41Z",
+    "sampledAt": "2026-12-09T22:04:36.184856+00:00",
+    "release": null
+  }
+}

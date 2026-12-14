@@ -1,0 +1,61 @@
+{
+  "id": "github-agentnativeinc-v2-bbcbca13",
+  "name": "agentnativeinc/v2",
+  "description": "Version control for video projects made with coding agents.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 14
+  },
+  "links": {
+    "primary": "https://github.com/agentnativeinc/v2",
+    "repo": "https://github.com/agentnativeinc/v2",
+    "docs": "https://github.com/agentnativeinc/v2/blob/3db4d922e32390bdc11baaa7ea6baadeb3dd0de0/README.md",
+    "homepage": "https://v2.video"
+  },
+  "repository": {
+    "databaseId": 1469261775,
+    "defaultBranch": "main",
+    "commit": "3db4d922e32390bdc11baaa7ea6baadeb3dd0de0",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.036894+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22video%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"video\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 738,
+    "pushedAt": "2026-12-09T06:23:19Z",
+    "sampledAt": "2026-12-09T22:45:40.036894+00:00",
+    "release": null
+  }
+}

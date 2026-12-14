@@ -1,0 +1,60 @@
+{
+  "id": "github-drakkar-software-octobot-ai-618712b1",
+  "name": "Drakkar-Software/OctoBot-AI",
+  "description": "A complete Crypto AI Hedge Fund Team framework. A multi-agent system covering all from data analysis and investment strategies to backtesting and live trading.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 18
+  },
+  "links": {
+    "primary": "https://github.com/Drakkar-Software/OctoBot-AI",
+    "repo": "https://github.com/Drakkar-Software/OctoBot-AI",
+    "docs": "https://github.com/Drakkar-Software/OctoBot-AI/blob/6284f47a723f734839dbf995c3c4764da5703587/README.md"
+  },
+  "repository": {
+    "databaseId": 1157234922,
+    "defaultBranch": "master",
+    "commit": "6284f47a723f734839dbf995c3c4764da5703587",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:23.031214+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12,
+    "pushedAt": "2026-03-05T08:14:01Z",
+    "sampledAt": "2026-12-09T22:46:23.031214+00:00",
+    "release": null
+  }
+}

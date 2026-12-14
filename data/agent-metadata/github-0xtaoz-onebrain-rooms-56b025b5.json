@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-0xtaoz-onebrain-rooms-56b025b5",
+  "links": {
+    "docs": "https://github.com/0xTaoZ/onebrain-rooms/blob/76a8a63cc3a6f703e84795e706d2f760b2d3a33d/README.md",
+    "homepage": "https://tzheng.dev/projects/onebrain/"
+  },
+  "repository": {
+    "databaseId": 1472144676,
+    "defaultBranch": "main",
+    "commit": "76a8a63cc3a6f703e84795e706d2f760b2d3a33d",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:29.227551+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 91,
+    "pushedAt": "2026-12-05T15:43:16Z",
+    "sampledAt": "2026-12-09T22:04:29.227551+00:00",
+    "release": {
+      "tagName": "v0.2.3",
+      "publishedAt": "2026-12-05T14:29:22Z"
+    }
+  }
+}

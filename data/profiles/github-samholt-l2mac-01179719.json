@@ -1,0 +1,61 @@
+{
+  "id": "github-samholt-l2mac-01179719",
+  "name": "samholt/L2MAC",
+  "description": "🚀 The LLM Automatic Computer Framework: L2MAC.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 49
+  },
+  "links": {
+    "primary": "https://github.com/samholt/L2MAC",
+    "repo": "https://github.com/samholt/L2MAC",
+    "docs": "https://github.com/samholt/L2MAC/blob/105e74afdc6721e4d530c65862a32b97b5434e61/README.md",
+    "homepage": "https://samholt.github.io/L2MAC/"
+  },
+  "repository": {
+    "databaseId": 769128105,
+    "defaultBranch": "master",
+    "commit": "105e74afdc6721e4d530c65862a32b97b5434e61",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.662668+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1876",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1897",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 162,
+    "pushedAt": "2024-12-27T00:50:24Z",
+    "sampledAt": "2026-12-09T22:05:39.662668+00:00",
+    "release": null
+  }
+}

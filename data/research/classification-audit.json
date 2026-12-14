@@ -1,0 +1,11 @@
+{
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "sessionId": "3b757af6-64c1-4f8a-b6a8-3477251fb88c",
+  "inputEntries": 2125,
+  "duplicateAssignmentsQuarantined": 0,
+  "missingAssignmentsQuarantined": 0,
+  "outputSha256": "203c8facf3b3c556765ab12f5c55adbe21625f9310b82364a9b3796bf0407dc1",
+  "note": "Model-assisted metadata triage, not independent source-code review or runtime testing."
+}

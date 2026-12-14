@@ -1,0 +1,105 @@
+{
+  "id": "github-mem0ai-mem0-cddc9a2d",
+  "name": "mem0ai/mem0",
+  "description": "Memory infrastructure for agents to retain preferences and information across interactions.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 102
+  },
+  "links": {
+    "primary": "https://github.com/mem0ai/mem0",
+    "repo": "https://github.com/mem0ai/mem0",
+    "docs": "https://github.com/mem0ai/mem0/blob/50d6f4435b39a94fcc410fc25b45e237849d3bc5/README.md",
+    "homepage": "https://mem0.ai"
+  },
+  "repository": {
+    "databaseId": 656099147,
+    "defaultBranch": "main",
+    "commit": "50d6f4435b39a94fcc410fc25b45e237849d3bc5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:17.434247+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/README.md#L76",
+        "sourceBlobSha": "22c92fe39fcb0ea3e8eedf682d8a48e0160d7732"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/README.md#L91",
+        "sourceBlobSha": "22c92fe39fcb0ea3e8eedf682d8a48e0160d7732"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/README.md#L110",
+        "sourceBlobSha": "22c92fe39fcb0ea3e8eedf682d8a48e0160d7732"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L240",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L134",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L775",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L385",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:>=250"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://mem0.ai/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 70275,
+    "pushedAt": "2026-12-09T09:26:50Z",
+    "sampledAt": "2026-12-09T22:05:17.434247+00:00",
+    "release": {
+      "tagName": "ts-v3.3.1",
+      "publishedAt": "2026-09-25T17:36:35Z"
+    }
+  }
+}

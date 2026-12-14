@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-alimak4v-ino-agent-7b026365",
+  "links": {
+    "docs": "https://github.com/alimak4v/ino_agent/blob/513506f8c2860a7263c9ac99d19749dcbd410fe1/README.md"
+  },
+  "repository": {
+    "databaseId": 1282889697,
+    "defaultBranch": "main",
+    "commit": "513506f8c2860a7263c9ac99d19749dcbd410fe1",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:44.013061+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22education%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"education\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-07-27T13:02:15Z",
+    "sampledAt": "2026-12-09T22:45:44.013061+00:00",
+    "release": {
+      "tagName": "v0.1.1",
+      "publishedAt": "2026-07-24T17:14:55Z"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-chaoticqubit-troupekit-55700ecf",
+  "links": {
+    "docs": "https://github.com/ChaoticQubit/troupekit/blob/7abe026df003f4aa7a0a47b33aa4ed230874a2d3/README.md",
+    "homepage": "https://troupekit.org"
+  },
+  "repository": {
+    "databaseId": 1469519977,
+    "defaultBranch": "main",
+    "commit": "7abe026df003f4aa7a0a47b33aa4ed230874a2d3",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:44.524873+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A5..49&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7,
+    "pushedAt": "2026-12-09T21:45:56Z",
+    "sampledAt": "2026-12-09T22:04:44.524873+00:00",
+    "release": {
+      "tagName": "v0.4.4",
+      "publishedAt": "2026-12-09T20:34:58Z"
+    }
+  }
+}

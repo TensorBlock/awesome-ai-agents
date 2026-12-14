@@ -1,0 +1,60 @@
+{
+  "id": "github-camel-ai-owl-941e2a39",
+  "name": "camel-ai/owl",
+  "description": "CAMEL-based framework for multi-agent collaboration on automation tasks.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 22
+  },
+  "links": {
+    "primary": "https://github.com/camel-ai/owl",
+    "repo": "https://github.com/camel-ai/owl",
+    "docs": "https://github.com/camel-ai/owl/blob/04a5bf3c35f6c53bc090fbf9e03f94917ae7e9fb/README.md"
+  },
+  "repository": {
+    "databaseId": 942114501,
+    "defaultBranch": "main",
+    "commit": "04a5bf3c35f6c53bc090fbf9e03f94917ae7e9fb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:43.977967+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L154",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://www.camel-ai.org/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 20202,
+    "pushedAt": "2026-12-07T12:46:09Z",
+    "sampledAt": "2026-12-09T22:04:43.977967+00:00",
+    "release": null
+  }
+}

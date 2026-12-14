@@ -1,0 +1,69 @@
+{
+  "id": "github-aai-labs-agent-barn-61c3248d",
+  "name": "aai-labs/agent-barn",
+  "description": "Open-source control plane for AI agents on your own Kubernetes infrastructure, with per-agent costs, access controls, and audit logs.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/aai-labs/agent-barn",
+    "repo": "https://github.com/aai-labs/agent-barn",
+    "docs": "https://github.com/aai-labs/agent-barn/blob/fae59a968ca0857d66a202c1dbb7046136eb3ca5/README.md",
+    "homepage": "https://agentbarn.dev"
+  },
+  "repository": {
+    "databaseId": 1229946638,
+    "defaultBranch": "main",
+    "commit": "fae59a968ca0857d66a202c1dbb7046136eb3ca5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:30.451610+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L160",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L156",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 118,
+    "pushedAt": "2026-12-09T20:32:38Z",
+    "sampledAt": "2026-12-09T22:04:30.451610+00:00",
+    "release": {
+      "tagName": "v0.29.0",
+      "publishedAt": "2026-12-09T16:32:46Z"
+    }
+  }
+}

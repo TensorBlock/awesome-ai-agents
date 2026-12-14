@@ -1,0 +1,61 @@
+{
+  "id": "github-humblebanana-open-record-replay-67668a50",
+  "name": "humblebanana/open-record-replay",
+  "description": "Local macOS recorder capturing demonstrated desktop workflows as structured session and event files for agents to turn into skills.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 47
+  },
+  "links": {
+    "primary": "https://github.com/humblebanana/open-record-replay",
+    "repo": "https://github.com/humblebanana/open-record-replay",
+    "docs": "https://github.com/humblebanana/open-record-replay/blob/8eff3fa6217810a809b4f1e32ff5273416d36d63/README.md"
+  },
+  "repository": {
+    "databaseId": 1276135867,
+    "defaultBranch": "main",
+    "commit": "8eff3fa6217810a809b4f1e32ff5273416d36d63",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:53.993001+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 151,
+    "pushedAt": "2026-06-22T10:00:18Z",
+    "sampledAt": "2026-12-09T22:46:53.993001+00:00",
+    "release": null
+  }
+}

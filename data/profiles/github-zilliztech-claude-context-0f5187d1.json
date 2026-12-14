@@ -1,0 +1,67 @@
+{
+  "id": "github-zilliztech-claude-context-0f5187d1",
+  "name": "zilliztech/claude-context",
+  "description": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 181
+  },
+  "links": {
+    "primary": "https://github.com/zilliztech/claude-context",
+    "repo": "https://github.com/zilliztech/claude-context",
+    "docs": "https://github.com/zilliztech/claude-context/blob/c5326ccb8e2417ce0d512435cdd76ea6bad8f688/README.md",
+    "homepage": "https://github.com/zilliztech/claude-context/tree/master/docs"
+  },
+  "repository": {
+    "databaseId": 997125912,
+    "defaultBranch": "master",
+    "commit": "c5326ccb8e2417ce0d512435cdd76ea6bad8f688",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.182389+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L557",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L558",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12767,
+    "pushedAt": "2026-11-24T09:49:54Z",
+    "sampledAt": "2026-12-09T22:06:02.182389+00:00",
+    "release": null
+  }
+}

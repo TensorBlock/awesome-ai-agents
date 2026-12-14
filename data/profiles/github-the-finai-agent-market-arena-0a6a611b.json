@@ -1,0 +1,56 @@
+{
+  "id": "github-the-finai-agent-market-arena-0a6a611b",
+  "name": "The-FinAI/Agent_Market_Arena",
+  "description": "Agent Market Arena: a live multi-market trading benchmark for LLM agents (arXiv:2510.11695).",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 221
+  },
+  "links": {
+    "primary": "https://github.com/The-FinAI/Agent_Market_Arena",
+    "repo": "https://github.com/The-FinAI/Agent_Market_Arena",
+    "docs": "https://github.com/The-FinAI/Agent_Market_Arena/blob/d9f5f4b60770e4e89e6074a4545155e9483c2b23/README.md",
+    "homepage": "https://huggingface.co/spaces/TheFinAI/Agent-Market-Arena"
+  },
+  "repository": {
+    "databaseId": 1139967146,
+    "defaultBranch": "main",
+    "commit": "d9f5f4b60770e4e89e6074a4545155e9483c2b23",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:50.568881+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L483",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-10-08T12:01:18Z",
+    "sampledAt": "2026-12-09T22:05:50.568881+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "github-langfuse-langfuse-a5d406da",
+  "name": "langfuse/langfuse",
+  "description": "OpenTelemetry platform for tracing and evaluating agents and monitoring model usage and cost.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 58
+  },
+  "links": {
+    "primary": "https://github.com/langfuse/langfuse",
+    "repo": "https://github.com/langfuse/langfuse",
+    "docs": "https://github.com/langfuse/langfuse/blob/58c78f6cdd9d2f8c5e1db08ec4af1d389f9b49c3/README.md",
+    "homepage": "https://langfuse.com"
+  },
+  "repository": {
+    "databaseId": 642497346,
+    "defaultBranch": "main",
+    "commit": "58c78f6cdd9d2f8c5e1db08ec4af1d389f9b49c3",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:12.272275+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/README.md#L79",
+        "sourceBlobSha": "22c92fe39fcb0ea3e8eedf682d8a48e0160d7732"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L256",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L145",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L390",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L479",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://langfuse.com/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 38416,
+    "pushedAt": "2026-12-09T20:46:15Z",
+    "sampledAt": "2026-12-09T22:05:12.272275+00:00",
+    "release": {
+      "tagName": "v4.95.0",
+      "publishedAt": "2026-12-08T16:00:34Z"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "github-0ca-boxpwnr-63c9defe",
+  "name": "0ca/BoxPwnr",
+  "description": "A modular framework for benchmarking LLMs and agentic strategies on security challenges across HackTheBox, TryHackMe, PortSwigger Labs, Cybench, picoCTF and more.",
+  "category": "Security Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/security-agents.md",
+    "line": 7
+  },
+  "links": {
+    "primary": "https://github.com/0ca/BoxPwnr",
+    "repo": "https://github.com/0ca/BoxPwnr",
+    "docs": "https://github.com/0ca/BoxPwnr/blob/6e2778ce6741b2f1755b4cfbc5ea37b663b1399c/README.md"
+  },
+  "repository": {
+    "databaseId": 922722120,
+    "defaultBranch": "main",
+    "commit": "6e2778ce6741b2f1755b4cfbc5ea37b663b1399c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.539570+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      47
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 473,
+    "pushedAt": "2026-07-24T13:54:48Z",
+    "sampledAt": "2026-12-09T22:45:32.539570+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-07-18T03:26:19Z"
+    }
+  }
+}

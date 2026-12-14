@@ -1,0 +1,63 @@
+{
+  "id": "github-gossipcat-ai-gossipcat-ai-cdb8b247",
+  "name": "gossipcat-ai/gossipcat-ai",
+  "description": "MCP server running several review agents in parallel that verify each other's findings against cited source lines.",
+  "category": "Code Review & Testing Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/code-review--testing.md",
+    "line": 12
+  },
+  "links": {
+    "primary": "https://github.com/gossipcat-ai/gossipcat-ai",
+    "repo": "https://github.com/gossipcat-ai/gossipcat-ai",
+    "docs": "https://github.com/gossipcat-ai/gossipcat-ai/blob/c1f2ff659614ceee88a2767b0d3e625bcfc120eb/README.md"
+  },
+  "repository": {
+    "databaseId": 1186586348,
+    "defaultBranch": "master",
+    "commit": "c1f2ff659614ceee88a2767b0d3e625bcfc120eb",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:46.114200+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      33
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 40,
+    "pushedAt": "2026-10-13T12:58:04Z",
+    "sampledAt": "2026-12-09T22:46:46.114200+00:00",
+    "release": {
+      "tagName": "v0.9.1",
+      "publishedAt": "2026-10-13T12:01:10Z"
+    }
+  }
+}

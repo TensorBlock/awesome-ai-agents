@@ -1,0 +1,69 @@
+{
+  "id": "github-jd-opensource-joyagent-jdgenie-6183f606",
+  "name": "jd-opensource/joyagent-jdgenie",
+  "description": "Multi-agent application that completes tasks and generates reports, presentations, code, and files.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 22
+  },
+  "links": {
+    "primary": "https://github.com/jd-opensource/joyagent-jdgenie",
+    "repo": "https://github.com/jd-opensource/joyagent-jdgenie",
+    "docs": "https://github.com/jd-opensource/joyagent-jdgenie/blob/2417e0b8b636d941ad5fb14c59b20dddfef5375d/README.md"
+  },
+  "repository": {
+    "databaseId": 1020533866,
+    "defaultBranch": "data_agent",
+    "commit": "2417e0b8b636d941ad5fb14c59b20dddfef5375d",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:04.726677+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "智能体 in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/jd-opensource/joyagent-jdgenie"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary README distinguishes the runnable task product from its underlying framework",
+    "evidenceLines": [
+      22,
+      28
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11972,
+    "pushedAt": "2026-02-12T06:33:00Z",
+    "sampledAt": "2026-12-09T22:47:04.726677+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2025-09-18T02:12:49Z"
+    }
+  }
+}

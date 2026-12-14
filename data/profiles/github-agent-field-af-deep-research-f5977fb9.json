@@ -1,0 +1,61 @@
+{
+  "id": "github-agent-field-af-deep-research-f5977fb9",
+  "name": "Agent-Field/af-deep-research",
+  "description": "Research API that runs parallel searches, evaluates the evidence and generates follow-up questions.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 7
+  },
+  "links": {
+    "primary": "https://github.com/Agent-Field/af-deep-research",
+    "repo": "https://github.com/Agent-Field/af-deep-research",
+    "docs": "https://github.com/Agent-Field/af-deep-research/blob/c07a5847b06dc516fb2ea73956f2faeaa3d2f5f5/README.md",
+    "homepage": "https://agentfield.ai/"
+  },
+  "repository": {
+    "databaseId": 1129152377,
+    "defaultBranch": "main",
+    "commit": "c07a5847b06dc516fb2ea73956f2faeaa3d2f5f5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.048037+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 105,
+    "pushedAt": "2026-06-01T18:38:47Z",
+    "sampledAt": "2026-12-09T22:45:36.048037+00:00",
+    "release": null
+  }
+}

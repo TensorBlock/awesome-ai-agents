@@ -1,0 +1,67 @@
+{
+  "id": "github-zamorofthat-elida-5271a5a4",
+  "name": "zamorofthat/elida",
+  "description": "Session-aware reverse proxy for AI agents: OWASP LLM Top 10 security policies for SOC and SRE teams.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 129
+  },
+  "links": {
+    "primary": "https://github.com/zamorofthat/elida",
+    "repo": "https://github.com/zamorofthat/elida",
+    "docs": "https://github.com/zamorofthat/elida/blob/dfcb53615206c2ad0996de26a7172f565b1fe01a/README.md",
+    "homepage": "https://elida.dev/"
+  },
+  "repository": {
+    "databaseId": 1131913548,
+    "defaultBranch": "main",
+    "commit": "dfcb53615206c2ad0996de26a7172f565b1fe01a",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:49:03.272393+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      11,
+      18,
+      80
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11,
+    "pushedAt": "2026-12-09T14:59:15Z",
+    "sampledAt": "2026-12-09T22:49:03.272393+00:00",
+    "release": {
+      "tagName": "v0.35.0",
+      "publishedAt": "2026-12-08T01:42:43Z"
+    }
+  }
+}

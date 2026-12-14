@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-edwin-hao-ai-awareness-local-0a1bb4c5",
+  "links": {
+    "docs": "https://github.com/edwin-hao-ai/Awareness-Local/blob/862df47771596e7c406b3ee53e3b2cfab55a8145/README.md"
+  },
+  "repository": {
+    "databaseId": 1188475715,
+    "defaultBranch": "main",
+    "commit": "862df47771596e7c406b3ee53e3b2cfab55a8145",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.561582+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 201,
+    "pushedAt": "2026-05-04T16:18:19Z",
+    "sampledAt": "2026-12-09T22:46:26.561582+00:00",
+    "release": {
+      "tagName": "v0.11.6",
+      "publishedAt": "2026-04-28T16:20:20Z"
+    }
+  }
+}

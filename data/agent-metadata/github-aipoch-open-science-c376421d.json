@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aipoch-open-science-c376421d",
+  "links": {
+    "docs": "https://github.com/aipoch/open-science/blob/4cd9bfa348558c9eabcea4887ea862e0265b3ada/README.md",
+    "homepage": "https://aipoch.com/open-science"
+  },
+  "repository": {
+    "databaseId": 1287804060,
+    "defaultBranch": "main",
+    "commit": "4cd9bfa348558c9eabcea4887ea862e0265b3ada",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:39.701340+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      60
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5041,
+    "pushedAt": "2026-12-09T16:59:58Z",
+    "sampledAt": "2026-12-09T22:45:39.701340+00:00",
+    "release": {
+      "tagName": "v1.4.3",
+      "publishedAt": "2026-12-09T14:54:02Z"
+    }
+  }
+}

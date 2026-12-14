@@ -1,0 +1,70 @@
+{
+  "id": "github-alexeyw-lot-map-015aa8dc",
+  "name": "alexeyw/lot-map",
+  "description": "Displays a live map of Claude Code tool calls, model steps and agent activity beside the chat.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/alexeyw/lot-map",
+    "repo": "https://github.com/alexeyw/lot-map",
+    "docs": "https://github.com/alexeyw/lot-map/blob/55768fe68a5fcb04785f99094bbfbfed1ccf04ac/README.md",
+    "homepage": "https://alexeyw.github.io/lot-map/"
+  },
+  "repository": {
+    "databaseId": 1451775929,
+    "defaultBranch": "main",
+    "commit": "55768fe68a5fcb04785f99094bbfbfed1ccf04ac",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:42.910652+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22subagents%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"subagents\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1284,
+    "pushedAt": "2026-12-09T20:01:44Z",
+    "sampledAt": "2026-12-09T22:45:42.910652+00:00",
+    "release": {
+      "tagName": "v0.16.0",
+      "publishedAt": "2026-12-08T03:04:02Z"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "github-a-streetcoder-agent-deck-6bd777d3",
+  "name": "a-streetcoder/agent-deck",
+  "description": "Agent Deck.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 14
+  },
+  "links": {
+    "primary": "https://github.com/a-streetcoder/agent-deck",
+    "repo": "https://github.com/a-streetcoder/agent-deck",
+    "docs": "https://github.com/a-streetcoder/agent-deck/blob/9efbe6c1dc2a60cf1eec79fed22676b40b6d6ac7/README.md",
+    "homepage": "https://agentdeck.site"
+  },
+  "repository": {
+    "databaseId": 1224881335,
+    "defaultBranch": "main",
+    "commit": "9efbe6c1dc2a60cf1eec79fed22676b40b6d6ac7",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.465132+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 126,
+    "pushedAt": "2026-08-01T22:05:22Z",
+    "sampledAt": "2026-12-09T22:45:32.465132+00:00",
+    "release": {
+      "tagName": "v5.1.3",
+      "publishedAt": "2026-07-24T12:39:02Z"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-andrew-yangy-gru-ai-5a408bfe",
+  "links": {
+    "docs": "https://github.com/andrew-yangy/gru-ai/blob/8fba47928a0fe3fdfda7a31d22b73625c78cbfc4/README.md"
+  },
+  "repository": {
+    "databaseId": 1163956813,
+    "defaultBranch": "main",
+    "commit": "8fba47928a0fe3fdfda7a31d22b73625c78cbfc4",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:46.026291+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      35
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 157,
+    "pushedAt": "2026-03-11T11:45:47Z",
+    "sampledAt": "2026-12-09T22:45:46.026291+00:00",
+    "release": null
+  }
+}

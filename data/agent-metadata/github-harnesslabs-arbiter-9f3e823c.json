@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-harnesslabs-arbiter-9f3e823c",
+  "links": {
+    "docs": "https://github.com/harnesslabs/arbiter/blob/9aebf21453d88cbd9f6230f93ddf9785041ac2bc/README.md"
+  },
+  "repository": {
+    "databaseId": 567327580,
+    "defaultBranch": "main",
+    "commit": "9aebf21453d88cbd9f6230f93ddf9785041ac2bc",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:49.781700+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      13,
+      23,
+      27
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 749,
+    "pushedAt": "2026-07-01T20:36:39Z",
+    "sampledAt": "2026-12-09T22:46:49.781700+00:00",
+    "release": {
+      "tagName": "arbiter-v0.4.20",
+      "publishedAt": "2024-04-26T22:51:37Z"
+    }
+  }
+}

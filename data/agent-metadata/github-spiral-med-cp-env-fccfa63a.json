@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-spiral-med-cp-env-fccfa63a",
+  "links": {
+    "docs": "https://github.com/SPIRAL-MED/CP_ENV/blob/6c33121d96baf610c9c5b15bf3429129555e5acb/README.md"
+  },
+  "repository": {
+    "databaseId": 1113806227,
+    "defaultBranch": "main",
+    "commit": "6c33121d96baf610c9c5b15bf3429129555e5acb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:44.258663+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L367",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1187",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "针对Agent的动态仿真评测环境，不是普通问答基准",
+    "evidenceLines": [
+      22,
+      43,
+      82,
+      84
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17,
+    "pushedAt": "2025-12-15T03:19:32Z",
+    "sampledAt": "2026-12-09T22:05:44.258663+00:00",
+    "release": null
+  }
+}

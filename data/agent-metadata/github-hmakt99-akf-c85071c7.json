@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-hmakt99-akf-c85071c7",
+  "links": {
+    "docs": "https://github.com/HMAKT99/AKF/blob/2a0142e81fbc0e851d1e6aa0fec11439332eed15/README.md",
+    "homepage": "https://akf.dev"
+  },
+  "repository": {
+    "databaseId": 1169420276,
+    "defaultBranch": "main",
+    "commit": "2a0142e81fbc0e851d1e6aa0fec11439332eed15",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.306417+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 25,
+    "pushedAt": "2026-12-04T12:47:50Z",
+    "sampledAt": "2026-12-09T22:05:03.306417+00:00",
+    "release": {
+      "tagName": "v1.6.2",
+      "publishedAt": "2026-10-20T03:32:33Z"
+    }
+  }
+}

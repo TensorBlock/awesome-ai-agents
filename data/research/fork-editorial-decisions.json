@@ -1,0 +1,57 @@
+{
+  "hackcat29/clawdb": {
+    "action": "include",
+    "category": "memory--context",
+    "description": "Agent memory runtime with durable storage, retrieval, branching, and synchronization.",
+    "evidenceLines": [
+      16,
+      18,
+      20
+    ],
+    "forkReviewed": true,
+    "reason": "primary-readme-and-independent-fork-changes-reviewed",
+    "classificationMethod": "primary-document-and-upstream-comparison-review",
+    "reviewScope": "primary README excerpts and upstream changed-file comparison; no execution",
+    "reviewedInExpansion": true
+  },
+  "sidhq/multi-gpt": {
+    "action": "include",
+    "category": "multi-agent-orchestration",
+    "description": "Experimental system of collaborating agents with separate memories and inter-agent communication.",
+    "evidenceLines": [
+      11,
+      69
+    ],
+    "forkReviewed": true,
+    "reason": "primary-readme-and-independent-fork-changes-reviewed",
+    "classificationMethod": "primary-document-and-upstream-comparison-review",
+    "reviewScope": "primary README excerpts and upstream changed-file comparison; no execution",
+    "reviewedInExpansion": true
+  },
+  "surescaleai/cleverbee": {
+    "action": "include",
+    "category": "research--deep-research",
+    "description": "Research assistant agent that plans browser research, extracts web content, and produces reports.",
+    "evidenceLines": [
+      17,
+      24,
+      26
+    ],
+    "forkReviewed": true,
+    "reason": "primary-readme-and-independent-fork-changes-reviewed",
+    "classificationMethod": "primary-document-and-upstream-comparison-review",
+    "reviewScope": "primary README excerpts and upstream changed-file comparison; no execution",
+    "reviewedInExpansion": true
+  },
+  "stefan-jansen/zipline-reloaded": {
+    "action": "exclude",
+    "reason": "general-purpose-backtesting-library-not-agent",
+    "evidenceLines": [
+      28,
+      49
+    ],
+    "classificationMethod": "primary-document-and-upstream-comparison-review",
+    "reviewScope": "primary README excerpts and upstream changed-file comparison; no execution",
+    "reviewedInExpansion": true
+  }
+}

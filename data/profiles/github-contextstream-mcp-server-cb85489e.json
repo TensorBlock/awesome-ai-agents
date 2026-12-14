@@ -1,0 +1,65 @@
+{
+  "id": "github-contextstream-mcp-server-cb85489e",
+  "name": "contextstream/mcp-server",
+  "description": "The context platform for AI agents: sub-100ms semantic code search, dependency graphs, team decisions, and MachineStream warm remote builds.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 41
+  },
+  "links": {
+    "primary": "https://github.com/contextstream/mcp-server",
+    "repo": "https://github.com/contextstream/mcp-server",
+    "docs": "https://github.com/contextstream/mcp-server/blob/36360da52d95ff39c74dda8bcaf0a12afc71a12b/README.md",
+    "homepage": "https://contextstream.io"
+  },
+  "repository": {
+    "databaseId": 1115350109,
+    "defaultBranch": "main",
+    "commit": "36360da52d95ff39c74dda8bcaf0a12afc71a12b",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:46.583134+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-12-08T09:35:24Z",
+    "sampledAt": "2026-12-09T22:04:46.583134+00:00",
+    "release": {
+      "tagName": "v1.0.161",
+      "publishedAt": "2026-12-07T17:53:58Z"
+    }
+  }
+}

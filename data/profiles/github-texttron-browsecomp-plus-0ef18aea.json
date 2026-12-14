@@ -1,0 +1,63 @@
+{
+  "id": "github-texttron-browsecomp-plus-0ef18aea",
+  "name": "texttron/BrowseComp-Plus",
+  "description": "BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent (ACL 2026 Main).",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 220
+  },
+  "links": {
+    "primary": "https://github.com/texttron/BrowseComp-Plus",
+    "repo": "https://github.com/texttron/BrowseComp-Plus",
+    "docs": "https://github.com/texttron/BrowseComp-Plus/blob/046949032b0328319cc9a02663a759ec601d9402/README.md"
+  },
+  "repository": {
+    "databaseId": 1034503084,
+    "defaultBranch": "main",
+    "commit": "046949032b0328319cc9a02663a759ec601d9402",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:37.592452+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      11,
+      99,
+      184
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 400,
+    "pushedAt": "2026-05-28T19:01:25Z",
+    "sampledAt": "2026-12-09T22:48:37.592452+00:00",
+    "release": null
+  }
+}

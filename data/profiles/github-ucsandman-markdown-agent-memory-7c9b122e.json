@@ -1,0 +1,62 @@
+{
+  "id": "github-ucsandman-markdown-agent-memory-7c9b122e",
+  "name": "ucsandman/markdown-agent-memory",
+  "description": "Markdown-only hierarchical memory for long-running AI agents. Zero dependencies, 7 months in production. Copy-paste install prompt for any agent.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 166
+  },
+  "links": {
+    "primary": "https://github.com/ucsandman/markdown-agent-memory",
+    "repo": "https://github.com/ucsandman/markdown-agent-memory",
+    "docs": "https://github.com/ucsandman/markdown-agent-memory/blob/c996a6406da7a950c4aad40b50b79c9b03885dd0/README.md",
+    "homepage": "https://www.practicalsystems.io/blog/markdown-is-all-you-need"
+  },
+  "repository": {
+    "databaseId": 1153263989,
+    "defaultBranch": "main",
+    "commit": "c996a6406da7a950c4aad40b50b79c9b03885dd0",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:45.769783+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 131,
+    "pushedAt": "2026-09-19T07:10:57Z",
+    "sampledAt": "2026-12-09T22:48:45.769783+00:00",
+    "release": null
+  }
+}

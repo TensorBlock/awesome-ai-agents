@@ -1,0 +1,110 @@
+{
+  "id": "github-flameskydexive-legends-of-heroes-11fd7608",
+  "name": "FlameskyDexive/Legends-Of-Heroes",
+  "description": "Unity game framework with an AI development integration for batched editor commands and code-index workflows.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 187
+  },
+  "links": {
+    "primary": "https://github.com/FlameskyDexive/Legends-Of-Heroes",
+    "repo": "https://github.com/FlameskyDexive/Legends-Of-Heroes",
+    "docs": "https://github.com/FlameskyDexive/Legends-Of-Heroes/blob/0bd8ac12c6e15b13c0b8f74d176fd80b308eb535/README.md"
+  },
+  "repository": {
+    "databaseId": 196214773,
+    "defaultBranch": "master",
+    "commit": "0bd8ac12c6e15b13c0b8f74d176fd80b308eb535",
+    "archived": false,
+    "isFork": false,
+    "language": "C#"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:35.504049+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "games"
+        ],
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:00.513990+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T01:11:33.597671+00:00",
+    "notes": "README documents pluggable external Agent/MCP development integration; UnityBridge batch handler deserializes editor commands, dispatches them and aggregates errors/results. The listing is scoped to that component rather than treating internal Codex configuration as an independently delivered pack.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          79,
+          94,
+          95,
+          96,
+          121,
+          122,
+          123
+        ],
+        "url": "https://github.com/FlameskyDexive/Legends-Of-Heroes/blob/0bd8ac12c6e15b13c0b8f74d176fd80b308eb535/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": ".codex/skills/aibridge-batch-script/SKILL.md",
+        "blobSha": "b436e665a9d7605a81050da5b3b4a72afcda2d01",
+        "lines": [
+          2,
+          8
+        ],
+        "url": "https://github.com/FlameskyDexive/Legends-Of-Heroes/blob/0bd8ac12c6e15b13c0b8f74d176fd80b308eb535/.codex/skills/aibridge-batch-script/SKILL.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": ".codex/skills/aibridge-code-index/SKILL.md",
+        "blobSha": "7179342c640f10acffe17735b9229200e7acb089",
+        "lines": [
+          2,
+          10
+        ],
+        "url": "https://github.com/FlameskyDexive/Legends-Of-Heroes/blob/0bd8ac12c6e15b13c0b8f74d176fd80b308eb535/.codex/skills/aibridge-code-index/SKILL.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "Packages/cn.etetet.unitybridge/Scripts/Editor/Share/UnityBridgeBatchExecuteHandler.cs",
+        "blobSha": "67d2f2b5fa4ec513717dbb77fde1eeb3fa828d18",
+        "lines": [
+          5,
+          15,
+          36,
+          51,
+          52,
+          68
+        ],
+        "url": "https://github.com/FlameskyDexive/Legends-Of-Heroes/blob/0bd8ac12c6e15b13c0b8f74d176fd80b308eb535/Packages/cn.etetet.unitybridge/Scripts/Editor/Share/UnityBridgeBatchExecuteHandler.cs"
+      }
+    ],
+    "verificationIndex": 267,
+    "focusPath": "Packages/cn.etetet.unitybridge"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

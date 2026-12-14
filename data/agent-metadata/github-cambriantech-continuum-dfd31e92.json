@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-cambriantech-continuum-dfd31e92",
+  "links": {
+    "docs": "https://github.com/CambrianTech/continuum/blob/7e6ab2450a14a8a32e8bb5712dc81ff8c234c046/README.md"
+  },
+  "repository": {
+    "databaseId": 962958389,
+    "defaultBranch": "canary",
+    "commit": "7e6ab2450a14a8a32e8bb5712dc81ff8c234c046",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:03.582077+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 40,
+    "pushedAt": "2026-12-09T22:40:29Z",
+    "sampledAt": "2026-12-09T22:46:03.582077+00:00",
+    "release": null
+  }
+}

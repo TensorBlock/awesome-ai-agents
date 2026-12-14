@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-eurekabench-eurekabench-7af52d98",
+  "links": {
+    "docs": "https://github.com/EurekaBench/EurekaBench/blob/431d4c3e5e52e4a2011ea5c62bf39877acf67dcc/README.md",
+    "homepage": "https://eurekabench.github.io/"
+  },
+  "repository": {
+    "databaseId": 1397309666,
+    "defaultBranch": "main",
+    "commit": "431d4c3e5e52e4a2011ea5c62bf39877acf67dcc",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:32.187151+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 41,
+    "pushedAt": "2026-11-28T04:41:15Z",
+    "sampledAt": "2026-12-09T22:46:32.187151+00:00",
+    "release": null
+  }
+}

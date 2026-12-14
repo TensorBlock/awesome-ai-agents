@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-piotrjura-pm-c230789e",
+  "links": {
+    "docs": "https://github.com/piotrjura/pm/blob/b9e6edac60b3261f76305e72d878198ff283e4fd/README.md",
+    "homepage": "https://usepm.dev"
+  },
+  "repository": {
+    "databaseId": 1175395082,
+    "defaultBranch": "main",
+    "commit": "b9e6edac60b3261f76305e72d878198ff283e4fd",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:02.308193+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      13,
+      16,
+      40
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 48,
+    "pushedAt": "2026-04-11T17:35:38Z",
+    "sampledAt": "2026-12-09T22:48:02.308193+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-03-27T15:49:10Z"
+    }
+  }
+}

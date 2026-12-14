@@ -1,0 +1,65 @@
+{
+  "id": "github-splx-ai-agentic-radar-e742f73f",
+  "name": "splx-ai/agentic-radar",
+  "description": "A security scanner for your LLM agentic workflows.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 105
+  },
+  "links": {
+    "primary": "https://github.com/splx-ai/agentic-radar",
+    "repo": "https://github.com/splx-ai/agentic-radar",
+    "docs": "https://github.com/splx-ai/agentic-radar/blob/4bad7ffe9a9f96bed6a7f625ef516a632068f2ae/README.md",
+    "homepage": "https://splx.ai"
+  },
+  "repository": {
+    "databaseId": 931506474,
+    "defaultBranch": "main",
+    "commit": "4bad7ffe9a9f96bed6a7f625ef516a632068f2ae",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:46.461755+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L142",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1080,
+    "pushedAt": "2026-11-13T13:28:44Z",
+    "sampledAt": "2026-12-09T22:05:46.461755+00:00",
+    "release": {
+      "tagName": "v0.14.2",
+      "publishedAt": "2026-11-13T13:28:45Z"
+    }
+  }
+}

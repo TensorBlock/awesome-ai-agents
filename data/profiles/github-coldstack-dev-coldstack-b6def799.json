@@ -1,0 +1,59 @@
+{
+  "id": "github-coldstack-dev-coldstack-b6def799",
+  "name": "coldstack-dev/coldstack",
+  "description": "Shared AI memory (ColdMemory), personal voice & detector (ColdVoice), and signed specialist cartridges (ColdCartridge) — run on your own hardware or hosted. Apache 2.0.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 39
+  },
+  "links": {
+    "primary": "https://github.com/coldstack-dev/coldstack",
+    "repo": "https://github.com/coldstack-dev/coldstack",
+    "docs": "https://github.com/coldstack-dev/coldstack/blob/ceedd646a3bd868abb35c1098088c0031289dfee/README.md",
+    "homepage": "https://coldstack.dev"
+  },
+  "repository": {
+    "databaseId": 1484657083,
+    "defaultBranch": "main",
+    "commit": "ceedd646a3bd868abb35c1098088c0031289dfee",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:46.580198+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-12-09T21:37:40Z",
+    "sampledAt": "2026-12-09T22:04:46.580198+00:00",
+    "release": {
+      "tagName": "v0.7.1",
+      "publishedAt": "2026-12-09T15:03:16Z"
+    }
+  }
+}

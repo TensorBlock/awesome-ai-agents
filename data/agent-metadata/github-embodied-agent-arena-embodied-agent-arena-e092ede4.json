@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-embodied-agent-arena-embodied-agent-arena-e092ede4",
+  "links": {
+    "docs": "https://github.com/embodied-agent-arena/embodied-agent-arena/blob/ce298e7952b9138fd05796e33a2b8de63a0e404c/README.md",
+    "homepage": "https://embodied-agent-arena.github.io/embodied-agent-arena/"
+  },
+  "repository": {
+    "databaseId": 1393145685,
+    "defaultBranch": "main",
+    "commit": "ce298e7952b9138fd05796e33a2b8de63a0e404c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.657384+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      32
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 119,
+    "pushedAt": "2026-11-14T11:35:15Z",
+    "sampledAt": "2026-12-09T22:46:29.657384+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-browser-use-browser-harness-6a72bf5f",
+  "name": "browser-use/browser-harness",
+  "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 35
+  },
+  "links": {
+    "primary": "https://github.com/browser-use/browser-harness",
+    "repo": "https://github.com/browser-use/browser-harness",
+    "docs": "https://github.com/browser-use/browser-harness/blob/7e378be413d4d16eefd72b7592453b8d5cafea17/README.md",
+    "homepage": "https://browser-harness.com"
+  },
+  "repository": {
+    "databaseId": 1213049020,
+    "defaultBranch": "main",
+    "commit": "7e378be413d4d16eefd72b7592453b8d5cafea17",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:41.337740+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L338",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19432,
+    "pushedAt": "2026-12-09T03:08:51Z",
+    "sampledAt": "2026-12-09T22:04:41.337740+00:00",
+    "release": {
+      "tagName": "v0.1.16",
+      "publishedAt": "2026-12-07T04:48:23Z"
+    }
+  }
+}

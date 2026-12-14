@@ -1,0 +1,59 @@
+{
+  "id": "github-rwachtendorff-agent-cost-guard-d93e865f",
+  "name": "rwachtendorff/agent-cost-guard",
+  "description": "Zero-dependency Python circuit breaker for autonomous AI agents & MCP tool loops (hard USD/token caps, AB loop breaker, prompt-injection guard).",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 94
+  },
+  "links": {
+    "primary": "https://github.com/rwachtendorff/agent-cost-guard",
+    "repo": "https://github.com/rwachtendorff/agent-cost-guard",
+    "docs": "https://github.com/rwachtendorff/agent-cost-guard/blob/0321684f94ec39264573e10aabf5bba0a1e454d8/README.md",
+    "homepage": "https://rwachtendorff.github.io/agent-cost-guard/"
+  },
+  "repository": {
+    "databaseId": 1477069370,
+    "defaultBranch": "main",
+    "commit": "0321684f94ec39264573e10aabf5bba0a1e454d8",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.910427+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T11:27:25Z",
+    "sampledAt": "2026-12-09T22:05:39.910427+00:00",
+    "release": {
+      "tagName": "v0.7.2",
+      "publishedAt": "2026-12-04T16:52:54Z"
+    }
+  }
+}

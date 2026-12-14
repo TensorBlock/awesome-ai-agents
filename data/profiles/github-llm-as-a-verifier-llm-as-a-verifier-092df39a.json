@@ -1,0 +1,75 @@
+{
+  "id": "github-llm-as-a-verifier-llm-as-a-verifier-092df39a",
+  "name": "llm-as-a-verifier/llm-as-a-verifier",
+  "description": "Framework using LLMs as verifiers to give fine-grained feedback on agent outputs through scoring criteria and repeated evaluation.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 129
+  },
+  "links": {
+    "primary": "https://github.com/llm-as-a-verifier/llm-as-a-verifier",
+    "repo": "https://github.com/llm-as-a-verifier/llm-as-a-verifier",
+    "docs": "https://github.com/llm-as-a-verifier/llm-as-a-verifier/blob/90e8fc215606447d6d31e9e24bff7200fb0c0994/README.md",
+    "homepage": "https://llm-as-a-verifier.com/docs/"
+  },
+  "repository": {
+    "databaseId": 1206210502,
+    "defaultBranch": "main",
+    "commit": "90e8fc215606447d6d31e9e24bff7200fb0c0994",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:25.661933+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      13,
+      16,
+      248
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3375,
+    "pushedAt": "2026-11-30T23:31:10Z",
+    "sampledAt": "2026-12-09T22:47:25.661933+00:00",
+    "release": null
+  }
+}

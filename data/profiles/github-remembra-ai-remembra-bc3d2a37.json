@@ -1,0 +1,59 @@
+{
+  "id": "github-remembra-ai-remembra-bc3d2a37",
+  "name": "remembra-ai/remembra",
+  "description": "Combines Git history and transcripts into handoff notes for the next coding session.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 138
+  },
+  "links": {
+    "primary": "https://github.com/remembra-ai/remembra",
+    "repo": "https://github.com/remembra-ai/remembra",
+    "docs": "https://github.com/remembra-ai/remembra/blob/bd612c651dcb58d470440d3f1f794caf798f93c1/README.md",
+    "homepage": "https://remembra.dev"
+  },
+  "repository": {
+    "databaseId": 1169902862,
+    "defaultBranch": "main",
+    "commit": "bd612c651dcb58d470440d3f1f794caf798f93c1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:36.876015+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17,
+    "pushedAt": "2026-12-07T23:22:24Z",
+    "sampledAt": "2026-12-09T22:05:36.876015+00:00",
+    "release": {
+      "tagName": "v0.17.8",
+      "publishedAt": "2026-11-11T05:10:40Z"
+    }
+  }
+}

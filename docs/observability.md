@@ -1,0 +1,90 @@
+## 📈 Observability
+
+Trace agent runs and inspect tool calls, costs and failures. [All categories](../README.md#browse-by-category) · [Submit a project](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml)
+
+Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
+
+- [23min/agent-lens](https://github.com/23min/agent-lens): VS Code extension that makes your AI coding agents observable. Works with GitHub Copilot and Claude Code.
+- [aakashadesara/ctop](https://github.com/aakashadesara/ctop): CTOP - Interactive Process Viewer for AI Coding Agents.
+- [aanjaneyasinghdhoni/ClaudeSec](https://github.com/aanjaneyasinghdhoni/ClaudeSec): Real-time AI agent observability dashboard — visualises OpenTelemetry traces as a communication graph with built-in security threat detection.
+- [aaronlab/browsertrace](https://github.com/aaronlab/browsertrace): Local replay debugger for Browser Use failures with screenshots, model I/O, failed-step timelines, and public-safe HTML exports.
+- [actioneer-hq/Actioneer-Pulse](https://github.com/actioneer-hq/Actioneer-Pulse): Observability suite for production voice agents with evals, RSI !
+- [Agentboxx-dev/Agentboxx](https://github.com/Agentboxx-dev/Agentboxx): A tamper-evident flight recorder for AI agents. Sandboxed execution, cryptographic signing (HMAC & Ed25519), loop detection, and audit reports. pip install agentboxx.
+- [AgentOps-AI/agentops](https://github.com/AgentOps-AI/agentops): Tracks model costs and visualizes agent execution step by step for debugging and evaluation.
+- [Ajay150313/agentsre](https://github.com/Ajay150313/agentsre): SRE reliability instrumentation for agentic AI — DQR, TIE, HER, AQD.
+- [alexeyw/lot-map](https://github.com/alexeyw/lot-map): Displays a live map of Claude Code tool calls, model steps and agent activity beside the chat.
+- [altrace-dev-role/rashomon](https://github.com/altrace-dev-role/rashomon): Briefs coding agents on relevant files and records whether tests or builds passed after the last edit.
+- [Arize-ai/phoenix](https://github.com/Arize-ai/phoenix): AI Observability & Evaluation.
+- [Atoll92/agent-standup](https://github.com/Atoll92/agent-standup): Turns local Claude Code, Codex, and Mistral Vibe session files into a live animated team call showing agent status and token use.
+- [bkuan001/halo-record](https://github.com/bkuan001/halo-record): Tamper-evident audit trails for AI agents: hash-chained Runtime Records, dependency-free, verifiable by anyone.
+- [camtrik/agent-trail](https://github.com/camtrik/agent-trail): Local dashboard for Claude Code, Codex, OpenCode, OpenClaw and Qoder session history, token usage, cost tracking, tool calls and subagent replay.
+- [ccclucky/agent-time](https://github.com/ccclucky/agent-time): Local-first time ledger for AI coding agents (Claude Code, Codex, OpenCode, Pi, Antigravity). Splits pure work vs review wait — zero telemetry.
+- [Cerlancism/agent-timeline](https://github.com/Cerlancism/agent-timeline): Browser-based viewer turning Claude Code and Codex transcripts into interactive agent maps, timelines, and step-by-step session replay.
+- [choutos/agent-reliability-engineering](https://github.com/choutos/agent-reliability-engineering): Agent Reliability Engineering: applying SRE principles to AI agent systems. Evals, imp@k metrics, self-improvement, config versioning, transfer experiments.
+- [chutingyean/Agent-Cockpit](https://github.com/chutingyean/Agent-Cockpit): Local whiteboard and MCP server where research agents record plans, runs and claims, with dependency checks flagging broken evidence.
+- [codez-yydd/AgentHUD](https://github.com/codez-yydd/AgentHUD): Multi-agent observability dashboard for Codex, Claude, Cursor, ZCode, Kimi and more — track token usage, subscription quotas, costs, performance and sessions locally.
+- [comet-ml/opik](https://github.com/comet-ml/opik): Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and dashboards.
+- [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay): OrcaReplay — Time travel for AI agents. Record, replay, fork, and debug any agent run with any model. Built by the OrcaRouter.ai team.
+- [disler/claude-code-hooks-multi-agent-observability](https://github.com/disler/claude-code-hooks-multi-agent-observability): Real-time monitoring for Claude Code agents through simple hook event tracking.
+- [DrDroidLab/voicesummary](https://github.com/DrDroidLab/voicesummary): Open Source AI Database for Voice Agent Transcripts | Call Analysis & Insights | Extraction | Labelling & Classification.
+- [dreadnode/agent-lens](https://github.com/dreadnode/agent-lens): Agent observability and replay tooling for AI safety & interpretability research.
+- [dtorreci/MAS-Quirebook](https://github.com/dtorreci/MAS-Quirebook): Sovereign Coding-Agent Governance, Handoff & FinOps Multi-Agent System on Bindu Sovereign AI Fabric v0.52.520 (re-inventing bitnash-labs/quirebook with native Claude Code + Agy/Antigravity support).
+- [Duoasa/QuotaView](https://github.com/Duoasa/QuotaView): Desktop overlay for macOS showing AI coding agents' task states, approval requests and remaining quota, with a lighter Windows edition.
+- [duqaXxX/seedeep](https://github.com/duqaXxX/seedeep): Tails Claude Code session logs to reconstruct each turn's API calls, tool calls, context usage and subagents, read-only.
+- [efim0v/brow](https://github.com/efim0v/brow): macOS notch app showing Claude Code usage limits per account, plus Git worktree workspaces for parallel sessions.
+- [FailproofAI/failproofai](https://github.com/FailproofAI/failproofai): Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.
+- [finchvox/finchvox](https://github.com/finchvox/finchvox): Local observability and session replay for Pipecat voice agents, combining audio, OpenTelemetry traces and logs.
+- [FlowMetr/FlowMetr](https://github.com/FlowMetr/FlowMetr): Workflow, Pipeline & AI Agent Observability Platform. Metrics, logs and traces for all your automations.
+- [FulAppiOS/Agent-Quest](https://github.com/FulAppiOS/Agent-Quest): Open-source fantasy village for monitoring Claude Code and Codex across terminals, apps and IDEs. Live activity, context gauges, skills, plugins and subagent families.
+- [GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK](https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK): Python SDK for analyzing, evaluating and curating AI agent traces stored in BigQuery, including trace reconstruction and dashboards.
+- [grafana/agento11y](https://github.com/grafana/agento11y): Actually Useful Agent Observability.
+- [gutierrezmark-vibe/agent-hud](https://github.com/gutierrezmark-vibe/agent-hud): Live HUD for Claude Code: activity, screen-takeover guard, usage limits and Kokoro voice (macOS).
+- [Helicone/helicone](https://github.com/Helicone/helicone): 🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓.
+- [HHN0609/Agent-Insight](https://github.com/HHN0609/Agent-Insight): Prototype AI agent observability system spanning SDK auto-instrumentation, data collection and storage, and dashboard visualization.
+- [hoangperry/herminal](https://github.com/hoangperry/herminal): Local-first native macOS terminal with Vietnamese IME support and coding-agent observability.
+- [hoangsonww/Claude-Code-Agent-Monitor](https://github.com/hoangsonww/Claude-Code-Agent-Monitor): Local dashboard for tracking coding agent conversations, tool calls, token usage and costs.
+- [humaedihume/kantor-agent](https://github.com/humaedihume/kantor-agent): Kantor Agent: kantor 3D tanpa konfigurasi yang menampilkan Claude Code & subagent-nya bekerja (plugin Claude Code).
+- [humblebanana/open-record-replay](https://github.com/humblebanana/open-record-replay): Local macOS recorder capturing demonstrated desktop workflows as structured session and event files for agents to turn into skills.
+- [imadeddinedz/wirevcr](https://github.com/imadeddinedz/wirevcr): Single-binary wire flight recorder, CoW sandbox replay engine, Needleman-Wunsch differ, Tokenflation profiler & MCP/CUA firewall (Go + browser WASM).
+- [Ismail-2001/mcp-token-auditor](https://github.com/Ismail-2001/mcp-token-auditor): Proxy between MCP clients and servers that counts tokens per tool call, raises alerts and streams to a dashboard.
+- [jaiswal-naman/agentland](https://github.com/jaiswal-naman/agentland): AI Agent Observability Platform.
+- [jeremylongshore/gastown-viewer-intent](https://github.com/jeremylongshore/gastown-viewer-intent): Real-time agent observability dashboard. View beads tasks, agent activity, and system health in TUI or React web interface. Go + React.
+- [jfang2048/ai_sre_agent_pub](https://github.com/jfang2048/ai_sre_agent_pub): Collects Linux, Kubernetes and GPU telemetry for incident investigation and operator review.
+- [KB1SLN-Labs/agent-observability](https://github.com/KB1SLN-Labs/agent-observability): Self-hosted OpenTelemetry stack with Collector, Prometheus, Loki, Tempo and Grafana dashboards for Claude Code and OpenAI Codex telemetry.
+- [kenn-io/agentsview](https://github.com/kenn-io/agentsview): Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents.
+- [kerplunkstudio/ccplus](https://github.com/kerplunkstudio/ccplus): A desktop app for Claude Code with multi-tab sessions, agent observability, and usage analytics.
+- [langchain-ai/langsmith-javascript](https://github.com/langchain-ai/langsmith-javascript): LangSmith JavaScript SDK.
+- [langchain-ai/langsmith-python](https://github.com/langchain-ai/langsmith-python): Langsmith Python SDK.
+- [langfuse/langfuse](https://github.com/langfuse/langfuse): OpenTelemetry platform for tracing and evaluating agents and monitoring model usage and cost.
+- [langwatch/langwatch](https://github.com/langwatch/langwatch): Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company.
+- [latitude-dev/latitude-llm](https://github.com/latitude-dev/latitude-llm): Open-source observability for AI agents. Find where your agents fail, dispatch your coding agent to fix it, and verify the fix against real traces.
+- [litefuse/litefuse](https://github.com/litefuse/litefuse): Litefuse - Agent Observability and Evaluation Platform.
+- [lostbean/agent_obs](https://github.com/lostbean/agent_obs): An Elixir library for LLM agent observability.
+- [lowoodz/AgentMirror](https://github.com/lowoodz/AgentMirror): Desktop app for agent observability & reflection and LLM API proxy/routing.
+- [luanmorenommaciel/oteru](https://github.com/luanmorenommaciel/oteru): Agentic Observability Platform. One OTel spine for AI governance, tracing, and autonomous intelligence.
+- [LucaL6/claw-insights](https://github.com/LucaL6/claw-insights): Open-source agent observability — session replay, metrics, and shareable snapshots for AI agent workflows.
+- [luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace): Local-first terminal TUI and report generator analyzing AI coding-agent session cost, tokens, time and slow runs.
+- [madiyarzm/TraceBack](https://github.com/madiyarzm/TraceBack): Control panel for coding agents that checks what each agent actually did, assigns verdicts and holds risky steps for approval.
+- [matt1398/claude-devtools](https://github.com/matt1398/claude-devtools): Reads local Claude Code logs and session transcripts to display tool calls, subagent execution trees, token usage and context breakdown.
+- [microsoft/AI-Engineering-Coach](https://github.com/microsoft/AI-Engineering-Coach): VS Code extension and dashboard analyzing AI coding assistant usage, detecting anti-patterns and reporting on autonomy, delegation and context health.
+- [MikeGT4/agent-tree](https://github.com/MikeGT4/agent-tree): Claude Code side pane plugin showing a session's agents as a live tree, with tabs for reports, files, log and cost.
+- [MLaminekane/hawkeye](https://github.com/MLaminekane/hawkeye): The flight recorder for AI agents - observability and security for Claude Code, Aider, AutoGPT and more.
+- [mlflow/mlflow](https://github.com/mlflow/mlflow): Platform for agent tracing, evaluation and prompt management with a gateway for model requests.
+- [Necmttn/ax](https://github.com/Necmttn/ax): the agent experience layer · observability + memory for AI coding agents (Claude Code + Codex) · local-first, typed, yours.
+- [neeltom92/sre-copilot](https://github.com/neeltom92/sre-copilot): AI Powered SRE Observability agent.
+- [nicofains1/agentwatch](https://github.com/nicofains1/agentwatch): Multi-agent observability: cascade failure detection, heartbeat monitoring, cross-agent tracing, and forensic replay.
+- [nk3750/clawlens](https://github.com/nk3750/clawlens): Agent observability and guardrails for OpenClaw — risk scoring, audit trails, dashboard.
+- [OWASP/www-project-agent-observability-standard](https://github.com/OWASP/www-project-agent-observability-standard): Agent Observability Standard.
+- [phiat/claude-esp](https://github.com/phiat/claude-esp): Stream Claude Code's hidden output (thinking, tool calls, subagents) to a separate terminal in real-time.
+- [plivo-labs/agent-observability](https://github.com/plivo-labs/agent-observability): Observability server for agent-transport and livekit agents.
+- [qdevmahesh/chakshu](https://github.com/qdevmahesh/chakshu): Local-first AI agent observability, tool-call tracing, memory analytics, and security monitoring for Codex, Claude Code, Gemini CLI, and Cursor.
+- [raga-ai-hub/RagaAI-Catalyst](https://github.com/raga-ai-hub/RagaAI-Catalyst): Python SDK for managing evaluation datasets, prompts, traces and synthetic data for language model projects.
+- [rapidaai/voice-ai](https://github.com/rapidaai/voice-ai): Voice AI orchestration platform written in Go, streaming real-time audio over gRPC with self-hosted or managed deployment.
+- [regent-vcs/re_gent](https://github.com/regent-vcs/re_gent): Version control for AI agents — track what your agent did, blame any line to a prompt, inspect any step.
+- [The-Context-Company/observatory](https://github.com/The-Context-Company/observatory): Monorepo of TypeScript and Python packages for agent tracing, covering OpenTelemetry, Claude Agent SDK, Mastra, LangChain, CrewAI and Agno.
+- [traceroot-ai/traceroot](https://github.com/traceroot-ai/traceroot): traceroot: the open-source platform that continuously improves your ai agents.
+- [vivekchand/clawmetry](https://github.com/vivekchand/clawmetry): Observability and governance dashboard following agent sessions, tool calls, token usage and spend, with early physical AI pilots.
+- [winoooops/herdr-agent-watcher](https://github.com/winoooops/herdr-agent-watcher): Coding-agent observability for Herdr: live sidebar cards, lifecycle notifications, and a zero-config Claude Code metrics bridge.
+- [WrongStack/WrongTrace](https://github.com/WrongStack/WrongTrace): AI-native code churn & agent observability daemon - single Go binary with embedded React dashboard, Tree-sitter AST diffing, MCP + IPC telemetry.
+- [xraysight/hermes-memory-ui](https://github.com/xraysight/hermes-memory-ui): Read-only Dashboard and Desktop plugin for inspecting Hermes Agent memory.
+- [ZIZKA-AI-SL/ZizkaDB](https://github.com/ZIZKA-AI-SL/ZizkaDB): Postgres-based audit trail database recording AI agent decisions with checksums and per-agent hash chains, plus session replay.

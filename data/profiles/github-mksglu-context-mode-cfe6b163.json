@@ -1,0 +1,127 @@
+{
+  "id": "github-mksglu-context-mode-cfe6b163",
+  "name": "mksglu/context-mode",
+  "description": "A local coding-agent plugin that captures tool activity, runs bounded commands in a sandbox, indexes full output in SQLite, and returns selected excerpts or compact summaries to reduce context usage.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 112
+  },
+  "links": {
+    "primary": "https://github.com/mksglu/context-mode",
+    "repo": "https://github.com/mksglu/context-mode",
+    "docs": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/README.md",
+    "homepage": "https://contextmode.ai"
+  },
+  "repository": {
+    "databaseId": 1164477708,
+    "defaultBranch": "main",
+    "commit": "143b33c6246b1e2bc02766c5b774159471c64b53",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:38.853883+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "The README identifies a local plugin for coding agents, explains that hooks, sandbox, and search run locally, and documents installation for several agent environments. The pinned hook dispatcher decodes host events and routes pre/post-tool events through policy and host response encoding; the execute implementation runs commands through its sandbox process layer and indexes/selects output when it exceeds the response budget. This substantiates agent-context infrastructure; the separately hosted Context Mode Gateway is explicitly excluded.",
+    "evidenceLines": [
+      3,
+      9,
+      301,
+      338
+    ],
+    "reviewedAt": "2026-12-10T02:12:49.744003+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3,
+          9,
+          20,
+          21,
+          24,
+          25,
+          28,
+          50,
+          52,
+          54,
+          56,
+          57
+        ],
+        "url": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/core/hooks/dispatch.ts",
+        "blobSha": "9ad1f1ce5b0375825b43fd4de211d39e61d47012",
+        "lines": [
+          64,
+          65,
+          91,
+          94,
+          111,
+          115,
+          119,
+          121
+        ],
+        "url": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/src/core/hooks/dispatch.ts"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/core/tools/execute.ts",
+        "blobSha": "a58d1a2c4a78c1bef2ea4428629d6a8c35b23291",
+        "lines": [
+          139,
+          141,
+          150,
+          154,
+          162,
+          163,
+          167,
+          171,
+          173,
+          194,
+          200,
+          219,
+          220
+        ],
+        "url": "https://github.com/mksglu/context-mode/blob/143b33c6246b1e2bc02766c5b774159471c64b53/src/core/tools/execute.ts"
+      }
+    ],
+    "verificationIndex": 2564
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35360,
+    "pushedAt": "2026-12-09T03:32:46Z",
+    "sampledAt": "2026-12-09T22:47:38.853883+00:00",
+    "release": {
+      "tagName": "v2.2.11",
+      "publishedAt": "2026-12-08T15:40:51Z"
+    }
+  }
+}

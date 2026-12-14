@@ -1,0 +1,66 @@
+{
+  "id": "github-magnitudedev-browser-agent-a34a4918",
+  "name": "magnitudedev/browser-agent",
+  "description": "Open-source, vision-first browser agent.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 19
+  },
+  "links": {
+    "primary": "https://github.com/magnitudedev/browser-agent",
+    "repo": "https://github.com/magnitudedev/browser-agent",
+    "docs": "https://github.com/magnitudedev/browser-agent/blob/f1b587c4173d8242bdb551991de54e70c4d2faf3/README.md",
+    "homepage": "https://magnitude.run"
+  },
+  "repository": {
+    "databaseId": 952018616,
+    "defaultBranch": "main",
+    "commit": "f1b587c4173d8242bdb551991de54e70c4d2faf3",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:29.127598+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      21,
+      28,
+      17
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4156,
+    "pushedAt": "2026-02-08T20:51:06Z",
+    "sampledAt": "2026-12-09T22:47:29.127598+00:00",
+    "release": {
+      "tagName": "magnitude-core@0.3.1",
+      "publishedAt": "2026-02-08T20:51:15Z"
+    }
+  }
+}

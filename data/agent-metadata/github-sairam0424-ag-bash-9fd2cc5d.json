@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-sairam0424-ag-bash-9fd2cc5d",
+  "links": {
+    "docs": "https://github.com/sairam0424/ag-bash/blob/e4d024cc79265dfa2a2215ba9df087eb69d1c7fb/README.md",
+    "homepage": "https://www.npmjs.com/package/@ag-bash/bash"
+  },
+  "repository": {
+    "databaseId": 1210828394,
+    "defaultBranch": "develop",
+    "commit": "e4d024cc79265dfa2a2215ba9df087eb69d1c7fb",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:17.573572+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+support+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent support in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      10,
+      19,
+      28,
+      30
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T20:08:04Z",
+    "sampledAt": "2026-12-09T22:48:17.573572+00:00",
+    "release": {
+      "tagName": "cjs-consumer-example@1.3.3",
+      "publishedAt": "2026-09-24T12:59:07Z"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-loopx-project-loopx-dfe932be",
+  "links": {
+    "docs": "https://github.com/loopx-project/loopx/blob/01683204885f59846a8fda4cbafee165fa8a88c6/README.md",
+    "homepage": "https://loopx-project.github.io/loopx/"
+  },
+  "repository": {
+    "databaseId": 1255217938,
+    "defaultBranch": "main",
+    "commit": "01683204885f59846a8fda4cbafee165fa8a88c6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:13.568864+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L444",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "always-on agent控制面"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6831,
+    "pushedAt": "2026-12-09T21:53:49Z",
+    "sampledAt": "2026-12-09T22:05:13.568864+00:00",
+    "release": {
+      "tagName": "v2.4.2",
+      "publishedAt": "2026-12-06T21:07:56Z"
+    }
+  }
+}

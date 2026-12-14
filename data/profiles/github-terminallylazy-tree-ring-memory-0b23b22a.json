@@ -1,0 +1,59 @@
+{
+  "id": "github-terminallylazy-tree-ring-memory-0b23b22a",
+  "name": "TerminallyLazy/Tree-Ring-Memory",
+  "description": "Framework-agnostic, local-first memory lifecycle for AI agents: Rust CLI, SQLite/FTS recall, forgetting, audit, consolidation, DOX/Revolve adapters, and TUI.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 158
+  },
+  "links": {
+    "primary": "https://github.com/TerminallyLazy/Tree-Ring-Memory",
+    "repo": "https://github.com/TerminallyLazy/Tree-Ring-Memory",
+    "docs": "https://github.com/TerminallyLazy/Tree-Ring-Memory/blob/31d7aaf5647b0325233fcf5551eed4ba23d37fce/README.md",
+    "homepage": "https://terminallylazy.github.io/Tree-Ring-Memory/"
+  },
+  "repository": {
+    "databaseId": 1289444149,
+    "defaultBranch": "main",
+    "commit": "31d7aaf5647b0325233fcf5551eed4ba23d37fce",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:49.984357+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 24,
+    "pushedAt": "2026-09-17T07:35:17Z",
+    "sampledAt": "2026-12-09T22:05:49.984357+00:00",
+    "release": {
+      "tagName": "v0.15.13",
+      "publishedAt": "2026-09-15T22:21:32Z"
+    }
+  }
+}

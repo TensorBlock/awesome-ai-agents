@@ -1,0 +1,62 @@
+{
+  "id": "github-umanagalla27-aegis-enterprise-ai-f33359d5",
+  "name": "Umanagalla27/aegis-enterprise-ai",
+  "description": "AegisAI: Unified Autonomous Enterprise AI Platform (Multi-Agent SRE, Hybrid RAG, vLLM, Kafka Streaming, dbt, Terraform & Kubernetes).",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 294
+  },
+  "links": {
+    "primary": "https://github.com/Umanagalla27/aegis-enterprise-ai",
+    "repo": "https://github.com/Umanagalla27/aegis-enterprise-ai",
+    "docs": "https://github.com/Umanagalla27/aegis-enterprise-ai/blob/1c42b7906ba7d3d435597ca42fe3e91899d36778/README.md"
+  },
+  "repository": {
+    "databaseId": 1397466919,
+    "defaultBranch": "main",
+    "commit": "1c42b7906ba7d3d435597ca42fe3e91899d36778",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:46.153182+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      16,
+      41
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-08T17:35:08Z",
+    "sampledAt": "2026-12-09T22:48:46.153182+00:00",
+    "release": null
+  }
+}

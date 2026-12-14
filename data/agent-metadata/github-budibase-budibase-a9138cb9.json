@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-budibase-budibase-a9138cb9",
+  "links": {
+    "docs": "https://github.com/Budibase/budibase/blob/d73cb4e24b58e0fbf2596c09f9f1f487bfd5e805/README.md",
+    "homepage": "https://budibase.com"
+  },
+  "repository": {
+    "databaseId": 190729906,
+    "defaultBranch": "master",
+    "commit": "d73cb4e24b58e0fbf2596c09f9f1f487bfd5e805",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:41.338909+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L665",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 28469,
+    "pushedAt": "2026-12-09T18:38:07Z",
+    "sampledAt": "2026-12-09T22:04:41.338909+00:00",
+    "release": {
+      "tagName": "v4.5.0",
+      "publishedAt": "2026-12-09T13:22:17Z"
+    }
+  }
+}

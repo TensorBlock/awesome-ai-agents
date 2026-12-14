@@ -1,0 +1,64 @@
+{
+  "id": "github-build-arena-buildarena-2-0-4d396616",
+  "name": "build-arena/BuildArena-2.0",
+  "description": "BuildArena: Physics-grounded Besiege Building for LLMs.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 37
+  },
+  "links": {
+    "primary": "https://github.com/build-arena/BuildArena-2.0",
+    "repo": "https://github.com/build-arena/BuildArena-2.0",
+    "docs": "https://github.com/build-arena/BuildArena-2.0/blob/35b26ca9ccd38291a1899b3ce00baedcddacbd98/README.md",
+    "homepage": "https://build-arena.github.io/ConstructionChallenge/"
+  },
+  "repository": {
+    "databaseId": 1289183809,
+    "defaultBranch": "main",
+    "commit": "35b26ca9ccd38291a1899b3ce00baedcddacbd98",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:02.339873+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      22
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 44,
+    "pushedAt": "2026-11-27T09:53:37Z",
+    "sampledAt": "2026-12-09T22:46:02.339873+00:00",
+    "release": {
+      "tagName": "v2.1.2",
+      "publishedAt": "2026-09-22T09:22:24Z"
+    }
+  }
+}

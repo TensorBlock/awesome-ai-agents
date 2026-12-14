@@ -1,0 +1,66 @@
+{
+  "id": "github-novitalabs-novitabox-7c8d52ff",
+  "name": "novitalabs/NovitaBox",
+  "description": "Local AI agent sandbox runtime with Firecracker, gVisor, and NVIDIA GPU sandbox support.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 71
+  },
+  "links": {
+    "primary": "https://github.com/novitalabs/NovitaBox",
+    "repo": "https://github.com/novitalabs/NovitaBox",
+    "docs": "https://github.com/novitalabs/NovitaBox/blob/9dacb2fb8b74163ab02c057c02d468f2c6a0bdac/README.md",
+    "homepage": "https://novita.ai"
+  },
+  "repository": {
+    "databaseId": 1276930142,
+    "defaultBranch": "main",
+    "commit": "9dacb2fb8b74163ab02c057c02d468f2c6a0bdac",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:51.609312+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      11,
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 52,
+    "pushedAt": "2026-09-18T10:46:23Z",
+    "sampledAt": "2026-12-09T22:47:51.609312+00:00",
+    "release": {
+      "tagName": "v0.0.3",
+      "publishedAt": "2026-07-22T07:27:34Z"
+    }
+  }
+}

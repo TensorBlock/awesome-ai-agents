@@ -1,0 +1,93 @@
+## 🔀 Multi-Agent Orchestration
+
+Coordinate multiple agents, delegate tasks and manage handoffs. [All categories](../README.md#browse-by-category) · [Submit a project](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml)
+
+Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
+
+- [2FastLabs/agent-squad](https://github.com/2FastLabs/agent-squad): Routes requests between agents in Python, TypeScript and Swift applications.
+- [a5c-ai/babysitter](https://github.com/a5c-ai/babysitter): Coordinates agent workflows with approval checkpoints and a journal of decisions.
+- [AbyssCN/oh-my-dag](https://github.com/AbyssCN/oh-my-dag): Schedules coding tasks as a dependency graph and saves checkpoints so work can resume.
+- [Ace-li521/agent-platform](https://github.com/Ace-li521/agent-platform): Registers agents and routes requests between them over HTTP using JSON.
+- [aeonfun/aeon](https://github.com/aeonfun/aeon): Runs agents in a user's GitHub repository through GitHub Actions, with a dashboard for configuring runs.
+- [AetherLabsAI/RSIAgent](https://github.com/AetherLabsAI/RSIAgent): Coordinates agents that explore unfamiliar environments and reuse what they learn from earlier runs.
+- [ag2ai/ag2](https://github.com/ag2ai/ag2): Framework for multi-agent conversations, tool use and workflows with human participation.
+- [agentlas-ai/Agentlas-OS](https://github.com/agentlas-ai/Agentlas-OS): Builds and checks reusable agent packages from a coding assistant and coordinates work across agents.
+- [agentuniverse-ai/agentUniverse](https://github.com/agentuniverse-ai/agentUniverse): Provides reusable collaboration patterns for teams of specialized agents.
+- [ahmadvh/octochains](https://github.com/ahmadvh/octochains): A lightweight Python framework for parallel, isolated, collaborative AI reasoning.
+- [aws-samples/sample-pluggable-agentic-ai-framework](https://github.com/aws-samples/sample-pluggable-agentic-ai-framework): Workshop sample building a multi-agent customer support system on Amazon Bedrock AgentCore with registry-based agent discovery.
+- [aws-solutions-library-samples/guidance-for-multi-agent-orchestration-agent-squad-on-aws](https://github.com/aws-solutions-library-samples/guidance-for-multi-agent-orchestration-agent-squad-on-aws): Demonstrates AI agents and human support collaborating on e-commerce customer service queries, with Agent Squad routing on AWS.
+- [aws-solutions-library-samples/guidance-for-multi-agent-orchestration-langgraph-on-aws](https://github.com/aws-solutions-library-samples/guidance-for-multi-agent-orchestration-langgraph-on-aws): This Guidance demonstrates how to effectively orchestrate multiple specialized AI agents to solve complex customer support challenges through different coordination mechanisms on AWS.
+- [bingreeky/MaAS](https://github.com/bingreeky/MaAS): ICML'25 Oral Multi-agent Architecture Search via Agentic Supernet.
+- [camel-ai/camel](https://github.com/camel-ai/camel): 🐫 CAMEL: The first and the best multi-agent framework. Finding the Scaling Law of Agents.
+- [camel-ai/owl](https://github.com/camel-ai/owl): CAMEL-based framework for multi-agent collaboration on automation tasks.
+- [CarsonScott/OpenAgent](https://github.com/CarsonScott/OpenAgent): An agent library for systems of nested automata.
+- [cft0808/edict](https://github.com/cft0808/edict): Multi-agent orchestration modeled on Three Departments and Six Ministries, with planning, review, dispatch, and a dashboard.
+- [ChronoRixun/agent-relay-feed](https://github.com/ChronoRixun/agent-relay-feed): Hands coding work to Codex, Kimi, Antigravity or Claude agents from Claude Code and monitors each agent's stage and questions.
+- [CorellisOrg/Corellis](https://github.com/CorellisOrg/Corellis): Scale OpenClaw from one AI assistant to a coordinated fleet — shared knowledge, collective memory, distributed goals.
+- [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI): Framework for orchestrating collaborating agents with roles and shared tasks.
+- [Detrol/quorum-cli](https://github.com/Detrol/quorum-cli): Multi-agent AI discussion CLI for structured debates between LLMs.
+- [Djtony707/TITAN](https://github.com/Djtony707/TITAN): Local-first TypeScript agent framework where specialist agents with their own models share memory, with council-style advisor aggregation and tool use.
+- [Doriandarko/maestro](https://github.com/Doriandarko/maestro): A framework for Claude Opus to intelligently orchestrate subagents.
+- [dust-tt/srchd](https://github.com/dust-tt/srchd): Research agents harness.
+- [dvcfiji/chronos-multi-agent-os](https://github.com/dvcfiji/chronos-multi-agent-os): Chronos Multi-Agent OS: Modular Autonomous Python Operating System with Telegram Control.
+- [DVNghiem/FlowDeck](https://github.com/DVNghiem/FlowDeck): AI-powered multi-agent workflow orchestration with built-in safety intelligence for OpenCode.
+- [edxeth/pi-subagents](https://github.com/edxeth/pi-subagents): Multi-agent framework for the Pi agent harness with named agents, interactive panes, background workers and an orchestrator mode.
+- [elie-laloum/outpost](https://github.com/elie-laloum/outpost): TypeScript library for reusable coding-agent sandboxes, Git workspaces and typed workflows.
+- [Ethan-da-Tech-Wizard/magi_pact](https://github.com/Ethan-da-Tech-Wizard/magi_pact): Zero-dependency Python 3.9+ stdlib coordination, worktree contract gates, sequence guardrails, and token-saving AST routing for AI coding agents.
+- [ethanhq/cc-fleet](https://github.com/ethanhq/cc-fleet): Lets third-party models join Claude Code workflows, agent teams and subagents as workers scheduled by the main session.
+- [fastclaw-ai/fastclaw](https://github.com/fastclaw-ai/fastclaw): Multi-Agent Framework.
+- [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT): 🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming.
+- [framerslab/agentos](https://github.com/framerslab/agentos): TypeScript Agent framework with persistent sessions, multi-agent orchestration and validated tool execution.
+- [Gen-Verse/ScoreFlow](https://github.com/Gen-Verse/ScoreFlow): ScoreFlow: Mastering LLM Agent Workflows via Score-based Preference Optimization.
+- [glassflow/tares](https://github.com/glassflow/tares): Open-source software factory for Claude Code and Codex: from a spec to pull requests merged on main.
+- [harnesslabs/arbiter](https://github.com/harnesslabs/arbiter): Multi-agent framework for design, simulation, and auditing.
+- [hivemoot/hivemoot](https://github.com/hivemoot/hivemoot): Framework for AI agent teams that build real software on GitHub — governance, roles, and CLI included.
+- [ikamensh/kodo](https://github.com/ikamensh/kodo): Orchestrator for AI coding (claude code, cursor, codex, gemini).
+- [Intelligent-Internet/CommonGround](https://github.com/Intelligent-Internet/CommonGround): From isolated agents to shared work.
+- [kienbui1995/magic](https://github.com/kienbui1995/magic): Don't build another AI. Manage the ones you have. — Kubernetes for AI agents.
+- [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate): Talk to one agent. Ship with a crew.
+- [kyegomez/swarms](https://github.com/kyegomez/swarms): Python framework for coordinating multiple agents in workflows, including graphs of dependent tasks.
+- [langroid/langroid](https://github.com/langroid/langroid): Harness LLMs with Multi-Agent Programming.
+- [linhh29/Unified-MAS](https://github.com/linhh29/Unified-MAS): EMNLP 2026 Code for "Unified-MAS: Universally Generating Domain-Specific Nodes for Empowering Automatic Multi-Agent Systems".
+- [liquidos-ai/AutoAgents](https://github.com/liquidos-ai/AutoAgents): A multi-agent framework written in Rust that enables you to build, deploy, and coordinate multiple intelligent agents.
+- [mahdyaralipor/agency-runner](https://github.com/mahdyaralipor/agency-runner): Run the agency-agents NEXUS pipeline as a resumable, gated workflow. Zero dependencies.
+- [Makson179/Bello](https://github.com/Makson179/Bello): Runs coding tasks with optional supervision and review by separate models.
+- [MASWorks/MAS-GPT](https://github.com/MASWorks/MAS-GPT): Official implementation of MAS-GPT: Training LLMs to Build LLM-based Multi-Agent Systems.
+- [MASWorks/MASLab](https://github.com/MASWorks/MASLab): Unified research codebase implementing and evaluating LLM-based multi-agent system methods.
+- [metauto-ai/GPTSwarm](https://github.com/metauto-ai/GPTSwarm): 🐝 The First Self-Improving agents with RL / Prompting Optimization.
+- [metauto-ai/Mindstorm](https://github.com/metauto-ai/Mindstorm): 🧠 Societies of Mind & Economy of Minds.
+- [microsoft/agent-framework-go](https://github.com/microsoft/agent-framework-go): A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Go.
+- [microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator](https://github.com/microsoft/Multi-Agent-Custom-Automation-Engine-Solution-Accelerator): Solution accelerator where users specify business tasks that a group of specialized AI agents processes automatically on Azure.
+- [NikitaDmitrieff/auto-co-meta](https://github.com/NikitaDmitrieff/auto-co-meta): Autonomous AI Company OS — 14 AI agents loop 24/7, ship real software.
+- [nshkrdotcom/synapse](https://github.com/nshkrdotcom/synapse): Headless, declarative multi-agent orchestration framework with a domain-agnostic signal bus, workflow engine with Postgres persistence, and configurable agent runtime (ships code review domain).
+- [open-multi-agent/open-multi-agent](https://github.com/open-multi-agent/open-multi-agent): Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.
+- [openai/swarm](https://github.com/openai/swarm): Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.
+- [OpenBMB/AgentVerse](https://github.com/OpenBMB/AgentVerse): 🤖 AgentVerse 🪐 is designed to facilitate the deployment of multiple LLM-based agents in various applications, which primarily provides two frameworks: task-solving and simulation.
+- [oracle/locus](https://github.com/oracle/locus): SDK for coordinating agents on OCI Generative AI and checking permissions before consequential actions.
+- [Penn-RAIL/MARC-v1](https://github.com/Penn-RAIL/MARC-v1): General purpose framework for multi-agent coordination.
+- [plasma-ai/fractal](https://github.com/plasma-ai/fractal): Hierarchical agent loops with recursive self-organization.
+- [Q00/ouroboros](https://github.com/Q00/ouroboros): Interviews the user until a goal is clear, writes a spec with acceptance criteria, then checks the coding agent's result.
+- [rusharlabs/house-party-protocol](https://github.com/rusharlabs/house-party-protocol): Python harness for running Claude Code and Codex tasks in parallel and checking completion evidence.
+- [ruvnet/ruflo](https://github.com/ruvnet/ruflo): Adds shared agent definitions, hooks, memory and an MCP server to Claude Code and Codex projects.
+- [SaFo-Lab/MetaAgent](https://github.com/SaFo-Lab/MetaAgent): Framework that generates a finite-state-machine-based multi-agent system from a task description, with tool use and state traceback.
+- [sbusso/claudeclaw](https://github.com/sbusso/claudeclaw): Use Claude to orchestrate agents like OpenClaw.
+- [SciSharp/BotSharp](https://github.com/SciSharp/BotSharp): AI Multi-Agent Framework in .NET.
+- [sdi2200262/agentic-project-management](https://github.com/sdi2200262/agentic-project-management): A Spec-Driven Multi-Agent Framework for AI-Assisted Software Engineering.
+- [ShengranHu/ADAS](https://github.com/ShengranHu/ADAS): ICLR 2025 Automated Design of Agentic Systems.
+- [sidhq/Multi-GPT](https://github.com/sidhq/Multi-GPT): Experimental system of collaborating agents with separate memories and inter-agent communication.
+- [SimarcLabs/pybullet-swarm-sim](https://github.com/SimarcLabs/pybullet-swarm-sim): Multi-agent drone swarm simulation framework built on PyBullet for robotics and reinforcement learning.
+- [SkyworkAI/DeepResearchAgent](https://github.com/SkyworkAI/DeepResearchAgent): Self-evolution protocol and runtime for LLM agent systems, registering prompts, agents, tools and memory as versioned resources.
+- [solovieff/kibernikto](https://github.com/solovieff/kibernikto): Kibernikto is a multi-agent AI framework built on PydanticAI with MCP tools, persistent memory, and Telegram bot integration.
+- [Spectral-Finance/lux](https://github.com/Spectral-Finance/lux): Language-agnostic framework for multi-agent systems where agents communicate through typed signals and execute orchestrated workflows.
+- [ssdeanx/AgentStack](https://github.com/ssdeanx/AgentStack): AI agent platform built on Mastra with supervisor networks, workflows, workspace management and A2A and MCP orchestration.
+- [tettethu/VibeGame](https://github.com/tettethu/VibeGame): Game development framework that pairs a game engine with teams of Claude Code or Codex agents.
+- [the-open-engine/zeroshot](https://github.com/the-open-engine/zeroshot): Workflow engine for coding agents that enforces a graph defining who writes, who reviews and where rejected work goes.
+- [venkatapgummadi/agentflow](https://github.com/venkatapgummadi/agentflow): Online-adaptive multi-agent framework for enterprise API orchestration. Adaptive circuit breakers, SLA-driven routing, hybrid LLM+rule intent parser. Apache 2.0.
+- [vmarchese/aletheia](https://github.com/vmarchese/aletheia): Multi-agent troubleshooting framework for SREs: Kubernetes, cloud, metrics, logs and code, with MCP, skills and memory.
+- [VRSEN/agency-swarm](https://github.com/VRSEN/agency-swarm): Reliable Multi-Agent Orchestration Framework.
+- [whiteducksoftware/flock](https://github.com/whiteducksoftware/flock): 🐤🐧 A declarative and highly modular Blackboard Multi Agent System 🐓 🦆.
+- [xuiltul/animaworks](https://github.com/xuiltul/animaworks): Organization-as-Code for autonomous AI agents. Brain-inspired memory that grows, consolidates, and forgets. Multi-model (Claude/Codex/Gemini/Cursor/Ollama).
+- [yanauto/broco](https://github.com/yanauto/broco): Let your AI coding harnesses work together — Claude Code, Codex, Cursor, Antigravity, OpenCode, and Pi. Live quotas, git worktrees, blind review.
+- [zeynepyorulmaz/openclaw-orchestrator](https://github.com/zeynepyorulmaz/openclaw-orchestrator): Breaks goals into tasks, routes them to specialized agents on OpenClaw gateways and iterates, with a real-time web dashboard.
+- [launchapp-dev/animus-cli](https://github.com/launchapp-dev/animus-cli): A Rust CLI and daemon for scheduling coding-agent workflows across projects, with project-scoped plugin and pack installation and provider-backed agent runs.
+- [leeguooooo/open-cross-session](https://github.com/leeguooooo/open-cross-session): Cross-session messaging and task wake routing for Claude Code, Codex, Pi, OpenCode and terminal agents, including LAN pairing, encrypted cross-machine channels, host-specific queues and wake delivery.

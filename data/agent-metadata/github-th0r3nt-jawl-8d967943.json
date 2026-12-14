@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-th0r3nt-jawl-8d967943",
+  "links": {
+    "docs": "https://github.com/th0r3nt/JAWL/blob/4e25fe9c9b598f39d117bc3d83f15da091530538/README.md"
+  },
+  "repository": {
+    "databaseId": 1205196077,
+    "defaultBranch": "main",
+    "commit": "4e25fe9c9b598f39d117bc3d83f15da091530538",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:37.592641+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      6
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 38,
+    "pushedAt": "2026-08-31T18:23:58Z",
+    "sampledAt": "2026-12-09T22:48:37.592641+00:00",
+    "release": {
+      "tagName": "v0.17.0-stable",
+      "publishedAt": "2026-08-26T11:50:41Z"
+    }
+  }
+}

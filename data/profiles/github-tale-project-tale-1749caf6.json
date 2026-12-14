@@ -1,0 +1,60 @@
+{
+  "id": "github-tale-project-tale-1749caf6",
+  "name": "tale-project/tale",
+  "description": "Open-source project workspace for teams and AI agents. Assign tasks, coordinate agents in persistent sandboxes, and review results together. Self-hosted or managed cloud.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 281
+  },
+  "links": {
+    "primary": "https://github.com/tale-project/tale",
+    "repo": "https://github.com/tale-project/tale",
+    "docs": "https://github.com/tale-project/tale/blob/75f420f2e36af1fd0a6e3d001ff8a591c8806209/README.md",
+    "homepage": "https://tale.dev"
+  },
+  "repository": {
+    "databaseId": 1106975320,
+    "defaultBranch": "main",
+    "commit": "75f420f2e36af1fd0a6e3d001ff8a591c8806209",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.508532+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "团队与agent的项目工作区"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 50,
+    "pushedAt": "2026-12-08T00:05:10Z",
+    "sampledAt": "2026-12-09T22:05:47.508532+00:00",
+    "release": {
+      "tagName": "v0.5.113",
+      "publishedAt": "2026-12-02T21:57:15Z"
+    }
+  }
+}

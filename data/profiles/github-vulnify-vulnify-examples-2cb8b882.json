@@ -1,0 +1,63 @@
+{
+  "id": "github-vulnify-vulnify-examples-2cb8b882",
+  "name": "vulnify/vulnify-examples",
+  "description": "Runnable examples placing Vulnify's allow/review/block authorization in front of agent tool calls across LangGraph, CrewAI, Google ADK, OpenAI and Claude SDKs.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 125
+  },
+  "links": {
+    "primary": "https://github.com/vulnify/vulnify-examples",
+    "repo": "https://github.com/vulnify/vulnify-examples",
+    "docs": "https://github.com/vulnify/vulnify-examples/blob/186d84f413bc476dbb82c66fa4e6753f1cf60547/README.md"
+  },
+  "repository": {
+    "databaseId": 1422506994,
+    "defaultBranch": "main",
+    "commit": "186d84f413bc476dbb82c66fa4e6753f1cf60547",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:57.741232+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent工具调用的运行时授权护栏示例，覆盖多个框架",
+    "evidenceLines": [
+      3,
+      11,
+      13,
+      17,
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-11-02T17:14:18Z",
+    "sampledAt": "2026-12-09T22:05:57.741232+00:00",
+    "release": null
+  }
+}

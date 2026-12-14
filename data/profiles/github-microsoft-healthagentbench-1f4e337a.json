@@ -1,0 +1,67 @@
+{
+  "id": "github-microsoft-healthagentbench-1f4e337a",
+  "name": "microsoft/HealthAgentBench",
+  "description": "Terminal-based benchmark of 75 health tasks where agents inspect data, use tools and act, scored by task-specific verifiers.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 143
+  },
+  "links": {
+    "primary": "https://github.com/microsoft/HealthAgentBench",
+    "repo": "https://github.com/microsoft/HealthAgentBench",
+    "docs": "https://github.com/microsoft/HealthAgentBench/blob/2c8d764d8f410b5167bb3279af718ea10582a425/README.md"
+  },
+  "repository": {
+    "databaseId": 1259628464,
+    "defaultBranch": "main",
+    "commit": "2c8d764d8f410b5167bb3279af718ea10582a425",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:19.013381+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L134",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1141",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "面向Agent的终端任务评测，经Harbor运行，不是普通QA基准",
+    "evidenceLines": [
+      44,
+      45,
+      46,
+      163
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 75,
+    "pushedAt": "2026-12-07T21:40:16Z",
+    "sampledAt": "2026-12-09T22:05:19.013381+00:00",
+    "release": null
+  }
+}

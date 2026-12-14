@@ -1,0 +1,60 @@
+{
+  "id": "github-mixpeek-amux-5c0164d3",
+  "name": "mixpeek/amux",
+  "description": "Runs Claude Code, Codex and Gemini CLI agents in parallel with a shared task board, messaging and usage-limit waiting.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 204
+  },
+  "links": {
+    "primary": "https://github.com/mixpeek/amux",
+    "repo": "https://github.com/mixpeek/amux",
+    "docs": "https://github.com/mixpeek/amux/blob/3d8c9b21d4e3772bd8993ed33e8d3cee36e849c5/README.md",
+    "homepage": "https://amux.io"
+  },
+  "repository": {
+    "databaseId": 1160923315,
+    "defaultBranch": "main",
+    "commit": "3d8c9b21d4e3772bd8993ed33e8d3cee36e849c5",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:20.580091+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L137",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "并行编码agent仪表盘/控制面"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 589,
+    "pushedAt": "2026-12-09T22:01:41Z",
+    "sampledAt": "2026-12-09T22:05:20.580091+00:00",
+    "release": {
+      "tagName": "v0.9.108",
+      "publishedAt": "2026-07-13T17:39:01Z"
+    }
+  }
+}

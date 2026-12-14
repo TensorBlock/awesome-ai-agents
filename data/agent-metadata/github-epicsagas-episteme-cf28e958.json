@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-epicsagas-episteme-cf28e958",
+  "links": {
+    "docs": "https://github.com/epicsagas/Episteme/blob/1d20488581d1e2a752695e1c41d8f6789e214e38/README.md",
+    "homepage": "https://crates.io/crates/episteme"
+  },
+  "repository": {
+    "databaseId": 1228477471,
+    "defaultBranch": "main",
+    "commit": "1d20488581d1e2a752695e1c41d8f6789e214e38",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.659593+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22law%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"law\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-12-07T13:07:10Z",
+    "sampledAt": "2026-12-09T22:46:29.659593+00:00",
+    "release": {
+      "tagName": "v0.3.16",
+      "publishedAt": "2026-11-04T10:03:08Z"
+    }
+  }
+}

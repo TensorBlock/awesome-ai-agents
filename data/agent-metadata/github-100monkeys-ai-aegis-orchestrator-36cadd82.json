@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-100monkeys-ai-aegis-orchestrator-36cadd82",
+  "links": {
+    "docs": "https://github.com/100monkeys-ai/aegis-orchestrator/blob/866da79e38da19672548234825b1e3b9e33ce869/README.md",
+    "homepage": "https://100monkeys.ai/"
+  },
+  "repository": {
+    "databaseId": 1147678539,
+    "defaultBranch": "main",
+    "commit": "866da79e38da19672548234825b1e3b9e33ce869",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:29.227724+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "自托管的Agent运行编排服务"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-08T20:19:09Z",
+    "sampledAt": "2026-12-09T22:04:29.227724+00:00",
+    "release": null
+  }
+}

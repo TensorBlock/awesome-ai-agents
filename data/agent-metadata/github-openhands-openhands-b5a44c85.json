@@ -1,0 +1,115 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-openhands-openhands-b5a44c85",
+  "links": {
+    "docs": "https://github.com/OpenHands/OpenHands/blob/e4fa18414cf494c5660c412dfd3aa8f76d80ab11/README.md",
+    "homepage": "https://openhands.dev"
+  },
+  "repository": {
+    "databaseId": 771302083,
+    "defaultBranch": "main",
+    "commit": "e4fa18414cf494c5660c412dfd3aa8f76d80ab11",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:33.493301+00:00",
+    "sources": [
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L99",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      },
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L277",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L91",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2243",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2248",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2258",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L111",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/README.md#L129",
+        "sourceBlobSha": "22c92fe39fcb0ea3e8eedf682d8a48e0160d7732"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L115",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L46",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L759",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "Damitoyinbo/open-source-ai-agents-directory",
+        "url": "https://github.com/Damitoyinbo/open-source-ai-agents-directory/blob/main/README.md#L46",
+        "sourceBlobSha": "f539a30c926e1d7066db3b9b25593f08d525e26a"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://www.all-hands.dev/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 95237,
+    "pushedAt": "2026-12-09T19:13:55Z",
+    "sampledAt": "2026-12-09T22:04:33.493301+00:00",
+    "release": {
+      "tagName": "v1.51.0",
+      "publishedAt": "2026-12-08T14:47:47Z"
+    }
+  }
+}

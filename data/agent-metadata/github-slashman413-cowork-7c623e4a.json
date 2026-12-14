@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-slashman413-cowork-7c623e4a",
+  "links": {
+    "docs": "https://github.com/slashman413/cowork/blob/72c36e1695e50b392ac375fd7b14da5febddcd21/README.md",
+    "homepage": "https://slashmantools.us/"
+  },
+  "repository": {
+    "databaseId": 1309972040,
+    "defaultBranch": "main",
+    "commit": "72c36e1695e50b392ac375fd7b14da5febddcd21",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.570421+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "自托管多agent任务队列+Web仪表盘"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2026-12-09T08:31:59Z",
+    "sampledAt": "2026-12-09T22:05:43.570421+00:00",
+    "release": {
+      "tagName": "v1.0.5",
+      "publishedAt": "2026-11-28T17:16:31Z"
+    }
+  }
+}

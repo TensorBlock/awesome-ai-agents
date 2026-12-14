@@ -1,0 +1,64 @@
+{
+  "id": "github-edonadei-caliper-88b250fe",
+  "name": "edonadei/caliper",
+  "description": "Runs agent tasks with and without a skill to compare success, skill activation, and token use across coding agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 60
+  },
+  "links": {
+    "primary": "https://github.com/edonadei/caliper",
+    "repo": "https://github.com/edonadei/caliper",
+    "docs": "https://github.com/edonadei/caliper/blob/f0a88b48da28ecac67c56df49cc7cc7dda346cf0/README.md",
+    "homepage": "https://deepwiki.com/edonadei/caliper"
+  },
+  "repository": {
+    "databaseId": 1237259189,
+    "defaultBranch": "main",
+    "commit": "f0a88b48da28ecac67c56df49cc7cc7dda346cf0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.560727+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 242,
+    "pushedAt": "2026-12-06T18:53:18Z",
+    "sampledAt": "2026-12-09T22:46:26.560727+00:00",
+    "release": {
+      "tagName": "v0.26.0",
+      "publishedAt": "2026-12-06T18:26:36Z"
+    }
+  }
+}

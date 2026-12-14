@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-lorashen-auto-slurp-c81dec69",
+  "links": {
+    "docs": "https://github.com/lorashen/Auto-SLURP/blob/86b7106529bc42c66f5d8983abc48648d0e89dc6/README.md"
+  },
+  "repository": {
+    "databaseId": 972620131,
+    "defaultBranch": "main",
+    "commit": "86b7106529bc42c66f5d8983abc48648d0e89dc6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:25.798811+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22personal+assistant%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"personal assistant\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2025-11-05T01:39:38Z",
+    "sampledAt": "2026-12-09T22:47:25.798811+00:00",
+    "release": null
+  }
+}

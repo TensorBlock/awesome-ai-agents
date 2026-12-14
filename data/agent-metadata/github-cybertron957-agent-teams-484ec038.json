@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-cybertron957-agent-teams-484ec038",
+  "links": {
+    "docs": "https://github.com/CyberTron957/agent-teams/blob/0104849559582f5237b3e119a5e7ee0ba06e2c02/README.md"
+  },
+  "repository": {
+    "databaseId": 1265513304,
+    "defaultBranch": "main",
+    "commit": "0104849559582f5237b3e119a5e7ee0ba06e2c02",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:14.287480+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      93
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 190,
+    "pushedAt": "2026-10-12T19:04:52Z",
+    "sampledAt": "2026-12-09T22:46:14.287480+00:00",
+    "release": null
+  }
+}

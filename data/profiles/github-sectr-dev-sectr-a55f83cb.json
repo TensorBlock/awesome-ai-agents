@@ -1,0 +1,56 @@
+{
+  "id": "github-sectr-dev-sectr-a55f83cb",
+  "name": "sectr-dev/sectr",
+  "description": "Beta database and coordinator that stores, streams and resumes AI agent conversations between a frontend and its compute.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 151
+  },
+  "links": {
+    "primary": "https://github.com/sectr-dev/sectr",
+    "repo": "https://github.com/sectr-dev/sectr",
+    "docs": "https://github.com/sectr-dev/sectr/blob/df0809b0050778e4cb556a77a223e6ea48248d48/README.md",
+    "homepage": "https://sectr.dev"
+  },
+  "repository": {
+    "databaseId": 1443292940,
+    "defaultBranch": "main",
+    "commit": "df0809b0050778e4cb556a77a223e6ea48248d48",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.416599+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-12-04T11:47:44Z",
+    "sampledAt": "2026-12-09T22:05:43.416599+00:00",
+    "release": null
+  }
+}

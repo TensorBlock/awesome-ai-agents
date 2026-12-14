@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-hishamalyahya-semantic-backprop-eba8bb31",
+  "links": {
+    "docs": "https://github.com/HishamAlyahya/semantic_backprop/blob/aad0c724625f5f1e304b9b8a0c67bb1e8f929d81/README.md",
+    "homepage": "https://arxiv.org/abs/2412.03624"
+  },
+  "repository": {
+    "databaseId": 890022813,
+    "defaultBranch": "main",
+    "commit": "aad0c724625f5f1e304b9b8a0c67bb1e8f929d81",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:02.926116+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L127",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "研究实现，专门针对Agent系统组件优化；分类中无专门优化类，归框架",
+    "evidenceLines": [
+      1,
+      4
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 77,
+    "pushedAt": "2024-12-06T18:18:09Z",
+    "sampledAt": "2026-12-09T22:05:02.926116+00:00",
+    "release": null
+  }
+}

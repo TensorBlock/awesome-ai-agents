@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-madarco-agentbox-26c82894",
+  "links": {
+    "docs": "https://github.com/madarco/agentbox/blob/195a7d01e0b08d3c9d60995ff1f1c187f2f338eb/README.md",
+    "homepage": "https://agent-box.sh"
+  },
+  "repository": {
+    "databaseId": 1236599897,
+    "defaultBranch": "main",
+    "commit": "195a7d01e0b08d3c9d60995ff1f1c187f2f338eb",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.139797+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L272",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 596,
+    "pushedAt": "2026-12-09T21:08:17Z",
+    "sampledAt": "2026-12-09T22:05:16.139797+00:00",
+    "release": {
+      "tagName": "tray-latest",
+      "publishedAt": "2026-12-03T10:42:12Z"
+    }
+  }
+}

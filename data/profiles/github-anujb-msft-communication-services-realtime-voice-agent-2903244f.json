@@ -1,0 +1,80 @@
+{
+  "id": "github-anujb-msft-communication-services-realtime-voice-agent-2903244f",
+  "name": "anujb-msft/communication-services-realtime-voice-agent",
+  "description": "Telephony voice-agent reference application connecting Azure Communication Services with Azure OpenAI realtime conversations.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 40
+  },
+  "links": {
+    "primary": "https://github.com/anujb-msft/communication-services-realtime-voice-agent",
+    "repo": "https://github.com/anujb-msft/communication-services-realtime-voice-agent",
+    "docs": "https://github.com/anujb-msft/communication-services-realtime-voice-agent/blob/d179cb94c3dac08965b78763dddd657311ae9405/README.md"
+  },
+  "repository": {
+    "databaseId": 926281277,
+    "defaultBranch": "main",
+    "commit": "d179cb94c3dac08965b78763dddd657311ae9405",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:47.665808+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "voice"
+        ],
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:03.449842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:44:31.094261+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Telephony voice-agent reference application connecting Azure Communication Services with Azure OpenAI realtime conversations.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          4,
+          52
+        ],
+        "url": "https://github.com/anujb-msft/communication-services-realtime-voice-agent/blob/d179cb94c3dac08965b78763dddd657311ae9405/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "app/main.py",
+        "blobSha": "abd3518c7ddff9ef133681cb5ffaf7c54c0b791e",
+        "lines": [
+          65,
+          184
+        ],
+        "url": "https://github.com/anujb-msft/communication-services-realtime-voice-agent/blob/d179cb94c3dac08965b78763dddd657311ae9405/app/main.py"
+      }
+    ],
+    "verificationIndex": 60
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

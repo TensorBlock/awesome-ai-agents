@@ -1,0 +1,60 @@
+{
+  "id": "github-opencoven-coven-f66392d4",
+  "name": "OpenCoven/coven",
+  "description": "Local-first runtime for project-scoped AI coding-agent sessions, with durable state, authority boundaries, and multi-harness interoperability.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 228
+  },
+  "links": {
+    "primary": "https://github.com/OpenCoven/coven",
+    "repo": "https://github.com/OpenCoven/coven",
+    "docs": "https://github.com/OpenCoven/coven/blob/cd47f9193d03c8deff562a3e0e092ff8543bd5aa/README.md",
+    "homepage": "https://opencoven.ai"
+  },
+  "repository": {
+    "databaseId": 1222160568,
+    "defaultBranch": "main",
+    "commit": "cd47f9193d03c8deff562a3e0e092ff8543bd5aa",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:29.041316+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "本地编码agent会话运行时/CLI"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 79,
+    "pushedAt": "2026-12-09T22:03:16Z",
+    "sampledAt": "2026-12-09T22:05:29.041316+00:00",
+    "release": {
+      "tagName": "v0.5.2",
+      "publishedAt": "2026-11-29T18:23:11Z"
+    }
+  }
+}

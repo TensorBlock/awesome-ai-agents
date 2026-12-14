@@ -1,0 +1,55 @@
+{
+  "id": "github-liutj9-compeer-c6d75f95",
+  "name": "liutj9/ComPeer",
+  "description": "A Generative Agent for Proactive Peer support.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 44
+  },
+  "links": {
+    "primary": "https://github.com/liutj9/ComPeer",
+    "repo": "https://github.com/liutj9/ComPeer",
+    "docs": "https://github.com/liutj9/ComPeer/blob/9827021fa03ce4a61631c6853925328216a93284/Readme.md"
+  },
+  "repository": {
+    "databaseId": 830408725,
+    "defaultBranch": "main",
+    "commit": "9827021fa03ce4a61631c6853925328216a93284",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:14.219064+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1009",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 14,
+    "pushedAt": "2024-10-12T11:37:57Z",
+    "sampledAt": "2026-12-09T22:05:14.219064+00:00",
+    "release": null
+  }
+}

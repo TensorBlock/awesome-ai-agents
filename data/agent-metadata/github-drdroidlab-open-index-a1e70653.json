@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-drdroidlab-open-index-a1e70653",
+  "links": {
+    "docs": "https://github.com/DrDroidLab/open-index/blob/8e7ffadfae0052215a1ba4e3504786435dc0b2f6/README.md",
+    "homepage": "https://open-index.io/"
+  },
+  "repository": {
+    "databaseId": 1318866816,
+    "defaultBranch": "main",
+    "commit": "8e7ffadfae0052215a1ba4e3504786435dc0b2f6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.048502+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 113,
+    "pushedAt": "2026-08-12T07:33:27Z",
+    "sampledAt": "2026-12-09T22:04:52.048502+00:00",
+    "release": null
+  }
+}

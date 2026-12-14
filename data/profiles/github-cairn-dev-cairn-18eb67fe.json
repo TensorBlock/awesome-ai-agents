@@ -1,0 +1,64 @@
+{
+  "id": "github-cairn-dev-cairn-18eb67fe",
+  "name": "cairn-dev/cairn",
+  "description": "A background agent system for automating end-to-end software engineering tasks, direct from your github repos.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/cairn-dev/cairn",
+    "repo": "https://github.com/cairn-dev/cairn",
+    "docs": "https://github.com/cairn-dev/cairn/blob/c1d72703b4921c91710c6f5f3707728c3bf29ae1/README.md",
+    "homepage": "https://try-cairn.com"
+  },
+  "repository": {
+    "databaseId": 989197379,
+    "defaultBranch": "main",
+    "commit": "c1d72703b4921c91710c6f5f3707728c3bf29ae1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:03.581406+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 244,
+    "pushedAt": "2025-07-02T20:24:11Z",
+    "sampledAt": "2026-12-09T22:46:03.581406+00:00",
+    "release": {
+      "tagName": "V0.2.1",
+      "publishedAt": "2025-06-28T07:48:02Z"
+    }
+  }
+}

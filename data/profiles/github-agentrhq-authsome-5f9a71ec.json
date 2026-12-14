@@ -1,0 +1,59 @@
+{
+  "id": "github-agentrhq-authsome-5f9a71ec",
+  "name": "agentrhq/authsome",
+  "description": "Manages OAuth and API credentials centrally and applies them to agent requests through an HTTP proxy.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/agentrhq/authsome",
+    "repo": "https://github.com/agentrhq/authsome",
+    "docs": "https://github.com/agentrhq/authsome/blob/0d756011a6fecebd28b8a7e0d91d9a3d711f1991/README.md",
+    "homepage": "https://authsome.ai/docs"
+  },
+  "repository": {
+    "databaseId": 1212456937,
+    "defaultBranch": "main",
+    "commit": "0d756011a6fecebd28b8a7e0d91d9a3d711f1991",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:28.860089+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 111,
+    "pushedAt": "2026-07-24T23:13:46Z",
+    "sampledAt": "2026-12-09T22:04:28.860089+00:00",
+    "release": {
+      "tagName": "authsome-v0.7.2",
+      "publishedAt": "2026-06-17T18:46:40Z"
+    }
+  }
+}

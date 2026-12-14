@@ -1,0 +1,59 @@
+{
+  "id": "github-nesquena-hermes-webui-485c98a3",
+  "name": "nesquena/hermes-webui",
+  "description": "Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 127
+  },
+  "links": {
+    "primary": "https://github.com/nesquena/hermes-webui",
+    "repo": "https://github.com/nesquena/hermes-webui",
+    "docs": "https://github.com/nesquena/hermes-webui/blob/cf2768cc81c462679f20883d3289822019f1ffe3/README.md",
+    "homepage": "https://get-hermes.ai/setup"
+  },
+  "repository": {
+    "databaseId": 1196617276,
+    "defaultBranch": "master",
+    "commit": "cf2768cc81c462679f20883d3289822019f1ffe3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:23.914464+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L171",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19781,
+    "pushedAt": "2026-12-09T21:03:04Z",
+    "sampledAt": "2026-12-09T22:05:23.914464+00:00",
+    "release": {
+      "tagName": "v0.52.786",
+      "publishedAt": "2026-12-09T21:02:24Z"
+    }
+  }
+}

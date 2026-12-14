@@ -1,0 +1,67 @@
+{
+  "id": "github-modalitydance-palmclaw-0514fab4",
+  "name": "ModalityDance/PalmClaw",
+  "description": "EMNLP 2026 Demo \"PalmClaw: A Native On-Device Agent Framework for Mobile Phones\".",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 179
+  },
+  "links": {
+    "primary": "https://github.com/ModalityDance/PalmClaw",
+    "repo": "https://github.com/ModalityDance/PalmClaw",
+    "docs": "https://github.com/ModalityDance/PalmClaw/blob/75a42aeda0e580ebad0de4a38c00c94146148366/README.md",
+    "homepage": "https://modalitydance.github.io/PalmClaw/"
+  },
+  "repository": {
+    "databaseId": 1182286422,
+    "defaultBranch": "main",
+    "commit": "75a42aeda0e580ebad0de4a38c00c94146148366",
+    "archived": false,
+    "isFork": false,
+    "language": "Kotlin"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:39.520246+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      11,
+      40,
+      57,
+      58
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1190,
+    "pushedAt": "2026-11-20T15:17:28Z",
+    "sampledAt": "2026-12-09T22:47:39.520246+00:00",
+    "release": {
+      "tagName": "v0.3.1",
+      "publishedAt": "2026-08-26T15:28:58Z"
+    }
+  }
+}

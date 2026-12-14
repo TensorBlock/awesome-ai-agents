@@ -1,0 +1,63 @@
+{
+  "id": "github-facebookresearch-aira-dojo-35b48a88",
+  "name": "facebookresearch/aira-dojo",
+  "description": "AIRA-dojo: a framework for developing and evaluating AI research agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 65
+  },
+  "links": {
+    "primary": "https://github.com/facebookresearch/aira-dojo",
+    "repo": "https://github.com/facebookresearch/aira-dojo",
+    "docs": "https://github.com/facebookresearch/aira-dojo/blob/c795d8649d30b77fa9b8c011b978bba7127507ad/README.md"
+  },
+  "repository": {
+    "databaseId": 1003075563,
+    "defaultBranch": "main",
+    "commit": "c795d8649d30b77fa9b8c011b978bba7127507ad",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:33.115371+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      9,
+      10,
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 181,
+    "pushedAt": "2026-04-14T00:40:56Z",
+    "sampledAt": "2026-12-09T22:46:33.115371+00:00",
+    "release": null
+  }
+}

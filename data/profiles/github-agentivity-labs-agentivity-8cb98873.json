@@ -1,0 +1,59 @@
+{
+  "id": "github-agentivity-labs-agentivity-8cb98873",
+  "name": "agentivity-labs/agentivity",
+  "description": "Your next hire is an AI team. Build teams of AI agents without code, on your own server.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 24
+  },
+  "links": {
+    "primary": "https://github.com/agentivity-labs/agentivity",
+    "repo": "https://github.com/agentivity-labs/agentivity",
+    "docs": "https://github.com/agentivity-labs/agentivity/blob/19d1943e8d8420ba3faa26e780b69d05c05961e4/README.md",
+    "homepage": "https://www.agentivity.io"
+  },
+  "repository": {
+    "databaseId": 1225433020,
+    "defaultBranch": "main",
+    "commit": "19d1943e8d8420ba3faa26e780b69d05c05961e4",
+    "archived": false,
+    "isFork": false,
+    "language": "C#"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:28.859399+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-10-26T09:00:17Z",
+    "sampledAt": "2026-12-09T22:04:28.859399+00:00",
+    "release": {
+      "tagName": "v0.1.35",
+      "publishedAt": "2026-10-25T19:20:10Z"
+    }
+  }
+}

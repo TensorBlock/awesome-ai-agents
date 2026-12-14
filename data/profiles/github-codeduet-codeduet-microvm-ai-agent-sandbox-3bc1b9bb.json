@@ -1,0 +1,60 @@
+{
+  "id": "github-codeduet-codeduet-microvm-ai-agent-sandbox-3bc1b9bb",
+  "name": "CodeDuet/codeduet-microvm-ai-agent-sandbox",
+  "description": "MicroVM sandbox for AI agents using Cloud Hypervisor and Python, with Linux and Windows guests and a REST API.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 33
+  },
+  "links": {
+    "primary": "https://github.com/CodeDuet/codeduet-microvm-ai-agent-sandbox",
+    "repo": "https://github.com/CodeDuet/codeduet-microvm-ai-agent-sandbox",
+    "docs": "https://github.com/CodeDuet/codeduet-microvm-ai-agent-sandbox/blob/600016d9ed48646a14669aa63b364e2ff914b250/README.md"
+  },
+  "repository": {
+    "databaseId": 1067560126,
+    "defaultBranch": "main",
+    "commit": "600016d9ed48646a14669aa63b364e2ff914b250",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:10.649468+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12,
+    "pushedAt": "2025-10-02T23:04:08Z",
+    "sampledAt": "2026-12-09T22:46:10.649468+00:00",
+    "release": null
+  }
+}

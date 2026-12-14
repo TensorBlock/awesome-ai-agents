@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aromalsathees-multi-agentic-ai-support-system-05745dcc",
+  "links": {
+    "docs": "https://github.com/Aromalsathees/multi-agentic-ai-support-system/blob/85634b4ba699ee0413e2ffdc69a1f8f09b86c07c/README.md",
+    "homepage": "https://django-multi-agentic-ai-support-system.onrender.com"
+  },
+  "repository": {
+    "databaseId": 1276606943,
+    "defaultBranch": "main",
+    "commit": "85634b4ba699ee0413e2ffdc69a1f8f09b86c07c",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.249467+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      6
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11,
+    "pushedAt": "2026-11-02T07:26:30Z",
+    "sampledAt": "2026-12-09T22:45:49.249467+00:00",
+    "release": null
+  }
+}

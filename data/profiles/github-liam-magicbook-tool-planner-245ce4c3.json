@@ -1,0 +1,63 @@
+{
+  "id": "github-liam-magicbook-tool-planner-245ce4c3",
+  "name": "Liam-magicbook/Tool-Planner",
+  "description": "Official code for Tool-Planner, which plans tasks over clustered toolkits of ToolBench APIs using solution-tree planning.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 23
+  },
+  "links": {
+    "primary": "https://github.com/Liam-magicbook/Tool-Planner",
+    "repo": "https://github.com/Liam-magicbook/Tool-Planner",
+    "docs": "https://github.com/Liam-magicbook/Tool-Planner/blob/5fd6deaa20929a1530e545fa1ac1abed2494c27f/README.md",
+    "homepage": "https://openreview.net/forum?id=dRz3cizftU"
+  },
+  "repository": {
+    "databaseId": 809654428,
+    "defaultBranch": "main",
+    "commit": "5fd6deaa20929a1530e545fa1ac1abed2494c27f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:26.305812+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L187",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "ICLR论文实现，含任务规划与多工具调用，有运行脚本",
+    "evidenceLines": [
+      1,
+      10,
+      26,
+      55
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 113,
+    "pushedAt": "2026-01-26T17:02:34Z",
+    "sampledAt": "2026-12-09T22:05:26.305812+00:00",
+    "release": null
+  }
+}

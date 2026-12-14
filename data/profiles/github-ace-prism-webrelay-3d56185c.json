@@ -1,0 +1,61 @@
+{
+  "id": "github-ace-prism-webrelay-3d56185c",
+  "name": "ACE-Prism/WebRelay",
+  "description": "Provides multi-step browser tasks and a judge for evaluating how agents gather evidence across websites.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 10
+  },
+  "links": {
+    "primary": "https://github.com/ACE-Prism/WebRelay",
+    "repo": "https://github.com/ACE-Prism/WebRelay",
+    "docs": "https://github.com/ACE-Prism/WebRelay/blob/9b498d6caa0993b2a58aafa3cfab7323095c868a/README.md",
+    "homepage": "https://ace-prism.github.io/WebRelay/"
+  },
+  "repository": {
+    "databaseId": 1480398353,
+    "defaultBranch": "main",
+    "commit": "9b498d6caa0993b2a58aafa3cfab7323095c868a",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.964448+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 26,
+    "pushedAt": "2026-12-02T18:57:55Z",
+    "sampledAt": "2026-12-09T22:45:35.964448+00:00",
+    "release": null
+  }
+}

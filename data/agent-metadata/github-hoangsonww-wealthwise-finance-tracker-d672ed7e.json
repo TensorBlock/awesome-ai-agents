@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-hoangsonww-wealthwise-finance-tracker-d672ed7e",
+  "links": {
+    "docs": "https://github.com/hoangsonww/WealthWise-Finance-Tracker/blob/8abd4ea065e461233584a63e65b70252604f67f9/README.md",
+    "homepage": "https://wealthwisefinancial.vercel.app"
+  },
+  "repository": {
+    "databaseId": 1171991067,
+    "defaultBranch": "master",
+    "commit": "8abd4ea065e461233584a63e65b70252604f67f9",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:53.897828+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+devops+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent devops in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      59,
+      100,
+      126,
+      174
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 30,
+    "pushedAt": "2026-09-27T19:42:08Z",
+    "sampledAt": "2026-12-09T22:46:53.897828+00:00",
+    "release": {
+      "tagName": "v1.1.0",
+      "publishedAt": "2026-03-04T18:13:41Z"
+    }
+  }
+}

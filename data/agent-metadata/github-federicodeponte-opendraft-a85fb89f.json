@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-federicodeponte-opendraft-a85fb89f",
+  "links": {
+    "docs": "https://github.com/federicodeponte/opendraft/blob/39b21f74b3f52c34d5d771c508c8ad80f965d35f/README.md",
+    "homepage": "https://opendraft.xyz"
+  },
+  "repository": {
+    "databaseId": 1086608189,
+    "defaultBranch": "master",
+    "commit": "39b21f74b3f52c34d5d771c508c8ad80f965d35f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:56.183036+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L213",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 554,
+    "pushedAt": "2026-11-04T01:37:13Z",
+    "sampledAt": "2026-12-09T22:04:56.183036+00:00",
+    "release": {
+      "tagName": "v1.8.1",
+      "publishedAt": "2026-09-29T03:30:35Z"
+    }
+  }
+}

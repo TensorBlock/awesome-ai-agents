@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-zhitao-he-clintutor-r1-17a60586",
+  "links": {
+    "docs": "https://github.com/Zhitao-He/ClinTutor-R1/blob/a660c6b388eb98052383ce6e753943ab13f6c06e/README.md"
+  },
+  "repository": {
+    "databaseId": 1107510151,
+    "defaultBranch": "main",
+    "commit": "a660c6b388eb98052383ce6e753943ab13f6c06e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.181780+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L373",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L884",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "含多Agent教学仿真框架及其运行脚本",
+    "evidenceLines": [
+      33,
+      95,
+      97,
+      100,
+      133
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 13,
+    "pushedAt": "2026-05-02T14:08:03Z",
+    "sampledAt": "2026-12-09T22:06:02.181780+00:00",
+    "release": null
+  }
+}

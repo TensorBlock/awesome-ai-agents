@@ -1,0 +1,28 @@
+name: Report an entry problem
+description: Report a broken link, duplicate, wrong category, or inaccurate description.
+title: "Entry report: "
+labels: ["entry-report"]
+body:
+  - type: markdown
+    attributes:
+      value: "Anyone can report a problem. A maintainer reviews the report and prepares or reviews a correction PR; this form does not create a PR automatically. For usage, host or license details, use [Improve Agent metadata](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=improve-metadata.yml)."
+  - type: input
+    id: entry
+    attributes:
+      label: Entry ID or GitHub URL
+      description: The listed project's GitHub repository URL is enough; no entry ID or ownership claim is required.
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: Problem
+      options: ["Broken or moved repository", "Duplicate", "Wrong category or type", "Inaccurate description", "MCP-only / outside scope", "Other"]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and suggested correction
+    validations:
+      required: true

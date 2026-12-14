@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-masworks-maslab-7ca6d611",
+  "links": {
+    "docs": "https://github.com/MASWorks/MASLab/blob/74265c79d4d4427a42c5e8e22c106bc39ea36c36/README.md"
+  },
+  "repository": {
+    "databaseId": 968527054,
+    "defaultBranch": "main",
+    "commit": "74265c79d4d4427a42c5e8e22c106bc39ea36c36",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.846710+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L41",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "统一的多Agent系统方法代码库，含推理与评测脚本，按代码库使用",
+    "evidenceLines": [
+      1,
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 252,
+    "pushedAt": "2025-07-25T09:04:05Z",
+    "sampledAt": "2026-12-09T22:05:16.846710+00:00",
+    "release": null
+  }
+}

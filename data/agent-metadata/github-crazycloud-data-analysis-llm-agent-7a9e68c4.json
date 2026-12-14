@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-crazycloud-data-analysis-llm-agent-7a9e68c4",
+  "links": {
+    "docs": "https://github.com/crazycloud/data-analysis-llm-agent/blob/47e3dabc709ddd777064d518e63fc43df649463a/README.md"
+  },
+  "repository": {
+    "databaseId": 794805225,
+    "defaultBranch": "main",
+    "commit": "47e3dabc709ddd777064d518e63fc43df649463a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:12.349353+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 86,
+    "pushedAt": "2024-05-06T16:37:40Z",
+    "sampledAt": "2026-12-09T22:46:12.349353+00:00",
+    "release": null
+  }
+}

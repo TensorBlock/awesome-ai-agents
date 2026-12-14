@@ -1,0 +1,117 @@
+{
+  "id": "github-ailabx-agilab-59bfd3b4",
+  "name": "ailabx/agilab",
+  "description": "An Agno investment-research workflow with a command-line entry point that routes stock questions to five analyst Agents running in parallel and returns their structured research output.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 64
+  },
+  "links": {
+    "primary": "https://github.com/ailabx/agilab",
+    "repo": "https://github.com/ailabx/agilab",
+    "docs": "https://github.com/ailabx/agilab/blob/253340e64ba785ecc51714dd94aeee36a49a917d/README.md"
+  },
+  "repository": {
+    "databaseId": 113752803,
+    "defaultBranch": "master",
+    "commit": "253340e64ba785ecc51714dd94aeee36a49a917d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:39.696202+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "agents-cn"
+        ],
+        "url": "https://github.com/search?q=%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "智能体 in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:55.585911+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T01:46:33.852983+00:00",
+    "notes": "The pinned `python -m agents` entry point accepts a ticker or investment question. The Agno workflow extracts and routes a stock symbol, creates five specialist analysts, runs each through `agent.run`, and composes the parallel outputs; the README identifies the repository as a home for its supporting code.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3,
+          7,
+          14,
+          15,
+          21,
+          23,
+          25,
+          30,
+          33,
+          46
+        ],
+        "url": "https://github.com/ailabx/agilab/blob/253340e64ba785ecc51714dd94aeee36a49a917d/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agents/__main__.py",
+        "blobSha": "3e0fe2f8b087df3ae5912cae7e358bdc846d68e0",
+        "lines": [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        "url": "https://github.com/ailabx/agilab/blob/253340e64ba785ecc51714dd94aeee36a49a917d/agents/__main__.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agents/workflows.py",
+        "blobSha": "092adee1d30e54290d1bd3759c092fd97dbf4f1f",
+        "lines": [
+          3,
+          12,
+          47,
+          49,
+          87,
+          91,
+          100,
+          101,
+          110,
+          142,
+          145,
+          147,
+          148,
+          155,
+          165,
+          168,
+          170,
+          171
+        ],
+        "url": "https://github.com/ailabx/agilab/blob/253340e64ba785ecc51714dd94aeee36a49a917d/agents/workflows.py"
+      }
+    ],
+    "verificationIndex": 32
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

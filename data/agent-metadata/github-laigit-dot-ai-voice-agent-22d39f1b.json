@@ -1,0 +1,78 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-laigit-dot-ai-voice-agent-22d39f1b",
+  "links": {
+    "docs": "https://github.com/laigit-dot/ai-voice-agent/blob/f222133d24b79f4ed1467dddce39ab072dc78d7f/README.md"
+  },
+  "repository": {
+    "databaseId": 1034990543,
+    "defaultBranch": "main",
+    "commit": "f222133d24b79f4ed1467dddce39ab072dc78d7f",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.822998+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "voice"
+        ],
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:03.449842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.299011+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Voice-based healthcare prototype with LangGraph workflows for patient intake and triage.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/laigit-dot/ai-voice-agent/blob/f222133d24b79f4ed1467dddce39ab072dc78d7f/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          133
+        ],
+        "url": "https://github.com/laigit-dot/ai-voice-agent/blob/f222133d24b79f4ed1467dddce39ab072dc78d7f/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/main.py",
+        "blobSha": "a9c04c5b9116ec6a5727b6dd9f3e61b7890fd3ea",
+        "lines": [
+          14,
+          42
+        ],
+        "url": "https://github.com/laigit-dot/ai-voice-agent/blob/f222133d24b79f4ed1467dddce39ab072dc78d7f/backend/main.py"
+      }
+    ],
+    "verificationIndex": 701
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

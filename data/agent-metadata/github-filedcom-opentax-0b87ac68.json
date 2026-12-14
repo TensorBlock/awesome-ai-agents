@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-filedcom-opentax-0b87ac68",
+  "links": {
+    "docs": "https://github.com/filedcom/opentax/blob/92b572d243238eca7c4b22837e7797a93b275ceb/README.md",
+    "homepage": "https://opentax.filed.com"
+  },
+  "repository": {
+    "databaseId": 1194871327,
+    "defaultBranch": "main",
+    "commit": "92b572d243238eca7c4b22837e7797a93b275ceb",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:57.035392+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L372",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "README明确面向Agent调用的税务计算CLI，并提供Claude Code插件/skill入口，属Agent专用工具",
+    "evidenceLines": [
+      25,
+      26,
+      46
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 146,
+    "pushedAt": "2026-12-03T18:45:39Z",
+    "sampledAt": "2026-12-09T22:04:57.035392+00:00",
+    "release": {
+      "tagName": "v2.7.1",
+      "publishedAt": "2026-11-17T22:40:34Z"
+    }
+  }
+}

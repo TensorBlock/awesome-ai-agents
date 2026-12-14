@@ -1,0 +1,62 @@
+{
+  "id": "github-jeffo777-input-right-0da959bf",
+  "name": "jeffo777/input-right",
+  "description": "An open-source AI voice agent platform that turns conversations into 100% accurate, user-verified data via a visual form.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 170
+  },
+  "links": {
+    "primary": "https://github.com/jeffo777/input-right",
+    "repo": "https://github.com/jeffo777/input-right",
+    "docs": "https://github.com/jeffo777/input-right/blob/de480eeacd2c80135471896effda511c9fa53244/README.md",
+    "homepage": "https://inputright.com/"
+  },
+  "repository": {
+    "databaseId": 1026115937,
+    "defaultBranch": "main",
+    "commit": "de480eeacd2c80135471896effda511c9fa53244",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:05.628321+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 38,
+    "pushedAt": "2025-08-30T12:59:03Z",
+    "sampledAt": "2026-12-09T22:47:05.628321+00:00",
+    "release": null
+  }
+}

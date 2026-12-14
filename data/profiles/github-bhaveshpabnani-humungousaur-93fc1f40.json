@@ -1,0 +1,64 @@
+{
+  "id": "github-bhaveshpabnani-humungousaur-93fc1f40",
+  "name": "bhaveshpabnani/Humungousaur",
+  "description": "Agent runtime and desktop app hosting Janus, a proactive assistant using collectors, governed tools, approvals, and memory.",
+  "category": "Personal Assistants",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/personal-assistants.md",
+    "line": 12
+  },
+  "links": {
+    "primary": "https://github.com/bhaveshpabnani/Humungousaur",
+    "repo": "https://github.com/bhaveshpabnani/Humungousaur",
+    "docs": "https://github.com/bhaveshpabnani/Humungousaur/blob/15d8b78fa52cafc8c0192e523f8a5eba43c7963b/README.md",
+    "homepage": "https://humungousaur.web.app"
+  },
+  "repository": {
+    "databaseId": 1255826148,
+    "defaultBranch": "main",
+    "commit": "15d8b78fa52cafc8c0192e523f8a5eba43c7963b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:58.245541+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22personal+assistant%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"personal assistant\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-06-20T11:24:27Z",
+    "sampledAt": "2026-12-09T22:45:58.245541+00:00",
+    "release": {
+      "tagName": "v0.1.4",
+      "publishedAt": "2026-06-11T18:27:15Z"
+    }
+  }
+}

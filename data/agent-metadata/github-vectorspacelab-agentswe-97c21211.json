@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-vectorspacelab-agentswe-97c21211",
+  "links": {
+    "docs": "https://github.com/VectorSpaceLab/AgentSWE/blob/7dd6607d39ca276a09cd60d591e38f098658ed3b/README.md",
+    "homepage": "https://vectorspacelab.github.io/AgentSWE/"
+  },
+  "repository": {
+    "databaseId": 1410693441,
+    "defaultBranch": "main",
+    "commit": "7dd6607d39ca276a09cd60d591e38f098658ed3b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:47.957408+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      22
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 47,
+    "pushedAt": "2026-12-01T11:47:01Z",
+    "sampledAt": "2026-12-09T22:48:47.957408+00:00",
+    "release": {
+      "tagName": "assets-v1",
+      "publishedAt": "2026-10-08T17:43:27Z"
+    }
+  }
+}

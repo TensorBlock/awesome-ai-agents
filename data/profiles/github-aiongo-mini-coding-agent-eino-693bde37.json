@@ -1,0 +1,63 @@
+{
+  "id": "github-aiongo-mini-coding-agent-eino-693bde37",
+  "name": "aiongo/mini-coding-agent-eino",
+  "description": "Local Go coding agent that calls tools through the CloudWeGo Eino framework.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/aiongo/mini-coding-agent-eino",
+    "repo": "https://github.com/aiongo/mini-coding-agent-eino",
+    "docs": "https://github.com/aiongo/mini-coding-agent-eino/blob/67ce2159e0380cc64737fca5b904b345fe50af93/README.md"
+  },
+  "repository": {
+    "databaseId": 1343759060,
+    "defaultBranch": "main",
+    "commit": "67ce2159e0380cc64737fca5b904b345fe50af93",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:39.700508+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 45,
+    "pushedAt": "2026-08-25T14:58:45Z",
+    "sampledAt": "2026-12-09T22:45:39.700508+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-08-25T14:59:37Z"
+    }
+  }
+}

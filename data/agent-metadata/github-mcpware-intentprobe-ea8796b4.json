@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-mcpware-intentprobe-ea8796b4",
+  "links": {
+    "docs": "https://github.com/mcpware/IntentProbe/blob/aafafc5b44db933b477d7fcb35b0960145f345c8/README.md",
+    "homepage": "https://mcpware.github.io/IntentProbe/"
+  },
+  "repository": {
+    "databaseId": 1255686127,
+    "defaultBranch": "main",
+    "commit": "aafafc5b44db933b477d7fcb35b0960145f345c8",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:35.364444+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+guardrails%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent guardrails\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      31,
+      93,
+      111,
+      169
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-11-21T06:32:53Z",
+    "sampledAt": "2026-12-09T22:47:35.364444+00:00",
+    "release": {
+      "tagName": "architecture-v0.1.2",
+      "publishedAt": "2026-10-19T04:50:10Z"
+    }
+  }
+}

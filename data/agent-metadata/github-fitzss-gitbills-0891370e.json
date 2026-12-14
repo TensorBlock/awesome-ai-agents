@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-fitzss-gitbills-0891370e",
+  "links": {
+    "docs": "https://github.com/fitzss/gitbills/blob/daf7b79d74a0b60c3debd5bc7aa81b700873e872/README.md",
+    "homepage": "https://gitbills.com"
+  },
+  "repository": {
+    "databaseId": 1485304139,
+    "defaultBranch": "main",
+    "commit": "daf7b79d74a0b60c3debd5bc7aa81b700873e872",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:57.450197+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "面向编码Agent的PR预检、AGENTS.md策略与Agent身份签名，属Agent专用护栏，不只是MCP接口",
+    "evidenceLines": [
+      6,
+      10,
+      20,
+      38
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T20:17:15Z",
+    "sampledAt": "2026-12-09T22:04:57.450197+00:00",
+    "release": {
+      "tagName": "v0.11.2",
+      "publishedAt": "2026-12-09T20:26:17Z"
+    }
+  }
+}

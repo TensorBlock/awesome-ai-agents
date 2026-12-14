@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-smirk-dev-codereview-ai-agent-6a6f7427",
+  "links": {
+    "docs": "https://github.com/smirk-dev/CodeReview-AI-Agent/blob/4f202ab61b1347c93418e51d176ae4308f366ddb/README.md"
+  },
+  "repository": {
+    "databaseId": 1100357770,
+    "defaultBranch": "main",
+    "commit": "4f202ab61b1347c93418e51d176ae4308f366ddb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:25.579100+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      45
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 36,
+    "pushedAt": "2025-11-20T18:04:02Z",
+    "sampledAt": "2026-12-09T22:48:25.579100+00:00",
+    "release": null
+  }
+}

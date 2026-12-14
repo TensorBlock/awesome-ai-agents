@@ -1,0 +1,77 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-rkvalandasu-browser-agent-2fd33bf2",
+  "links": {
+    "docs": "https://github.com/rkvalandasu/browser_agent/blob/2070c4eec9bbb0f55d63b4ac3728fd881c0de734/Readme.md"
+  },
+  "repository": {
+    "databaseId": 954565321,
+    "defaultBranch": "main",
+    "commit": "2070c4eec9bbb0f55d63b4ac3728fd881c0de734",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:11.698923+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "browser"
+        ],
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:29.877890+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T01:46:36.302244+00:00",
+    "notes": "The README documents launch and task-specific CLI commands. The pinned implementation builds a provider-configured tool-calling executor with a browser task prompt and persistent session memory.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "Readme.md",
+        "lines": [
+          40,
+          47,
+          83,
+          86
+        ],
+        "url": "https://github.com/rkvalandasu/browser_agent/blob/2070c4eec9bbb0f55d63b4ac3728fd881c0de734/Readme.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent/agent.py",
+        "blobSha": "d309710bb4ea8fca756a3e98f4932d7068e4fded",
+        "lines": [
+          10,
+          50,
+          51,
+          53,
+          107,
+          110
+        ],
+        "url": "https://github.com/rkvalandasu/browser_agent/blob/2070c4eec9bbb0f55d63b4ac3728fd881c0de734/agent/agent.py"
+      }
+    ],
+    "verificationIndex": 1405
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

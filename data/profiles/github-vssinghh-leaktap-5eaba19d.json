@@ -1,0 +1,59 @@
+{
+  "id": "github-vssinghh-leaktap-5eaba19d",
+  "name": "vssinghh/leaktap",
+  "description": "Stop AI coding agents from leaking your keys, on disk and on the wire. Single Rust CLI for SQLite/JSONL scrubbing and zero-cert MCP wiretapping.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 124
+  },
+  "links": {
+    "primary": "https://github.com/vssinghh/leaktap",
+    "repo": "https://github.com/vssinghh/leaktap",
+    "docs": "https://github.com/vssinghh/leaktap/blob/b3331732772fbeaf9a542d2e7d795379d8f0d638/README.md",
+    "homepage": "https://vssinghh.github.io/leaktap/"
+  },
+  "repository": {
+    "databaseId": 1458607301,
+    "defaultBranch": "master",
+    "commit": "b3331732772fbeaf9a542d2e7d795379d8f0d638",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:57.740598+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-12-04T23:17:36Z",
+    "sampledAt": "2026-12-09T22:05:57.740598+00:00",
+    "release": {
+      "tagName": "v0.4.3",
+      "publishedAt": "2026-11-28T18:08:03Z"
+    }
+  }
+}

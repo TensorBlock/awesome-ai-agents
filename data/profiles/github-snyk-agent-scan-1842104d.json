@@ -1,0 +1,66 @@
+{
+  "id": "github-snyk-agent-scan-1842104d",
+  "name": "snyk/agent-scan",
+  "description": "Security scanner for AI agents, MCP servers and agent skills.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 102
+  },
+  "links": {
+    "primary": "https://github.com/snyk/agent-scan",
+    "repo": "https://github.com/snyk/agent-scan",
+    "docs": "https://github.com/snyk/agent-scan/blob/df474d3f054bbc4d3ea738622102b300736c3b36/README.md"
+  },
+  "repository": {
+    "databaseId": 962024783,
+    "defaultBranch": "main",
+    "commit": "df474d3f054bbc4d3ea738622102b300736c3b36",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:25.579945+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      9,
+      55,
+      274
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3331,
+    "pushedAt": "2026-12-09T14:47:33Z",
+    "sampledAt": "2026-12-09T22:48:25.579945+00:00",
+    "release": {
+      "tagName": "v0.7.3",
+      "publishedAt": "2026-12-08T12:12:48Z"
+    }
+  }
+}

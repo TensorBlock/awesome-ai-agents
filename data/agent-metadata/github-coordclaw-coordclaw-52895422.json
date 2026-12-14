@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-coordclaw-coordclaw-52895422",
+  "links": {
+    "docs": "https://github.com/CoordClaw/CoordClaw/blob/411425e28722891e25d21476d0d215e01d5bd27d/README.md"
+  },
+  "repository": {
+    "databaseId": 1316114472,
+    "defaultBranch": "main",
+    "commit": "411425e28722891e25d21476d0d215e01d5bd27d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:11.397063+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      42
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 162,
+    "pushedAt": "2026-08-23T12:38:56Z",
+    "sampledAt": "2026-12-09T22:46:11.397063+00:00",
+    "release": {
+      "tagName": "v2.10.5",
+      "publishedAt": "2026-08-24T02:50:28Z"
+    }
+  }
+}

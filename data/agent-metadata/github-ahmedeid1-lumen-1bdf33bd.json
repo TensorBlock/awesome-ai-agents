@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ahmedeid1-lumen-1bdf33bd",
+  "links": {
+    "docs": "https://github.com/ahmedEid1/lumen/blob/87365e882156aa3b7f1ef73397eccb01ffe9599b/README.md"
+  },
+  "repository": {
+    "databaseId": 317002133,
+    "defaultBranch": "main",
+    "commit": "87365e882156aa3b7f1ef73397eccb01ffe9599b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:39.701154+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22tutor%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"tutor\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      6
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 95,
+    "pushedAt": "2026-10-30T10:06:21Z",
+    "sampledAt": "2026-12-09T22:45:39.701154+00:00",
+    "release": {
+      "tagName": "v2.0.0",
+      "publishedAt": "2026-06-06T05:29:30Z"
+    }
+  }
+}

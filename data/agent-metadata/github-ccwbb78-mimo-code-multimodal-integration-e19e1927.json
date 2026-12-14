@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ccwbb78-mimo-code-multimodal-integration-e19e1927",
+  "links": {
+    "docs": "https://github.com/ccwbb78/mimo-code-Multimodal-integration/blob/a7fadb7edb6161698a3c3d20c100adc2816b09cb/README.md",
+    "homepage": "https://mimocode-landing.pages.dev/"
+  },
+  "repository": {
+    "databaseId": 1268364062,
+    "defaultBranch": "main",
+    "commit": "a7fadb7edb6161698a3c3d20c100adc2816b09cb",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:05.093940+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E8%AF%AD%E9%9F%B3+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "语音 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      183
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35,
+    "pushedAt": "2026-06-23T04:52:53Z",
+    "sampledAt": "2026-12-09T22:46:05.093940+00:00",
+    "release": {
+      "tagName": "mimo1",
+      "publishedAt": "2026-06-22T14:20:22Z"
+    }
+  }
+}

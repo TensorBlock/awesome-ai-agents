@@ -1,0 +1,59 @@
+{
+  "id": "github-mnemox-ai-tradememory-protocol-c381852f",
+  "name": "mnemox-ai/tradememory-protocol",
+  "description": "Decision audit trail + persistent memory for AI trading agents. Outcome-weighted recall, tamper-evident SHA-256 chain with RFC 3161 anchoring, 20 MCP tools.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 114
+  },
+  "links": {
+    "primary": "https://github.com/mnemox-ai/tradememory-protocol",
+    "repo": "https://github.com/mnemox-ai/tradememory-protocol",
+    "docs": "https://github.com/mnemox-ai/tradememory-protocol/blob/cb599bd3614560435670a7afaee44d1bb62ec507/README.md",
+    "homepage": "https://mnemox.ai/tradememory/"
+  },
+  "repository": {
+    "databaseId": 1164655740,
+    "defaultBranch": "master",
+    "commit": "cb599bd3614560435670a7afaee44d1bb62ec507",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:20.580741+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L302",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1461,
+    "pushedAt": "2026-12-01T09:26:27Z",
+    "sampledAt": "2026-12-09T22:05:20.580741+00:00",
+    "release": {
+      "tagName": "v0.5.6",
+      "publishedAt": "2026-10-02T10:51:08Z"
+    }
+  }
+}

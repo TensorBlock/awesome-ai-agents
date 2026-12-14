@@ -1,0 +1,64 @@
+{
+  "id": "github-oficcejo-aiagents-stock-1d6fa255",
+  "name": "oficcejo/aiagents-stock",
+  "description": "Streamlit multi-agent system simulating an analyst team for A-share, Hong Kong and US stock analysis, screening and monitoring.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 42
+  },
+  "links": {
+    "primary": "https://github.com/oficcejo/aiagents-stock",
+    "repo": "https://github.com/oficcejo/aiagents-stock",
+    "docs": "https://github.com/oficcejo/aiagents-stock/blob/f31c44ddbe184ad4051d43e9f4a6c5d289431cff/README.md"
+  },
+  "repository": {
+    "databaseId": 1068951466,
+    "defaultBranch": "main",
+    "commit": "f31c44ddbe184ad4051d43e9f4a6c5d289431cff",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:26.306420+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L239",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2144,
+    "pushedAt": "2026-10-10T10:42:49Z",
+    "sampledAt": "2026-12-09T22:05:26.306420+00:00",
+    "release": {
+      "tagName": "stock，股票，A股，ai炒股",
+      "publishedAt": "2025-10-03T07:18:40Z"
+    }
+  }
+}

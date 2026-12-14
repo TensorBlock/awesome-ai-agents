@@ -1,0 +1,59 @@
+{
+  "id": "github-nybarius-svrf-c921ab28",
+  "name": "nybarius/SVRF",
+  "description": "The merge queue built for AI agent swarms — batches, bisects, and proves every landing.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 133
+  },
+  "links": {
+    "primary": "https://github.com/nybarius/SVRF",
+    "repo": "https://github.com/nybarius/SVRF",
+    "docs": "https://github.com/nybarius/SVRF/blob/cab79e9857c24231639c120ec4a172a9e8fb8fec/README.md",
+    "homepage": "https://github.com/nybarius/SVRF"
+  },
+  "repository": {
+    "databaseId": 1388096558,
+    "defaultBranch": "main",
+    "commit": "cab79e9857c24231639c120ec4a172a9e8fb8fec",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:27.591249+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-12-09T21:03:41Z",
+    "sampledAt": "2026-12-09T22:05:27.591249+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-10-09T15:49:02Z"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "github-redis-agent-memory-server-1b41c508",
+  "name": "redis/agent-memory-server",
+  "description": "Fast and flexible memory for agents and AI applications using Redis.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 137
+  },
+  "links": {
+    "primary": "https://github.com/redis/agent-memory-server",
+    "repo": "https://github.com/redis/agent-memory-server",
+    "docs": "https://github.com/redis/agent-memory-server/blob/843d2078830f7297882316efb1aae0fb7ae1481f/README.md",
+    "homepage": "https://redis.github.io/agent-memory-server/"
+  },
+  "repository": {
+    "databaseId": 948774854,
+    "defaultBranch": "main",
+    "commit": "843d2078830f7297882316efb1aae0fb7ae1481f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:10.381164+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      32
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 330,
+    "pushedAt": "2026-11-17T20:18:05Z",
+    "sampledAt": "2026-12-09T22:48:10.381164+00:00",
+    "release": {
+      "tagName": "server/v0.15.2",
+      "publishedAt": "2026-04-10T20:09:07Z"
+    }
+  }
+}

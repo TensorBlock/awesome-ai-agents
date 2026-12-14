@@ -1,0 +1,65 @@
+{
+  "id": "github-pingdotgg-t3code-553e1cc5",
+  "name": "pingdotgg/t3code",
+  "description": "The best way to control Claude Code, Codex and more from any computer or phone.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 245
+  },
+  "links": {
+    "primary": "https://github.com/pingdotgg/t3code",
+    "repo": "https://github.com/pingdotgg/t3code",
+    "docs": "https://github.com/pingdotgg/t3code/blob/55737b63fa6ca9bf4b54993a82a5e1d1568628be/README.md",
+    "homepage": "https://t3.codes"
+  },
+  "repository": {
+    "databaseId": 1153130349,
+    "defaultBranch": "main",
+    "commit": "55737b63fa6ca9bf4b54993a82a5e1d1568628be",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:32.708398+00:00",
+    "sources": [
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L192",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L378",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent控制面应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 94617,
+    "pushedAt": "2026-12-09T22:02:20Z",
+    "sampledAt": "2026-12-09T22:05:32.708398+00:00",
+    "release": {
+      "tagName": "v0.1.15",
+      "publishedAt": "2026-12-08T03:12:50Z"
+    }
+  }
+}

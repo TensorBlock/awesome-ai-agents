@@ -1,0 +1,64 @@
+{
+  "id": "github-agentscope-ai-agentscope-java-d4a6e05c",
+  "name": "agentscope-ai/agentscope-java",
+  "description": "Build distributed, production-grade, long-running agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 21
+  },
+  "links": {
+    "primary": "https://github.com/agentscope-ai/agentscope-java",
+    "repo": "https://github.com/agentscope-ai/agentscope-java",
+    "docs": "https://github.com/agentscope-ai/agentscope-java/blob/8db848e3126d4962ce914c1aec846bfd23f97018/README.md",
+    "homepage": "https://java.agentscope.io/"
+  },
+  "repository": {
+    "databaseId": 1062297179,
+    "defaultBranch": "main",
+    "commit": "8db848e3126d4962ce914c1aec846bfd23f97018",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.038500+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      56
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6620,
+    "pushedAt": "2026-12-09T07:13:57Z",
+    "sampledAt": "2026-12-09T22:45:40.038500+00:00",
+    "release": {
+      "tagName": "v2.1.0-beta2",
+      "publishedAt": "2026-12-07T03:22:36Z"
+    }
+  }
+}

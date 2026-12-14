@@ -1,0 +1,60 @@
+{
+  "id": "github-eduagentx-remake-eduagentx-backend-cb002fba",
+  "name": "EduAgentX-Remake/EduAgentX-BackEnd",
+  "description": "Spring AI education backend generating course outlines and questions with RAG, LangGraph4j workflows, and Redis course enrollment.",
+  "category": "Education & Learning",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/education--learning.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/EduAgentX-Remake/EduAgentX-BackEnd",
+    "repo": "https://github.com/EduAgentX-Remake/EduAgentX-BackEnd",
+    "docs": "https://github.com/EduAgentX-Remake/EduAgentX-BackEnd/blob/817cb4e16d5219f408645f1a37d1e1f300a50011/README.md"
+  },
+  "repository": {
+    "databaseId": 1071327017,
+    "defaultBranch": "main",
+    "commit": "817cb4e16d5219f408645f1a37d1e1f300a50011",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.561003+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%95%99%E8%82%B2+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "教育 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 31,
+    "pushedAt": "2025-11-16T08:12:39Z",
+    "sampledAt": "2026-12-09T22:46:26.561003+00:00",
+    "release": null
+  }
+}

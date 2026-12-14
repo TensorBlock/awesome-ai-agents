@@ -1,0 +1,55 @@
+{
+  "id": "github-everafterlabs-jes-f0597c4d",
+  "name": "everafterlabs/jes",
+  "description": "Guardrails library using a decision model to check agent prompts, retrieved content, tool calls and responses for injection.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 52
+  },
+  "links": {
+    "primary": "https://github.com/everafterlabs/jes",
+    "repo": "https://github.com/everafterlabs/jes",
+    "docs": "https://github.com/everafterlabs/jes/blob/d65630a285c593b3f01840de55df362f4197bcb8/README.md"
+  },
+  "repository": {
+    "databaseId": 1394949155,
+    "defaultBranch": "main",
+    "commit": "d65630a285c593b3f01840de55df362f4197bcb8",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:55.433634+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 20,
+    "pushedAt": "2026-12-08T08:07:15Z",
+    "sampledAt": "2026-12-09T22:04:55.433634+00:00",
+    "release": null
+  }
+}

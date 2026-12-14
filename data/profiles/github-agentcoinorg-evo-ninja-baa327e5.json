@@ -1,0 +1,55 @@
+{
+  "id": "github-agentcoinorg-evo-ninja-baa327e5",
+  "name": "agentcoinorg/evo.ninja",
+  "description": "A versatile generalist agent.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 7
+  },
+  "links": {
+    "primary": "https://github.com/agentcoinorg/evo.ninja",
+    "repo": "https://github.com/agentcoinorg/evo.ninja",
+    "docs": "https://github.com/agentcoinorg/evo.ninja/blob/0fce6d4cef630976daf1a161cdb4881c280087ff/README.md"
+  },
+  "repository": {
+    "databaseId": 680108746,
+    "defaultBranch": "dev",
+    "commit": "0fce6d4cef630976daf1a161cdb4881c280087ff",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:33.361035+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1340",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1072,
+    "pushedAt": "2024-07-19T17:08:20Z",
+    "sampledAt": "2026-12-09T22:05:33.361035+00:00",
+    "release": null
+  }
+}

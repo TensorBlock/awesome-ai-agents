@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-rui08984-dot-agent-state-stack-d91ea662",
+  "links": {
+    "docs": "https://github.com/rui08984-dot/agent-state-stack/blob/3f6d64f26c1f46e4c93a6b23c2b4bbf7cdd9202a/README.md"
+  },
+  "repository": {
+    "databaseId": 1379413968,
+    "defaultBranch": "main",
+    "commit": "3f6d64f26c1f46e4c93a6b23c2b4bbf7cdd9202a",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.908486+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-10-05T18:21:11Z",
+    "sampledAt": "2026-12-09T22:05:39.908486+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-10-05T18:19:09Z"
+    }
+  }
+}

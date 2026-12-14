@@ -1,0 +1,67 @@
+{
+  "id": "github-the-context-company-observatory-e5e17f31",
+  "name": "The-Context-Company/observatory",
+  "description": "Monorepo of TypeScript and Python packages for agent tracing, covering OpenTelemetry, Claude Agent SDK, Mastra, LangChain, CrewAI and Agno.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 84
+  },
+  "links": {
+    "primary": "https://github.com/The-Context-Company/observatory",
+    "repo": "https://github.com/The-Context-Company/observatory",
+    "docs": "https://github.com/The-Context-Company/observatory/blob/83ade09c1dc86c55379d5473b57fe58c1f5d58a2/README.md",
+    "homepage": "https://docs.thecontextcompany.com"
+  },
+  "repository": {
+    "databaseId": 1092071469,
+    "defaultBranch": "main",
+    "commit": "83ade09c1dc86c55379d5473b57fe58c1f5d58a2",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:50.568589+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent专用的可观测性SDK，含多个框架集成",
+    "evidenceLines": [
+      3,
+      5,
+      9,
+      11,
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 124,
+    "pushedAt": "2026-09-16T00:41:50Z",
+    "sampledAt": "2026-12-09T22:05:50.568589+00:00",
+    "release": {
+      "tagName": "@contextcompany/claude@2.0.0",
+      "publishedAt": "2026-09-16T00:41:53Z"
+    }
+  }
+}

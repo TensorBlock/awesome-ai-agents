@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ag2ai-fastagency-3b09d38d",
+  "links": {
+    "docs": "https://github.com/ag2ai/fastagency/blob/f353682dffc61962e6450eb9be3eaf69579d39bd/README.md",
+    "homepage": "https://fastagency.ai/latest"
+  },
+  "repository": {
+    "databaseId": 829825571,
+    "defaultBranch": "main",
+    "commit": "f353682dffc61962e6450eb9be3eaf69579d39bd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:32.970646+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1362",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L308",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 547,
+    "pushedAt": "2026-11-17T03:11:34Z",
+    "sampledAt": "2026-12-09T22:04:32.970646+00:00",
+    "release": {
+      "tagName": "v0.10.2",
+      "publishedAt": "2025-12-09T22:17:07Z"
+    }
+  }
+}

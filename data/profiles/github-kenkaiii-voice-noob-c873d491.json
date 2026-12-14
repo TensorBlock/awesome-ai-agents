@@ -1,0 +1,62 @@
+{
+  "id": "github-kenkaiii-voice-noob-c873d491",
+  "name": "KenKaiii/voice-noob",
+  "description": "Voice agent platform for configuring and deploying custom AI voice agents.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 173
+  },
+  "links": {
+    "primary": "https://github.com/KenKaiii/voice-noob",
+    "repo": "https://github.com/KenKaiii/voice-noob",
+    "docs": "https://github.com/KenKaiii/voice-noob/blob/f36ad9d243fcc12d2ef21f886195b40f0a83a406/README.md",
+    "homepage": "https://www.kenkais.com"
+  },
+  "repository": {
+    "databaseId": 1101730989,
+    "defaultBranch": "main",
+    "commit": "f36ad9d243fcc12d2ef21f886195b40f0a83a406",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:12.026690+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      18
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 21,
+    "pushedAt": "2026-11-19T02:59:43Z",
+    "sampledAt": "2026-12-09T22:47:12.026690+00:00",
+    "release": null
+  }
+}

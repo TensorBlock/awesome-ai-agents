@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-sambanova-toolbench-e80f6b42",
+  "links": {
+    "docs": "https://github.com/sambanova/toolbench/blob/517ade0658cfca557a48842520a4a7411753a658/README.md",
+    "homepage": "https://arxiv.org/abs/2305.16504"
+  },
+  "repository": {
+    "databaseId": 642912896,
+    "defaultBranch": "main",
+    "commit": "517ade0658cfca557a48842520a4a7411753a658",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.662481+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L334",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 186,
+    "pushedAt": "2026-07-27T18:02:55Z",
+    "sampledAt": "2026-12-09T22:05:39.662481+00:00",
+    "release": null
+  }
+}

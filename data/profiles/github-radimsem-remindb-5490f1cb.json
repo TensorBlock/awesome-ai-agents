@@ -1,0 +1,65 @@
+{
+  "id": "github-radimsem-remindb-5490f1cb",
+  "name": "radimsem/remindb",
+  "description": "An agentic memory database that cuts session tokens by 82–99%. One portable SQLite file — your agent's memory, anywhere.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 133
+  },
+  "links": {
+    "primary": "https://github.com/radimsem/remindb",
+    "repo": "https://github.com/radimsem/remindb",
+    "docs": "https://github.com/radimsem/remindb/blob/af0e0a84e58a5830f892727176ace73fa9516928/README.md"
+  },
+  "repository": {
+    "databaseId": 1211773918,
+    "defaultBranch": "dev",
+    "commit": "af0e0a84e58a5830f892727176ace73fa9516928",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:07.801639+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      10,
+      188
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 130,
+    "pushedAt": "2026-12-07T15:24:14Z",
+    "sampledAt": "2026-12-09T22:48:07.801639+00:00",
+    "release": {
+      "tagName": "v0.3.12",
+      "publishedAt": "2026-06-06T17:47:17Z"
+    }
+  }
+}

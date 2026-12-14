@@ -1,0 +1,69 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-owasp-www-project-agent-memory-guard-fda0bd32",
+  "links": {
+    "docs": "https://github.com/OWASP/www-project-agent-memory-guard/blob/fc3a7e5b719cc7046f62cdd591527f82f7c82877/README.md",
+    "homepage": "https://owasp.org/projects/agent-memory-guard"
+  },
+  "repository": {
+    "databaseId": 1159563091,
+    "defaultBranch": "main",
+    "commit": "fc3a7e5b719cc7046f62cdd591527f82f7c82877",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:58.671285+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      21,
+      29,
+      106
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 216,
+    "pushedAt": "2026-12-09T12:39:21Z",
+    "sampledAt": "2026-12-09T22:47:58.671285+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-10-28T17:54:38Z"
+    }
+  }
+}

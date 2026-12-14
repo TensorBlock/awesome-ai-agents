@@ -1,0 +1,60 @@
+{
+  "id": "github-manishiitg-agentworks-8a0cc9ea",
+  "name": "manishiitg/agentworks",
+  "description": "Shared workspace running Claude Code, Codex, Cursor, Antigravity and Pi side by side, with cross-model review and teammate handoffs.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 195
+  },
+  "links": {
+    "primary": "https://github.com/manishiitg/agentworks",
+    "repo": "https://github.com/manishiitg/agentworks",
+    "docs": "https://github.com/manishiitg/agentworks/blob/0a9ae43f03e87155b59013b536d0d13d9d2d7f38/README.md",
+    "homepage": "https://agentworkshq.com/"
+  },
+  "repository": {
+    "databaseId": 1075906855,
+    "defaultBranch": "main",
+    "commit": "0a9ae43f03e87155b59013b536d0d13d9d2d7f38",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.141774+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "多CLI团队工作区"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 16,
+    "pushedAt": "2026-12-09T22:02:22Z",
+    "sampledAt": "2026-12-09T22:05:16.141774+00:00",
+    "release": {
+      "tagName": "v1.25.181",
+      "publishedAt": "2026-12-09T04:41:06Z"
+    }
+  }
+}

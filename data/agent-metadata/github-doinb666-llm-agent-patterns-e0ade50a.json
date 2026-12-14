@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-doinb666-llm-agent-patterns-e0ade50a",
+  "links": {
+    "docs": "https://github.com/doinb666/llm-agent-patterns/blob/e6cbc388a8591c9aa345077273402e8eba3d5a4f/README.md"
+  },
+  "repository": {
+    "databaseId": 1195352530,
+    "defaultBranch": "main",
+    "commit": "e6cbc388a8591c9aa345077273402e8eba3d5a4f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:23.019798+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E5%AE%A2%E6%9C%8D+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "客服 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-03-29T15:12:17Z",
+    "sampledAt": "2026-12-09T22:46:23.019798+00:00",
+    "release": null
+  }
+}

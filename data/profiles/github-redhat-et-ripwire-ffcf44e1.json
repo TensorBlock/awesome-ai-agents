@@ -1,0 +1,66 @@
+{
+  "id": "github-redhat-et-ripwire-ffcf44e1",
+  "name": "redhat-et/ripwire",
+  "description": "Ranks code dependencies to help agents identify affected functions and relevant tests.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 136
+  },
+  "links": {
+    "primary": "https://github.com/redhat-et/ripwire",
+    "repo": "https://github.com/redhat-et/ripwire",
+    "docs": "https://github.com/redhat-et/ripwire/blob/13b5d56ff1f2ddc0345eed6ec86effcd93710631/README.md"
+  },
+  "repository": {
+    "databaseId": 1316317581,
+    "defaultBranch": "main",
+    "commit": "13b5d56ff1f2ddc0345eed6ec86effcd93710631",
+    "archived": false,
+    "isFork": false,
+    "language": "C++"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:10.380778+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      12,
+      21,
+      26,
+      75
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2596,
+    "pushedAt": "2026-12-09T22:14:00Z",
+    "sampledAt": "2026-12-09T22:48:10.380778+00:00",
+    "release": {
+      "tagName": "v0.7.1",
+      "publishedAt": "2026-12-05T21:05:36Z"
+    }
+  }
+}

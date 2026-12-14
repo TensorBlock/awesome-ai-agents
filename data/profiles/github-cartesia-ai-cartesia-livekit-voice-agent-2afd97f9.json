@@ -1,0 +1,61 @@
+{
+  "id": "github-cartesia-ai-cartesia-livekit-voice-agent-2afd97f9",
+  "name": "cartesia-ai/cartesia-livekit-voice-agent",
+  "description": "Voice agent using LiveKit (orchestration), Cartesia (STT + TTS), and OpenAI (LLM).",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/cartesia-ai/cartesia-livekit-voice-agent",
+    "repo": "https://github.com/cartesia-ai/cartesia-livekit-voice-agent",
+    "docs": "https://github.com/cartesia-ai/cartesia-livekit-voice-agent/blob/ba2510264967ed145631276169b48c2f8ed4ccb1/README.md",
+    "homepage": "https://cartesia.ai"
+  },
+  "repository": {
+    "databaseId": 916905531,
+    "defaultBranch": "main",
+    "commit": "ba2510264967ed145631276169b48c2f8ed4ccb1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:04.553897+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      17
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 27,
+    "pushedAt": "2026-06-03T19:18:38Z",
+    "sampledAt": "2026-12-09T22:46:04.553897+00:00",
+    "release": null
+  }
+}

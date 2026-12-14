@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aindeev-agent-chrome-relay-c4e129e4",
+  "links": {
+    "docs": "https://github.com/aindeev/agent-chrome-relay/blob/9d292011e02e53164115bf1c7e43686a05f5b4c2/README.md",
+    "homepage": "https://agent-chrome-relay.aindeev.com"
+  },
+  "repository": {
+    "databaseId": 1412910425,
+    "defaultBranch": "main",
+    "commit": "9d292011e02e53164115bf1c7e43686a05f5b4c2",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:32.970479+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 177,
+    "pushedAt": "2026-11-12T02:09:35Z",
+    "sampledAt": "2026-12-09T22:04:32.970479+00:00",
+    "release": {
+      "tagName": "v0.11.0",
+      "publishedAt": "2026-10-13T03:13:36Z"
+    }
+  }
+}

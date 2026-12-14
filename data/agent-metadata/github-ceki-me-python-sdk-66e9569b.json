@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ceki-me-python-sdk-66e9569b",
+  "links": {
+    "docs": "https://github.com/Ceki-me/python-sdk/blob/bf38e251649adb41d6bbd7c90d6f99bb0f6947ec/README.md"
+  },
+  "repository": {
+    "databaseId": 1212238138,
+    "defaultBranch": "master",
+    "commit": "bf38e251649adb41d6bbd7c90d6f99bb0f6947ec",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:43.981131+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "面向Agent的浏览器接入SDK，与JS版对应。",
+    "evidenceLines": [
+      5,
+      37,
+      58,
+      381
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-12-02T14:05:02Z",
+    "sampledAt": "2026-12-09T22:04:43.981131+00:00",
+    "release": {
+      "tagName": "v2.40.3",
+      "publishedAt": "2026-12-02T14:05:02Z"
+    }
+  }
+}

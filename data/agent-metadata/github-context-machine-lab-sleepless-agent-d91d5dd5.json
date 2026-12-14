@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-context-machine-lab-sleepless-agent-d91d5dd5",
+  "links": {
+    "docs": "https://github.com/context-machine-lab/sleepless-agent/blob/dbeb1c28699bfc7af48687203a2baa06c62cf7a1/README.md",
+    "homepage": "https://context-machine-lab.github.io/sleepless-agent/"
+  },
+  "repository": {
+    "databaseId": 1080688707,
+    "defaultBranch": "main",
+    "commit": "dbeb1c28699bfc7af48687203a2baa06c62cf7a1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:11.396313+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 845,
+    "pushedAt": "2026-03-29T00:17:33Z",
+    "sampledAt": "2026-12-09T22:46:11.396313+00:00",
+    "release": {
+      "tagName": "v0.1.2",
+      "publishedAt": "2025-10-27T05:03:04Z"
+    }
+  }
+}

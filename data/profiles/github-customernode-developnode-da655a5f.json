@@ -1,0 +1,66 @@
+{
+  "id": "github-customernode-developnode-da655a5f",
+  "name": "CustomerNode/DevelopNode",
+  "description": "Session engine and web control plane for parallel coding agents with a hierarchical task board and structured turn endings.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 92
+  },
+  "links": {
+    "primary": "https://github.com/CustomerNode/DevelopNode",
+    "repo": "https://github.com/CustomerNode/DevelopNode",
+    "docs": "https://github.com/CustomerNode/DevelopNode/blob/5112d2a087d38fe4333d355d2c4ed8e03728472c/README.md"
+  },
+  "repository": {
+    "databaseId": 1183522588,
+    "defaultBranch": "main",
+    "commit": "5112d2a087d38fe4333d355d2c4ed8e03728472c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:14.285657+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+support+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent support in:name,description fork:false archived:false stars:0..4"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+voice+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent voice in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T22:28:53Z",
+    "sampledAt": "2026-12-09T22:46:14.285657+00:00",
+    "release": null
+  }
+}

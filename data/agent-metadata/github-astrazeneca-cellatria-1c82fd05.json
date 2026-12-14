@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-astrazeneca-cellatria-1c82fd05",
+  "links": {
+    "docs": "https://github.com/AstraZeneca/cellatria/blob/250c9cf8ebdfea132f640c1b67b0732f9fa66fab/README.md",
+    "homepage": "https://www.nature.com/articles/s44387-025-00064-0"
+  },
+  "repository": {
+    "databaseId": 1028549924,
+    "defaultBranch": "main",
+    "commit": "250c9cf8ebdfea132f640c1b67b0732f9fa66fab",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.740146+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      35
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 100,
+    "pushedAt": "2026-08-06T14:16:58Z",
+    "sampledAt": "2026-12-09T22:45:52.740146+00:00",
+    "release": null
+  }
+}

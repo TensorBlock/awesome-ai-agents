@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-endriu84-skill-picker-57333b77",
+  "links": {
+    "docs": "https://github.com/endriu84/skill-picker/blob/be9724708361dba8c23ccc768a310b620ecd2ae3/README.md"
+  },
+  "repository": {
+    "databaseId": 1490517929,
+    "defaultBranch": "main",
+    "commit": "be9724708361dba8c23ccc768a310b620ecd2ae3",
+    "archived": false,
+    "isFork": false,
+    "language": "Shell"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.658188+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A0..4&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T22:39:57Z",
+    "sampledAt": "2026-12-09T22:46:29.658188+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-ulab-uiuc-live-trade-bench-26aafe71",
+  "name": "ulab-uiuc/live-trade-bench",
+  "description": "Live evaluation of trading agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 232
+  },
+  "links": {
+    "primary": "https://github.com/ulab-uiuc/live-trade-bench",
+    "repo": "https://github.com/ulab-uiuc/live-trade-bench",
+    "docs": "https://github.com/ulab-uiuc/live-trade-bench/blob/05fbfec8df76c2c309201e6b4b7c26aff7e6d0f9/README.md",
+    "homepage": "https://trade-bench.live"
+  },
+  "repository": {
+    "databaseId": 1008671261,
+    "defaultBranch": "main",
+    "commit": "05fbfec8df76c2c309201e6b4b7c26aff7e6d0f9",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:53.682491+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L482",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 172,
+    "pushedAt": "2026-02-17T18:32:07Z",
+    "sampledAt": "2026-12-09T22:05:53.682491+00:00",
+    "release": {
+      "tagName": "v0.0.1",
+      "publishedAt": "2025-10-28T07:13:44Z"
+    }
+  }
+}

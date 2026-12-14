@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-googleworkspace-cli-b9d2abdd",
+  "links": {
+    "docs": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/README.md",
+    "homepage": "https://developers.google.com/workspace/guides/workspace-cli"
+  },
+  "repository": {
+    "databaseId": 1171026502,
+    "defaultBranch": "main",
+    "commit": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:01.334605+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L316",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "CLI明确面向AI Agent，带结构化输出与40+ agent skills，属Agent专用工具集成",
+    "evidenceLines": [
+      5,
+      6,
+      94
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 32700,
+    "pushedAt": "2026-12-05T15:05:50Z",
+    "sampledAt": "2026-12-09T22:05:01.334605+00:00",
+    "release": {
+      "tagName": "v0.22.5",
+      "publishedAt": "2026-03-31T18:53:24Z"
+    }
+  }
+}

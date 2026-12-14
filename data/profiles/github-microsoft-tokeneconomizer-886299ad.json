@@ -1,0 +1,70 @@
+{
+  "id": "github-microsoft-tokeneconomizer-886299ad",
+  "name": "microsoft/TokenEconomizer",
+  "description": "Experience-Driven Black-Box Cost Control for Coding Agents.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 110
+  },
+  "links": {
+    "primary": "https://github.com/microsoft/TokenEconomizer",
+    "repo": "https://github.com/microsoft/TokenEconomizer",
+    "docs": "https://github.com/microsoft/TokenEconomizer/blob/7993da53b42288263e2837c96707a2fc30f90066/README.md"
+  },
+  "repository": {
+    "databaseId": 1416442720,
+    "defaultBranch": "main",
+    "commit": "7993da53b42288263e2837c96707a2fc30f90066",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:19.016356+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L248",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8509,
+    "pushedAt": "2026-12-01T06:30:32Z",
+    "sampledAt": "2026-12-09T22:05:19.016356+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-10-26T17:03:30Z"
+    }
+  }
+}

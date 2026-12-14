@@ -1,0 +1,64 @@
+{
+  "id": "github-cisco-ai-defense-defenseclaw-b4683e36",
+  "name": "cisco-ai-defense/defenseclaw",
+  "description": "Security Governance for Agentic AI.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 30
+  },
+  "links": {
+    "primary": "https://github.com/cisco-ai-defense/defenseclaw",
+    "repo": "https://github.com/cisco-ai-defense/defenseclaw",
+    "docs": "https://github.com/cisco-ai-defense/defenseclaw/blob/bde864d95842f4ec34f3c55e1cb5b6b4bdf4a6ed/README.md",
+    "homepage": "https://cisco-ai-defense.github.io/defenseclaw/"
+  },
+  "repository": {
+    "databaseId": 1189087994,
+    "defaultBranch": "main",
+    "commit": "bde864d95842f4ec34f3c55e1cb5b6b4bdf4a6ed",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:09.113489+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 929,
+    "pushedAt": "2026-12-09T17:29:42Z",
+    "sampledAt": "2026-12-09T22:46:09.113489+00:00",
+    "release": {
+      "tagName": "1.0.12",
+      "publishedAt": "2026-12-08T16:06:50Z"
+    }
+  }
+}

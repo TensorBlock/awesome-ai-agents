@@ -1,0 +1,124 @@
+{
+  "id": "github-launchapp-dev-animus-cli-ae851315",
+  "name": "launchapp-dev/animus-cli",
+  "description": "A Rust CLI and daemon for scheduling coding-agent workflows across projects, with project-scoped plugin and pack installation and provider-backed agent runs.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 92
+  },
+  "links": {
+    "primary": "https://github.com/launchapp-dev/animus-cli",
+    "repo": "https://github.com/launchapp-dev/animus-cli",
+    "docs": "https://github.com/launchapp-dev/animus-cli/blob/a85c40f51e083855aa8c50a641067a6fa6e8dde6/README.md"
+  },
+  "repository": {
+    "databaseId": 1165909592,
+    "defaultBranch": "main",
+    "commit": "a85c40f51e083855aa8c50a641067a6fa6e8dde6",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:19.254761+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "autonomous-agents-5..49"
+        ],
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49",
+        "checkedAt": "2026-12-09T22:41:25.125097+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T01:46:35.153409+00:00",
+    "notes": "README documents an agent-assisted install, project manifests, plugin/pack setup and commands; the pinned runtime exposes an ad-hoc `animus agent run` application and daemon dispatches queued subject workflows to runner processes.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          7,
+          9,
+          36,
+          38,
+          40,
+          42,
+          48,
+          49,
+          50,
+          53,
+          53,
+          55,
+          67,
+          69,
+          71,
+          72,
+          74,
+          75,
+          76,
+          79
+        ],
+        "url": "https://github.com/launchapp-dev/animus-cli/blob/a85c40f51e083855aa8c50a641067a6fa6e8dde6/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "crates/orchestrator-cli/src/services/runtime/runtime_agent/run.rs",
+        "blobSha": "1a341ad3962f26b92410ad545dfc785464790687",
+        "lines": [
+          45,
+          51,
+          108,
+          114,
+          135,
+          152,
+          168,
+          170,
+          175
+        ],
+        "url": "https://github.com/launchapp-dev/animus-cli/blob/a85c40f51e083855aa8c50a641067a6fa6e8dde6/crates/orchestrator-cli/src/services/runtime/runtime_agent/run.rs"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "crates/orchestrator-cli/src/services/runtime/runtime_daemon/daemon_task_dispatch.rs",
+        "blobSha": "1efa6e0515abddebd7df3e8a0e8cf385917f307b",
+        "lines": [
+          22,
+          28,
+          36,
+          45,
+          46,
+          155,
+          164,
+          167,
+          168,
+          192
+        ],
+        "url": "https://github.com/launchapp-dev/animus-cli/blob/a85c40f51e083855aa8c50a641067a6fa6e8dde6/crates/orchestrator-cli/src/services/runtime/runtime_daemon/daemon_task_dispatch.rs"
+      }
+    ],
+    "verificationIndex": 713,
+    "focusPath": "crates/orchestrator-cli/src/services/runtime/runtime_daemon/daemon_task_dispatch.rs"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-linqlab-nornsclaim-run-9fb9cb9c",
+  "name": "LinQLab/nornsclaim-run",
+  "description": "E2E gate + trace spine for AI coding agents — agent-agnostic.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 128
+  },
+  "links": {
+    "primary": "https://github.com/LinQLab/nornsclaim-run",
+    "repo": "https://github.com/LinQLab/nornsclaim-run",
+    "docs": "https://github.com/LinQLab/nornsclaim-run/blob/f6bfaa251087d145d956f75d90390330ee222dc7/README.md",
+    "homepage": "https://github.com/LinQLab/nornsclaim-run"
+  },
+  "repository": {
+    "databaseId": 1481915301,
+    "defaultBranch": "main",
+    "commit": "f6bfaa251087d145d956f75d90390330ee222dc7",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:13.874056+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T18:00:59Z",
+    "sampledAt": "2026-12-09T22:05:13.874056+00:00",
+    "release": {
+      "tagName": "v1.3.0",
+      "publishedAt": "2026-12-09T09:55:05Z"
+    }
+  }
+}

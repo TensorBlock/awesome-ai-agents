@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aristoteleo-pantheonos-be69d369",
+  "links": {
+    "docs": "https://github.com/aristoteleo/PantheonOS/blob/599bf56af58e05500f0116cb2d4a82fa1e4cdae0/README.md",
+    "homepage": "https://pantheonos.stanford.edu"
+  },
+  "repository": {
+    "databaseId": 1029282950,
+    "defaultBranch": "main",
+    "commit": "599bf56af58e05500f0116cb2d4a82fa1e4cdae0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.396436+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      37
+    ]
+  },
+  "license": {
+    "detectedSpdx": "BSD-2-Clause",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 498,
+    "pushedAt": "2026-12-05T23:45:43Z",
+    "sampledAt": "2026-12-09T22:45:49.396436+00:00",
+    "release": {
+      "tagName": "fleet-v0.4.0-native.1",
+      "publishedAt": "2026-09-17T06:50:44Z"
+    }
+  }
+}

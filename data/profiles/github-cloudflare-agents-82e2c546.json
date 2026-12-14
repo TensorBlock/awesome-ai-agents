@@ -1,0 +1,18 @@
+{
+  "id": "github-cloudflare-agents-82e2c546",
+  "name": "cloudflare/agents",
+  "description": "TypeScript SDK for building stateful agents with persistent storage, scheduling and real-time communication on Cloudflare Durable Objects.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 299
+  },
+  "links": {
+    "primary": "https://github.com/cloudflare/agents",
+    "repo": "https://github.com/cloudflare/agents"
+  },
+  "repository": {
+    "databaseId": 924394244
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-antvis-ava-c4579f73",
+  "name": "antvis/AVA",
+  "description": "👾 AI-native Visual Analytics framework build for agents.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 23
+  },
+  "links": {
+    "primary": "https://github.com/antvis/AVA",
+    "repo": "https://github.com/antvis/AVA",
+    "docs": "https://github.com/antvis/AVA/blob/5b75559d8cd0d365fededab8299909f1f02b4099/README.md",
+    "homepage": "https://ava.antv.vision"
+  },
+  "repository": {
+    "databaseId": 231330802,
+    "defaultBranch": "ai",
+    "commit": "5b75559d8cd0d365fededab8299909f1f02b4099",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.604870+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L88",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1716,
+    "pushedAt": "2026-12-09T17:22:30Z",
+    "sampledAt": "2026-12-09T22:04:36.604870+00:00",
+    "release": {
+      "tagName": "v4.0.7",
+      "publishedAt": "2026-12-08T02:15:09Z"
+    }
+  }
+}

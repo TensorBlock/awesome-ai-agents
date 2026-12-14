@@ -1,0 +1,116 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-windmill-labs-windmill-87f6288e",
+  "links": {
+    "docs": "https://github.com/windmill-labs/windmill/blob/0ae0b61e17ab05b9c1ccfac5ed84ce62664f75cb/README.md",
+    "homepage": "https://windmill.dev"
+  },
+  "repository": {
+    "databaseId": 488804911,
+    "defaultBranch": "main",
+    "commit": "0ae0b61e17ab05b9c1ccfac5ed84ce62664f75cb",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:54.559127+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "The README exposes AI-agent construction and invocation through saved agent resources, standalone agent runs, AI sessions, and MCP; this review is narrowly scoped to the reusable-agent flow feature. The pinned architecture guide defines linked agent resources, standalone execution, memory, and approval-aware tool calls, while the worker's run_agent implementation performs a bounded model loop and executes tool calls. This is dedicated agent orchestration rather than a generic workflow claim.",
+    "evidenceLines": [
+      6,
+      9
+    ],
+    "reviewedAt": "2026-12-10T02:12:49.759634+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          9,
+          71,
+          72,
+          181,
+          188,
+          189
+        ],
+        "url": "https://github.com/windmill-labs/windmill/blob/0ae0b61e17ab05b9c1ccfac5ed84ce62664f75cb/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "docs/reusable-ai-agents.md",
+        "blobSha": "74739586afa33a4ba931a43d012abc1fdac7d71c",
+        "lines": [
+          3,
+          4,
+          13,
+          16,
+          30,
+          38,
+          48,
+          52,
+          62,
+          85,
+          214,
+          218,
+          237
+        ],
+        "url": "https://github.com/windmill-labs/windmill/blob/0ae0b61e17ab05b9c1ccfac5ed84ce62664f75cb/docs/reusable-ai-agents.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/windmill-worker/src/ai_executor.rs",
+        "blobSha": "12e728da4e0d7e754f6a8e23862f50a3cbe55482",
+        "lines": [
+          1816,
+          1827,
+          1828,
+          1829,
+          1853,
+          1860,
+          2362,
+          2366,
+          3087,
+          3123,
+          3127,
+          3133,
+          3135
+        ],
+        "url": "https://github.com/windmill-labs/windmill/blob/0ae0b61e17ab05b9c1ccfac5ed84ce62664f75cb/backend/windmill-worker/src/ai_executor.rs"
+      }
+    ],
+    "verificationIndex": 3244,
+    "focusPath": "backend/windmill-worker/src/ai_executor.rs"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19046,
+    "pushedAt": "2026-12-09T19:11:41Z",
+    "sampledAt": "2026-12-09T22:48:54.559127+00:00",
+    "release": {
+      "tagName": "v1.905.0",
+      "publishedAt": "2026-12-09T10:09:13Z"
+    }
+  }
+}

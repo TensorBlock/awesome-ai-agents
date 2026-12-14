@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ethan-da-tech-wizard-magi-pact-023a0904",
+  "links": {
+    "docs": "https://github.com/Ethan-da-Tech-Wizard/magi_pact/blob/a18130d0fcb9a3f8a4e5b10d4a9b2425c0a414a1/README.md",
+    "homepage": "https://twu.software"
+  },
+  "repository": {
+    "databaseId": 1458158705,
+    "defaultBranch": "main",
+    "commit": "a18130d0fcb9a3f8a4e5b10d4a9b2425c0a414a1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:55.432595+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T02:24:25Z",
+    "sampledAt": "2026-12-09T22:04:55.432595+00:00",
+    "release": {
+      "tagName": "v2.3.0",
+      "publishedAt": "2026-12-08T05:43:19Z"
+    }
+  }
+}

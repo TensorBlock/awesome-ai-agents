@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bracesproul-gen-ui-computer-use-94cb9c22",
+  "links": {
+    "docs": "https://github.com/bracesproul/gen-ui-computer-use/blob/9c890f6ba28aec11d0bf3d0ac475176882746d2a/README.md",
+    "homepage": "https://gen-ui-computer-use.vercel.app/"
+  },
+  "repository": {
+    "databaseId": 952819342,
+    "defaultBranch": "main",
+    "commit": "9c890f6ba28aec11d0bf3d0ac475176882746d2a",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:00.284600+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 225,
+    "pushedAt": "2025-04-02T01:54:43Z",
+    "sampledAt": "2026-12-09T22:46:00.284600+00:00",
+    "release": null
+  }
+}

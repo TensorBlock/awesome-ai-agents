@@ -1,0 +1,62 @@
+{
+  "id": "github-microsoft-ai-engineering-coach-42d7de96",
+  "name": "microsoft/AI-Engineering-Coach",
+  "description": "VS Code extension and dashboard analyzing AI coding assistant usage, detecting anti-patterns and reporting on autonomy, delegation and context health.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 69
+  },
+  "links": {
+    "primary": "https://github.com/microsoft/AI-Engineering-Coach",
+    "repo": "https://github.com/microsoft/AI-Engineering-Coach",
+    "docs": "https://github.com/microsoft/AI-Engineering-Coach/blob/f8117e9a53ddbcf09b7ddc4fa079d09b310c32ed/README.md"
+  },
+  "repository": {
+    "databaseId": 1231291764,
+    "defaultBranch": "main",
+    "commit": "f8117e9a53ddbcf09b7ddc4fa079d09b310c32ed",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:19.893862+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L363",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "针对编码Agent会话的使用分析与反模式检测，属Agent观测",
+    "evidenceLines": [
+      5,
+      30,
+      32,
+      34
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4465,
+    "pushedAt": "2026-12-09T01:14:35Z",
+    "sampledAt": "2026-12-09T22:05:19.893862+00:00",
+    "release": null
+  }
+}

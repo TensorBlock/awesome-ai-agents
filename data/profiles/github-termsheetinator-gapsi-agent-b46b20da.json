@@ -1,0 +1,66 @@
+{
+  "id": "github-termsheetinator-gapsi-agent-b46b20da",
+  "name": "termsheetinator/gapsi-agent",
+  "description": "B2B sales intelligence agent — analyzes call transcripts, builds loss aversion gaps, and generates next-call scripts.",
+  "category": "Marketing & Sales",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/marketing--sales.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/termsheetinator/gapsi-agent",
+    "repo": "https://github.com/termsheetinator/gapsi-agent",
+    "docs": "https://github.com/termsheetinator/gapsi-agent/blob/8a8d127d32ae70136f3bc696ac5a9c760e1603f5/README.md"
+  },
+  "repository": {
+    "databaseId": 1264438111,
+    "defaultBranch": "main",
+    "commit": "8a8d127d32ae70136f3bc696ac5a9c760e1603f5",
+    "archived": false,
+    "isFork": false,
+    "language": "Shell"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:37.591668+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22sales%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"sales\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      9,
+      266,
+      313
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-06-10T21:23:15Z",
+    "sampledAt": "2026-12-09T22:48:37.591668+00:00",
+    "release": {
+      "tagName": "v2.6.1",
+      "publishedAt": "2026-06-10T20:03:27Z"
+    }
+  }
+}

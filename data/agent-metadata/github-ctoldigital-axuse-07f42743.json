@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ctoldigital-axuse-07f42743",
+  "links": {
+    "docs": "https://github.com/ctoldigital/axuse/blob/c7f2fa4c5ef04fc899d0bdf91cf90f3ade8d8f52/README.md",
+    "homepage": "https://ax-use.com"
+  },
+  "repository": {
+    "databaseId": 1419772313,
+    "defaultBranch": "main",
+    "commit": "c7f2fa4c5ef04fc899d0bdf91cf90f3ade8d8f52",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:12.407632+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 819,
+    "pushedAt": "2026-11-03T19:16:53Z",
+    "sampledAt": "2026-12-09T22:46:12.407632+00:00",
+    "release": null
+  }
+}

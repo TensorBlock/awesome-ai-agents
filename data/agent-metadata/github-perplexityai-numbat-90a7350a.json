@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-perplexityai-numbat-90a7350a",
+  "links": {
+    "docs": "https://github.com/perplexityai/numbat/blob/ddca6969e42d0dd3e1e30238ab01d5c66ac1d145/README.md"
+  },
+  "repository": {
+    "databaseId": 1310691580,
+    "defaultBranch": "main",
+    "commit": "ddca6969e42d0dd3e1e30238ab01d5c66ac1d145",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:30.898911+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L317",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1196,
+    "pushedAt": "2026-12-09T05:09:12Z",
+    "sampledAt": "2026-12-09T22:05:30.898911+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-10-19T21:18:04Z"
+    }
+  }
+}

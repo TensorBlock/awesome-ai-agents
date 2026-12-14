@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-hu-xiaobai-xmemory-b1f7aacb",
+  "links": {
+    "docs": "https://github.com/HU-xiaobai/xMemory/blob/1a4f9dd8abd7f2da86bfe6afe4293a1ea1c63608/README.md"
+  },
+  "repository": {
+    "databaseId": 1165689013,
+    "defaultBranch": "main",
+    "commit": "1a4f9dd8abd7f2da86bfe6afe4293a1ea1c63608",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:53.859736+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 126,
+    "pushedAt": "2026-10-13T11:37:12Z",
+    "sampledAt": "2026-12-09T22:46:53.859736+00:00",
+    "release": {
+      "tagName": "Memory",
+      "publishedAt": "2026-02-25T15:06:29Z"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ailife1-cathedral-8d1180df",
+  "links": {
+    "docs": "https://github.com/AILIFE1/Cathedral/blob/d773c64f4f49c17d74607a4c24fe1673f118449f/README.md",
+    "homepage": "https://cathedral-ai.com"
+  },
+  "repository": {
+    "databaseId": 1127298012,
+    "defaultBranch": "main",
+    "commit": "d773c64f4f49c17d74607a4c24fe1673f118449f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:32.969968+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11,
+    "pushedAt": "2026-12-09T11:08:21Z",
+    "sampledAt": "2026-12-09T22:04:32.969968+00:00",
+    "release": null
+  }
+}

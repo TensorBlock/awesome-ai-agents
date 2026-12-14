@@ -1,0 +1,63 @@
+{
+  "id": "github-bitget-ai-agent-hub-6108a481",
+  "name": "Bitget-AI/agent_hub",
+  "description": "Toolkit connecting AI agents to Bitget trading and market data through a CLI, MCP server, TypeScript SDK, and installable skills.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 32
+  },
+  "links": {
+    "primary": "https://github.com/Bitget-AI/agent_hub",
+    "repo": "https://github.com/Bitget-AI/agent_hub",
+    "docs": "https://github.com/Bitget-AI/agent_hub/blob/2551419578abff99baad19b018cab1a963c62306/README.md"
+  },
+  "repository": {
+    "databaseId": 1155307766,
+    "defaultBranch": "main",
+    "commit": "2551419578abff99baad19b018cab1a963c62306",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:40.729891+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L150",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent专用的交易与行情接入工具集，含CLI、SDK和技能，不只是MCP接口。",
+    "evidenceLines": [
+      8,
+      33,
+      71,
+      83,
+      84
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 240,
+    "pushedAt": "2026-06-30T05:59:11Z",
+    "sampledAt": "2026-12-09T22:04:40.729891+00:00",
+    "release": null
+  }
+}

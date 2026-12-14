@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-vrsen-agency-swarm-5e0eed21",
+  "links": {
+    "docs": "https://github.com/VRSEN/agency-swarm/blob/abd133702b0b38bc458c32fdf832795ab7bf73ed/README.md",
+    "homepage": "https://agency-swarm.ai/"
+  },
+  "repository": {
+    "databaseId": 719367294,
+    "defaultBranch": "main",
+    "commit": "abd133702b0b38bc458c32fdf832795ab7bf73ed",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:57.740105+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L44",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L135",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4653,
+    "pushedAt": "2026-12-09T01:04:46Z",
+    "sampledAt": "2026-12-09T22:05:57.740105+00:00",
+    "release": {
+      "tagName": "v1.11.0",
+      "publishedAt": "2026-08-03T18:44:55Z"
+    }
+  }
+}

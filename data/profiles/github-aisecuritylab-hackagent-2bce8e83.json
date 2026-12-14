@@ -1,0 +1,64 @@
+{
+  "id": "github-aisecuritylab-hackagent-2bce8e83",
+  "name": "AISecurityLab/hackagent",
+  "description": "HackAgent is an open-source security toolkit to detect vulnerabilities of your AI Agents.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 18
+  },
+  "links": {
+    "primary": "https://github.com/AISecurityLab/hackagent",
+    "repo": "https://github.com/AISecurityLab/hackagent",
+    "docs": "https://github.com/AISecurityLab/hackagent/blob/81b122ad82befde3fa4690f7d61245c86cf5e048/README.md",
+    "homepage": "https://docs.hackagent.dev"
+  },
+  "repository": {
+    "databaseId": 983511414,
+    "defaultBranch": "main",
+    "commit": "81b122ad82befde3fa4690f7d61245c86cf5e048",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:42.402377+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      17
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 547,
+    "pushedAt": "2026-12-09T11:42:36Z",
+    "sampledAt": "2026-12-09T22:45:42.402377+00:00",
+    "release": {
+      "tagName": "v0.22.0",
+      "publishedAt": "2026-12-08T10:38:04Z"
+    }
+  }
+}

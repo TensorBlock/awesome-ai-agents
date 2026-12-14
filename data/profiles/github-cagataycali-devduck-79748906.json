@@ -1,0 +1,64 @@
+{
+  "id": "github-cagataycali-devduck-79748906",
+  "name": "cagataycali/devduck",
+  "description": "Minimalist AI agent that fixes itself when things break.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 12
+  },
+  "links": {
+    "primary": "https://github.com/cagataycali/devduck",
+    "repo": "https://github.com/cagataycali/devduck",
+    "docs": "https://github.com/cagataycali/devduck/blob/f6b226cd37a27bc6701ecf1563719ea46f2b9eb7/README.md",
+    "homepage": "https://dev.duck.nyc"
+  },
+  "repository": {
+    "databaseId": 1051851340,
+    "defaultBranch": "main",
+    "commit": "f6b226cd37a27bc6701ecf1563719ea46f2b9eb7",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:02.344278+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 43,
+    "pushedAt": "2026-05-11T06:33:28Z",
+    "sampledAt": "2026-12-09T22:46:02.344278+00:00",
+    "release": {
+      "tagName": "v1.15.7",
+      "publishedAt": "2026-05-11T06:33:32Z"
+    }
+  }
+}

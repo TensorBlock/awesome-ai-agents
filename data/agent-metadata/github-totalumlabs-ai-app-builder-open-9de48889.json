@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-totalumlabs-ai-app-builder-open-9de48889",
+  "links": {
+    "docs": "https://github.com/totalumlabs/ai-app-builder-open/blob/27e477b76ca06c713c9151d7a2cf4cd19fa325a3/README.md"
+  },
+  "repository": {
+    "databaseId": 1295100476,
+    "defaultBranch": "main",
+    "commit": "27e477b76ca06c713c9151d7a2cf4cd19fa325a3",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.105429+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 117,
+    "pushedAt": "2026-11-06T10:53:39Z",
+    "sampledAt": "2026-12-09T22:05:51.105429+00:00",
+    "release": null
+  }
+}

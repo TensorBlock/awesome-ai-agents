@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-rapidaai-voice-ai-49c162e2",
+  "links": {
+    "docs": "https://github.com/rapidaai/voice-ai/blob/a74f237d9a5b1c91196e9fd12d55015d614956b1/README.md",
+    "homepage": "https://rapida.ai"
+  },
+  "repository": {
+    "databaseId": 728562814,
+    "defaultBranch": "main",
+    "commit": "a74f237d9a5b1c91196e9fd12d55015d614956b1",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:07.911307+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      385
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 768,
+    "pushedAt": "2026-12-09T20:07:29Z",
+    "sampledAt": "2026-12-09T22:48:07.911307+00:00",
+    "release": {
+      "tagName": "v3.0.0",
+      "publishedAt": "2026-07-08T03:16:39Z"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dtyq-magic-e05ec688",
+  "links": {
+    "docs": "https://github.com/dtyq/magic/blob/0f1432c329ff4010df86252b963a32795e23d090/README.md",
+    "homepage": "https://www.magicrew.ai/"
+  },
+  "repository": {
+    "databaseId": 983763510,
+    "defaultBranch": "master",
+    "commit": "0f1432c329ff4010df86252b963a32795e23d090",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:25.378050+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5097,
+    "pushedAt": "2026-10-24T19:09:29Z",
+    "sampledAt": "2026-12-09T22:46:25.378050+00:00",
+    "release": null
+  }
+}

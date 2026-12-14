@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dog-qiuqiu-invincat-d1a5f905",
+  "links": {
+    "docs": "https://github.com/dog-qiuqiu/invincat/blob/8a026ea3579aaff800c1be989ffc79c09cba79e4/README.md"
+  },
+  "repository": {
+    "databaseId": 1212721342,
+    "defaultBranch": "main",
+    "commit": "8a026ea3579aaff800c1be989ffc79c09cba79e4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:23.018745+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 118,
+    "pushedAt": "2026-05-26T16:38:09Z",
+    "sampledAt": "2026-12-09T22:46:23.018745+00:00",
+    "release": {
+      "tagName": "v0.5.0",
+      "publishedAt": "2026-05-11T18:26:39Z"
+    }
+  }
+}

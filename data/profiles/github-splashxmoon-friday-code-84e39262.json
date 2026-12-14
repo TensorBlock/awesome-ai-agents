@@ -1,0 +1,65 @@
+{
+  "id": "github-splashxmoon-friday-code-84e39262",
+  "name": "splashxmoon/friday-code",
+  "description": "Run a swarm of AI agents with your claude, codex, etc including local models to help you build and ship faster.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 271
+  },
+  "links": {
+    "primary": "https://github.com/splashxmoon/friday-code",
+    "repo": "https://github.com/splashxmoon/friday-code",
+    "docs": "https://github.com/splashxmoon/friday-code/blob/2e3a983234234b8e3433f077eec0984933457d7b/README.md",
+    "homepage": "https://www.tryfridaywork.com"
+  },
+  "repository": {
+    "databaseId": 1433902758,
+    "defaultBranch": "main",
+    "commit": "2e3a983234234b8e3433f077eec0984933457d7b",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:46.461408+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L188",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent群聊+任务板应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 158,
+    "pushedAt": "2026-12-09T13:01:43Z",
+    "sampledAt": "2026-12-09T22:05:46.461408+00:00",
+    "release": {
+      "tagName": "v0.4.15",
+      "publishedAt": "2026-12-09T13:17:18Z"
+    }
+  }
+}

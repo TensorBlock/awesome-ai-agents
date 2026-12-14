@@ -1,0 +1,60 @@
+{
+  "id": "github-alibaba-damo-academy-medvr-0e081890",
+  "name": "alibaba-damo-academy/MedVR",
+  "description": "ICLR'26 MedVR: Annotation-Free Medical Visual Reasoning via Agentic Reinforcement Learning.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/alibaba-damo-academy/MedVR",
+    "repo": "https://github.com/alibaba-damo-academy/MedVR",
+    "docs": "https://github.com/alibaba-damo-academy/MedVR/blob/4fdd671e29487f455c0b88ef9f73d96ca88ff298/README.md"
+  },
+  "repository": {
+    "databaseId": 1200058542,
+    "defaultBranch": "main",
+    "commit": "4fdd671e29487f455c0b88ef9f73d96ca88ff298",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:43.404528+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      69
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 60,
+    "pushedAt": "2026-04-03T09:34:30Z",
+    "sampledAt": "2026-12-09T22:45:43.404528+00:00",
+    "release": null
+  }
+}

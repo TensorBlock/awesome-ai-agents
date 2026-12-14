@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-delphi-blocks-mcpconnect-80ca7b29",
+  "links": {
+    "docs": "https://github.com/delphi-blocks/MCPConnect/blob/cd719a2f0745cb19516a22ec43a485eaffa79edb/README.md",
+    "homepage": "https://mcpconnect.delphiblocks.dev/"
+  },
+  "repository": {
+    "databaseId": 1036587830,
+    "defaultBranch": "main",
+    "commit": "cd719a2f0745cb19516a22ec43a485eaffa79edb",
+    "archived": false,
+    "isFork": false,
+    "language": "Pascal"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:19.112899+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-12-06T09:47:37Z",
+    "sampledAt": "2026-12-09T22:46:19.112899+00:00",
+    "release": {
+      "tagName": "v1.1.0",
+      "publishedAt": "2026-12-02T14:51:06Z"
+    }
+  }
+}

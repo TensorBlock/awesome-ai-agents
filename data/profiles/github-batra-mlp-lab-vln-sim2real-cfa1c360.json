@@ -1,0 +1,60 @@
+{
+  "id": "github-batra-mlp-lab-vln-sim2real-cfa1c360",
+  "name": "batra-mlp-lab/vln-sim2real",
+  "description": "Code for sim-to-real transfer of a pretrained Vision-and-Language Navigation (VLN) agent to a robot using ROS.",
+  "category": "Robotics & Embodied Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/robotics--embodied.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/batra-mlp-lab/vln-sim2real",
+    "repo": "https://github.com/batra-mlp-lab/vln-sim2real",
+    "docs": "https://github.com/batra-mlp-lab/vln-sim2real/blob/e7e82f7222b35996c4f8d2e7ec68c80b8e541ad5/README.md"
+  },
+  "repository": {
+    "databaseId": 309688247,
+    "defaultBranch": "main",
+    "commit": "e7e82f7222b35996c4f8d2e7ec68c80b8e541ad5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:56.499052+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      4
+    ]
+  },
+  "license": {
+    "detectedSpdx": "BSD-3-Clause",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 48,
+    "pushedAt": "2020-11-10T00:09:06Z",
+    "sampledAt": "2026-12-09T22:45:56.499052+00:00",
+    "release": null
+  }
+}

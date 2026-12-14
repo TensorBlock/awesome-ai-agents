@@ -1,0 +1,67 @@
+{
+  "id": "github-tryatlas-atlas-42235906",
+  "name": "tryatlas/atlas",
+  "description": "Source control for agents. Use multiple coding agents, track their changes and query them in one place.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 171
+  },
+  "links": {
+    "primary": "https://github.com/tryatlas/atlas",
+    "repo": "https://github.com/tryatlas/atlas",
+    "docs": "https://github.com/tryatlas/atlas/blob/b176d1b19ca764c153c2a6f07b2f185d2cdfa016/README.md",
+    "homepage": "https://www.tryatlas.cc/"
+  },
+  "repository": {
+    "databaseId": 1238992253,
+    "defaultBranch": "main",
+    "commit": "b176d1b19ca764c153c2a6f07b2f185d2cdfa016",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:44.324033+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      9,
+      39,
+      86,
+      101
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9066,
+    "pushedAt": "2026-12-09T13:18:10Z",
+    "sampledAt": "2026-12-09T22:48:44.324033+00:00",
+    "release": {
+      "tagName": "alpha-0.6.0",
+      "publishedAt": "2026-12-09T06:17:50Z"
+    }
+  }
+}

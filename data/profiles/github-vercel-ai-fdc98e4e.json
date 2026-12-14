@@ -1,0 +1,74 @@
+{
+  "id": "github-vercel-ai-fdc98e4e",
+  "name": "vercel/ai",
+  "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 279
+  },
+  "links": {
+    "primary": "https://github.com/vercel/ai",
+    "repo": "https://github.com/vercel/ai",
+    "docs": "https://github.com/vercel/ai/blob/7a4e9e4ed402eda5b0578917c033f3e00387db7a/README.md",
+    "homepage": "https://ai-sdk.dev"
+  },
+  "repository": {
+    "databaseId": 644461337,
+    "defaultBranch": "main",
+    "commit": "7a4e9e4ed402eda5b0578917c033f3e00387db7a",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:55.114036+00:00",
+    "sources": [
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L117",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L763",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L55",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 28470,
+    "pushedAt": "2026-12-09T21:54:19Z",
+    "sampledAt": "2026-12-09T22:05:55.114036+00:00",
+    "release": {
+      "tagName": "@ai-sdk/test-server@2.0.5",
+      "publishedAt": "2026-12-09T20:57:24Z"
+    }
+  }
+}

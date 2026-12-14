@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-computer-use-agents-dart-gui-1fdb74cc",
+  "links": {
+    "docs": "https://github.com/Computer-use-agents/dart-gui/blob/e0e606d3082c8ebec296c4dd4b8e01ecde94edd0/README.md",
+    "homepage": "https://computer-use-agents.github.io/dart-gui/"
+  },
+  "repository": {
+    "databaseId": 1065617609,
+    "defaultBranch": "main",
+    "commit": "e0e606d3082c8ebec296c4dd4b8e01ecde94edd0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:11.394929+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      2
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 100,
+    "pushedAt": "2026-10-25T13:55:36Z",
+    "sampledAt": "2026-12-09T22:46:11.394929+00:00",
+    "release": null
+  }
+}

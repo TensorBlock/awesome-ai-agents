@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-clawboo-clawboo-166765a2",
+  "links": {
+    "docs": "https://github.com/clawboo/clawboo/blob/af4a1421b5ce939b96dd758f9cf55296e684ee90/README.md",
+    "homepage": "https://www.claw.boo"
+  },
+  "repository": {
+    "databaseId": 1160467479,
+    "defaultBranch": "main",
+    "commit": "af4a1421b5ce939b96dd758f9cf55296e684ee90",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:08.183414+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22marketing%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"marketing\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 174,
+    "pushedAt": "2026-12-01T06:44:30Z",
+    "sampledAt": "2026-12-09T22:46:08.183414+00:00",
+    "release": {
+      "tagName": "clawboo@0.9.2",
+      "publishedAt": "2026-11-26T00:59:40Z"
+    }
+  }
+}

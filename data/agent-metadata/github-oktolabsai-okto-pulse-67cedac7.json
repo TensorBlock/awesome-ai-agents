@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-oktolabsai-okto-pulse-67cedac7",
+  "links": {
+    "docs": "https://github.com/OktoLabsAI/okto-pulse/blob/d2bfa4d235dfc4e522fcb94588fe9640c2795cad/README.md",
+    "homepage": "https://oktolabs.ai/platform/pulse/"
+  },
+  "repository": {
+    "databaseId": 1217548516,
+    "defaultBranch": "main",
+    "commit": "d2bfa4d235dfc4e522fcb94588fe9640c2795cad",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:26.306792+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 133,
+    "pushedAt": "2026-12-04T02:53:17Z",
+    "sampledAt": "2026-12-09T22:05:26.306792+00:00",
+    "release": null
+  }
+}

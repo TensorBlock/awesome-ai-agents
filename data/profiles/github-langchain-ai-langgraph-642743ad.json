@@ -1,0 +1,110 @@
+{
+  "id": "github-langchain-ai-langgraph-642743ad",
+  "name": "langchain-ai/langgraph",
+  "description": "Framework for building stateful, long-running agents with durable execution and human review.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 140
+  },
+  "links": {
+    "primary": "https://github.com/langchain-ai/langgraph",
+    "repo": "https://github.com/langchain-ai/langgraph",
+    "docs": "https://github.com/langchain-ai/langgraph/blob/a4d4b8002334009a48d2f1246e552a5bc042eb91/README.md",
+    "homepage": "https://docs.langchain.com/oss/python/langgraph/"
+  },
+  "repository": {
+    "databaseId": 676672661,
+    "defaultBranch": "main",
+    "commit": "a4d4b8002334009a48d2f1246e552a5bc042eb91",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:12.270212+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/README.md#L80",
+        "sourceBlobSha": "22c92fe39fcb0ea3e8eedf682d8a48e0160d7732"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/README.md#L97",
+        "sourceBlobSha": "22c92fe39fcb0ea3e8eedf682d8a48e0160d7732"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/README.md#L114",
+        "sourceBlobSha": "22c92fe39fcb0ea3e8eedf682d8a48e0160d7732"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L48",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L110",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L254",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L123",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "repository": "Damitoyinbo/open-source-ai-agents-directory",
+        "url": "https://github.com/Damitoyinbo/open-source-ai-agents-directory/blob/main/README.md#L35",
+        "sourceBlobSha": "f539a30c926e1d7066db3b9b25593f08d525e26a"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:>=250"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://www.langchain.com/langgraph"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 46047,
+    "pushedAt": "2026-12-09T20:22:17Z",
+    "sampledAt": "2026-12-09T22:05:12.270212+00:00",
+    "release": {
+      "tagName": "1.3.0",
+      "publishedAt": "2026-12-08T22:33:18Z"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "github-wendystar0628-ai-all-round-bench-fc69aebf",
+  "name": "Wendystar0628/AI-All-Round-Bench",
+  "description": "Timed challenge benchmarks for AI coding agents, with a platform handling timing, isolation, and scoring across themed topics.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 245
+  },
+  "links": {
+    "primary": "https://github.com/Wendystar0628/AI-All-Round-Bench",
+    "repo": "https://github.com/Wendystar0628/AI-All-Round-Bench",
+    "docs": "https://github.com/Wendystar0628/AI-All-Round-Bench/blob/6d00f49acebc65710d1597571150890ff501ed38/README.md",
+    "homepage": "https://octathlon.wendystars.com/"
+  },
+  "repository": {
+    "databaseId": 1432384811,
+    "defaultBranch": "main",
+    "commit": "6d00f49acebc65710d1597571150890ff501ed38",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:54.507284+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      28,
+      117
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 315,
+    "pushedAt": "2026-12-09T14:02:48Z",
+    "sampledAt": "2026-12-09T22:48:54.507284+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-legacynay-agent-sandbox-57103e82",
+  "name": "legacynay/agent-sandbox",
+  "description": "Interactive sandbox for testing and debugging multi-agent AI systems. Supports controlled experiments, memory logs, and goal-driven simulations.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 125
+  },
+  "links": {
+    "primary": "https://github.com/legacynay/agent-sandbox",
+    "repo": "https://github.com/legacynay/agent-sandbox",
+    "docs": "https://github.com/legacynay/agent-sandbox/blob/e3b66d054c8dfbfa328e9b20251d27571739470f/README.md"
+  },
+  "repository": {
+    "databaseId": 1097675198,
+    "defaultBranch": "main",
+    "commit": "e3b66d054c8dfbfa328e9b20251d27571739470f",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:21.475256+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2026-03-14T09:31:57Z",
+    "sampledAt": "2026-12-09T22:47:21.475256+00:00",
+    "release": null
+  }
+}

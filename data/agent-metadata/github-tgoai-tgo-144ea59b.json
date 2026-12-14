@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tgoai-tgo-144ea59b",
+  "links": {
+    "docs": "https://github.com/tgoai/tgo/blob/995da4577f6f91edb87d0f56fc9ea4c129f1a4eb/README.md",
+    "homepage": "https://tgo.ai"
+  },
+  "repository": {
+    "databaseId": 1098866858,
+    "defaultBranch": "main",
+    "commit": "995da4577f6f91edb87d0f56fc9ea4c129f1a4eb",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:57:20.842013+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/tgoai/tgo"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary README documents deployment, configurable agent teams, tools, and human handoff",
+    "evidenceLines": [
+      15,
+      26,
+      57,
+      69,
+      85
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 684,
+    "pushedAt": "2026-04-28T08:57:45Z",
+    "sampledAt": "2026-12-09T22:57:20.842013+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-imshaikot-browsentic-4cf96bf8",
+  "name": "imshaikot/browsentic",
+  "description": "Browser harness driving your logged-in browser from an AI side panel through your agent CLI, plus optional MCP server.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/imshaikot/browsentic",
+    "repo": "https://github.com/imshaikot/browsentic",
+    "docs": "https://github.com/imshaikot/browsentic/blob/9c0892a457e86cf2a5c3d1f4a8eea7eeb0900632/README.md",
+    "homepage": "https://browsentic.com"
+  },
+  "repository": {
+    "databaseId": 1311496151,
+    "defaultBranch": "main",
+    "commit": "9c0892a457e86cf2a5c3d1f4a8eea7eeb0900632",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:05.980324+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 329,
+    "pushedAt": "2026-11-09T18:49:09Z",
+    "sampledAt": "2026-12-09T22:05:05.980324+00:00",
+    "release": {
+      "tagName": "v0.9.2",
+      "publishedAt": "2026-11-09T18:50:25Z"
+    }
+  }
+}

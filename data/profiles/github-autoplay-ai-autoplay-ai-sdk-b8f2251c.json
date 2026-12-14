@@ -1,0 +1,61 @@
+{
+  "id": "github-autoplay-ai-autoplay-ai-sdk-b8f2251c",
+  "name": "Autoplay-AI/Autoplay-AI-SDK",
+  "description": "Building Proactive & Visual Customer Support Agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 39
+  },
+  "links": {
+    "primary": "https://github.com/Autoplay-AI/Autoplay-AI-SDK",
+    "repo": "https://github.com/Autoplay-AI/Autoplay-AI-SDK",
+    "docs": "https://github.com/Autoplay-AI/Autoplay-AI-SDK/blob/c1468a401d5567a1755de4f2189327a35095c892/README.md",
+    "homepage": "https://www.autoplay.ai/"
+  },
+  "repository": {
+    "databaseId": 1238723751,
+    "defaultBranch": "main",
+    "commit": "c1468a401d5567a1755de4f2189327a35095c892",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.298317+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      30
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 14,
+    "pushedAt": "2026-07-11T10:40:46Z",
+    "sampledAt": "2026-12-09T22:45:52.298317+00:00",
+    "release": null
+  }
+}

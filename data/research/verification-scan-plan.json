@@ -1,0 +1,18 @@
+{
+  "startedAt": "2026-12-10T01:34:25+00:00",
+  "deadlineUtc": "2026-12-10T13:34:25+00:00",
+  "deadlineLocal": "2026-12-10 05:34:25 America/Los_Angeles",
+  "userAcceptedScope": "Scan all 3345 fixed targets; record specific uncertainties; deeply review priority projects. Do not represent all targets as semantically reviewed.",
+  "localEvidenceScanWorkers": 8,
+  "maximumConcurrentAgentsIncludingMain": 4,
+  "remoteGitHubThrottleSeconds": 3,
+  "runtimeExecutionOfCollectedProjects": false,
+  "completionConditions": [
+    "All frozen repository identities have a machine evidence scan row",
+    "Every target has a current numeric-ID GitHub lookup observation or specific failed lookup reason",
+    "Available pinned source blobs have integrity results; unconfirmed evidence is recorded as a gap",
+    "Priority semantic decisions are validated, applied and audited separately",
+    "Generated catalog/profiles, stable identities, local links and tests pass",
+    "Final counts distinguish scanned, reviewed, unresolved and actually executed"
+  ]
+}

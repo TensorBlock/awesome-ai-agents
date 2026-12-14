@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aylaxyz-factorylens-semantic-rag-agent-3e95351e",
+  "links": {
+    "docs": "https://github.com/AylaXYZ/FactoryLens-Semantic-RAG-Agent/blob/cfc4384817c6a25d7539cd40b0571af2b7ec5a66/README.md"
+  },
+  "repository": {
+    "databaseId": 1313549682,
+    "defaultBranch": "main",
+    "commit": "cfc4384817c6a25d7539cd40b0571af2b7ec5a66",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:55.995259+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E8%BF%90%E7%BB%B4+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "运维 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-07-31T12:55:52Z",
+    "sampledAt": "2026-12-09T22:45:55.995259+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-uni-medical-sage-med-harness-d8fd3d2d",
+  "links": {
+    "docs": "https://github.com/uni-medical/Sage-Med-Harness/blob/0451e0364cf6f1d71bc5f9efa3ad1d981edc303f/README.md",
+    "homepage": "https://uni-medical.github.io/sage-med-harness-homepage/"
+  },
+  "repository": {
+    "databaseId": 1480390831,
+    "defaultBranch": "main",
+    "commit": "0451e0364cf6f1d71bc5f9efa3ad1d981edc303f",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:46.154560+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      24,
+      26,
+      38
+    ]
+  },
+  "license": {
+    "detectedSpdx": "CC0-1.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 68,
+    "pushedAt": "2026-12-09T16:37:17Z",
+    "sampledAt": "2026-12-09T22:48:46.154560+00:00",
+    "release": {
+      "tagName": "v0.1.4",
+      "publishedAt": "2026-12-08T14:36:55Z"
+    }
+  }
+}

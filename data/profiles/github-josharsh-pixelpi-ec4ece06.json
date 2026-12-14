@@ -1,0 +1,67 @@
+{
+  "id": "github-josharsh-pixelpi-ec4ece06",
+  "name": "josharsh/pixelpi",
+  "description": "A minimal browser-agent harness - six tools, any model. pi for the browser.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/josharsh/pixelpi",
+    "repo": "https://github.com/josharsh/pixelpi",
+    "docs": "https://github.com/josharsh/pixelpi/blob/b4addf29921b96ece4c0c09a0e85cd407445f8fb/README.md",
+    "homepage": "https://www.npmjs.com/package/pixelpi"
+  },
+  "repository": {
+    "databaseId": 1272278054,
+    "defaultBranch": "main",
+    "commit": "b4addf29921b96ece4c0c09a0e85cd407445f8fb",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:08.258254+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      22,
+      64,
+      151
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-10-27T19:09:27Z",
+    "sampledAt": "2026-12-09T22:47:08.258254+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-07-30T14:16:18Z"
+    }
+  }
+}

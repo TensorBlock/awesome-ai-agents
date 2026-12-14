@@ -1,0 +1,59 @@
+{
+  "id": "github-deedglass-deedglass-2f97c84a",
+  "name": "deedglass/deedglass",
+  "description": "Sits between AI agents and databases or health records, applying rules per tool call and comparing actual changes with agent reports.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 39
+  },
+  "links": {
+    "primary": "https://github.com/deedglass/deedglass",
+    "repo": "https://github.com/deedglass/deedglass",
+    "docs": "https://github.com/deedglass/deedglass/blob/37d61212fae0019a9db4d3e509fe3e9bed330afb/README.md",
+    "homepage": "https://deedglass.com"
+  },
+  "repository": {
+    "databaseId": 1399085893,
+    "defaultBranch": "main",
+    "commit": "37d61212fae0019a9db4d3e509fe3e9bed330afb",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:49.599789+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-12-07T15:47:13Z",
+    "sampledAt": "2026-12-09T22:04:49.599789+00:00",
+    "release": {
+      "tagName": "v0.15.0",
+      "publishedAt": "2026-10-28T08:50:34Z"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "github-luanmorenommaciel-oteru-c7242f7c",
+  "name": "luanmorenommaciel/oteru",
+  "description": "Agentic Observability Platform. One OTel spine for AI governance, tracing, and autonomous intelligence.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 64
+  },
+  "links": {
+    "primary": "https://github.com/luanmorenommaciel/oteru",
+    "repo": "https://github.com/luanmorenommaciel/oteru",
+    "docs": "https://github.com/luanmorenommaciel/oteru/blob/6031dd2fcc270ce29dbd811665e6993abca8ffa6/README.md"
+  },
+  "repository": {
+    "databaseId": 1230337883,
+    "defaultBranch": "main",
+    "commit": "6031dd2fcc270ce29dbd811665e6993abca8ffa6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:26.154329+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7,
+    "pushedAt": "2026-12-06T05:08:40Z",
+    "sampledAt": "2026-12-09T22:47:26.154329+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "github-betabots-llc-callimachus-93bbc01a",
+  "name": "BetaBots-LLC/callimachus",
+  "description": "Local index and search of AI coding-agent threads across tools, with chat, an MCP server, a CLI and an editor extension.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/BetaBots-LLC/callimachus",
+    "repo": "https://github.com/BetaBots-LLC/callimachus",
+    "docs": "https://github.com/BetaBots-LLC/callimachus/blob/57f7a0e8139ace5da9061884ce431af690485a2b/README.md",
+    "homepage": "https://callimachus.app"
+  },
+  "repository": {
+    "databaseId": 1272770355,
+    "defaultBranch": "main",
+    "commit": "57f7a0e8139ace5da9061884ce431af690485a2b",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:58.244448+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      32
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-12-07T13:15:41Z",
+    "sampledAt": "2026-12-09T22:45:58.244448+00:00",
+    "release": {
+      "tagName": "v0.12.4",
+      "publishedAt": "2026-11-19T22:07:56Z"
+    }
+  }
+}

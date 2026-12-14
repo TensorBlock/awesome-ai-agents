@@ -1,0 +1,62 @@
+{
+  "id": "github-yiming-qing-research-agent-1st-place-in-alibaba-cloud-data-ai-competition-3cce60ae",
+  "name": "yiming-qing/Research-Agent---1st-place-in-Alibaba-Cloud-Data-AI-Competition",
+  "description": "ReAct research agent for PAI-LangStudio answering multi-hop questions with web search and page-visit tools.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 47
+  },
+  "links": {
+    "primary": "https://github.com/yiming-qing/Research-Agent---1st-place-in-Alibaba-Cloud-Data-AI-Competition",
+    "repo": "https://github.com/yiming-qing/Research-Agent---1st-place-in-Alibaba-Cloud-Data-AI-Competition",
+    "docs": "https://github.com/yiming-qing/Research-Agent---1st-place-in-Alibaba-Cloud-Data-AI-Competition/blob/b93ec3d7c786dc7091be63f7f874c19a0ad5f394/README.md"
+  },
+  "repository": {
+    "databaseId": 1183179543,
+    "defaultBranch": "main",
+    "commit": "b93ec3d7c786dc7091be63f7f874c19a0ad5f394",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:49:00.074828+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      16,
+      46
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 148,
+    "pushedAt": "2026-08-26T09:59:40Z",
+    "sampledAt": "2026-12-09T22:49:00.074828+00:00",
+    "release": null
+  }
+}

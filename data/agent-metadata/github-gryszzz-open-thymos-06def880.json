@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-gryszzz-open-thymos-06def880",
+  "links": {
+    "docs": "https://github.com/gryszzz/open-thymos/blob/3a4bfade0ba1065c582e524d50c876070352b1a6/README.md",
+    "homepage": "https://gryszzz.github.io/open-thymos/"
+  },
+  "repository": {
+    "databaseId": 1214451720,
+    "defaultBranch": "main",
+    "commit": "3a4bfade0ba1065c582e524d50c876070352b1a6",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:45.332503+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      85
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-12-04T11:58:14Z",
+    "sampledAt": "2026-12-09T22:46:45.332503+00:00",
+    "release": {
+      "tagName": "v0.8.4",
+      "publishedAt": "2026-09-29T19:07:34Z"
+    }
+  }
+}

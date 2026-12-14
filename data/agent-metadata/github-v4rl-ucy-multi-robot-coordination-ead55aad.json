@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-v4rl-ucy-multi-robot-coordination-ead55aad",
+  "links": {
+    "docs": "https://github.com/v4rl-ucy/multi_robot_coordination/blob/8c86a5c7ffbd73dcce1cb77495edeb7e1f8b39e6/README.md"
+  },
+  "repository": {
+    "databaseId": 280446465,
+    "defaultBranch": "master",
+    "commit": "8c86a5c7ffbd73dcce1cb77495edeb7e1f8b39e6",
+    "archived": false,
+    "isFork": false,
+    "language": "C++"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:47.833641+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      23,
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 96,
+    "pushedAt": "2021-02-04T07:28:01Z",
+    "sampledAt": "2026-12-09T22:48:47.833641+00:00",
+    "release": null
+  }
+}

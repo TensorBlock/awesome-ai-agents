@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tiliondev-fortress-19028059",
+  "links": {
+    "docs": "https://github.com/tiliondev/fortress/blob/026da4dab70e15f2f03b767f8039e71bec5dc762/README.md",
+    "homepage": "https://fortress.tilion.com/"
+  },
+  "repository": {
+    "databaseId": 1287627066,
+    "defaultBranch": "main",
+    "commit": "026da4dab70e15f2f03b767f8039e71bec5dc762",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:41.594989+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      12,
+      82,
+      160
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 831,
+    "pushedAt": "2026-11-03T15:34:23Z",
+    "sampledAt": "2026-12-09T22:48:41.594989+00:00",
+    "release": {
+      "tagName": "v153.0.8010.36",
+      "publishedAt": "2026-09-30T10:29:00Z"
+    }
+  }
+}

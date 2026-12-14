@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-lbgos-rangebench-harness-e71cb1c7",
+  "links": {
+    "docs": "https://github.com/lbgos/rangebench-harness/blob/6edb724e92435bf2b3908db2ce711522f59f0efe/README.md"
+  },
+  "repository": {
+    "databaseId": 1388207166,
+    "defaultBranch": "main",
+    "commit": "6edb724e92435bf2b3908db2ce711522f59f0efe",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:19.255878+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      8
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15,
+    "pushedAt": "2026-11-20T22:35:03Z",
+    "sampledAt": "2026-12-09T22:47:19.255878+00:00",
+    "release": {
+      "tagName": "v3.0.0",
+      "publishedAt": "2026-11-12T21:14:41Z"
+    }
+  }
+}

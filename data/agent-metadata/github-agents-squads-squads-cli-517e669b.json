@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agents-squads-squads-cli-517e669b",
+  "links": {
+    "docs": "https://github.com/agents-squads/squads-cli/blob/db96bb905cd9003b5de6c92688687dac72ec31db/README.md",
+    "homepage": "https://agents-squads.com"
+  },
+  "repository": {
+    "databaseId": 1124978518,
+    "defaultBranch": "main",
+    "commit": "db96bb905cd9003b5de6c92688687dac72ec31db",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:28.860373+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "管理agent小队的CLI"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 56,
+    "pushedAt": "2026-12-09T13:05:54Z",
+    "sampledAt": "2026-12-09T22:04:28.860373+00:00",
+    "release": {
+      "tagName": "v0.10.1",
+      "publishedAt": "2026-10-20T16:59:04Z"
+    }
+  }
+}

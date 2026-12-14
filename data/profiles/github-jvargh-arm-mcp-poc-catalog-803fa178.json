@@ -1,0 +1,63 @@
+{
+  "id": "github-jvargh-arm-mcp-poc-catalog-803fa178",
+  "name": "jvargh/arm-mcp-poc-catalog",
+  "description": "Catalog of proof-of-concept Copilot agents for Azure governance and reliability built on the Azure Resource Manager MCP Server.",
+  "category": "DevOps & SRE",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/devops--sre.md",
+    "line": 24
+  },
+  "links": {
+    "primary": "https://github.com/jvargh/arm-mcp-poc-catalog",
+    "repo": "https://github.com/jvargh/arm-mcp-poc-catalog",
+    "docs": "https://github.com/jvargh/arm-mcp-poc-catalog/blob/b40e6562a501dbdb354f9164ae93cef8557ce9e6/README.md"
+  },
+  "repository": {
+    "databaseId": 1236804544,
+    "defaultBranch": "main",
+    "commit": "b40e6562a501dbdb354f9164ae93cef8557ce9e6",
+    "archived": false,
+    "isFork": false,
+    "language": "Bicep"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:08.505668+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      11,
+      17,
+      70
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-08-20T14:55:03Z",
+    "sampledAt": "2026-12-09T22:47:08.505668+00:00",
+    "release": null
+  }
+}

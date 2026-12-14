@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-zerologch-zal-157f9951",
+  "links": {
+    "docs": "https://github.com/ZerologCH/zal/blob/bc7b50d736746c9573632914a036ebcc36d4e492/README.md",
+    "homepage": "https://zerolog.ch/zal"
+  },
+  "repository": {
+    "databaseId": 1459684781,
+    "defaultBranch": "main",
+    "commit": "bc7b50d736746c9573632914a036ebcc36d4e492",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.147374+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T14:06:08Z",
+    "sampledAt": "2026-12-09T22:06:02.147374+00:00",
+    "release": null
+  }
+}

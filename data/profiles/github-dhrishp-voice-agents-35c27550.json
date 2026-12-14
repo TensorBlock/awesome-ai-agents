@@ -1,0 +1,60 @@
+{
+  "id": "github-dhrishp-voice-agents-35c27550",
+  "name": "DhrishP/voice-agents",
+  "description": "simplified implementation of the production voice agent platform I built for customer support automation at my previous company.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 20
+  },
+  "links": {
+    "primary": "https://github.com/DhrishP/voice-agents",
+    "repo": "https://github.com/DhrishP/voice-agents",
+    "docs": "https://github.com/DhrishP/voice-agents/blob/3ea12bab6a8610d68d03fe1eb95d10c5fa418438/README.md"
+  },
+  "repository": {
+    "databaseId": 1112942799,
+    "defaultBranch": "stable",
+    "commit": "3ea12bab6a8610d68d03fe1eb95d10c5fa418438",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:19.314814+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-08-02T11:27:13Z",
+    "sampledAt": "2026-12-09T22:46:19.314814+00:00",
+    "release": null
+  }
+}

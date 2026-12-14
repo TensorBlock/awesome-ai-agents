@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-mahimailabs-voicegateway-e0d42738",
+  "links": {
+    "docs": "https://github.com/mahimailabs/voicegateway/blob/68553bdbd9e4cc887d9c9f81e5ba811f86a1e426/README.md",
+    "homepage": "https://voicegateway.dev"
+  },
+  "repository": {
+    "databaseId": 1206076159,
+    "defaultBranch": "main",
+    "commit": "68553bdbd9e4cc887d9c9f81e5ba811f86a1e426",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:29.327893+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 61,
+    "pushedAt": "2026-11-16T14:41:22Z",
+    "sampledAt": "2026-12-09T22:47:29.327893+00:00",
+    "release": {
+      "tagName": "v1.0.0-preview.1",
+      "publishedAt": "2026-10-18T14:55:49Z"
+    }
+  }
+}

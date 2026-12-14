@@ -1,0 +1,61 @@
+{
+  "id": "github-cornell-zhang-heurigym-8e0c4a13",
+  "name": "cornell-zhang/heurigym",
+  "description": "Agentic Benchmark for LLM-Crafted Heuristics in Combinatorial Optimization (ICLR'26).",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 48
+  },
+  "links": {
+    "primary": "https://github.com/cornell-zhang/heurigym",
+    "repo": "https://github.com/cornell-zhang/heurigym",
+    "docs": "https://github.com/cornell-zhang/heurigym/blob/a4cf0460152eb798f1b3a797ef22a08192661bf5/README.md",
+    "homepage": "https://arxiv.org/abs/2506.07972"
+  },
+  "repository": {
+    "databaseId": 958999399,
+    "defaultBranch": "main",
+    "commit": "a4cf0460152eb798f1b3a797ef22a08192661bf5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:12.346991+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 96,
+    "pushedAt": "2026-04-25T20:15:22Z",
+    "sampledAt": "2026-12-09T22:46:12.346991+00:00",
+    "release": null
+  }
+}

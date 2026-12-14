@@ -1,0 +1,60 @@
+{
+  "id": "github-chrisdev1187-ares-6-0-f061b520",
+  "name": "chrisdev1187/ARES-6.0",
+  "description": "Multi-agent desktop suite for legal research, strategy drafting, and procedural posture analysis with TypeScript core and Tkinter GUI.",
+  "category": "Legal & Compliance",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/legal--compliance.md",
+    "line": 14
+  },
+  "links": {
+    "primary": "https://github.com/chrisdev1187/ARES-6.0",
+    "repo": "https://github.com/chrisdev1187/ARES-6.0",
+    "docs": "https://github.com/chrisdev1187/ARES-6.0/blob/9322336ef7752f84304f0c0d01df39889b64ca99/README.md"
+  },
+  "repository": {
+    "databaseId": 1230120422,
+    "defaultBranch": "main",
+    "commit": "9322336ef7752f84304f0c0d01df39889b64ca99",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:07.677476+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-05-05T18:02:41Z",
+    "sampledAt": "2026-12-09T22:46:07.677476+00:00",
+    "release": null
+  }
+}

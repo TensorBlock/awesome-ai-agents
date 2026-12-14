@@ -1,0 +1,70 @@
+{
+  "id": "github-openai-swarm-eca37678",
+  "name": "openai/swarm",
+  "description": "Educational framework exploring ergonomic, lightweight multi-agent orchestration. Managed by OpenAI Solution team.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 64
+  },
+  "links": {
+    "primary": "https://github.com/openai/swarm",
+    "repo": "https://github.com/openai/swarm",
+    "docs": "https://github.com/openai/swarm/blob/6af0b4caf37dca4526dfd98e9fbd8ce36e7eeb22/README.md"
+  },
+  "repository": {
+    "databaseId": 761974775,
+    "defaultBranch": "main",
+    "commit": "6af0b4caf37dca4526dfd98e9fbd8ce36e7eeb22",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:29.038987+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L43",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L130",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      },
+      {
+        "repository": "tioraicom/awesome-ai-agents",
+        "url": "https://github.com/tioraicom/awesome-ai-agents/blob/main/README.md#L175",
+        "sourceBlobSha": "11de2ebb933afff12e6321dbc808eb7811375f5f"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://github.com/openai/swarm"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 22275,
+    "pushedAt": "2026-04-15T17:10:28Z",
+    "sampledAt": "2026-12-09T22:05:29.038987+00:00",
+    "release": null
+  }
+}

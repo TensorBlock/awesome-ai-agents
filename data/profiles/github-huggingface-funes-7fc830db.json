@@ -1,0 +1,64 @@
+{
+  "id": "github-huggingface-funes-7fc830db",
+  "name": "huggingface/funes",
+  "description": "Durable, searchable memory of your past agent sessions.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 83
+  },
+  "links": {
+    "primary": "https://github.com/huggingface/funes",
+    "repo": "https://github.com/huggingface/funes",
+    "docs": "https://github.com/huggingface/funes/blob/725c363b379e1445e44ed8d2de7541899f09bcc2/README.md"
+  },
+  "repository": {
+    "databaseId": 1273290231,
+    "defaultBranch": "main",
+    "commit": "725c363b379e1445e44ed8d2de7541899f09bcc2",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:04.383223+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L234",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 813,
+    "pushedAt": "2026-12-09T15:36:40Z",
+    "sampledAt": "2026-12-09T22:05:04.383223+00:00",
+    "release": {
+      "tagName": "v1.15.0",
+      "publishedAt": "2026-12-09T08:39:54Z"
+    }
+  }
+}

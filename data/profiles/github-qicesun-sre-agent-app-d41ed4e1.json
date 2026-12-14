@@ -1,0 +1,65 @@
+{
+  "id": "github-qicesun-sre-agent-app-d41ed4e1",
+  "name": "qicesun/SRE-Agent-App",
+  "description": "An Autonomous AI SRE Agent for Kubernetes, built with Java Spring Boot & LangChain4j. Implements OODA loop for self-healing.",
+  "category": "DevOps & SRE",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/devops--sre.md",
+    "line": 33
+  },
+  "links": {
+    "primary": "https://github.com/qicesun/SRE-Agent-App",
+    "repo": "https://github.com/qicesun/SRE-Agent-App",
+    "docs": "https://github.com/qicesun/SRE-Agent-App/blob/3aa563f13f31efabc75bdc7e7a984837b6c2fa3b/README.md"
+  },
+  "repository": {
+    "databaseId": 1124033404,
+    "defaultBranch": "main",
+    "commit": "3aa563f13f31efabc75bdc7e7a984837b6c2fa3b",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:06.633014+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      2,
+      10,
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 59,
+    "pushedAt": "2026-03-07T22:13:45Z",
+    "sampledAt": "2026-12-09T22:48:06.633014+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-03-07T22:13:45Z"
+    }
+  }
+}

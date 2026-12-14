@@ -1,0 +1,63 @@
+{
+  "id": "github-mr-q526-agent-observability-demo-500b3810",
+  "name": "Mr-Q526/Agent-Observability-Demo",
+  "description": "Teaching demo of an e-commerce support agent that traces intent recognition, guardrails, retrieval, memory and prompt assembly.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 28
+  },
+  "links": {
+    "primary": "https://github.com/Mr-Q526/Agent-Observability-Demo",
+    "repo": "https://github.com/Mr-Q526/Agent-Observability-Demo",
+    "docs": "https://github.com/Mr-Q526/Agent-Observability-Demo/blob/a7df12f1ead312f45b63bc5f788ba6a5c906f618/README.md"
+  },
+  "repository": {
+    "databaseId": 1181694382,
+    "defaultBranch": "main",
+    "commit": "a7df12f1ead312f45b63bc5f788ba6a5c906f618",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:42.681444+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      4,
+      16,
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 59,
+    "pushedAt": "2026-03-15T07:55:37Z",
+    "sampledAt": "2026-12-09T22:47:42.681444+00:00",
+    "release": null
+  }
+}

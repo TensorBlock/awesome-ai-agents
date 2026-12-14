@@ -1,0 +1,71 @@
+{
+  "id": "github-refly-ai-refly-8cf13597",
+  "name": "refly-ai/refly",
+  "description": "Platform for building versioned agent skills from workflows, exportable to Claude Code or deployable as APIs.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 253
+  },
+  "links": {
+    "primary": "https://github.com/refly-ai/refly",
+    "repo": "https://github.com/refly-ai/refly",
+    "docs": "https://github.com/refly-ai/refly/blob/80de1cbf54cd5400734249777c788545e0d6e91f/README.md",
+    "homepage": "https://refly.ai"
+  },
+  "repository": {
+    "databaseId": 759799529,
+    "defaultBranch": "main",
+    "commit": "80de1cbf54cd5400734249777c788545e0d6e91f",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:36.875434+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L297",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+skills%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent skills\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7580,
+    "pushedAt": "2026-11-02T09:51:50Z",
+    "sampledAt": "2026-12-09T22:05:36.875434+00:00",
+    "release": {
+      "tagName": "v1.1.0",
+      "publishedAt": "2026-02-02T08:24:26Z"
+    }
+  }
+}

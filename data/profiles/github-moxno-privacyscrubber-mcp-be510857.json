@@ -1,0 +1,65 @@
+{
+  "id": "github-moxno-privacyscrubber-mcp-be510857",
+  "name": "moxno/privacyscrubber-mcp",
+  "description": "Local MCP server that masks PII and secrets before agents see them, with guard tools for coding-agent file, exec and diff operations.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 75
+  },
+  "links": {
+    "primary": "https://github.com/moxno/privacyscrubber-mcp",
+    "repo": "https://github.com/moxno/privacyscrubber-mcp",
+    "docs": "https://github.com/moxno/privacyscrubber-mcp/blob/70227d6a97ac3857df9680c1e4d95411005d0630/README.md",
+    "homepage": "https://privacyscrubber.com/pii-mcp/"
+  },
+  "repository": {
+    "databaseId": 1296936074,
+    "defaultBranch": "main",
+    "commit": "70227d6a97ac3857df9680c1e4d95411005d0630",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:21.916282+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "虽为MCP形态，但提供面向编码Agent的guard工具集，属Agent专用护栏",
+    "evidenceLines": [
+      5,
+      18,
+      79
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-12-09T20:29:47Z",
+    "sampledAt": "2026-12-09T22:05:21.916282+00:00",
+    "release": {
+      "tagName": "v2.5.8",
+      "publishedAt": "2026-12-09T20:40:14Z"
+    }
+  }
+}

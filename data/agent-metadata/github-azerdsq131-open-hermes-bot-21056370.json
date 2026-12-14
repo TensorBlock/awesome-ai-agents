@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-azerdsq131-open-hermes-bot-21056370",
+  "links": {
+    "docs": "https://github.com/AZERDSQ131/Open-Hermes-Bot/blob/7f4d38dc006003787d231601673c06ccb6c80904/README.md",
+    "homepage": "https://azerdsq131.github.io/Open-Hermes-Bot/"
+  },
+  "repository": {
+    "databaseId": 1425308544,
+    "defaultBranch": "main",
+    "commit": "7f4d38dc006003787d231601673c06ccb6c80904",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:55.996576+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      6
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 48,
+    "pushedAt": "2026-12-02T16:36:55Z",
+    "sampledAt": "2026-12-09T22:45:55.996576+00:00",
+    "release": {
+      "tagName": "v1.3.0",
+      "publishedAt": "2026-10-31T12:06:51Z"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bilal07karadeniz-brisvox-b48faf72",
+  "links": {
+    "docs": "https://github.com/bilal07karadeniz/brisvox/blob/8d1b4687b2d33474865fd8af74acc9b278885fa3/README.md",
+    "homepage": "https://brisvox.com"
+  },
+  "repository": {
+    "databaseId": 1408984501,
+    "defaultBranch": "main",
+    "commit": "8d1b4687b2d33474865fd8af74acc9b278885fa3",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:59.374652+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 58,
+    "pushedAt": "2026-11-26T22:44:51Z",
+    "sampledAt": "2026-12-09T22:45:59.374652+00:00",
+    "release": {
+      "tagName": "v0.1.4",
+      "publishedAt": "2026-11-17T18:58:16Z"
+    }
+  }
+}

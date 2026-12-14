@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-getsynkora-synkora-ai-63b7679c",
+  "links": {
+    "docs": "https://github.com/getsynkora/synkora-ai/blob/355c825272a02fe22e3ee84337317cde936dff0f/README.md",
+    "homepage": "https://synkora.ai"
+  },
+  "repository": {
+    "databaseId": 1188370844,
+    "defaultBranch": "master",
+    "commit": "355c825272a02fe22e3ee84337317cde936dff0f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:40.193007+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22marketing%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"marketing\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      55
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 64,
+    "pushedAt": "2026-12-06T03:24:02Z",
+    "sampledAt": "2026-12-09T22:46:40.193007+00:00",
+    "release": {
+      "tagName": "v1.19.8",
+      "publishedAt": "2026-12-05T18:26:26Z"
+    }
+  }
+}

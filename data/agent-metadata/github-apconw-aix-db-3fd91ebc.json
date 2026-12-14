@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-apconw-aix-db-3fd91ebc",
+  "links": {
+    "docs": "https://github.com/apconw/Aix-DB/blob/619b4089bbf786f0f1f704461b41d5c65385f066/README.md",
+    "homepage": "https://db.aixhub.top/"
+  },
+  "repository": {
+    "databaseId": 888874620,
+    "defaultBranch": "master",
+    "commit": "619b4089bbf786f0f1f704461b41d5c65385f066",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:48.451236+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      28
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2271,
+    "pushedAt": "2026-11-06T07:30:03Z",
+    "sampledAt": "2026-12-09T22:45:48.451236+00:00",
+    "release": {
+      "tagName": "v1.2.4",
+      "publishedAt": "2026-04-11T07:04:47Z"
+    }
+  }
+}

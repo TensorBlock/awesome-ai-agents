@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-arkaloscom-arkalos-aac81f56",
+  "links": {
+    "docs": "https://github.com/arkaloscom/arkalos/blob/f15df542cdb9607cc085a9495fa1f2744786ce5f/README.md"
+  },
+  "repository": {
+    "databaseId": 929794183,
+    "defaultBranch": "main",
+    "commit": "f15df542cdb9607cc085a9495fa1f2744786ce5f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.248024+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 64,
+    "pushedAt": "2026-06-07T10:45:42Z",
+    "sampledAt": "2026-12-09T22:45:49.248024+00:00",
+    "release": {
+      "tagName": "0.7.0",
+      "publishedAt": "2025-06-05T15:24:02Z"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-oll4com-spaceapp-d84acfb8",
+  "links": {
+    "docs": "https://github.com/oll4com/spaceapp/blob/6773317b2db4d0f03bde22e06a3983dd00a984bf/README.md",
+    "homepage": "https://spaceapp.dev"
+  },
+  "repository": {
+    "databaseId": 1309866011,
+    "defaultBranch": "main",
+    "commit": "6773317b2db4d0f03bde22e06a3983dd00a984bf",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:26.307491+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "自托管多编码CLI工作区"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 30,
+    "pushedAt": "2026-12-08T14:12:40Z",
+    "sampledAt": "2026-12-09T22:05:26.307491+00:00",
+    "release": {
+      "tagName": "v1.2.5",
+      "publishedAt": "2026-11-28T10:49:29Z"
+    }
+  }
+}

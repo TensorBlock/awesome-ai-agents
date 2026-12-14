@@ -1,0 +1,70 @@
+{
+  "id": "github-sleepybq-memosync-de2ac6f4",
+  "name": "SLEEPYBQ/MemoSync",
+  "description": "Co-manage memory with your coding agent across sessions. A local workbench for Claude Code, Codex, Pi and OpenCode.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 147
+  },
+  "links": {
+    "primary": "https://github.com/SLEEPYBQ/MemoSync",
+    "repo": "https://github.com/SLEEPYBQ/MemoSync",
+    "docs": "https://github.com/SLEEPYBQ/MemoSync/blob/241d30117cfce7e50b47ec95d403f6870792034f/README.md",
+    "homepage": "https://memosync.cc/"
+  },
+  "repository": {
+    "databaseId": 1357906400,
+    "defaultBranch": "main",
+    "commit": "241d30117cfce7e50b47ec95d403f6870792034f",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.570763+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L276",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 455,
+    "pushedAt": "2026-11-30T10:23:59Z",
+    "sampledAt": "2026-12-09T22:05:43.570763+00:00",
+    "release": {
+      "tagName": "v0.47.0",
+      "publishedAt": "2026-11-25T14:47:50Z"
+    }
+  }
+}

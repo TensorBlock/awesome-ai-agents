@@ -1,0 +1,62 @@
+{
+  "id": "github-himel-tasrif-data-analysis-agent-3f6e2ce2",
+  "name": "Himel-Tasrif/Data-Analysis-Agent",
+  "description": "An interactive, agentic data analysis application that leverages advanced LLM reasoning to help users explore, visualize, and understand their data.",
+  "category": "Data Analysis & Analytics",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/data-analysis--analytics.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/Himel-Tasrif/Data-Analysis-Agent",
+    "repo": "https://github.com/Himel-Tasrif/Data-Analysis-Agent",
+    "docs": "https://github.com/Himel-Tasrif/Data-Analysis-Agent/blob/8197638c76c6d7aa411a5492651af72dd71a5c43/README.md",
+    "homepage": "https://data-analysis-agent.phigalaxy.com/"
+  },
+  "repository": {
+    "databaseId": 985440304,
+    "defaultBranch": "main",
+    "commit": "8197638c76c6d7aa411a5492651af72dd71a5c43",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:51.828227+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      17
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2025-07-02T17:15:00Z",
+    "sampledAt": "2026-12-09T22:46:51.828227+00:00",
+    "release": null
+  }
+}

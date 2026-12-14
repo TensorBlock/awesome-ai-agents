@@ -1,0 +1,56 @@
+{
+  "id": "github-julep-ai-julep-42462a42",
+  "name": "julep-ai/julep",
+  "description": "Julep — durable, composable AI agents. Flows that crash and resume, retry safely, and explain every step.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 130
+  },
+  "links": {
+    "primary": "https://github.com/julep-ai/julep",
+    "repo": "https://github.com/julep-ai/julep",
+    "docs": "https://github.com/julep-ai/julep/blob/fc74d079a18c8124b2627ca4717f5a9c269267db/README.md",
+    "homepage": "https://docs.julep.ai"
+  },
+  "repository": {
+    "databaseId": 781914762,
+    "defaultBranch": "main",
+    "commit": "fc74d079a18c8124b2627ca4717f5a9c269267db",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:08.817865+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6578,
+    "pushedAt": "2026-08-06T05:17:30Z",
+    "sampledAt": "2026-12-09T22:05:08.817865+00:00",
+    "release": null
+  }
+}

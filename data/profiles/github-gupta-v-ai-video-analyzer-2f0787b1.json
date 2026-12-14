@@ -1,0 +1,60 @@
+{
+  "id": "github-gupta-v-ai-video-analyzer-2f0787b1",
+  "name": "gupta-v/ai-video-analyzer",
+  "description": "Streamlit app that analyzes uploaded videos with Gemini 1.5 Flash and answers questions using DuckDuckGo web search.",
+  "category": "Content & Media",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/content--media.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/gupta-v/ai-video-analyzer",
+    "repo": "https://github.com/gupta-v/ai-video-analyzer",
+    "docs": "https://github.com/gupta-v/ai-video-analyzer/blob/402df7087e0c5d9feb9ad513982a19e659f6986d/README.md"
+  },
+  "repository": {
+    "databaseId": 913806047,
+    "defaultBranch": "main",
+    "commit": "402df7087e0c5d9feb9ad513982a19e659f6986d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:47.615469+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22education%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"education\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17,
+    "pushedAt": "2025-04-17T12:22:50Z",
+    "sampledAt": "2026-12-09T22:46:47.615469+00:00",
+    "release": null
+  }
+}

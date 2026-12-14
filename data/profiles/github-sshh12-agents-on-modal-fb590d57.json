@@ -1,0 +1,61 @@
+{
+  "id": "github-sshh12-agents-on-modal-fb590d57",
+  "name": "sshh12/agents-on-modal",
+  "description": "Runs Claude Code and Codex CLIs in local, Docker or Modal sandboxes against open-weight models served on Modal GPUs.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 89
+  },
+  "links": {
+    "primary": "https://github.com/sshh12/agents-on-modal",
+    "repo": "https://github.com/sshh12/agents-on-modal",
+    "docs": "https://github.com/sshh12/agents-on-modal/blob/a401021b44235e3839d1c46ed3334ed174d47327/README.md"
+  },
+  "repository": {
+    "databaseId": 1327379331,
+    "defaultBranch": "main",
+    "commit": "a401021b44235e3839d1c46ed3334ed174d47327",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:29.590162+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2026-11-04T01:33:16Z",
+    "sampledAt": "2026-12-09T22:48:29.590162+00:00",
+    "release": null
+  }
+}

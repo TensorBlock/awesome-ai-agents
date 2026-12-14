@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-the-swarm-corporation-marketing-swarm-template-65ed6093",
+  "links": {
+    "docs": "https://github.com/The-Swarm-Corporation/Marketing-Swarm-Template/blob/f8d190c6128b5165da47c9a02730de4ca2757314/README.md",
+    "homepage": "https://discord.com/servers/agora-999382051935506503"
+  },
+  "repository": {
+    "databaseId": 882552506,
+    "defaultBranch": "main",
+    "commit": "f8d190c6128b5165da47c9a02730de4ca2757314",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:38.600936+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22marketing%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"marketing\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 37,
+    "pushedAt": "2025-10-06T20:13:03Z",
+    "sampledAt": "2026-12-09T22:48:38.600936+00:00",
+    "release": null
+  }
+}

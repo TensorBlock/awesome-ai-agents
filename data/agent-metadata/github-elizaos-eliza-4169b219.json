@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-elizaos-eliza-4169b219",
+  "links": {
+    "docs": "https://github.com/elizaOS/eliza/blob/fff8cbe839faba51b05dacb6fa7fc4b301a3e436/README.md",
+    "homepage": "https://elizaresearch.ai/"
+  },
+  "repository": {
+    "databaseId": 826170402,
+    "defaultBranch": "develop",
+    "commit": "fff8cbe839faba51b05dacb6fa7fc4b301a3e436",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.743898+00:00",
+    "sources": [
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L122",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L371",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19967,
+    "pushedAt": "2026-12-09T21:59:06Z",
+    "sampledAt": "2026-12-09T22:04:52.743898+00:00",
+    "release": {
+      "tagName": "v2.0.5",
+      "publishedAt": "2026-11-11T22:16:26Z"
+    }
+  }
+}

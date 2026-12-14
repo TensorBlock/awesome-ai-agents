@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agoraio-openai-realtime-python-23c98005",
+  "links": {
+    "docs": "https://github.com/AgoraIO/openai-realtime-python/blob/1749ecd638a181fef24e334ecc4110bbac1f479d/README.md"
+  },
+  "repository": {
+    "databaseId": 866697207,
+    "defaultBranch": "main",
+    "commit": "1749ecd638a181fef24e334ecc4110bbac1f479d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:38.766163+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 105,
+    "pushedAt": "2025-08-07T20:26:33Z",
+    "sampledAt": "2026-12-09T22:45:38.766163+00:00",
+    "release": {
+      "tagName": "1.0.2",
+      "publishedAt": "2025-04-01T17:53:55Z"
+    }
+  }
+}

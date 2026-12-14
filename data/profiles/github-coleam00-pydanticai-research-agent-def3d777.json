@@ -1,0 +1,60 @@
+{
+  "id": "github-coleam00-pydanticai-research-agent-def3d777",
+  "name": "coleam00/PydanticAI-Research-Agent",
+  "description": "Pydantic AI Research Agent Built with the PRP Framework Template.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/coleam00/PydanticAI-Research-Agent",
+    "repo": "https://github.com/coleam00/PydanticAI-Research-Agent",
+    "docs": "https://github.com/coleam00/PydanticAI-Research-Agent/blob/6462e3be4aa8bfd1a6224fe390b9422e6ae47f38/README.md"
+  },
+  "repository": {
+    "databaseId": 1023752870,
+    "defaultBranch": "main",
+    "commit": "6462e3be4aa8bfd1a6224fe390b9422e6ae47f38",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:10.653583+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 144,
+    "pushedAt": "2025-11-17T14:10:41Z",
+    "sampledAt": "2026-12-09T22:46:10.653583+00:00",
+    "release": null
+  }
+}

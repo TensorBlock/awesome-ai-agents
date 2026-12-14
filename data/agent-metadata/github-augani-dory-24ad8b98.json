@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-augani-dory-24ad8b98",
+  "links": {
+    "docs": "https://github.com/Augani/dory/blob/1fe24410b16a468fbab39a437a07048daba32322/README.md",
+    "homepage": "https://usedory.dev/"
+  },
+  "repository": {
+    "databaseId": 1273878424,
+    "defaultBranch": "main",
+    "commit": "1fe24410b16a468fbab39a437a07048daba32322",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.838607+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1642,
+    "pushedAt": "2026-10-04T14:51:15Z",
+    "sampledAt": "2026-12-09T22:45:52.838607+00:00",
+    "release": {
+      "tagName": "v0.4.5",
+      "publishedAt": "2026-08-13T14:20:03Z"
+    }
+  }
+}

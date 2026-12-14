@@ -1,0 +1,65 @@
+{
+  "id": "github-q00-ouroboros-d93dae27",
+  "name": "Q00/ouroboros",
+  "description": "Interviews the user until a goal is clear, writes a spec with acceptance criteria, then checks the coding agent's result.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 69
+  },
+  "links": {
+    "primary": "https://github.com/Q00/ouroboros",
+    "repo": "https://github.com/Q00/ouroboros",
+    "docs": "https://github.com/Q00/ouroboros/blob/0a73acfb96435c7736d51ccd1001787252fc242d/README.md",
+    "homepage": "https://ouroboros.page/"
+  },
+  "repository": {
+    "databaseId": 1133901637,
+    "defaultBranch": "main",
+    "commit": "0a73acfb96435c7736d51ccd1001787252fc242d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:35.755375+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L156",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6426,
+    "pushedAt": "2026-12-07T14:54:15Z",
+    "sampledAt": "2026-12-09T22:05:35.755375+00:00",
+    "release": {
+      "tagName": "v0.65.7",
+      "publishedAt": "2026-11-23T18:23:55Z"
+    }
+  }
+}

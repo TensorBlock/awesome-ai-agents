@@ -1,0 +1,63 @@
+{
+  "id": "github-browsemake-browser-cli-77f47654",
+  "name": "browsemake/browser-cli",
+  "description": "AI agent browser automation tool that just works.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 34
+  },
+  "links": {
+    "primary": "https://github.com/browsemake/browser-cli",
+    "repo": "https://github.com/browsemake/browser-cli",
+    "docs": "https://github.com/browsemake/browser-cli/blob/bd5267e4f983a53a6c658b4569fc62994831aba8/README.md"
+  },
+  "repository": {
+    "databaseId": 1012122505,
+    "defaultBranch": "main",
+    "commit": "bd5267e4f983a53a6c658b4569fc62994831aba8",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:01.471854+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-12-06T05:54:29Z",
+    "sampledAt": "2026-12-09T22:46:01.471854+00:00",
+    "release": {
+      "tagName": "weekly-47615285209",
+      "publishedAt": "2026-12-06T05:54:30Z"
+    }
+  }
+}

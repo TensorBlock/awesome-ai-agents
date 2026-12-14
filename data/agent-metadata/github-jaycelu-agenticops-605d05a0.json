@@ -1,0 +1,88 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-jaycelu-agenticops-605d05a0",
+  "links": {
+    "docs": "https://github.com/Jaycelu/agenticops/blob/6b20057db6dab86afc693a1529ac94b424f95647/README.md"
+  },
+  "repository": {
+    "databaseId": 1157575154,
+    "defaultBranch": "main",
+    "commit": "6b20057db6dab86afc693a1529ac94b424f95647",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:04.318857+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "sre-cn"
+        ],
+        "url": "https://github.com/search?q=%E8%BF%90%E7%BB%B4+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "运维 智能体 in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:46.689557+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.274589+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: 面向 NetBox、ELK、Zabbix 统一事件、Case、智能体与执行闭环的 AgenticOps 智能运维工作台。",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          5
+        ],
+        "url": "https://github.com/Jaycelu/agenticops/blob/6b20057db6dab86afc693a1529ac94b424f95647/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          205
+        ],
+        "url": "https://github.com/Jaycelu/agenticops/blob/6b20057db6dab86afc693a1529ac94b424f95647/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/orchestration/agent_runner.py",
+        "blobSha": "84045bce1814b22097aabd1b08f35dda3b1ec781",
+        "lines": [
+          25,
+          51
+        ],
+        "url": "https://github.com/Jaycelu/agenticops/blob/6b20057db6dab86afc693a1529ac94b424f95647/backend/orchestration/agent_runner.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/main.py",
+        "blobSha": "307c658598cb86f48bcc852f9b1a7fdb1f59ea5c",
+        "lines": [
+          144,
+          237
+        ],
+        "url": "https://github.com/Jaycelu/agenticops/blob/6b20057db6dab86afc693a1529ac94b424f95647/backend/main.py"
+      }
+    ],
+    "verificationIndex": 504
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

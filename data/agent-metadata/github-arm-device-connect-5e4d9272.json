@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-arm-device-connect-5e4d9272",
+  "links": {
+    "docs": "https://github.com/arm/device-connect/blob/84d2447986d4bf10ff0eef3ddca11757af309a21/README.md"
+  },
+  "repository": {
+    "databaseId": 1179037053,
+    "defaultBranch": "main",
+    "commit": "84d2447986d4bf10ff0eef3ddca11757af309a21",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.248435+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 103,
+    "pushedAt": "2026-09-15T21:22:25Z",
+    "sampledAt": "2026-12-09T22:45:49.248435+00:00",
+    "release": {
+      "tagName": "v0.2.5",
+      "publishedAt": "2026-06-13T21:57:15Z"
+    }
+  }
+}

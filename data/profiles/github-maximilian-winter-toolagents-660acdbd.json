@@ -1,0 +1,66 @@
+{
+  "id": "github-maximilian-winter-toolagents-660acdbd",
+  "name": "Maximilian-Winter/ToolAgents",
+  "description": "ToolAgents is a lightweight and flexible framework for creating function-calling agents with various language models and APIs.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 159
+  },
+  "links": {
+    "primary": "https://github.com/Maximilian-Winter/ToolAgents",
+    "repo": "https://github.com/Maximilian-Winter/ToolAgents",
+    "docs": "https://github.com/Maximilian-Winter/ToolAgents/blob/81d9f0e685c49bcaf66e6c595ec0e602a14f991d/ReadMe.md"
+  },
+  "repository": {
+    "databaseId": 836430709,
+    "defaultBranch": "master",
+    "commit": "81d9f0e685c49bcaf66e6c595ec0e602a14f991d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:32.691309+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      38,
+      87,
+      181
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 39,
+    "pushedAt": "2026-09-17T19:01:38Z",
+    "sampledAt": "2026-12-09T22:47:32.691309+00:00",
+    "release": {
+      "tagName": "0.3.2",
+      "publishedAt": "2026-09-01T16:00:28Z"
+    }
+  }
+}

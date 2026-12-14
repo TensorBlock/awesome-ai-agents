@@ -1,0 +1,58 @@
+{
+  "id": "github-kienbui1995-magic-e9f3d734",
+  "name": "kienbui1995/magic",
+  "description": "Don't build another AI. Manage the ones you have. — Kubernetes for AI agents.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 47
+  },
+  "links": {
+    "primary": "https://github.com/kienbui1995/magic",
+    "repo": "https://github.com/kienbui1995/magic",
+    "docs": "https://github.com/kienbui1995/magic/blob/b55d4871de1734f3f2d50518e329535b9d5607df/README.md"
+  },
+  "repository": {
+    "databaseId": 1183075332,
+    "defaultBranch": "main",
+    "commit": "b55d4871de1734f3f2d50518e329535b9d5607df",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:09.727541+00:00",
+    "sources": [
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L147",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-10-11T17:05:04Z",
+    "sampledAt": "2026-12-09T22:05:09.727541+00:00",
+    "release": {
+      "tagName": "v0.8.0",
+      "publishedAt": "2026-04-14T03:05:34Z"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "github-rand-mnemosyne-4f89433c",
+  "name": "rand/mnemosyne",
+  "description": "Mnemosyne is a agentic memory and orchestration system designed to provide Claude Code with persistent semantic memory across sessions.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 134
+  },
+  "links": {
+    "primary": "https://github.com/rand/mnemosyne",
+    "repo": "https://github.com/rand/mnemosyne",
+    "docs": "https://github.com/rand/mnemosyne/blob/d6d4dd01fe069aac4d09e9ab44e870b92bd0f606/README.md",
+    "homepage": "https://rand.github.io/mnemosyne/"
+  },
+  "repository": {
+    "databaseId": 1083620684,
+    "defaultBranch": "main",
+    "commit": "d6d4dd01fe069aac4d09e9ab44e870b92bd0f606",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:07.910999+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      19,
+      24,
+      341
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 103,
+    "pushedAt": "2025-11-23T21:21:32Z",
+    "sampledAt": "2026-12-09T22:48:07.910999+00:00",
+    "release": {
+      "tagName": "v2.3.1",
+      "publishedAt": "2025-11-09T03:48:29Z"
+    }
+  }
+}

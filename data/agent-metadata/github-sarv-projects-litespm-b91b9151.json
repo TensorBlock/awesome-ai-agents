@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-sarv-projects-litespm-b91b9151",
+  "links": {
+    "docs": "https://github.com/sarv-projects/LiteSPM/blob/057da9ce6544f5fa8116969135fb4e638dceae86/README.md",
+    "homepage": "https://litespm-web.sarveshbh-2022.workers.dev/"
+  },
+  "repository": {
+    "databaseId": 1398124078,
+    "defaultBranch": "main",
+    "commit": "057da9ce6544f5fa8116969135fb4e638dceae86",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:18.065798+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+support+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent support in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      8,
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T22:14:09Z",
+    "sampledAt": "2026-12-09T22:48:18.065798+00:00",
+    "release": {
+      "tagName": "v0.6.0",
+      "publishedAt": "2026-10-22T13:30:50Z"
+    }
+  }
+}

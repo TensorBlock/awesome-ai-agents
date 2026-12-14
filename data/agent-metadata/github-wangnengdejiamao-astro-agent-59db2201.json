@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-wangnengdejiamao-astro-agent-59db2201",
+  "links": {
+    "docs": "https://github.com/wangnengdejiamao/Astro_Agent/blob/3224fa374b231073695ce55ed050573b658bd905/README.md"
+  },
+  "repository": {
+    "databaseId": 1222307895,
+    "defaultBranch": "main",
+    "commit": "3224fa374b231073695ce55ed050573b658bd905",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:52.922603+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      16,
+      115,
+      164
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 95,
+    "pushedAt": "2026-10-10T03:13:27Z",
+    "sampledAt": "2026-12-09T22:48:52.922603+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-actioneer-hq-actioneer-pulse-c00a9c4b",
+  "links": {
+    "docs": "https://github.com/actioneer-hq/Actioneer-Pulse/blob/ac53148dd767ee2dd6c56d4db3b80949ffa8cbe1/README.md"
+  },
+  "repository": {
+    "databaseId": 1387006040,
+    "defaultBranch": "main",
+    "commit": "ac53148dd767ee2dd6c56d4db3b80949ffa8cbe1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.097121+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 94,
+    "pushedAt": "2026-10-16T11:02:11Z",
+    "sampledAt": "2026-12-09T22:45:36.097121+00:00",
+    "release": null
+  }
+}

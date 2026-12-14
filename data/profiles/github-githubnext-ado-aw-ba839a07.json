@@ -1,0 +1,64 @@
+{
+  "id": "github-githubnext-ado-aw-ba839a07",
+  "name": "githubnext/ado-aw",
+  "description": "Azure DevOps Agentic Workflows.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 140
+  },
+  "links": {
+    "primary": "https://github.com/githubnext/ado-aw",
+    "repo": "https://github.com/githubnext/ado-aw",
+    "docs": "https://github.com/githubnext/ado-aw/blob/21f7578fa4aef759bf5136a0b5584194634e9409/README.md",
+    "homepage": "https://githubnext.github.io/ado-aw/"
+  },
+  "repository": {
+    "databaseId": 1172852535,
+    "defaultBranch": "main",
+    "commit": "21f7578fa4aef759bf5136a0b5584194634e9409",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:42.156563+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+devops+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent devops in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 34,
+    "pushedAt": "2026-12-09T10:50:50Z",
+    "sampledAt": "2026-12-09T22:46:42.156563+00:00",
+    "release": {
+      "tagName": "v0.54.0",
+      "publishedAt": "2026-10-27T19:03:35Z"
+    }
+  }
+}

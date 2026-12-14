@@ -1,0 +1,60 @@
+{
+  "id": "github-avbiswas-mem0-dspy-bf60d05d",
+  "name": "avbiswas/mem0-dspy",
+  "description": "A minimalist implementation of Agentic Memory architecture is DSPy.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 24
+  },
+  "links": {
+    "primary": "https://github.com/avbiswas/mem0-dspy",
+    "repo": "https://github.com/avbiswas/mem0-dspy",
+    "docs": "https://github.com/avbiswas/mem0-dspy/blob/67ce3eda404f928bf5ad5060c4aea1b27ff3c75a/README.md"
+  },
+  "repository": {
+    "databaseId": 1084225372,
+    "defaultBranch": "main",
+    "commit": "67ce3eda404f928bf5ad5060c4aea1b27ff3c75a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.812881+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 138,
+    "pushedAt": "2026-01-14T17:16:56Z",
+    "sampledAt": "2026-12-09T22:45:52.812881+00:00",
+    "release": null
+  }
+}

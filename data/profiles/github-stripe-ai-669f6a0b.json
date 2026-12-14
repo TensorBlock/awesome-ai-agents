@@ -1,0 +1,62 @@
+{
+  "id": "github-stripe-ai-669f6a0b",
+  "name": "stripe/ai",
+  "description": "One-stop shop for building AI-powered products and businesses with Stripe.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 159
+  },
+  "links": {
+    "primary": "https://github.com/stripe/ai",
+    "repo": "https://github.com/stripe/ai",
+    "docs": "https://github.com/stripe/ai/blob/97e5807d48cfe2591742b0a0637ef63ec7c1741f/README.md",
+    "homepage": "https://docs.stripe.com/agents"
+  },
+  "repository": {
+    "databaseId": 886826524,
+    "defaultBranch": "main",
+    "commit": "97e5807d48cfe2591742b0a0637ef63ec7c1741f",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.502682+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L383",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2124,
+    "pushedAt": "2026-12-09T21:14:22Z",
+    "sampledAt": "2026-12-09T22:05:47.502682+00:00",
+    "release": null
+  }
+}

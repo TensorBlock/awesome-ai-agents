@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-duqaxxx-seedeep-240b7611",
+  "links": {
+    "docs": "https://github.com/duqaXxX/seedeep/blob/58b2834f2d51b5ed34eaf4147984765410304a0d/README.md",
+    "homepage": "https://www.npmjs.com/package/seedeep"
+  },
+  "repository": {
+    "databaseId": 1327144040,
+    "defaultBranch": "main",
+    "commit": "58b2834f2d51b5ed34eaf4147984765410304a0d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:25.381363+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-12-04T07:44:25Z",
+    "sampledAt": "2026-12-09T22:46:25.381363+00:00",
+    "release": {
+      "tagName": "v0.33.1",
+      "publishedAt": "2026-09-21T00:06:42Z"
+    }
+  }
+}

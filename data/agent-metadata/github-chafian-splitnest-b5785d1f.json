@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-chafian-splitnest-b5785d1f",
+  "links": {
+    "docs": "https://github.com/chafian/splitnest/blob/823a9c57c5e774b84840f8175cd949b6bf0a0cc9/README.md",
+    "homepage": "https://splitnest.dev"
+  },
+  "repository": {
+    "databaseId": 1454685797,
+    "defaultBranch": "main",
+    "commit": "823a9c57c5e774b84840f8175cd949b6bf0a0cc9",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:05.096006+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A5..49&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-12-09T22:20:30Z",
+    "sampledAt": "2026-12-09T22:46:05.096006+00:00",
+    "release": {
+      "tagName": "v0.5.2",
+      "publishedAt": "2026-12-09T22:04:42Z"
+    }
+  }
+}

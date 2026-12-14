@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-benstaf-ipoagent-9f286cd9",
+  "links": {
+    "docs": "https://github.com/benstaf/ipoagent/blob/091f06913e39738ef464ac3548ad4b533ac47c50/README.md",
+    "homepage": "https://arxiv.org/abs/2606.23032"
+  },
+  "repository": {
+    "databaseId": 1275900779,
+    "defaultBranch": "main",
+    "commit": "091f06913e39738ef464ac3548ad4b533ac47c50",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:58.243196+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-07-03T09:51:40Z",
+    "sampledAt": "2026-12-09T22:45:58.243196+00:00",
+    "release": null
+  }
+}

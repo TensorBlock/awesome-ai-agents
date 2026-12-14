@@ -1,0 +1,61 @@
+{
+  "id": "github-ankan00v-incident-commander-81a5f8eb",
+  "name": "ankan00V/Incident-Commander",
+  "description": "Production-style OpenEnv benchmark where an agent handles outage investigation, mitigation, escalation, communication and RCA.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 26
+  },
+  "links": {
+    "primary": "https://github.com/ankan00V/Incident-Commander",
+    "repo": "https://github.com/ankan00V/Incident-Commander",
+    "docs": "https://github.com/ankan00V/Incident-Commander/blob/027301ec6089bc9ce294c78982ad5cf8383793be/README.md",
+    "homepage": "https://huggingface.co/spaces/ghoshankan/incident-commander"
+  },
+  "repository": {
+    "databaseId": 1193732995,
+    "defaultBranch": "main",
+    "commit": "027301ec6089bc9ce294c78982ad5cf8383793be",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:46.297852+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 13,
+    "pushedAt": "2026-04-12T18:42:34Z",
+    "sampledAt": "2026-12-09T22:45:46.297852+00:00",
+    "release": null
+  }
+}

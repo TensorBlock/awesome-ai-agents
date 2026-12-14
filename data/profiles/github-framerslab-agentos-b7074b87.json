@@ -1,0 +1,114 @@
+{
+  "id": "github-framerslab-agentos-b7074b87",
+  "name": "framerslab/agentos",
+  "description": "TypeScript Agent framework with persistent sessions, multi-agent orchestration and validated tool execution.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 40
+  },
+  "links": {
+    "primary": "https://github.com/framerslab/agentos",
+    "repo": "https://github.com/framerslab/agentos",
+    "docs": "https://github.com/framerslab/agentos/blob/8d67e8ade1217ff95292785a19adb08e294130c3/README.md",
+    "homepage": "https://docs.agentos.sh"
+  },
+  "repository": {
+    "databaseId": 1084726333,
+    "defaultBranch": "master",
+    "commit": "8d67e8ade1217ff95292785a19adb08e294130c3",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:36.907208+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "README documents Agent sessions, team orchestration and the npm package entry. The runtime barrel exposes graph execution/checkpoint components and ToolExecutor validates and calls registered tools with execution context. Retain orchestration as the primary category and replace the broad truncated feature list with inspected capabilities.",
+    "evidenceLines": [
+      9,
+      11,
+      151,
+      214
+    ],
+    "reviewedAt": "2026-12-10T01:16:54.173298+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          11,
+          24,
+          30,
+          39
+        ],
+        "url": "https://github.com/framerslab/agentos/blob/8d67e8ade1217ff95292785a19adb08e294130c3/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/orchestration/runtime-kernel.ts",
+        "blobSha": "4f9cc4f17b5225401a9d39cce88b911c050febbb",
+        "lines": [
+          10,
+          12,
+          13,
+          14,
+          15
+        ],
+        "url": "https://github.com/framerslab/agentos/blob/8d67e8ade1217ff95292785a19adb08e294130c3/src/orchestration/runtime-kernel.ts"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/core/tools/ToolExecutor.ts",
+        "blobSha": "e351bd84cb73258682f2d139506620be14efcfdb",
+        "lines": [
+          150,
+          152,
+          400,
+          402,
+          405
+        ],
+        "url": "https://github.com/framerslab/agentos/blob/8d67e8ade1217ff95292785a19adb08e294130c3/src/core/tools/ToolExecutor.ts"
+      }
+    ],
+    "verificationIndex": 2118
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 696,
+    "pushedAt": "2026-12-09T22:33:32Z",
+    "sampledAt": "2026-12-09T22:46:36.907208+00:00",
+    "release": {
+      "tagName": "v0.24.2",
+      "publishedAt": "2026-12-09T08:27:58Z"
+    }
+  }
+}

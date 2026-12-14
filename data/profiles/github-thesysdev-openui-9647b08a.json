@@ -1,0 +1,71 @@
+{
+  "id": "github-thesysdev-openui-9647b08a",
+  "name": "thesysdev/openui",
+  "description": "Generative UI language and multi-framework renderers, with LangChain/LangGraph agent adapters streaming through AG-UI and an A2UI client.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 166
+  },
+  "links": {
+    "primary": "https://github.com/thesysdev/openui",
+    "repo": "https://github.com/thesysdev/openui",
+    "docs": "https://github.com/thesysdev/openui/blob/4bdd65d65e08c3cceebd4122fdbfe3b413ade5b2/README.md",
+    "homepage": "https://www.openui.com"
+  },
+  "repository": {
+    "databaseId": 897268988,
+    "defaultBranch": "main",
+    "commit": "4bdd65d65e08c3cceebd4122fdbfe3b413ade5b2",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.231691+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L413",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L228",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "提供面向Agent的生成式UI集成，适配LangGraph、AG-UI和A2UI",
+    "evidenceLines": [
+      32,
+      103,
+      116,
+      132
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 22041,
+    "pushedAt": "2026-12-09T18:09:30Z",
+    "sampledAt": "2026-12-09T22:05:51.231691+00:00",
+    "release": {
+      "tagName": "@openuidev/server@0.8.0",
+      "publishedAt": "2026-12-09T10:10:09Z"
+    }
+  }
+}

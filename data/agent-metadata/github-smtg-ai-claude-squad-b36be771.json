@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-smtg-ai-claude-squad-b36be771",
+  "links": {
+    "docs": "https://github.com/smtg-ai/claude-squad/blob/070eb9387cda2be2e64aa1a32ee81be160c457a1/README.md",
+    "homepage": "https://smtg-ai.github.io/claude-squad/"
+  },
+  "repository": {
+    "databaseId": 945605057,
+    "defaultBranch": "main",
+    "commit": "070eb9387cda2be2e64aa1a32ee81be160c457a1",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:44.255314+00:00",
+    "sources": [
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L153",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "管理多个终端agent的TUI"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8953,
+    "pushedAt": "2026-11-13T13:13:11Z",
+    "sampledAt": "2026-12-09T22:05:44.255314+00:00",
+    "release": {
+      "tagName": "v1.0.20",
+      "publishedAt": "2026-08-20T05:11:12Z"
+    }
+  }
+}

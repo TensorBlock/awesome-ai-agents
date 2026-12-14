@@ -1,0 +1,63 @@
+{
+  "id": "github-hpcl-ei-robowaiter-a50f023d",
+  "name": "HPCL-EI/RoboWaiter",
+  "description": "Simulated cafe robot waiter combining LLMs and behavior trees for exploration, embodied dialogue, visual navigation and manipulation.",
+  "category": "Robotics & Embodied Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/robotics--embodied.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/HPCL-EI/RoboWaiter",
+    "repo": "https://github.com/HPCL-EI/RoboWaiter",
+    "docs": "https://github.com/HPCL-EI/RoboWaiter/blob/cf042289bb5b81f21d970abd8bedb5c0eda7c167/README.md"
+  },
+  "repository": {
+    "databaseId": 694041935,
+    "defaultBranch": "main",
+    "commit": "cf042289bb5b81f21d970abd8bedb5c0eda7c167",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:53.858489+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "机器人 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      33,
+      35,
+      38
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 112,
+    "pushedAt": "2026-11-11T11:24:24Z",
+    "sampledAt": "2026-12-09T22:46:53.858489+00:00",
+    "release": null
+  }
+}

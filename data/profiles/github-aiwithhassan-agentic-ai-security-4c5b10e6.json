@@ -1,0 +1,64 @@
+{
+  "id": "github-aiwithhassan-agentic-ai-security-4c5b10e6",
+  "name": "AIwithhassan/agentic-ai-security",
+  "description": "Customer-support agent demo comparing unprotected and scoped MCP tool access for lookups and refunds.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/AIwithhassan/agentic-ai-security",
+    "repo": "https://github.com/AIwithhassan/agentic-ai-security",
+    "docs": "https://github.com/AIwithhassan/agentic-ai-security/blob/a9e5cdeba5ddebe2baf4a10524c5b10089cab3a1/README.md"
+  },
+  "repository": {
+    "databaseId": 1317638896,
+    "defaultBranch": "main",
+    "commit": "a9e5cdeba5ddebe2baf4a10524c5b10089cab3a1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:42.404002+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary README documents executable support-agent clients and mock-data scope",
+    "evidenceLines": [
+      3,
+      8,
+      12,
+      61,
+      63
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-07-30T20:01:11Z",
+    "sampledAt": "2026-12-09T22:45:42.404002+00:00",
+    "release": null
+  }
+}

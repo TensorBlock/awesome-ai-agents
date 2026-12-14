@@ -1,0 +1,79 @@
+{
+  "id": "github-kwindla-macos-local-voice-agents-08dd5709",
+  "name": "kwindla/macos-local-voice-agents",
+  "description": "Pipecat voice AI agents running locally on macOS.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 45
+  },
+  "links": {
+    "primary": "https://github.com/kwindla/macos-local-voice-agents",
+    "repo": "https://github.com/kwindla/macos-local-voice-agents",
+    "docs": "https://github.com/kwindla/macos-local-voice-agents/blob/bc41d13d8f12e11946fa09b40e0efda0a94a8280/README.md"
+  },
+  "repository": {
+    "databaseId": 1026949206,
+    "defaultBranch": "main",
+    "commit": "bc41d13d8f12e11946fa09b40e0efda0a94a8280",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.821462+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "voice"
+        ],
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:03.449842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.283767+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Pipecat voice AI agents running locally on macOS.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          5
+        ],
+        "url": "https://github.com/kwindla/macos-local-voice-agents/blob/bc41d13d8f12e11946fa09b40e0efda0a94a8280/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "server/bot.py",
+        "blobSha": "7f40da5275bd8d95cf1b9ce967117dbd9dab44d4",
+        "lines": [
+          151,
+          203
+        ],
+        "url": "https://github.com/kwindla/macos-local-voice-agents/blob/bc41d13d8f12e11946fa09b40e0efda0a94a8280/server/bot.py"
+      }
+    ],
+    "verificationIndex": 692
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

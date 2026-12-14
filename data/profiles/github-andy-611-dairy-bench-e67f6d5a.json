@@ -1,0 +1,60 @@
+{
+  "id": "github-andy-611-dairy-bench-e67f6d5a",
+  "name": "Andy-611/dairy-bench",
+  "description": "DairyBench: A Long-Horizon Multi-Agent Benchmark for Business Decision-Making.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 25
+  },
+  "links": {
+    "primary": "https://github.com/Andy-611/dairy-bench",
+    "repo": "https://github.com/Andy-611/dairy-bench",
+    "docs": "https://github.com/Andy-611/dairy-bench/blob/5a04a6113aa17d356f45912e1cca18a6d5b613cc/README.md"
+  },
+  "repository": {
+    "databaseId": 1314886398,
+    "defaultBranch": "main",
+    "commit": "5a04a6113aa17d356f45912e1cca18a6d5b613cc",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:46.026706+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      60
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 65,
+    "pushedAt": "2026-08-19T07:07:13Z",
+    "sampledAt": "2026-12-09T22:45:46.026706+00:00",
+    "release": null
+  }
+}

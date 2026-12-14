@@ -1,0 +1,67 @@
+{
+  "id": "github-nrl-ai-edgevox-bf5e7268",
+  "name": "nrl-ai/edgevox",
+  "description": "Offline voice agent framework for robots and desktop apps with streaming speech pipeline, workflows, simulation and ROS2 bridge.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 189
+  },
+  "links": {
+    "primary": "https://github.com/nrl-ai/edgevox",
+    "repo": "https://github.com/nrl-ai/edgevox",
+    "docs": "https://github.com/nrl-ai/edgevox/blob/5fa958ea69ae5d79c102180acd49bc570548530b/README.md",
+    "homepage": "https://edgevox.nrl.ai"
+  },
+  "repository": {
+    "databaseId": 1207654913,
+    "defaultBranch": "main",
+    "commit": "5fa958ea69ae5d79c102180acd49bc570548530b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:51.610108+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      42,
+      100,
+      118
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-08-09T09:28:30Z",
+    "sampledAt": "2026-12-09T22:47:51.610108+00:00",
+    "release": {
+      "tagName": "v1.3.2",
+      "publishedAt": "2026-04-25T07:50:16Z"
+    }
+  }
+}

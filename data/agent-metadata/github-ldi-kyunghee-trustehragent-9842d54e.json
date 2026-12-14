@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ldi-kyunghee-trustehragent-9842d54e",
+  "links": {
+    "docs": "https://github.com/ldi-kyunghee/TrustEHRAgent/blob/07a356aa76c00c46a3c1a3612b05a14f4df2a477/README.md"
+  },
+  "repository": {
+    "databaseId": 1007456014,
+    "defaultBranch": "main",
+    "commit": "07a356aa76c00c46a3c1a3612b05a14f4df2a477",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:12.661639+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L857",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "论文官方实现，基于EHRAgent的代码执行式Agent",
+    "evidenceLines": [
+      5,
+      45,
+      88
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4,
+    "pushedAt": "2025-12-08T00:07:31Z",
+    "sampledAt": "2026-12-09T22:05:12.661639+00:00",
+    "release": null
+  }
+}

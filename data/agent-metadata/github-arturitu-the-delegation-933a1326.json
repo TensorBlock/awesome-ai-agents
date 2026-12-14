@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-arturitu-the-delegation-933a1326",
+  "links": {
+    "docs": "https://github.com/arturitu/the-delegation/blob/16c97c43d1c32fae797ace4ed8058157e1126c96/README.md",
+    "homepage": "https://arturitu.github.io/the-delegation/"
+  },
+  "repository": {
+    "databaseId": 1161689303,
+    "defaultBranch": "main",
+    "commit": "16c97c43d1c32fae797ace4ed8058157e1126c96",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:50.842242+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      43
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 746,
+    "pushedAt": "2026-04-16T12:31:33Z",
+    "sampledAt": "2026-12-09T22:45:50.842242+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-04-04T16:17:44Z"
+    }
+  }
+}

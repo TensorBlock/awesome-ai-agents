@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-mozilla-ai-any-agent-91f945d3",
+  "links": {
+    "docs": "https://github.com/mozilla-ai/any-agent/blob/a469723ac4a0518ab0696d57e09e4dc407c826ec/README.md",
+    "homepage": "https://docs.mozilla.ai/any-agent"
+  },
+  "repository": {
+    "databaseId": 954528300,
+    "defaultBranch": "main",
+    "commit": "a469723ac4a0518ab0696d57e09e4dc407c826ec",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:42.680995+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      19,
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1268,
+    "pushedAt": "2026-12-01T00:47:03Z",
+    "sampledAt": "2026-12-09T22:47:42.680995+00:00",
+    "release": {
+      "tagName": "1.18.0",
+      "publishedAt": "2026-02-18T16:03:32Z"
+    }
+  }
+}

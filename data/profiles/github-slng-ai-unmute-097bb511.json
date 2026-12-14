@@ -1,0 +1,66 @@
+{
+  "id": "github-slng-ai-unmute-097bb511",
+  "name": "slng-ai/unmute",
+  "description": "Voice agents in YAML, compiled to Pipecat or LiveKit. Production code you own, deployed anywhere.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 34
+  },
+  "links": {
+    "primary": "https://github.com/slng-ai/unmute",
+    "repo": "https://github.com/slng-ai/unmute",
+    "docs": "https://github.com/slng-ai/unmute/blob/aee2747dd97c0fafadbc65df8f38c7118475f25f/README.md",
+    "homepage": "https://unmute.ai"
+  },
+  "repository": {
+    "databaseId": 1301682682,
+    "defaultBranch": "main",
+    "commit": "aee2747dd97c0fafadbc65df8f38c7118475f25f",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:25.600934+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      18,
+      491
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 30,
+    "pushedAt": "2026-10-20T15:36:07Z",
+    "sampledAt": "2026-12-09T22:48:25.600934+00:00",
+    "release": {
+      "tagName": "v0.9.1",
+      "publishedAt": "2026-10-20T15:34:48Z"
+    }
+  }
+}

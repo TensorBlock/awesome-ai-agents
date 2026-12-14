@@ -1,0 +1,70 @@
+{
+  "id": "github-fulappios-agent-quest-e2ef2038",
+  "name": "FulAppiOS/Agent-Quest",
+  "description": "Open-source fantasy village for monitoring Claude Code and Codex across terminals, apps and IDEs. Live activity, context gauges, skills, plugins and subagent families.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 38
+  },
+  "links": {
+    "primary": "https://github.com/FulAppiOS/Agent-Quest",
+    "repo": "https://github.com/FulAppiOS/Agent-Quest",
+    "docs": "https://github.com/FulAppiOS/Agent-Quest/blob/1c16b40eac3267e5d6b0d161284dbdccf0723684/README.md",
+    "homepage": "https://www.fulvioscichilone.it/agent-quest/"
+  },
+  "repository": {
+    "databaseId": 1213483766,
+    "defaultBranch": "main",
+    "commit": "1c16b40eac3267e5d6b0d161284dbdccf0723684",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:37.149776+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22subagents%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"subagents\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      30
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 193,
+    "pushedAt": "2026-11-06T14:40:06Z",
+    "sampledAt": "2026-12-09T22:46:37.149776+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-10-29T09:56:36Z"
+    }
+  }
+}

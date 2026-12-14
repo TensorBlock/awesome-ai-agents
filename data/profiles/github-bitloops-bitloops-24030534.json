@@ -1,0 +1,64 @@
+{
+  "id": "github-bitloops-bitloops-24030534",
+  "name": "bitloops/bitloops",
+  "description": "Give AI coding agents the context they need to ship production-quality software.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 29
+  },
+  "links": {
+    "primary": "https://github.com/bitloops/bitloops",
+    "repo": "https://github.com/bitloops/bitloops",
+    "docs": "https://github.com/bitloops/bitloops/blob/dc8980ca4121c6ae750a9e09d094b5558e61e55f/README.md",
+    "homepage": "https://bitloops.com"
+  },
+  "repository": {
+    "databaseId": 1169516045,
+    "defaultBranch": "main",
+    "commit": "dc8980ca4121c6ae750a9e09d094b5558e61e55f",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:00.331196+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 244,
+    "pushedAt": "2026-06-01T19:19:02Z",
+    "sampledAt": "2026-12-09T22:46:00.331196+00:00",
+    "release": {
+      "tagName": "v0.0.31",
+      "publishedAt": "2026-06-01T19:53:54Z"
+    }
+  }
+}

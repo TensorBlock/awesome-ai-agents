@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-gutierrezmark-vibe-agent-hud-57db25ed",
+  "links": {
+    "docs": "https://github.com/gutierrezmark-vibe/agent-hud/blob/af71144c92aa9cd2dd1b8bf1ecc6e28fb0a12697/README.md"
+  },
+  "repository": {
+    "databaseId": 1489984868,
+    "defaultBranch": "main",
+    "commit": "af71144c92aa9cd2dd1b8bf1ecc6e28fb0a12697",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:47.615911+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+voice+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent voice in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T20:40:25Z",
+    "sampledAt": "2026-12-09T22:46:47.615911+00:00",
+    "release": null
+  }
+}

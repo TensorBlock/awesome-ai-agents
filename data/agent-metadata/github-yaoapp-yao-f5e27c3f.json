@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-yaoapp-yao-f5e27c3f",
+  "links": {
+    "docs": "https://github.com/YaoApp/yao/blob/1a2fe31195bf7a302bc4ff799e6b1117bdaa4ac6/README.md",
+    "homepage": "https://yaoagents.com"
+  },
+  "repository": {
+    "databaseId": 403559729,
+    "defaultBranch": "main",
+    "commit": "1a2fe31195bf7a302bc4ff799e6b1117bdaa4ac6",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:59.989164+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L383",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8381,
+    "pushedAt": "2026-12-06T10:19:35Z",
+    "sampledAt": "2026-12-09T22:05:59.989164+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-10-13T02:00:00Z"
+    }
+  }
+}

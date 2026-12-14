@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-chaoyihuang-sandswap-e010cc25",
+  "links": {
+    "docs": "https://github.com/ChaoyiHuang/sandswap/blob/1b0ff64f950f61f76c86034129ade6816b50997b/README.md",
+    "homepage": "https://chaoyihuang.github.io/sandswap/"
+  },
+  "repository": {
+    "databaseId": 1446768170,
+    "defaultBranch": "main",
+    "commit": "1b0ff64f950f61f76c86034129ade6816b50997b",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:05.639053+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12,
+    "pushedAt": "2026-12-09T06:06:22Z",
+    "sampledAt": "2026-12-09T22:46:05.639053+00:00",
+    "release": {
+      "tagName": "v0.1.3-alpha",
+      "publishedAt": "2026-12-09T06:18:23Z"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "github-jeomon-web-use-9123e30c",
+  "name": "Jeomon/Web-Use",
+  "description": "Web-Use is a CDP powered Browser Agent.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/Jeomon/Web-Use",
+    "repo": "https://github.com/Jeomon/Web-Use",
+    "docs": "https://github.com/Jeomon/Web-Use/blob/36fe04eaedda147225f4149dc115e6d6f5ae6611/README.md"
+  },
+  "repository": {
+    "databaseId": 867203713,
+    "defaultBranch": "main",
+    "commit": "36fe04eaedda147225f4149dc115e6d6f5ae6611",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:05.630641+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      23,
+      27
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 306,
+    "pushedAt": "2026-08-06T13:19:56Z",
+    "sampledAt": "2026-12-09T22:47:05.630641+00:00",
+    "release": {
+      "tagName": "v0.3",
+      "publishedAt": "2026-04-24T16:26:53Z"
+    }
+  }
+}

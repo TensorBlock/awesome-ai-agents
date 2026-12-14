@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-jangtrinh-design-os-studio-9b316f1b",
+  "links": {
+    "docs": "https://github.com/jangtrinh/design-os-studio/blob/e8c9be0cc300748030be5e8908285b3ed4bee557/README.md",
+    "homepage": "https://jangtrinh.github.io/design-os-studio/"
+  },
+  "repository": {
+    "databaseId": 1420402787,
+    "defaultBranch": "main",
+    "commit": "e8c9be0cc300748030be5e8908285b3ed4bee557",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.037754+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "提供Agents面板运行编码Agent会话，并有供Agent无界面编辑的MCP工具与skill插件",
+    "evidenceLines": [
+      11,
+      86,
+      87,
+      143
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 125,
+    "pushedAt": "2026-12-09T14:26:36Z",
+    "sampledAt": "2026-12-09T22:05:07.037754+00:00",
+    "release": {
+      "tagName": "v0.7.17",
+      "publishedAt": "2026-11-19T06:50:47Z"
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "github-manaflow-ai-cmux-23f7c2aa",
+  "name": "manaflow-ai/cmux",
+  "description": "A native macOS terminal workspace for coding-agent sessions, with agent attention notifications, resumable Claude/Codex and other supported sessions, multi-agent panes, and a scriptable browser surface.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 315
+  },
+  "links": {
+    "primary": "https://github.com/manaflow-ai/cmux",
+    "repo": "https://github.com/manaflow-ai/cmux",
+    "docs": "https://github.com/manaflow-ai/cmux/blob/bdb54bdf8d91eb5a8e9a7b2e80fd53972288d27f/README.md"
+  },
+  "repository": {
+    "databaseId": 1144115288,
+    "defaultBranch": "main",
+    "commit": "bdb54bdf8d91eb5a8e9a7b2e80fd53972288d27f",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:29.345189+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "coding"
+        ],
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:18.577051+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T02:08:59.937129+00:00",
+    "notes": "README offers a macOS download and documents agent-specific notifications, hook setup, resume integrations and browser/CLI workflows. Pinned implementation includes an auto-resume coordinator for managed agent sessions and a notification delivery policy, so the repository delivers agent-focused runtime integration beyond a general terminal. Classify this Agent workspace as a platform, rather than claiming that the terminal itself is an autonomous desktop Agent.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          2,
+          5,
+          6,
+          32,
+          38,
+          55,
+          56,
+          146,
+          148,
+          150,
+          152,
+          154,
+          298,
+          299,
+          302,
+          304,
+          307,
+          308,
+          310,
+          404,
+          406,
+          410,
+          418,
+          422,
+          426,
+          430
+        ],
+        "url": "https://github.com/manaflow-ai/cmux/blob/bdb54bdf8d91eb5a8e9a7b2e80fd53972288d27f/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "Sources/AgentAutoResumeCoordinator.swift",
+        "blobSha": "094244bd06a39eacbc485540356b7819a2455211",
+        "lines": [
+          17,
+          29,
+          32,
+          54,
+          64,
+          72,
+          89,
+          102,
+          113,
+          122,
+          144,
+          148,
+          156,
+          164,
+          182,
+          184,
+          185,
+          189
+        ],
+        "url": "https://github.com/manaflow-ai/cmux/blob/bdb54bdf8d91eb5a8e9a7b2e80fd53972288d27f/Sources/AgentAutoResumeCoordinator.swift"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "Sources/AgentNotificationDelivery.swift",
+        "blobSha": "03a79b83ab79bbe18815422cf00be9018ef89e47",
+        "lines": [
+          5,
+          6,
+          24,
+          40,
+          46,
+          61,
+          68,
+          75
+        ],
+        "url": "https://github.com/manaflow-ai/cmux/blob/bdb54bdf8d91eb5a8e9a7b2e80fd53972288d27f/Sources/AgentNotificationDelivery.swift"
+      }
+    ],
+    "verificationIndex": 851,
+    "focusPath": "Sources/AgentAutoResumeCoordinator.swift"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

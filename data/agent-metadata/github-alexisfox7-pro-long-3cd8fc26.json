@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-alexisfox7-pro-long-3cd8fc26",
+  "links": {
+    "docs": "https://github.com/alexisfox7/PRO-LONG/blob/d87233c9128d7b9dc5d780e83b4aeb8377dd8805/README.md"
+  },
+  "repository": {
+    "databaseId": 1175482080,
+    "defaultBranch": "main",
+    "commit": "d87233c9128d7b9dc5d780e83b4aeb8377dd8805",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:43.402468+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 468,
+    "pushedAt": "2026-11-02T23:16:33Z",
+    "sampledAt": "2026-12-09T22:45:43.402468+00:00",
+    "release": null
+  }
+}

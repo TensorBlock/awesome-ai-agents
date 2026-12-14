@@ -1,0 +1,69 @@
+{
+  "id": "github-dtorreci-mas-quirebook-20828d6e",
+  "name": "dtorreci/MAS-Quirebook",
+  "description": "Sovereign Coding-Agent Governance, Handoff & FinOps Multi-Agent System on Bindu Sovereign AI Fabric v0.52.520 (re-inventing bitnash-labs/quirebook with native Claude Code + Agy/Antigravity support).",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 31
+  },
+  "links": {
+    "primary": "https://github.com/dtorreci/MAS-Quirebook",
+    "repo": "https://github.com/dtorreci/MAS-Quirebook",
+    "docs": "https://github.com/dtorreci/MAS-Quirebook/blob/84218b5bbeb27d2a8860c5d16e94829e22dfa21a/README.md"
+  },
+  "repository": {
+    "databaseId": 1490247803,
+    "defaultBranch": "main",
+    "commit": "84218b5bbeb27d2a8860c5d16e94829e22dfa21a",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:25.856116+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+support+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent support in:name,description fork:false archived:false stars:0..4"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A0..4&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T22:40:04Z",
+    "sampledAt": "2026-12-09T22:46:25.856116+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-12-09T22:40:05Z"
+    }
+  }
+}

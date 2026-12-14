@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-boundaryml-baml-c5ac0a7d",
+  "links": {
+    "docs": "https://github.com/BoundaryML/baml/blob/e12ba22064b7a5462c776d07be44369a07a34da2/README.md",
+    "homepage": "https://boundaryml.com/explore"
+  },
+  "repository": {
+    "databaseId": 701494311,
+    "defaultBranch": "canary",
+    "commit": "e12ba22064b7a5462c776d07be44369a07a34da2",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:41.101624+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9665,
+    "pushedAt": "2026-12-09T21:31:46Z",
+    "sampledAt": "2026-12-09T22:04:41.101624+00:00",
+    "release": {
+      "tagName": "baml-wrapper-0.4.2",
+      "publishedAt": "2026-12-08T15:21:43Z"
+    }
+  }
+}

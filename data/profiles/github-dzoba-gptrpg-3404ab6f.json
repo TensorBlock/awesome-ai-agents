@@ -1,0 +1,55 @@
+{
+  "id": "github-dzoba-gptrpg-3404ab6f",
+  "name": "dzoba/gptrpg",
+  "description": "A demo of an GPT-based agent existing in an RPG-like environment.",
+  "category": "Games & Simulation",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/games--simulation.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/dzoba/gptrpg",
+    "repo": "https://github.com/dzoba/gptrpg",
+    "docs": "https://github.com/dzoba/gptrpg/blob/3a2f6914daf85ea9eecb63244c4183f178f2043d/readme.md"
+  },
+  "repository": {
+    "databaseId": 628384415,
+    "defaultBranch": "main",
+    "commit": "3a2f6914daf85ea9eecb63244c4183f178f2043d",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.266048+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L5570",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 988,
+    "pushedAt": "2023-05-03T20:23:03Z",
+    "sampledAt": "2026-12-09T22:04:52.266048+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "github-cloudflare-moltworker-a6d5fc6c",
+  "name": "cloudflare/moltworker",
+  "description": "Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 50
+  },
+  "links": {
+    "primary": "https://github.com/cloudflare/moltworker",
+    "repo": "https://github.com/cloudflare/moltworker",
+    "docs": "https://github.com/cloudflare/moltworker/blob/7b00c1d7292190f2327e93bdcc7a0eabb0a26123/README.md",
+    "homepage": "https://blog.cloudflare.com/moltworker-self-hosted-ai-agent/"
+  },
+  "repository": {
+    "databaseId": 1143261428,
+    "defaultBranch": "main",
+    "commit": "7b00c1d7292190f2327e93bdcc7a0eabb0a26123",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:44.345205+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L282",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L313",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9942,
+    "pushedAt": "2026-05-09T02:37:13Z",
+    "sampledAt": "2026-12-09T22:04:44.345205+00:00",
+    "release": null
+  }
+}

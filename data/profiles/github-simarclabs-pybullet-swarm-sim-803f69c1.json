@@ -1,0 +1,63 @@
+{
+  "id": "github-simarclabs-pybullet-swarm-sim-803f69c1",
+  "name": "SimarcLabs/pybullet-swarm-sim",
+  "description": "Multi-agent drone swarm simulation framework built on PyBullet for robotics and reinforcement learning.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 78
+  },
+  "links": {
+    "primary": "https://github.com/SimarcLabs/pybullet-swarm-sim",
+    "repo": "https://github.com/SimarcLabs/pybullet-swarm-sim",
+    "docs": "https://github.com/SimarcLabs/pybullet-swarm-sim/blob/b5d1f98266c452a60c34d333b50bb45ff1e75c3c/README.md",
+    "homepage": "https://simarclabs.github.io/pybullet-swarm-sim/"
+  },
+  "repository": {
+    "databaseId": 1250289468,
+    "defaultBranch": "main",
+    "commit": "b5d1f98266c452a60c34d333b50bb45ff1e75c3c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:24.017457+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      30,
+      31,
+      197
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 29,
+    "pushedAt": "2026-09-08T17:40:45Z",
+    "sampledAt": "2026-12-09T22:48:24.017457+00:00",
+    "release": null
+  }
+}

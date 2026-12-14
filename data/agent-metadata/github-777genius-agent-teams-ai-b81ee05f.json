@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-777genius-agent-teams-ai-b81ee05f",
+  "links": {
+    "docs": "https://github.com/777genius/agent-teams-ai/blob/df0076e772593ee9dd9472542fd28103caf4b58b/README.md",
+    "homepage": "https://agentteams.live"
+  },
+  "repository": {
+    "databaseId": 1163183284,
+    "defaultBranch": "main",
+    "commit": "df0076e772593ee9dd9472542fd28103caf4b58b",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:30.450915+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L149",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L90",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "多Agent团队工作台应用"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2623,
+    "pushedAt": "2026-12-09T21:59:01Z",
+    "sampledAt": "2026-12-09T22:04:30.450915+00:00",
+    "release": {
+      "tagName": "v2.19.0",
+      "publishedAt": "2026-11-25T11:54:51Z"
+    }
+  }
+}

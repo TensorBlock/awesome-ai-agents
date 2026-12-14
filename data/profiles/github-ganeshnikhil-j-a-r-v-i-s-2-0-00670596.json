@@ -1,0 +1,60 @@
+{
+  "id": "github-ganeshnikhil-j-a-r-v-i-s-2-0-00670596",
+  "name": "ganeshnikhil/J.A.R.V.I.S.2.0",
+  "description": "Voice-command assistant for weather reports, news summaries, email, CSV analysis, and Gemini image processing.",
+  "category": "Personal Assistants",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/personal-assistants.md",
+    "line": 18
+  },
+  "links": {
+    "primary": "https://github.com/ganeshnikhil/J.A.R.V.I.S.2.0",
+    "repo": "https://github.com/ganeshnikhil/J.A.R.V.I.S.2.0",
+    "docs": "https://github.com/ganeshnikhil/J.A.R.V.I.S.2.0/blob/fec1d59e3f7fbf59b2bffdaa4a82e1b399a702b9/readme.md"
+  },
+  "repository": {
+    "databaseId": 945327334,
+    "defaultBranch": "main",
+    "commit": "fec1d59e3f7fbf59b2bffdaa4a82e1b399a702b9",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.326197+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      259
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 245,
+    "pushedAt": "2025-09-30T04:32:38Z",
+    "sampledAt": "2026-12-09T22:46:41.326197+00:00",
+    "release": null
+  }
+}

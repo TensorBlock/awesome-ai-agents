@@ -1,0 +1,64 @@
+{
+  "id": "github-dicklesworthstone-frankenterm-50547614",
+  "name": "Dicklesworthstone/frankenterm",
+  "description": "Terminal platform for observing, controlling and auditing fleets of concurrent AI coding agents, with robot mode and MCP.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 104
+  },
+  "links": {
+    "primary": "https://github.com/Dicklesworthstone/frankenterm",
+    "repo": "https://github.com/Dicklesworthstone/frankenterm",
+    "docs": "https://github.com/Dicklesworthstone/frankenterm/blob/9dc9662950f3e0b1e25bf9ff9ec5ee8770138dd1/README.md",
+    "homepage": "https://frankenterm.com"
+  },
+  "repository": {
+    "databaseId": 1137047020,
+    "defaultBranch": "main",
+    "commit": "9dc9662950f3e0b1e25bf9ff9ec5ee8770138dd1",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:21.358547+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      36
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 129,
+    "pushedAt": "2026-12-09T21:33:25Z",
+    "sampledAt": "2026-12-09T22:46:21.358547+00:00",
+    "release": {
+      "tagName": "v0.15.22-appstore.15",
+      "publishedAt": "2026-11-07T15:38:35Z"
+    }
+  }
+}

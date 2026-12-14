@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-camel-ai-agent-trust-5f113060",
+  "links": {
+    "docs": "https://github.com/camel-ai/agent-trust/blob/a3f14f0db98c21787a00552f19cd40f21bb4f04c/README.md"
+  },
+  "repository": {
+    "databaseId": 752872208,
+    "defaultBranch": "main",
+    "commit": "a3f14f0db98c21787a00552f19cd40f21bb4f04c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:03.582300+00:00",
+    "sources": [
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://www.camel-ai.org/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 121,
+    "pushedAt": "2026-07-11T21:25:33Z",
+    "sampledAt": "2026-12-09T22:46:03.582300+00:00",
+    "release": null
+  }
+}

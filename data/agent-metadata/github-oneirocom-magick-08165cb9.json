@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-oneirocom-magick-08165cb9",
+  "links": {
+    "docs": "https://github.com/Oneirocom/Magick/blob/e405937b3e28a6ff034297295e556865b9c28c27/README.md",
+    "homepage": "https://magickml.com"
+  },
+  "repository": {
+    "databaseId": 569937782,
+    "defaultBranch": "development",
+    "commit": "e405937b3e28a6ff034297295e556865b9c28c27",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:26.309052+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1947",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "可视化构建并运行Agent的环境，属平台",
+    "evidenceLines": [
+      18,
+      22
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 851,
+    "pushedAt": "2025-06-24T18:36:14Z",
+    "sampledAt": "2026-12-09T22:05:26.309052+00:00",
+    "release": {
+      "tagName": "v0.0.13-7",
+      "publishedAt": "2024-11-28T00:03:18Z"
+    }
+  }
+}

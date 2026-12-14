@@ -1,0 +1,62 @@
+{
+  "id": "github-mll-lab-nu-roboarc-05d599de",
+  "name": "mll-lab-nu/RoboARC",
+  "description": "RoboARC: topological manipulation puzzles for coding agents (benchmark tasks, simulator source, image recipe).",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 149
+  },
+  "links": {
+    "primary": "https://github.com/mll-lab-nu/RoboARC",
+    "repo": "https://github.com/mll-lab-nu/RoboARC",
+    "docs": "https://github.com/mll-lab-nu/RoboARC/blob/f74441ed963badb984ee49b5452a047dcaf8f848/README.md",
+    "homepage": "https://roboarc.embodied-first-exam.ai/"
+  },
+  "repository": {
+    "databaseId": 1426212780,
+    "defaultBranch": "main",
+    "commit": "f74441ed963badb984ee49b5452a047dcaf8f848",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:39.517527+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      60,
+      69
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-11-26T06:16:13Z",
+    "sampledAt": "2026-12-09T22:47:39.517527+00:00",
+    "release": null
+  }
+}

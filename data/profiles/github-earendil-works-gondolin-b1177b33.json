@@ -1,0 +1,64 @@
+{
+  "id": "github-earendil-works-gondolin-b1177b33",
+  "name": "earendil-works/gondolin",
+  "description": "Experimental Linux microvm setup with a TypeScript Control Plane as Agent Sandbox.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 42
+  },
+  "links": {
+    "primary": "https://github.com/earendil-works/gondolin",
+    "repo": "https://github.com/earendil-works/gondolin",
+    "docs": "https://github.com/earendil-works/gondolin/blob/dc5595166625a4114d2a0280a197770f9c5d95ec/README.md",
+    "homepage": "https://earendil-works.github.io/gondolin"
+  },
+  "repository": {
+    "databaseId": 1148838610,
+    "defaultBranch": "main",
+    "commit": "dc5595166625a4114d2a0280a197770f9c5d95ec",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.558013+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      95
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2533,
+    "pushedAt": "2026-12-09T09:42:40Z",
+    "sampledAt": "2026-12-09T22:46:26.558013+00:00",
+    "release": {
+      "tagName": "v0.14.0",
+      "publishedAt": "2026-10-22T08:02:13Z"
+    }
+  }
+}

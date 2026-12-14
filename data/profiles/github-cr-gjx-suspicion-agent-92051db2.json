@@ -1,0 +1,65 @@
+{
+  "id": "github-cr-gjx-suspicion-agent-92051db2",
+  "name": "CR-Gjx/Suspicion-Agent",
+  "description": "The implementation of \"Suspicion-Agent: Playing Imperfect Information Games with Theory of Mind Aware GPT-4\".",
+  "category": "Games & Simulation",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/games--simulation.md",
+    "line": 14
+  },
+  "links": {
+    "primary": "https://github.com/CR-Gjx/Suspicion-Agent",
+    "repo": "https://github.com/CR-Gjx/Suspicion-Agent",
+    "docs": "https://github.com/CR-Gjx/Suspicion-Agent/blob/fe67a05be18576ae9238399fc36dae09ee3373f6/README.md"
+  },
+  "repository": {
+    "databaseId": 698598590,
+    "defaultBranch": "main",
+    "commit": "fe67a05be18576ae9238399fc36dae09ee3373f6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:47.740474+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2540",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2545",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2556",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 166,
+    "pushedAt": "2023-11-08T08:02:01Z",
+    "sampledAt": "2026-12-09T22:04:47.740474+00:00",
+    "release": null
+  }
+}

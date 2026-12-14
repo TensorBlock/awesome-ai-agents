@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-laiso-ts-bench-3d06d672",
+  "links": {
+    "docs": "https://github.com/laiso/ts-bench/blob/dcf7d44fa47f05a2849090e5e16fe67e8af96eff/README.md",
+    "homepage": "https://laiso.github.io/ts-bench/"
+  },
+  "repository": {
+    "databaseId": 1006431218,
+    "defaultBranch": "main",
+    "commit": "dcf7d44fa47f05a2849090e5e16fe67e8af96eff",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.823083+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      8
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 242,
+    "pushedAt": "2026-08-14T18:45:03Z",
+    "sampledAt": "2026-12-09T22:47:18.823083+00:00",
+    "release": {
+      "tagName": "v1-final",
+      "publishedAt": "2026-04-01T12:30:18Z"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "github-gepa-ai-gepa-9beef7e5",
+  "name": "gepa-ai/gepa",
+  "description": "Framework for optimizing prompts, code and agent architectures via LLM reflection and Pareto evolutionary search, with agent adapters and a skill.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 94
+  },
+  "links": {
+    "primary": "https://github.com/gepa-ai/gepa",
+    "repo": "https://github.com/gepa-ai/gepa",
+    "docs": "https://github.com/gepa-ai/gepa/blob/a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47/README.md",
+    "homepage": "https://gepa-ai.github.io/gepa/"
+  },
+  "repository": {
+    "databaseId": 1032419366,
+    "defaultBranch": "main",
+    "commit": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.057382+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L264",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "按代码库使用的优化框架，含针对终端Agent、MCP工具描述、LangGraph的适配器；分类中无专门优化类，归框架",
+    "evidenceLines": [
+      33,
+      120,
+      142,
+      182,
+      184
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7766,
+    "pushedAt": "2026-12-09T20:28:12Z",
+    "sampledAt": "2026-12-09T22:04:59.057382+00:00",
+    "release": {
+      "tagName": "v0.1.4",
+      "publishedAt": "2026-07-15T14:50:58Z"
+    }
+  }
+}

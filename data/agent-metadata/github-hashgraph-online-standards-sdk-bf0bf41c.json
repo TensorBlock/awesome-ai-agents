@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-hashgraph-online-standards-sdk-bf0bf41c",
+  "links": {
+    "docs": "https://github.com/hashgraph-online/standards-sdk/blob/04f97c87da6061a9fb3b00e2590444d3412eff7f/README.md",
+    "homepage": "https://hol.org"
+  },
+  "repository": {
+    "databaseId": 942753326,
+    "defaultBranch": "main",
+    "commit": "04f97c87da6061a9fb3b00e2590444d3412eff7f",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:02.420889+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "标准参考实现含Agent注册/发现、UAID与a2a协议标识，属Agent互操作协议",
+    "evidenceLines": [
+      3,
+      33,
+      101
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1286,
+    "pushedAt": "2026-10-19T14:57:06Z",
+    "sampledAt": "2026-12-09T22:05:02.420889+00:00",
+    "release": {
+      "tagName": "v0.1.192",
+      "publishedAt": "2026-10-19T14:57:08Z"
+    }
+  }
+}

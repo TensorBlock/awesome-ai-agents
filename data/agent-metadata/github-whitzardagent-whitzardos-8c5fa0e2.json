@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-whitzardagent-whitzardos-8c5fa0e2",
+  "links": {
+    "docs": "https://github.com/WhitzardAgent/WhitzardOS/blob/bb6e00d02ab0fdb2259c77a42f46cd483a04e24c/README.md",
+    "homepage": "https://qitor.mintlify.app/tutorials"
+  },
+  "repository": {
+    "databaseId": 1154639852,
+    "defaultBranch": "master",
+    "commit": "bb6e00d02ab0fdb2259c77a42f46cd483a04e24c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:54.510351+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      11,
+      15,
+      25,
+      31
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 48,
+    "pushedAt": "2026-11-21T04:55:19Z",
+    "sampledAt": "2026-12-09T22:48:54.510351+00:00",
+    "release": {
+      "tagName": "v0.8.0",
+      "publishedAt": "2026-06-18T04:35:31Z"
+    }
+  }
+}

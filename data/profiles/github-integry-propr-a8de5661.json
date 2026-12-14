@@ -1,0 +1,67 @@
+{
+  "id": "github-integry-propr-a8de5661",
+  "name": "integry/propr",
+  "description": "Self-hosted GitHub orchestration where labeled issues trigger coding agents in isolated workspaces that return pull requests.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 161
+  },
+  "links": {
+    "primary": "https://github.com/integry/propr",
+    "repo": "https://github.com/integry/propr",
+    "docs": "https://github.com/integry/propr/blob/f0f06c0f35961f0dd00f21f2b7607553c6768576/README.md",
+    "homepage": "https://propr.dev"
+  },
+  "repository": {
+    "databaseId": 989037215,
+    "defaultBranch": "main",
+    "commit": "f0f06c0f35961f0dd00f21f2b7607553c6768576",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:57.888721+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      8,
+      161,
+      255
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 52,
+    "pushedAt": "2026-12-09T22:37:43Z",
+    "sampledAt": "2026-12-09T22:46:57.888721+00:00",
+    "release": {
+      "tagName": "v0.9.4",
+      "publishedAt": "2026-12-02T00:43:33Z"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "github-yuyaoge-doc2harness-5c178992",
+  "name": "YuyaoGe/doc2harness",
+  "description": "Official Code for the paper \"Doc2Harness: Benchmarking LLMs on Long-Horizon Harness Engineering of Coding Agents \".",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 262
+  },
+  "links": {
+    "primary": "https://github.com/YuyaoGe/doc2harness",
+    "repo": "https://github.com/YuyaoGe/doc2harness",
+    "docs": "https://github.com/YuyaoGe/doc2harness/blob/9acca99332564b8e011dbe8b99ccfdd4dcf4415a/README.md",
+    "homepage": "https://geyuyao.com/doc2harness/"
+  },
+  "repository": {
+    "databaseId": 1414201248,
+    "defaultBranch": "main",
+    "commit": "9acca99332564b8e011dbe8b99ccfdd4dcf4415a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:49:02.641902+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      30
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 117,
+    "pushedAt": "2026-10-27T04:05:54Z",
+    "sampledAt": "2026-12-09T22:49:02.641902+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-omnigent-ai-omnigent-c5334763",
+  "links": {
+    "docs": "https://github.com/omnigent-ai/omnigent/blob/d92218117c4dc87a75610261cad8df1a5b48c57a/README.md",
+    "homepage": "https://omnigent.ai"
+  },
+  "repository": {
+    "databaseId": 1266212515,
+    "defaultBranch": "main",
+    "commit": "d92218117c4dc87a75610261cad8df1a5b48c57a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:26.308326+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L58",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L135",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "跨harness会话管理与多端协作应用"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11734,
+    "pushedAt": "2026-12-09T22:03:25Z",
+    "sampledAt": "2026-12-09T22:05:26.308326+00:00",
+    "release": {
+      "tagName": "v0.24.0",
+      "publishedAt": "2026-12-01T22:09:22Z"
+    }
+  }
+}

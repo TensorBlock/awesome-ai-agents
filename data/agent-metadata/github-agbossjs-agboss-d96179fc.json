@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agbossjs-agboss-d96179fc",
+  "links": {
+    "docs": "https://github.com/agbossjs/agboss/blob/e5362a1e54a26f5aef5802ffd6579118bb001fd2/README.md",
+    "homepage": "https://agboss.dev"
+  },
+  "repository": {
+    "databaseId": 1384752638,
+    "defaultBranch": "main",
+    "commit": "e5362a1e54a26f5aef5802ffd6579118bb001fd2",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:29.817037+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-12-09T16:03:22Z",
+    "sampledAt": "2026-12-09T22:04:29.817037+00:00",
+    "release": {
+      "tagName": "v0.1.1",
+      "publishedAt": "2026-12-03T09:42:37Z"
+    }
+  }
+}

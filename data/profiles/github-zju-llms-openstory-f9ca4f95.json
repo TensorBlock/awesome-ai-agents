@@ -1,0 +1,66 @@
+{
+  "id": "github-zju-llms-openstory-f9ca4f95",
+  "name": "ZJU-LLMs/OpenStory",
+  "description": "An LLM-powered multi-agent framework for simulating interactive, evolving story worlds.",
+  "category": "Games & Simulation",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/games--simulation.md",
+    "line": 31
+  },
+  "links": {
+    "primary": "https://github.com/ZJU-LLMs/OpenStory",
+    "repo": "https://github.com/ZJU-LLMs/OpenStory",
+    "docs": "https://github.com/ZJU-LLMs/OpenStory/blob/3e4857a07ec141a9ed6d3be586dd5d3c573ae389/README.md"
+  },
+  "repository": {
+    "databaseId": 1197966970,
+    "defaultBranch": "main",
+    "commit": "3e4857a07ec141a9ed6d3be586dd5d3c573ae389",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:49:04.800331+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      15,
+      18,
+      21,
+      42
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 449,
+    "pushedAt": "2026-08-19T04:52:05Z",
+    "sampledAt": "2026-12-09T22:49:04.800331+00:00",
+    "release": {
+      "tagName": "launcher-v1.0.0",
+      "publishedAt": "2026-05-23T16:45:03Z"
+    }
+  }
+}

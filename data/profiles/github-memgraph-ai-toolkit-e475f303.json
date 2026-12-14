@@ -1,0 +1,65 @@
+{
+  "id": "github-memgraph-ai-toolkit-e475f303",
+  "name": "memgraph/ai-toolkit",
+  "description": "Open-source tools for AI on Memgraph: persistent agent memory, knowledge graphs, GraphRAG, and integrations for LangChain, LightRAG, and MCP.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 104
+  },
+  "links": {
+    "primary": "https://github.com/memgraph/ai-toolkit",
+    "repo": "https://github.com/memgraph/ai-toolkit",
+    "docs": "https://github.com/memgraph/ai-toolkit/blob/2a5c923503a508f5eba264967f9a7e39844909ab/README.md"
+  },
+  "repository": {
+    "databaseId": 958502163,
+    "defaultBranch": "main",
+    "commit": "2a5c923503a508f5eba264967f9a7e39844909ab",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:35.578918+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 121,
+    "pushedAt": "2026-12-09T12:47:55Z",
+    "sampledAt": "2026-12-09T22:47:35.578918+00:00",
+    "release": {
+      "tagName": "v0.2.6",
+      "publishedAt": "2026-10-29T16:17:13Z"
+    }
+  }
+}

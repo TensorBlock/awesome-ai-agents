@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-pullrun-pullrun-006af6ec",
+  "links": {
+    "docs": "https://github.com/pullrun/pullrun/blob/a7406348527b62b24d7c45a0d98a0970ac2be5aa/README.md",
+    "homepage": "https://pullrun.dev"
+  },
+  "repository": {
+    "databaseId": 1266760430,
+    "defaultBranch": "main",
+    "commit": "a7406348527b62b24d7c45a0d98a0970ac2be5aa",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:05.498158+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      9,
+      11,
+      46
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 138,
+    "pushedAt": "2026-12-05T23:03:50Z",
+    "sampledAt": "2026-12-09T22:48:05.498158+00:00",
+    "release": {
+      "tagName": "v0.11.5",
+      "publishedAt": "2026-12-02T11:37:22Z"
+    }
+  }
+}

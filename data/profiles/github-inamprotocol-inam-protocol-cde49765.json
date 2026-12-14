@@ -1,0 +1,59 @@
+{
+  "id": "github-inamprotocol-inam-protocol-cde49765",
+  "name": "inamprotocol/inam-protocol",
+  "description": "Pre-payment check for x402 that looks up a payee's wallet, registry identity and domain age, then returns a verdict.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 28
+  },
+  "links": {
+    "primary": "https://github.com/inamprotocol/inam-protocol",
+    "repo": "https://github.com/inamprotocol/inam-protocol",
+    "docs": "https://github.com/inamprotocol/inam-protocol/blob/4c30ee8f279041aa2c0e3c8f676860efb0477762/README.md",
+    "homepage": "https://inamprotocol.org"
+  },
+  "repository": {
+    "databaseId": 1342581345,
+    "defaultBranch": "main",
+    "commit": "4c30ee8f279041aa2c0e3c8f676860efb0477762",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:05.980614+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-12-06T20:24:24Z",
+    "sampledAt": "2026-12-09T22:05:05.980614+00:00",
+    "release": {
+      "tagName": "v0.39.0",
+      "publishedAt": "2026-10-08T17:56:21Z"
+    }
+  }
+}

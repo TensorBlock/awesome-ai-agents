@@ -1,0 +1,79 @@
+{
+  "id": "github-11cafe-local-manus-017dedce",
+  "name": "11cafe/local-manus",
+  "description": "Local desktop marketing assistant with multi-provider model access, tool execution, and MCP integrations.",
+  "category": "Marketing & Sales",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/marketing--sales.md",
+    "line": 30
+  },
+  "links": {
+    "primary": "https://github.com/11cafe/local-manus",
+    "repo": "https://github.com/11cafe/local-manus",
+    "docs": "https://github.com/11cafe/local-manus/blob/ad603b2d1464159a6499b87677fa3a7cadd842ea/README.md"
+  },
+  "repository": {
+    "databaseId": 962010672,
+    "defaultBranch": "main",
+    "commit": "ad603b2d1464159a6499b87677fa3a7cadd842ea",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.541394+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "marketing"
+        ],
+        "url": "https://github.com/search?q=%22marketing%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"marketing\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:45.190864+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:44:31.091854+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Local desktop marketing assistant with multi-provider model access, tool execution, and MCP integrations.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/11cafe/local-manus/blob/ad603b2d1464159a6499b87677fa3a7cadd842ea/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "server/localmanus/routers/agent.py",
+        "blobSha": "a566b1834d54118af70061244e7cb19139c1015e",
+        "lines": [
+          255,
+          349
+        ],
+        "url": "https://github.com/11cafe/local-manus/blob/ad603b2d1464159a6499b87677fa3a7cadd842ea/server/localmanus/routers/agent.py"
+      }
+    ],
+    "verificationIndex": 1
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

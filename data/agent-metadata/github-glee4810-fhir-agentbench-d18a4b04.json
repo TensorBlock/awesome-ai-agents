@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-glee4810-fhir-agentbench-d18a4b04",
+  "links": {
+    "docs": "https://github.com/glee4810/FHIR-AgentBench/blob/bbb42909a5a7eb907d1cd91f72a560729e7037ea/README.md",
+    "homepage": "https://arxiv.org/abs/2509.19319"
+  },
+  "repository": {
+    "databaseId": 1055315844,
+    "defaultBranch": "master",
+    "commit": "bbb42909a5a7eb907d1cd91f72a560729e7037ea",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.700303+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L412",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "CC-BY-4.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 33,
+    "pushedAt": "2025-12-15T23:10:08Z",
+    "sampledAt": "2026-12-09T22:04:59.700303+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2025-10-01T16:06:02Z"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-damankaur-dev-openlaw-mcp-42590416",
+  "name": "damankaur-dev/openlaw-mcp",
+  "description": "Opensource mcp server for legal AI agents.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 60
+  },
+  "links": {
+    "primary": "https://github.com/damankaur-dev/openlaw-mcp",
+    "repo": "https://github.com/damankaur-dev/openlaw-mcp",
+    "docs": "https://github.com/damankaur-dev/openlaw-mcp/blob/75df519fa4ad3992f2a2cd70d2a38637b52e279d/README.md"
+  },
+  "repository": {
+    "databaseId": 1243768020,
+    "defaultBranch": "main",
+    "commit": "75df519fa4ad3992f2a2cd70d2a38637b52e279d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:15.300450+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-05-28T07:20:58Z",
+    "sampledAt": "2026-12-09T22:46:15.300450+00:00",
+    "release": null
+  }
+}

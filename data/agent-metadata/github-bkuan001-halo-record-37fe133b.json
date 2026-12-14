@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bkuan001-halo-record-37fe133b",
+  "links": {
+    "docs": "https://github.com/bkuan001/halo-record/blob/2b3b355f03a37e3e55697dde7b59a20a84428016/README.md",
+    "homepage": "https://pypi.org/project/halo-record/"
+  },
+  "repository": {
+    "databaseId": 1266640182,
+    "defaultBranch": "main",
+    "commit": "2b3b355f03a37e3e55697dde7b59a20a84428016",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:40.730164+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 86,
+    "pushedAt": "2026-11-01T01:49:39Z",
+    "sampledAt": "2026-12-09T22:04:40.730164+00:00",
+    "release": {
+      "tagName": "v0.2.47",
+      "publishedAt": "2026-11-01T00:14:06Z"
+    }
+  }
+}

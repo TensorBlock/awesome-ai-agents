@@ -1,0 +1,62 @@
+{
+  "id": "github-shhivv-biome-s1-73c820f8",
+  "name": "shhivv/biome-s1",
+  "description": "Biome-S1: a A family of tiny System-1 executors for computer-use agents.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 154
+  },
+  "links": {
+    "primary": "https://github.com/shhivv/biome-s1",
+    "repo": "https://github.com/shhivv/biome-s1",
+    "docs": "https://github.com/shhivv/biome-s1/blob/84fdd19c487658a59805531fa306fa40e8f72555/README.md"
+  },
+  "repository": {
+    "databaseId": 1389582324,
+    "defaultBranch": "main",
+    "commit": "84fdd19c487658a59805531fa306fa40e8f72555",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:21.687414+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      9,
+      65
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 188,
+    "pushedAt": "2026-10-08T05:37:00Z",
+    "sampledAt": "2026-12-09T22:48:21.687414+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-free2107-ai-legal-agent-team-fed6c5af",
+  "links": {
+    "docs": "https://github.com/free2107/ai-legal-agent-team/blob/58aa953158583de69f25c64b83b2f700cdc20a62/README.md"
+  },
+  "repository": {
+    "databaseId": 907375141,
+    "defaultBranch": "main",
+    "commit": "58aa953158583de69f25c64b83b2f700cdc20a62",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:36.910243+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "README documents Streamlit installation and launch plus specialist roles. The legal researcher is configured with DuckDuckGo tools and document knowledge; the team lead receives the specialist team and the application invokes it on the user's document query. This is a tool-using legal workflow, beyond plain document retrieval.",
+    "evidenceLines": [
+      3,
+      14
+    ],
+    "reviewedAt": "2026-12-10T01:19:22.991023+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3,
+          15,
+          17,
+          21,
+          23,
+          48,
+          57
+        ],
+        "url": "https://github.com/free2107/ai-legal-agent-team/blob/58aa953158583de69f25c64b83b2f700cdc20a62/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "legal_agent_team.py",
+        "blobSha": "9677aa611371b7477663fe71f170bdb9c029fa8a",
+        "lines": [
+          265,
+          269,
+          270,
+          271,
+          335,
+          339,
+          461
+        ],
+        "url": "https://github.com/free2107/ai-legal-agent-team/blob/58aa953158583de69f25c64b83b2f700cdc20a62/legal_agent_team.py"
+      }
+    ],
+    "verificationIndex": 2124
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2024-12-16T02:17:26Z",
+    "sampledAt": "2026-12-09T22:46:36.910243+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "github-safo-lab-metaagent-46394d8e",
+  "name": "SaFo-Lab/MetaAgent",
+  "description": "Framework that generates a finite-state-machine-based multi-agent system from a task description, with tool use and state traceback.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 72
+  },
+  "links": {
+    "primary": "https://github.com/SaFo-Lab/MetaAgent",
+    "repo": "https://github.com/SaFo-Lab/MetaAgent",
+    "docs": "https://github.com/SaFo-Lab/MetaAgent/blob/597469fc7d296d95da41196c0f5a663c6a77982e/README.md"
+  },
+  "repository": {
+    "databaseId": 872106533,
+    "defaultBranch": "main",
+    "commit": "597469fc7d296d95da41196c0f5a663c6a77982e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.660215+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L206",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "自动构建多Agent系统的框架，支持工具使用",
+    "evidenceLines": [
+      14,
+      17,
+      20,
+      29,
+      30
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 57,
+    "pushedAt": "2025-12-02T18:15:20Z",
+    "sampledAt": "2026-12-09T22:05:39.660215+00:00",
+    "release": null
+  }
+}

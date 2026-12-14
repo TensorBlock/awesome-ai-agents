@@ -1,0 +1,64 @@
+{
+  "id": "github-epicstaff-epicstaff-18027d2c",
+  "name": "EpicStaff/EpicStaff",
+  "description": "Source-available, self-hosted platform for building AI agent flows - visual editor over a Django backend.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 116
+  },
+  "links": {
+    "primary": "https://github.com/EpicStaff/EpicStaff",
+    "repo": "https://github.com/EpicStaff/EpicStaff",
+    "docs": "https://github.com/EpicStaff/EpicStaff/blob/68d4ef3ebb8947f0d0147a78f8d52b57f47d6a5a/README.md",
+    "homepage": "https://www.epicstaff.com/"
+  },
+  "repository": {
+    "databaseId": 951893417,
+    "defaultBranch": "main",
+    "commit": "68d4ef3ebb8947f0d0147a78f8d52b57f47d6a5a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.659720+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      31
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 512,
+    "pushedAt": "2026-12-09T17:39:02Z",
+    "sampledAt": "2026-12-09T22:46:29.659720+00:00",
+    "release": {
+      "tagName": "v1.7.0",
+      "publishedAt": "2026-12-09T17:03:08Z"
+    }
+  }
+}

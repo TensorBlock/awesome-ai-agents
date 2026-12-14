@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ailab-cvc-gpt4tools-daa45c3e",
+  "links": {
+    "docs": "https://github.com/AILab-CVC/GPT4Tools/blob/643faa8e5036310a9ec60ae1840818b6b5d4e4af/README.md",
+    "homepage": "http://gpt4tools.github.io"
+  },
+  "repository": {
+    "databaseId": 631607568,
+    "defaultBranch": "master",
+    "commit": "643faa8e5036310a9ec60ae1840818b6b5d4e4af",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:32.969835+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L155",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "有自动决策并调用视觉工具的实际系统与demo，不只是模型或数据集。",
+    "evidenceLines": [
+      6,
+      8,
+      10,
+      58
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 772,
+    "pushedAt": "2023-12-19T01:55:15Z",
+    "sampledAt": "2026-12-09T22:04:32.969835+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-makifbaysal-tasktrooper-75f63d52",
+  "links": {
+    "docs": "https://github.com/makifbaysal/tasktrooper/blob/de3837163169560714940273afed3624895b5b55/README.md",
+    "homepage": "https://tasktrooper.ai"
+  },
+  "repository": {
+    "databaseId": 1369904743,
+    "defaultBranch": "main",
+    "commit": "de3837163169560714940273afed3624895b5b55",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:29.329359+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      22,
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 126,
+    "pushedAt": "2026-12-02T11:34:43Z",
+    "sampledAt": "2026-12-09T22:47:29.329359+00:00",
+    "release": {
+      "tagName": "v0.3.23",
+      "publishedAt": "2026-12-02T11:12:45Z"
+    }
+  }
+}

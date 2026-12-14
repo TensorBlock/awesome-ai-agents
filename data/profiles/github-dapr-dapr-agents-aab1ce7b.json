@@ -1,0 +1,64 @@
+{
+  "id": "github-dapr-dapr-agents-aab1ce7b",
+  "name": "dapr/dapr-agents",
+  "description": "Build durable, autonomous, resilient and observable AI agents with built-in workflow orchestration, security, statefulness and telemetry.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 68
+  },
+  "links": {
+    "primary": "https://github.com/dapr/dapr-agents",
+    "repo": "https://github.com/dapr/dapr-agents",
+    "docs": "https://github.com/dapr/dapr-agents/blob/5183be764b9cbb5d880656a863ea80f15ed10903/README.md",
+    "homepage": "https://docs.dapr.io/developing-applications/dapr-agents/"
+  },
+  "repository": {
+    "databaseId": 911324695,
+    "defaultBranch": "main",
+    "commit": "5183be764b9cbb5d880656a863ea80f15ed10903",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:15.804797+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 783,
+    "pushedAt": "2026-12-09T22:42:30Z",
+    "sampledAt": "2026-12-09T22:46:15.804797+00:00",
+    "release": {
+      "tagName": "v1.2.0",
+      "publishedAt": "2026-12-04T23:10:22Z"
+    }
+  }
+}

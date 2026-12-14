@@ -1,0 +1,64 @@
+{
+  "id": "github-boxd-sh-self-host-52994916",
+  "name": "boxd-sh/self-host",
+  "description": "Installer that sets up a self-hosted boxd cluster of isolated machines for agents on GCP, AWS or existing servers.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/boxd-sh/self-host",
+    "repo": "https://github.com/boxd-sh/self-host",
+    "docs": "https://github.com/boxd-sh/self-host/blob/c68c528f69cb3044c68f2936660c1e9efd2d2138/README.md",
+    "homepage": "https://boxd.sh"
+  },
+  "repository": {
+    "databaseId": 1428955400,
+    "defaultBranch": "main",
+    "commit": "c68c528f69cb3044c68f2936660c1e9efd2d2138",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:00.284411+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 191,
+    "pushedAt": "2026-12-02T14:14:52Z",
+    "sampledAt": "2026-12-09T22:46:00.284411+00:00",
+    "release": {
+      "tagName": "v2026.11.23",
+      "publishedAt": "2026-11-23T10:08:37Z"
+    }
+  }
+}

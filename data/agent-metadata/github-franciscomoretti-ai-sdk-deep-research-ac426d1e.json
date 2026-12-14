@@ -1,0 +1,99 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-franciscomoretti-ai-sdk-deep-research-ac426d1e",
+  "links": {
+    "docs": "https://github.com/FranciscoMoretti/ai-sdk-deep-research/blob/0dd79fe6bb0976b85a2bb27c8edaef8a216b974f/README.md"
+  },
+  "repository": {
+    "databaseId": 1032446492,
+    "defaultBranch": "main",
+    "commit": "0dd79fe6bb0976b85a2bb27c8edaef8a216b974f",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:36.908235+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "README documents a pnpm-launched Next.js research app. Inspected the pinned deep-researcher implementation beyond the chat route: research agents obtain configured tools, the supervisor repeatedly selects and executes research units, and the workflow generates a final report. It is a usable focused research reference implementation.",
+    "evidenceLines": [
+      5,
+      12
+    ],
+    "reviewedAt": "2026-12-10T01:19:22.991023+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          5,
+          12,
+          13,
+          49,
+          50,
+          73
+        ],
+        "url": "https://github.com/FranciscoMoretti/ai-sdk-deep-research/blob/0dd79fe6bb0976b85a2bb27c8edaef8a216b974f/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "app/api/chat/route.ts",
+        "blobSha": "aaac7e9dda4b6359fa9e583cb2fd3b1916a205ef",
+        "lines": [
+          89,
+          93,
+          98,
+          99,
+          108,
+          109
+        ],
+        "url": "https://github.com/FranciscoMoretti/ai-sdk-deep-research/blob/0dd79fe6bb0976b85a2bb27c8edaef8a216b974f/app/api/chat/route.ts"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "lib/ai/tools/deep-research/deep-researcher.ts",
+        "blobSha": "24d4b5b244051f60c6432a35d6d1b14c0342bcb3",
+        "lines": [
+          258,
+          290,
+          293,
+          516,
+          528,
+          630,
+          835,
+          863
+        ],
+        "url": "https://github.com/FranciscoMoretti/ai-sdk-deep-research/blob/0dd79fe6bb0976b85a2bb27c8edaef8a216b974f/lib/ai/tools/deep-research/deep-researcher.ts"
+      }
+    ],
+    "verificationIndex": 2120
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 115,
+    "pushedAt": "2025-08-18T14:51:55Z",
+    "sampledAt": "2026-12-09T22:46:36.908235+00:00",
+    "release": null
+  }
+}

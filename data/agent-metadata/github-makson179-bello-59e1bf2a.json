@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-makson179-bello-59e1bf2a",
+  "links": {
+    "docs": "https://github.com/Makson179/Bello/blob/d922023fdc90dfb220592e78dddf1adad5bb81a0/README.md"
+  },
+  "repository": {
+    "databaseId": 1248263545,
+    "defaultBranch": "main",
+    "commit": "d922023fdc90dfb220592e78dddf1adad5bb81a0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.141262+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L194",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 452,
+    "pushedAt": "2026-12-08T00:34:07Z",
+    "sampledAt": "2026-12-09T22:05:16.141262+00:00",
+    "release": {
+      "tagName": "v0.8.1",
+      "publishedAt": "2026-11-06T04:29:49Z"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "github-bayu-siddhi-graph-rag-arangodb-9a3286a2",
+  "name": "bayu-siddhi/graph-rag-arangodb",
+  "description": "Indonesian IT-law assistant using a ReAct agent, ArangoDB graph retrieval, and structured tools.",
+  "category": "Legal & Compliance",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/legal--compliance.md",
+    "line": 36
+  },
+  "links": {
+    "primary": "https://github.com/bayu-siddhi/graph-rag-arangodb",
+    "repo": "https://github.com/bayu-siddhi/graph-rag-arangodb",
+    "docs": "https://github.com/bayu-siddhi/graph-rag-arangodb/blob/2f919cb9cafcc0aafead5b24ad6d80f38ce34897/README.md"
+  },
+  "repository": {
+    "databaseId": 943276627,
+    "defaultBranch": "main",
+    "commit": "2f919cb9cafcc0aafead5b24ad6d80f38ce34897",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:56.499655+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "law"
+        ],
+        "url": "https://github.com/search?q=%22law%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"law\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:20.787600+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:44:31.097826+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Indonesian IT-law assistant using a ReAct agent, ArangoDB graph retrieval, and structured tools.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          2
+        ],
+        "url": "https://github.com/bayu-siddhi/graph-rag-arangodb/blob/2f919cb9cafcc0aafead5b24ad6d80f38ce34897/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "requirements.txt",
+        "blobSha": "9a47963536ef41935a551156f72f451ee0f14071",
+        "lines": [
+          14
+        ],
+        "url": "https://github.com/bayu-siddhi/graph-rag-arangodb/blob/2f919cb9cafcc0aafead5b24ad6d80f38ce34897/requirements.txt"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/graph_rag/agent.py",
+        "blobSha": "e9494e1003bae69d9b0a9f8ad8d04a1c844a7e96",
+        "lines": [
+          57,
+          9
+        ],
+        "url": "https://github.com/bayu-siddhi/graph-rag-arangodb/blob/2f919cb9cafcc0aafead5b24ad6d80f38ce34897/src/graph_rag/agent.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/graph_rag/tools.py",
+        "blobSha": "bd9c5909f3c984e12a98e65f54156ce6ee481d6a",
+        "lines": [
+          27,
+          111
+        ],
+        "url": "https://github.com/bayu-siddhi/graph-rag-arangodb/blob/2f919cb9cafcc0aafead5b24ad6d80f38ce34897/src/graph_rag/tools.py"
+      }
+    ],
+    "verificationIndex": 90
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

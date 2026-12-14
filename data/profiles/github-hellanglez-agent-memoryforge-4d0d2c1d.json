@@ -1,0 +1,118 @@
+{
+  "id": "github-hellanglez-agent-memoryforge-4d0d2c1d",
+  "name": "hellangleZ/Agent-MemoryForge",
+  "description": "Memory service and Python SDK for Agent context retrieval, scoped memory writes and conversation checkpoints.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 80
+  },
+  "links": {
+    "primary": "https://github.com/hellangleZ/Agent-MemoryForge",
+    "repo": "https://github.com/hellangleZ/Agent-MemoryForge",
+    "docs": "https://github.com/hellangleZ/Agent-MemoryForge/blob/a582a70394138acc4a19e642ed8c070faf1bfb2e/README.md"
+  },
+  "repository": {
+    "databaseId": 1015573609,
+    "defaultBranch": "main",
+    "commit": "a582a70394138acc4a19e642ed8c070faf1bfb2e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:49.912179+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "README explicitly supplies external Agent memory APIs and an SDK integration example rather than a standalone generic vector store or only an MCP server. Inspected the pinned SDK: tenant/workspace-scoped API payloads, context assembly from memory_read, and store_stm via memory_write. Keep the memory-infrastructure classification and narrow the description to inspected SDK capabilities; the deterministic example is not treated as an actual model runtime test.",
+    "evidenceLines": [
+      3,
+      5,
+      281,
+      357
+    ],
+    "reviewedAt": "2026-12-10T01:22:06.862627+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3,
+          5,
+          6,
+          7,
+          20,
+          72,
+          81,
+          489,
+          809
+        ],
+        "url": "https://github.com/hellangleZ/Agent-MemoryForge/blob/a582a70394138acc4a19e642ed8c070faf1bfb2e/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent_memory_lib/client.py",
+        "blobSha": "8b231dcda76de612362b9902a6470683385cae50",
+        "lines": [
+          384,
+          385,
+          388,
+          389,
+          450,
+          503,
+          504,
+          505,
+          702,
+          705,
+          706,
+          707
+        ],
+        "url": "https://github.com/hellangleZ/Agent-MemoryForge/blob/a582a70394138acc4a19e642ed8c070faf1bfb2e/agent_memory_lib/client.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "examples/langchain_memory_layer_agent.py",
+        "blobSha": "f94ec1e55a63a8e8fa035709b189703e9ea7ed58",
+        "lines": [
+          5,
+          6,
+          9,
+          10,
+          11,
+          178,
+          179
+        ],
+        "url": "https://github.com/hellangleZ/Agent-MemoryForge/blob/a582a70394138acc4a19e642ed8c070faf1bfb2e/examples/langchain_memory_layer_agent.py"
+      }
+    ],
+    "verificationIndex": 2144
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 178,
+    "pushedAt": "2026-09-29T01:14:56Z",
+    "sampledAt": "2026-12-09T22:46:49.912179+00:00",
+    "release": null
+  }
+}

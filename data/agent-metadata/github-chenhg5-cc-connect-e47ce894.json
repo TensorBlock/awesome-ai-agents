@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-chenhg5-cc-connect-e47ce894",
+  "links": {
+    "docs": "https://github.com/chenhg5/cc-connect/blob/52ebf906fe5b923f7161250d6f38729ab5b93e0f/README.md"
+  },
+  "repository": {
+    "databaseId": 1168978399,
+    "defaultBranch": "main",
+    "commit": "52ebf906fe5b923f7161250d6f38729ab5b93e0f",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:07.015730+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      118
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 16618,
+    "pushedAt": "2026-12-08T02:18:28Z",
+    "sampledAt": "2026-12-09T22:46:07.015730+00:00",
+    "release": {
+      "tagName": "v1.5.5",
+      "publishedAt": "2026-12-04T10:39:00Z"
+    }
+  }
+}

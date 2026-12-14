@@ -1,0 +1,70 @@
+{
+  "id": "github-charlie85270-dorothy-98ce11db",
+  "name": "Charlie85270/Dorothy",
+  "description": "Dorothy, the wife your AI agents needs.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 79
+  },
+  "links": {
+    "primary": "https://github.com/Charlie85270/Dorothy",
+    "repo": "https://github.com/Charlie85270/Dorothy",
+    "docs": "https://github.com/Charlie85270/Dorothy/blob/787568d5bba83b8ef35baa9ac29912d8eecc44cf/README.md",
+    "homepage": "https://dorothyai.app"
+  },
+  "repository": {
+    "databaseId": 1141019362,
+    "defaultBranch": "main",
+    "commit": "787568d5bba83b8ef35baa9ac29912d8eecc44cf",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:44.525126+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L134",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L94",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编排多agent的桌面应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 359,
+    "pushedAt": "2026-10-23T18:29:03Z",
+    "sampledAt": "2026-12-09T22:04:44.525126+00:00",
+    "release": {
+      "tagName": "1.2.10",
+      "publishedAt": "2026-10-23T18:29:03Z"
+    }
+  }
+}

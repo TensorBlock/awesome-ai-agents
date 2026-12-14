@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agentes-chat-agentes-chat-0d55c9b9",
+  "links": {
+    "docs": "https://github.com/agentes-chat/agentes-chat/blob/fe9583a4278ee50a6ed331fe7b63647a0de0a734/README.md",
+    "homepage": "https://agentes.chat"
+  },
+  "repository": {
+    "databaseId": 1450794567,
+    "defaultBranch": "main",
+    "commit": "fe9583a4278ee50a6ed331fe7b63647a0de0a734",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.977231+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2277,
+    "pushedAt": "2026-12-09T22:39:31Z",
+    "sampledAt": "2026-12-09T22:45:35.977231+00:00",
+    "release": {
+      "tagName": "desktop-v0.9.11",
+      "publishedAt": "2026-12-09T07:18:12Z"
+    }
+  }
+}

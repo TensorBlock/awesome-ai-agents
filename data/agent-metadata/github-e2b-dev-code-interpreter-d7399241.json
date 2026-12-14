@@ -1,0 +1,73 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-e2b-dev-code-interpreter-d7399241",
+  "links": {
+    "docs": "https://github.com/e2b-dev/code-interpreter/blob/88ee36e7550d29078e472808f9730ad9fec1a8f2/README.md"
+  },
+  "repository": {
+    "databaseId": 770633006,
+    "defaultBranch": "main",
+    "commit": "88ee36e7550d29078e472808f9730ad9fec1a8f2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.197076+00:00",
+    "sources": [
+      {
+        "type": "project-homepage",
+        "repository": "Project homepages",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "E2B"
+        ],
+        "url": "https://e2b.dev/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T01:11:33.595022+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: SDKs and isolated execution runtimes for running agent-generated Python and JavaScript code. README installation and SDK runCode examples now cited explicitly.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          26,
+          34,
+          39,
+          56,
+          57
+        ],
+        "url": "https://github.com/e2b-dev/code-interpreter/blob/88ee36e7550d29078e472808f9730ad9fec1a8f2/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "template/server/main.py",
+        "blobSha": "a8d43b7430694b19a54c60663cfa3b805e9f392a",
+        "lines": [
+          82,
+          124,
+          133
+        ],
+        "url": "https://github.com/e2b-dev/code-interpreter/blob/88ee36e7550d29078e472808f9730ad9fec1a8f2/template/server/main.py"
+      }
+    ],
+    "verificationIndex": 212
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

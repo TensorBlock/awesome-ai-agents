@@ -1,0 +1,62 @@
+{
+  "id": "github-nvidia-ai-blueprints-quantitative-signal-discovery-agent-575bc2c8",
+  "name": "NVIDIA-AI-Blueprints/quantitative-signal-discovery-agent",
+  "description": "Signal discovery workflow using NeMo Agent Toolkit where LLM agents generate, code and evaluate alpha signals in a closed loop.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 40
+  },
+  "links": {
+    "primary": "https://github.com/NVIDIA-AI-Blueprints/quantitative-signal-discovery-agent",
+    "repo": "https://github.com/NVIDIA-AI-Blueprints/quantitative-signal-discovery-agent",
+    "docs": "https://github.com/NVIDIA-AI-Blueprints/quantitative-signal-discovery-agent/blob/9a89d24c510bd3a93945ef5f7ea9d260bc16e577/README.md"
+  },
+  "repository": {
+    "databaseId": 1113913708,
+    "defaultBranch": "main",
+    "commit": "9a89d24c510bd3a93945ef5f7ea9d260bc16e577",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:27.589810+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L339",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Signal Agent与Code Agent闭环生成并评估信号，有命令行运行入口",
+    "evidenceLines": [
+      3,
+      13,
+      134,
+      135
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 121,
+    "pushedAt": "2026-11-12T03:45:15Z",
+    "sampledAt": "2026-12-09T22:05:27.589810+00:00",
+    "release": null
+  }
+}

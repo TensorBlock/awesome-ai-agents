@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ichikuruma22-star-agent-hub-154c1a09",
+  "links": {
+    "docs": "https://github.com/ichikuruma22-star/agent-hub/blob/b185d825cb8aa57eee4e598acc197d7aa67fc06d/README.md",
+    "homepage": "https://ichikuruma22-star.github.io/agent-hub/"
+  },
+  "repository": {
+    "databaseId": 1472760710,
+    "defaultBranch": "main",
+    "commit": "b185d825cb8aa57eee4e598acc197d7aa67fc06d",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:04.386475+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "本地桌面聊天室与工程控制面"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 164,
+    "pushedAt": "2026-12-07T18:58:25Z",
+    "sampledAt": "2026-12-09T22:05:04.386475+00:00",
+    "release": {
+      "tagName": "v3.5.0",
+      "publishedAt": "2026-12-07T18:52:07Z"
+    }
+  }
+}

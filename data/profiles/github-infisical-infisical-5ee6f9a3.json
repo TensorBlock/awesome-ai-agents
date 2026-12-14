@@ -1,0 +1,129 @@
+{
+  "id": "github-infisical-infisical-5ee6f9a3",
+  "name": "Infisical/infisical",
+  "description": "Infisical Agent Vault brokers Agent-initiated API and MCP requests through a credential proxy, providing access-bundle-scoped services, time-bound sessions, host policy and encrypted session logs so Agents do not receive provider credentials directly.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 130
+  },
+  "links": {
+    "primary": "https://github.com/Infisical/infisical",
+    "repo": "https://github.com/Infisical/infisical",
+    "docs": "https://github.com/Infisical/infisical/blob/da4b1c9c0a01d6fb4a6272a36cc0b0891c4946e1/README.md"
+  },
+  "repository": {
+    "databaseId": 521655652,
+    "defaultBranch": "main",
+    "commit": "da4b1c9c0a01d6fb4a6272a36cc0b0891c4946e1",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:57.886093+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "ai-agents->=250"
+        ],
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:>=250",
+        "checkedAt": "2026-12-09T22:41:16.160471+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T02:08:59.937129+00:00",
+    "notes": "README documents Agent Vault use, access bundles, sessions and logging. Pinned proxy routes register and authenticate a proxy, expose its session-resolution contract, and the service authorizes the session, resolves only scoped services, and returns the credential-bearing service configuration for the proxy to attach.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          40,
+          99,
+          101,
+          103,
+          104,
+          105,
+          106
+        ],
+        "url": "https://github.com/Infisical/infisical/blob/da4b1c9c0a01d6fb4a6272a36cc0b0891c4946e1/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/src/ee/routes/v1/agent-vault-routers/agent-vault-proxy-agent-router.ts",
+        "blobSha": "fc7bb34401b7b18416054a450832a03c2f021ac5",
+        "lines": [
+          89,
+          93,
+          95,
+          115,
+          120,
+          184,
+          188,
+          189,
+          191,
+          199,
+          201,
+          203,
+          294,
+          296,
+          297,
+          299,
+          300
+        ],
+        "url": "https://github.com/Infisical/infisical/blob/da4b1c9c0a01d6fb4a6272a36cc0b0891c4946e1/backend/src/ee/routes/v1/agent-vault-routers/agent-vault-proxy-agent-router.ts"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/src/ee/services/agent-vault-proxy/agent-vault-proxy-service.ts",
+        "blobSha": "71df7c4dc4a5a35abee7fffe7fde58aa7921416c",
+        "lines": [
+          1006,
+          1007,
+          1013,
+          1015,
+          1017,
+          1018,
+          1019,
+          1020,
+          1021,
+          1023,
+          1318,
+          1324,
+          1325,
+          1326,
+          1328,
+          1329,
+          1330,
+          1331,
+          1332,
+          1348
+        ],
+        "url": "https://github.com/Infisical/infisical/blob/da4b1c9c0a01d6fb4a6272a36cc0b0891c4946e1/backend/src/ee/services/agent-vault-proxy/agent-vault-proxy-service.ts"
+      }
+    ],
+    "verificationIndex": 449,
+    "focusPath": "backend/src/ee/services/agent-vault-proxy/agent-vault-proxy-service.ts"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

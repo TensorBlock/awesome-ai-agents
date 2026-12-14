@@ -1,0 +1,59 @@
+{
+  "id": "github-sudheervallandas-predict-then-compile-03d81f8e",
+  "name": "sudheervallandas/predict-then-compile",
+  "description": "Alpha guardrail library whose deterministic compiler applies versioned YAML policy to predicted agent risk records.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 106
+  },
+  "links": {
+    "primary": "https://github.com/sudheervallandas/predict-then-compile",
+    "repo": "https://github.com/sudheervallandas/predict-then-compile",
+    "docs": "https://github.com/sudheervallandas/predict-then-compile/blob/6f0146ee18ea2ee5e029b4a17e4b4eaa9706f816/README.md",
+    "homepage": "https://huggingface.co/spaces/sudheervallandas/predict-then-compile"
+  },
+  "repository": {
+    "databaseId": 1476896965,
+    "defaultBranch": "main",
+    "commit": "6f0146ee18ea2ee5e029b4a17e4b4eaa9706f816",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.095777+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-08T23:04:00Z",
+    "sampledAt": "2026-12-09T22:05:47.095777+00:00",
+    "release": {
+      "tagName": "v2.2.0",
+      "publishedAt": "2026-12-08T22:46:03Z"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "github-jihe520-mathmodelagent-d2c75eda",
+  "name": "jihe520/MathModelAgent",
+  "description": "Mathematical-modeling assistant coordinating Agents to analyze problems, build models, and produce reports.",
+  "category": "Science & ML Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/science--ml-research.md",
+    "line": 46
+  },
+  "links": {
+    "primary": "https://github.com/jihe520/MathModelAgent",
+    "repo": "https://github.com/jihe520/MathModelAgent",
+    "docs": "https://github.com/jihe520/MathModelAgent/blob/03f4eb388b3862b7bde55b508dceaf3d6b39d5ac/README.md"
+  },
+  "repository": {
+    "databaseId": 924706399,
+    "defaultBranch": "main",
+    "commit": "03f4eb388b3862b7bde55b508dceaf3d6b39d5ac",
+    "archived": false,
+    "isFork": false,
+    "language": "TeX"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:04.797158+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "skills"
+        ],
+        "url": "https://github.com/search?q=%22agent+skills%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent skills\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:24.293422+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.286840+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Mathematical-modeling assistant coordinating Agents to analyze problems, build models, and produce reports.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          16
+        ],
+        "url": "https://github.com/jihe520/MathModelAgent/blob/03f4eb388b3862b7bde55b508dceaf3d6b39d5ac/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          27
+        ],
+        "url": "https://github.com/jihe520/MathModelAgent/blob/03f4eb388b3862b7bde55b508dceaf3d6b39d5ac/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/app/tools/base.py",
+        "blobSha": "aa7f7b6e673f94117445e3cb122c6f35590461b9",
+        "lines": [
+          5,
+          65
+        ],
+        "url": "https://github.com/jihe520/MathModelAgent/blob/03f4eb388b3862b7bde55b508dceaf3d6b39d5ac/backend/app/tools/base.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/app/core/workflow.py",
+        "blobSha": "f2a26ab9612b42b8d72f44a7acaa437dde7eeb45",
+        "lines": [
+          90,
+          116
+        ],
+        "url": "https://github.com/jihe520/MathModelAgent/blob/03f4eb388b3862b7bde55b508dceaf3d6b39d5ac/backend/app/core/workflow.py"
+      }
+    ],
+    "verificationIndex": 531
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

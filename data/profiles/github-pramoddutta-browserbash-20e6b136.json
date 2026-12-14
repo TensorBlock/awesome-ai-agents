@@ -1,0 +1,65 @@
+{
+  "id": "github-pramoddutta-browserbash-20e6b136",
+  "name": "PramodDutta/browserbash",
+  "description": "CLI where an AI agent drives a real Chrome browser from plain-English objectives, with NDJSON agent mode and an MCP server for validation.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 24
+  },
+  "links": {
+    "primary": "https://github.com/PramodDutta/browserbash",
+    "repo": "https://github.com/PramodDutta/browserbash",
+    "docs": "https://github.com/PramodDutta/browserbash/blob/b95a07af09db9b5a7885fb710493d02141d7ea97/README.md"
+  },
+  "repository": {
+    "databaseId": 1266205816,
+    "defaultBranch": "main",
+    "commit": "b95a07af09db9b5a7885fb710493d02141d7ea97",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:33.361426+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent逐步操作真实浏览器完成目标，有工具调用循环",
+    "evidenceLines": [
+      12,
+      30,
+      105,
+      120
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-07-10T12:05:01Z",
+    "sampledAt": "2026-12-09T22:05:33.361426+00:00",
+    "release": {
+      "tagName": "v1.5.1",
+      "publishedAt": "2026-07-09T06:12:23Z"
+    }
+  }
+}

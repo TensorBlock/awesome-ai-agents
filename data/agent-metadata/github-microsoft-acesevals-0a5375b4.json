@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-microsoft-acesevals-0a5375b4",
+  "links": {
+    "docs": "https://github.com/microsoft/ACESEvals/blob/2c76fbdea415d6fa6a87bbad846686fefd6ee9bb/README.md"
+  },
+  "repository": {
+    "databaseId": 1177325050,
+    "defaultBranch": "main",
+    "commit": "2c76fbdea415d6fa6a87bbad846686fefd6ee9bb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:36.319973+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      3,
+      14,
+      341
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 22,
+    "pushedAt": "2026-11-05T21:01:42Z",
+    "sampledAt": "2026-12-09T22:47:36.319973+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-grapeot-deep-research-agent-f65b8c9f",
+  "name": "grapeot/deep_research_agent",
+  "description": "An Agentic Deep Research Assistant similar to Gemini and OpenAI Deep Research.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 25
+  },
+  "links": {
+    "primary": "https://github.com/grapeot/deep_research_agent",
+    "repo": "https://github.com/grapeot/deep_research_agent",
+    "docs": "https://github.com/grapeot/deep_research_agent/blob/35fd19bf45dda700383c9900e229e3d82681af48/README.md"
+  },
+  "repository": {
+    "databaseId": 926359826,
+    "defaultBranch": "master",
+    "commit": "35fd19bf45dda700383c9900e229e3d82681af48",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:45.698872+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 140,
+    "pushedAt": "2025-02-27T19:21:06Z",
+    "sampledAt": "2026-12-09T22:46:45.698872+00:00",
+    "release": null
+  }
+}

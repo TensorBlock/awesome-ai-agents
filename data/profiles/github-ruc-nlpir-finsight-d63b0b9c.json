@@ -1,0 +1,58 @@
+{
+  "id": "github-ruc-nlpir-finsight-d63b0b9c",
+  "name": "RUC-NLPIR/FinSight",
+  "description": "ACL 2026 Main, SAC Highlight FinSight: Towards Real-World Financial Deep Research. 🎯One ticker, one click, one publication-ready report.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 47
+  },
+  "links": {
+    "primary": "https://github.com/RUC-NLPIR/FinSight",
+    "repo": "https://github.com/RUC-NLPIR/FinSight",
+    "docs": "https://github.com/RUC-NLPIR/FinSight/blob/8fc5bce28ac201c713219a47d30367c6a84342f4/README.md"
+  },
+  "repository": {
+    "databaseId": 1115629919,
+    "defaultBranch": "main",
+    "commit": "8fc5bce28ac201c713219a47d30367c6a84342f4",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:37.980624+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L187",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 281,
+    "pushedAt": "2026-04-06T06:06:12Z",
+    "sampledAt": "2026-12-09T22:05:37.980624+00:00",
+    "release": {
+      "tagName": "v0.1.2",
+      "publishedAt": "2026-01-02T10:07:42Z"
+    }
+  }
+}

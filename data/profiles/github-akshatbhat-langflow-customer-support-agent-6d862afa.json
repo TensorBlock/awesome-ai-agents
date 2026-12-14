@@ -1,0 +1,61 @@
+{
+  "id": "github-akshatbhat-langflow-customer-support-agent-6d862afa",
+  "name": "AkshatBhat/Langflow-Customer-Support-Agent",
+  "description": "Langflow chatbot that routes support questions to agents for FAQ retrieval or order lookup.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/AkshatBhat/Langflow-Customer-Support-Agent",
+    "repo": "https://github.com/AkshatBhat/Langflow-Customer-Support-Agent",
+    "docs": "https://github.com/AkshatBhat/Langflow-Customer-Support-Agent/blob/b909d8c5f66e2e53fffe7479e136449c557ab512/README.md",
+    "homepage": "https://langflow-customer-support-agent.streamlit.app/"
+  },
+  "repository": {
+    "databaseId": 925375386,
+    "defaultBranch": "main",
+    "commit": "b909d8c5f66e2e53fffe7479e136449c557ab512",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:42.405310+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      8
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12,
+    "pushedAt": "2025-02-01T05:27:13Z",
+    "sampledAt": "2026-12-09T22:45:42.405310+00:00",
+    "release": null
+  }
+}

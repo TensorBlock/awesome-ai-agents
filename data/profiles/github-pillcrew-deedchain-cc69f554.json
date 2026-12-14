@@ -1,0 +1,63 @@
+{
+  "id": "github-pillcrew-deedchain-cc69f554",
+  "name": "PillCrew/deedchain",
+  "description": "Benchmark of report fidelity for browser agents: does the agent's final report tell the truth about what it actually did?",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 169
+  },
+  "links": {
+    "primary": "https://github.com/PillCrew/deedchain",
+    "repo": "https://github.com/PillCrew/deedchain",
+    "docs": "https://github.com/PillCrew/deedchain/blob/3b2e68c963885706506fa77ced3d9be69742eea3/README.md",
+    "homepage": "https://pillcrew.github.io/deedchain"
+  },
+  "repository": {
+    "databaseId": 1357631540,
+    "defaultBranch": "master",
+    "commit": "3b2e68c963885706506fa77ced3d9be69742eea3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:02.307268+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      9,
+      283
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 33,
+    "pushedAt": "2026-09-04T22:46:54Z",
+    "sampledAt": "2026-12-09T22:48:02.307268+00:00",
+    "release": null
+  }
+}

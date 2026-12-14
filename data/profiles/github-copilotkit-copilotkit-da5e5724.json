@@ -1,0 +1,70 @@
+{
+  "id": "github-copilotkit-copilotkit-da5e5724",
+  "name": "CopilotKit/CopilotKit",
+  "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 63
+  },
+  "links": {
+    "primary": "https://github.com/CopilotKit/CopilotKit",
+    "repo": "https://github.com/CopilotKit/CopilotKit",
+    "docs": "https://github.com/CopilotKit/CopilotKit/blob/2a8f24c034c7927201634fcc642a865d130e27ec/README.md",
+    "homepage": "https://docs.copilotkit.ai"
+  },
+  "repository": {
+    "databaseId": 655515393,
+    "defaultBranch": "main",
+    "commit": "2a8f24c034c7927201634fcc642a865d130e27ec",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:47.738997+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L40",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L725",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 39213,
+    "pushedAt": "2026-12-09T21:48:20Z",
+    "sampledAt": "2026-12-09T22:04:47.738997+00:00",
+    "release": {
+      "tagName": "v1.92.0",
+      "publishedAt": "2026-12-09T01:33:39Z"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-shivamsaraswat-secora-f00fefd3",
+  "links": {
+    "docs": "https://github.com/shivamsaraswat/SeCoRA/blob/acdb828cbd05e89eb4b962f2266628851fd266ab/README.md",
+    "homepage": "https://github.com/shivamsaraswat/secora"
+  },
+  "repository": {
+    "databaseId": 923154703,
+    "defaultBranch": "main",
+    "commit": "acdb828cbd05e89eb4b962f2266628851fd266ab",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:21.688817+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      6
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 58,
+    "pushedAt": "2025-01-29T14:32:10Z",
+    "sampledAt": "2026-12-09T22:48:21.688817+00:00",
+    "release": null
+  }
+}

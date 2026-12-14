@@ -1,0 +1,55 @@
+{
+  "id": "github-open-resume-agent-open-resume-agent-803f04b5",
+  "name": "open-resume-agent/open-resume-agent",
+  "description": "Open spec that turns a person's career into a model-agnostic Markdown agent file able to answer questions and generate resumes.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 33
+  },
+  "links": {
+    "primary": "https://github.com/open-resume-agent/open-resume-agent",
+    "repo": "https://github.com/open-resume-agent/open-resume-agent",
+    "docs": "https://github.com/open-resume-agent/open-resume-agent/blob/69c6ada561896b1b757bdbf70b9419b268bd4a76/README.md"
+  },
+  "repository": {
+    "databaseId": 1460981013,
+    "defaultBranch": "main",
+    "commit": "69c6ada561896b1b757bdbf70b9419b268bd4a76",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:27.614498+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-11-24T01:49:25Z",
+    "sampledAt": "2026-12-09T22:05:27.614498+00:00",
+    "release": null
+  }
+}

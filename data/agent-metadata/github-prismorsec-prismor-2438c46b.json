@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-prismorsec-prismor-2438c46b",
+  "links": {
+    "docs": "https://github.com/PrismorSec/prismor/blob/ce89f9cd3cf277970f439338ba12929623f9ebdd/README.md",
+    "homepage": "https://prismor.dev"
+  },
+  "repository": {
+    "databaseId": 1162750276,
+    "defaultBranch": "main",
+    "commit": "ce89f9cd3cf277970f439338ba12929623f9ebdd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:34.263798+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L184",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1198,
+    "pushedAt": "2026-12-09T18:07:33Z",
+    "sampledAt": "2026-12-09T22:05:34.263798+00:00",
+    "release": {
+      "tagName": "v1.88.0",
+      "publishedAt": "2026-12-09T14:03:29Z"
+    }
+  }
+}

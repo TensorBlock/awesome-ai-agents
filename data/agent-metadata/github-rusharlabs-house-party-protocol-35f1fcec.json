@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-rusharlabs-house-party-protocol-35f1fcec",
+  "links": {
+    "docs": "https://github.com/rusharlabs/house-party-protocol/blob/9336de949781bcffc08f30867fc3e3f7c8052e86/README.md",
+    "homepage": "https://rusharlabs.github.io/house-party-protocol/"
+  },
+  "repository": {
+    "databaseId": 1378528915,
+    "defaultBranch": "main",
+    "commit": "9336de949781bcffc08f30867fc3e3f7c8052e86",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.909774+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-12-04T14:28:56Z",
+    "sampledAt": "2026-12-09T22:05:39.909774+00:00",
+    "release": {
+      "tagName": "v2.15.2",
+      "publishedAt": "2026-12-04T14:31:01Z"
+    }
+  }
+}

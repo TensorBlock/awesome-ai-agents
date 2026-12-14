@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-xeol-io-bumpgen-f72b5f96",
+  "links": {
+    "docs": "https://github.com/xeol-io/bumpgen/blob/e8775403387523b667916d35676c3e8fa1026e83/README.md",
+    "homepage": "https://www.xeol.io/beta"
+  },
+  "repository": {
+    "databaseId": 784460496,
+    "defaultBranch": "main",
+    "commit": "e8775403387523b667916d35676c3e8fa1026e83",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:58.118296+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L803",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L821",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 146,
+    "pushedAt": "2024-08-05T00:43:06Z",
+    "sampledAt": "2026-12-09T22:05:58.118296+00:00",
+    "release": {
+      "tagName": "v0.0.1",
+      "publishedAt": "2024-05-18T23:31:40Z"
+    }
+  }
+}

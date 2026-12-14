@@ -1,0 +1,62 @@
+{
+  "id": "github-cft0808-edict-9444dc08",
+  "name": "cft0808/edict",
+  "description": "Multi-agent orchestration modeled on Three Departments and Six Ministries, with planning, review, dispatch, and a dashboard.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 24
+  },
+  "links": {
+    "primary": "https://github.com/cft0808/edict",
+    "repo": "https://github.com/cft0808/edict",
+    "docs": "https://github.com/cft0808/edict/blob/14a207557719c046af0f993a7bff1cc5a5015b33/README.md",
+    "homepage": "https://openclaw.ai"
+  },
+  "repository": {
+    "databaseId": 1164832776,
+    "defaultBranch": "main",
+    "commit": "14a207557719c046af0f993a7bff1cc5a5015b33",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:44.113429+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L129",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17165,
+    "pushedAt": "2026-09-28T02:33:22Z",
+    "sampledAt": "2026-12-09T22:04:44.113429+00:00",
+    "release": null
+  }
+}

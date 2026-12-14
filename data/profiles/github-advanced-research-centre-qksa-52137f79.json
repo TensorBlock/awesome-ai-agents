@@ -1,0 +1,60 @@
+{
+  "id": "github-advanced-research-centre-qksa-52137f79",
+  "name": "Advanced-Research-Centre/QKSA",
+  "description": "Evolving universal AGI agents for discovering physical laws.",
+  "category": "Science & ML Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/science--ml-research.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/Advanced-Research-Centre/QKSA",
+    "repo": "https://github.com/Advanced-Research-Centre/QKSA",
+    "docs": "https://github.com/Advanced-Research-Centre/QKSA/blob/4d3b8a13a0f60b8377c34a357c30369d60f96dad/README.md"
+  },
+  "repository": {
+    "databaseId": 342195575,
+    "defaultBranch": "main",
+    "commit": "4d3b8a13a0f60b8377c34a357c30369d60f96dad",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.099177+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22law%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"law\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2021-10-30T13:14:15Z",
+    "sampledAt": "2026-12-09T22:45:36.099177+00:00",
+    "release": null
+  }
+}

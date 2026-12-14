@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-nvidia-ai-blueprints-deep-researcher-agent-428d5dce",
+  "links": {
+    "docs": "https://github.com/NVIDIA-AI-Blueprints/deep-researcher-agent/blob/951a1a1114e9818073ddbe2a5fdbfa824751f4d3/README.md",
+    "homepage": "https://docs.nvidia.com/aiq-blueprint/latest/index.html"
+  },
+  "repository": {
+    "databaseId": 931216241,
+    "defaultBranch": "develop",
+    "commit": "951a1a1114e9818073ddbe2a5fdbfa824751f4d3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:51.387940+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      18,
+      38,
+      64,
+      65
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 952,
+    "pushedAt": "2026-10-09T19:49:59Z",
+    "sampledAt": "2026-12-09T22:47:51.387940+00:00",
+    "release": {
+      "tagName": "v2.2.1",
+      "publishedAt": "2026-08-22T03:49:49Z"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-memovai-memov-412a6560",
+  "links": {
+    "docs": "https://github.com/memovai/memov/blob/f25232386f04a302f36ba98023617adfc3296549/README.md",
+    "homepage": "https://memov.ai"
+  },
+  "repository": {
+    "databaseId": 1036091980,
+    "defaultBranch": "main",
+    "commit": "f25232386f04a302f36ba98023617adfc3296549",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:35.579407+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      22,
+      52,
+      72
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 194,
+    "pushedAt": "2026-02-05T11:11:27Z",
+    "sampledAt": "2026-12-09T22:47:35.579407+00:00",
+    "release": {
+      "tagName": "v0.0.8",
+      "publishedAt": "2026-02-03T15:15:16Z"
+    }
+  }
+}

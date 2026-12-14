@@ -1,0 +1,67 @@
+{
+  "id": "github-clickhouse-nerve-a31c13af",
+  "name": "ClickHouse/nerve",
+  "description": "Self-hosted AI agent runtime — personal assistants, autonomous workers, and everything in between. Built on the Claude Agent SDK.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 82
+  },
+  "links": {
+    "primary": "https://github.com/ClickHouse/nerve",
+    "repo": "https://github.com/ClickHouse/nerve",
+    "docs": "https://github.com/ClickHouse/nerve/blob/caa42ab17f803c7a715965c2f7201eca05462ed7/README.md",
+    "homepage": "https://github.com/ClickHouse/nerve"
+  },
+  "repository": {
+    "databaseId": 1179238363,
+    "defaultBranch": "main",
+    "commit": "caa42ab17f803c7a715965c2f7201eca05462ed7",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:08.184824+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22personal+assistant%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"personal assistant\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 124,
+    "pushedAt": "2026-12-09T22:39:23Z",
+    "sampledAt": "2026-12-09T22:46:08.184824+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-micro-go-micro-2a69f372",
+  "links": {
+    "docs": "https://github.com/micro/go-micro/blob/87f58cfca00fdbc99083ca25e25ebaa81b9df0d0/README.md",
+    "homepage": "https://go-micro.dev"
+  },
+  "repository": {
+    "databaseId": 29217054,
+    "defaultBranch": "master",
+    "commit": "87f58cfca00fdbc99083ca25e25ebaa81b9df0d0",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:19.892897+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L169",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "按代码库使用的框架，含Agent的模型、历史、工具与脚手架命令",
+    "evidenceLines": [
+      3,
+      6,
+      13,
+      29
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 23075,
+    "pushedAt": "2026-12-09T20:59:18Z",
+    "sampledAt": "2026-12-09T22:05:19.892897+00:00",
+    "release": {
+      "tagName": "v6.18.0",
+      "publishedAt": "2026-11-23T21:39:16Z"
+    }
+  }
+}

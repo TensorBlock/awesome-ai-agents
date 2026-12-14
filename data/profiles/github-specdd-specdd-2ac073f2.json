@@ -1,0 +1,73 @@
+{
+  "id": "github-specdd-specdd-2ac073f2",
+  "name": "specdd/specdd",
+  "description": "Spec-driven development framework using local .sdd files beside code to document intent, behavior and boundaries for humans and agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 242
+  },
+  "links": {
+    "primary": "https://github.com/specdd/specdd",
+    "repo": "https://github.com/specdd/specdd",
+    "docs": "https://github.com/specdd/specdd/blob/7f7fe774d5942d08fa149c31cd0da5626bf33055/README.md",
+    "homepage": "https://specdd.ai"
+  },
+  "repository": {
+    "databaseId": 1220756910,
+    "defaultBranch": "main",
+    "commit": "7f7fe774d5942d08fa149c31cd0da5626bf33055",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:29.903119+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      9,
+      263,
+      316
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-11-07T17:11:05Z",
+    "sampledAt": "2026-12-09T22:48:29.903119+00:00",
+    "release": {
+      "tagName": "1.6",
+      "publishedAt": "2026-09-27T13:26:21Z"
+    }
+  }
+}

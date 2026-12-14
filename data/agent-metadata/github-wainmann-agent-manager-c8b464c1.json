@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-wainmann-agent-manager-c8b464c1",
+  "links": {
+    "docs": "https://github.com/wainmann/agent-manager/blob/65c2f804c5f33ee5a88c94873d605ffab8af0405/README.md",
+    "homepage": "https://agent-manager.dev"
+  },
+  "repository": {
+    "databaseId": 1301824521,
+    "defaultBranch": "main",
+    "commit": "65c2f804c5f33ee5a88c94873d605ffab8af0405",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:01.239043+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L161",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent终端复用器TUI"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 728,
+    "pushedAt": "2026-12-09T21:19:31Z",
+    "sampledAt": "2026-12-09T22:06:01.239043+00:00",
+    "release": {
+      "tagName": "v0.50.0",
+      "publishedAt": "2026-11-24T13:23:35Z"
+    }
+  }
+}

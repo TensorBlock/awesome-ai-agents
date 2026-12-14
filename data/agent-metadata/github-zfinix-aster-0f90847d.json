@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-zfinix-aster-0f90847d",
+  "links": {
+    "docs": "https://github.com/Zfinix/aster/blob/95772f9c9f791cf004b58ea1202995d50130f8f7/README.md",
+    "homepage": "https://withaster.dev"
+  },
+  "repository": {
+    "databaseId": 1311213274,
+    "defaultBranch": "main",
+    "commit": "95772f9c9f791cf004b58ea1202995d50130f8f7",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.180236+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 144,
+    "pushedAt": "2026-10-31T20:34:48Z",
+    "sampledAt": "2026-12-09T22:06:02.180236+00:00",
+    "release": {
+      "tagName": "vscode-v0.8.0",
+      "publishedAt": "2026-10-31T20:38:31Z"
+    }
+  }
+}

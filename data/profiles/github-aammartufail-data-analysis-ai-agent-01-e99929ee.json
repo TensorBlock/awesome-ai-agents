@@ -1,0 +1,95 @@
+{
+  "id": "github-aammartufail-data-analysis-ai-agent-01-e99929ee",
+  "name": "AammarTufail/data_analysis_ai_agent_01",
+  "description": "LangGraph data-analysis CLI that cleans a supplied dataset, generates and executes Python analysis, repairs errors and returns a Markdown report.",
+  "category": "Data Analysis & Analytics",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/data-analysis--analytics.md",
+    "line": 35
+  },
+  "links": {
+    "primary": "https://github.com/AammarTufail/data_analysis_ai_agent_01",
+    "repo": "https://github.com/AammarTufail/data_analysis_ai_agent_01",
+    "docs": "https://github.com/AammarTufail/data_analysis_ai_agent_01/blob/d9b08a4d794884872e4d4b8d91995f9f74074b10/README.md"
+  },
+  "repository": {
+    "databaseId": 1359030214,
+    "defaultBranch": "main",
+    "commit": "d9b08a4d794884872e4d4b8d91995f9f74074b10",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.931960+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "data-analysis"
+        ],
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:36.129648+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T01:22:48.730924+00:00",
+    "notes": "README documents an executable CLI that takes a dataset and user question. The pinned graph compiles ingest, cleaning, LLM planning, analysis and report nodes, with conditional plan/analysis repair iteration; run_agent streams this workflow to completion.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3,
+          22
+        ],
+        "url": "https://github.com/AammarTufail/data_analysis_ai_agent_01/blob/d9b08a4d794884872e4d4b8d91995f9f74074b10/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          31,
+          42
+        ],
+        "url": "https://github.com/AammarTufail/data_analysis_ai_agent_01/blob/d9b08a4d794884872e4d4b8d91995f9f74074b10/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent/graph.py",
+        "blobSha": "c915c25ff982ae54d63987ed503d299d2c973fac",
+        "lines": [
+          34,
+          38,
+          44,
+          58,
+          65,
+          75,
+          89,
+          100
+        ],
+        "url": "https://github.com/AammarTufail/data_analysis_ai_agent_01/blob/d9b08a4d794884872e4d4b8d91995f9f74074b10/agent/graph.py"
+      }
+    ],
+    "verificationIndex": 9
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

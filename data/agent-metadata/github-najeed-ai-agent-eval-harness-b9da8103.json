@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-najeed-ai-agent-eval-harness-b9da8103",
+  "links": {
+    "docs": "https://github.com/najeed/ai-agent-eval-harness/blob/0626f9c38f530469cafb6bf75e31913baa5abbc7/README.md",
+    "homepage": "https://najeed.github.io/ai-agent-eval-harness/"
+  },
+  "repository": {
+    "databaseId": 1018959825,
+    "defaultBranch": "main",
+    "commit": "0626f9c38f530469cafb6bf75e31913baa5abbc7",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:46.723726+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      11,
+      13,
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-12-09T20:18:49Z",
+    "sampledAt": "2026-12-09T22:47:46.723726+00:00",
+    "release": null
+  }
+}

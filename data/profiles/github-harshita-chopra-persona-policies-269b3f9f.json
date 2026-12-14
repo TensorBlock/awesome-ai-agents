@@ -1,0 +1,61 @@
+{
+  "id": "github-harshita-chopra-persona-policies-269b3f9f",
+  "name": "harshita-chopra/persona-policies",
+  "description": "Generate realistic and diverse user personas for LLM agent benchmarks.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 86
+  },
+  "links": {
+    "primary": "https://github.com/harshita-chopra/persona-policies",
+    "repo": "https://github.com/harshita-chopra/persona-policies",
+    "docs": "https://github.com/harshita-chopra/persona-policies/blob/098a7ebd0b8a953fba7e8c20d4d194dab9675e94/README.md"
+  },
+  "repository": {
+    "databaseId": 1231532492,
+    "defaultBranch": "main",
+    "commit": "098a7ebd0b8a953fba7e8c20d4d194dab9675e94",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:50.166593+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 14,
+    "pushedAt": "2026-10-18T17:17:41Z",
+    "sampledAt": "2026-12-09T22:46:50.166593+00:00",
+    "release": null
+  }
+}

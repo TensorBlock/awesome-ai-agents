@@ -1,0 +1,77 @@
+{
+  "id": "github-mmeyerlein-meclaw-a66395d4",
+  "name": "mmeyerlein/meclaw",
+  "description": "Where agents build agents. An open-source Rust framework for complex agentic systems: ontology-grounded, auditable, one binary.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 178
+  },
+  "links": {
+    "primary": "https://github.com/mmeyerlein/meclaw",
+    "repo": "https://github.com/mmeyerlein/meclaw",
+    "docs": "https://github.com/mmeyerlein/meclaw/blob/85daa777550965aa57a4d7506a3c36278d7522e6/README.md",
+    "homepage": "https://meclaw.ai"
+  },
+  "repository": {
+    "databaseId": 1271145357,
+    "defaultBranch": "main",
+    "commit": "85daa777550965aa57a4d7506a3c36278d7522e6",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:39.518763+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      16,
+      18
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 48,
+    "pushedAt": "2026-12-05T09:31:19Z",
+    "sampledAt": "2026-12-09T22:47:39.518763+00:00",
+    "release": {
+      "tagName": "v0.92.4",
+      "publishedAt": "2026-12-05T09:37:12Z"
+    }
+  }
+}

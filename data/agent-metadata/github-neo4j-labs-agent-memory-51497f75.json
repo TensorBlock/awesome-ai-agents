@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-neo4j-labs-agent-memory-51497f75",
+  "links": {
+    "docs": "https://github.com/neo4j-labs/agent-memory/blob/22c6a36fb406a7a033f404ed1ed4c31af872a163/README.md",
+    "homepage": "https://neo4j.com/labs/agent-memory/"
+  },
+  "repository": {
+    "databaseId": 1129311820,
+    "defaultBranch": "main",
+    "commit": "22c6a36fb406a7a033f404ed1ed4c31af872a163",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:47.473681+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      43
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 625,
+    "pushedAt": "2026-12-09T22:35:35Z",
+    "sampledAt": "2026-12-09T22:47:47.473681+00:00",
+    "release": {
+      "tagName": "python-v0.7.0",
+      "publishedAt": "2026-10-07T20:40:42Z"
+    }
+  }
+}

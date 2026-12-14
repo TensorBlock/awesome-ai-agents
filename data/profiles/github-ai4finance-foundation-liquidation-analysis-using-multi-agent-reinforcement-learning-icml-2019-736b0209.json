@@ -1,0 +1,60 @@
+{
+  "id": "github-ai4finance-foundation-liquidation-analysis-using-multi-agent-reinforcement-learning-icml-2019-736b0209",
+  "name": "AI4Finance-Foundation/Liquidation-Analysis-using-Multi-Agent-Reinforcement-Learning-ICML-2019",
+  "description": "Multi-agent Reinforcement Learning for Liquidation Strategy Analysis. ICML 2019 AI in Finance.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 10
+  },
+  "links": {
+    "primary": "https://github.com/AI4Finance-Foundation/Liquidation-Analysis-using-Multi-Agent-Reinforcement-Learning-ICML-2019",
+    "repo": "https://github.com/AI4Finance-Foundation/Liquidation-Analysis-using-Multi-Agent-Reinforcement-Learning-ICML-2019",
+    "docs": "https://github.com/AI4Finance-Foundation/Liquidation-Analysis-using-Multi-Agent-Reinforcement-Learning-ICML-2019/blob/cf21bbc3a57bc644b31c2b36eec4132713fb12d5/README.md"
+  },
+  "repository": {
+    "databaseId": 290133367,
+    "defaultBranch": "master",
+    "commit": "cf21bbc3a57bc644b31c2b36eec4132713fb12d5",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.030720+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      1
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 31,
+    "pushedAt": "2020-08-26T06:00:43Z",
+    "sampledAt": "2026-12-09T22:45:40.030720+00:00",
+    "release": null
+  }
+}

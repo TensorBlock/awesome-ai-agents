@@ -1,0 +1,102 @@
+{
+  "id": "github-heurist-network-heurist-agent-framework-3af7fc6e",
+  "name": "heurist-network/heurist-agent-framework",
+  "description": "Multi-interface Agent framework with model-selected tool execution, messaging integrations and MCP tool support.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 111
+  },
+  "links": {
+    "primary": "https://github.com/heurist-network/heurist-agent-framework",
+    "repo": "https://github.com/heurist-network/heurist-agent-framework",
+    "docs": "https://github.com/heurist-network/heurist-agent-framework/blob/6207ba3210288a4732c809eecb1f8da3bc7e68e4/README.md",
+    "homepage": "https://agent.heurist.ai/"
+  },
+  "repository": {
+    "databaseId": 897068154,
+    "defaultBranch": "main",
+    "commit": "6207ba3210288a4732c809eecb1f8da3bc7e68e4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:50.964312+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "README describes Agent interfaces, modular API/tool integration and uv setup. The actual core Agent maintains regular and MCP tool configurations, parses model tool calls, selects the handler and awaits execute_tool; it also advances reasoning steps with retry handling. This is implemented Agent framework behavior, not admission based only on SDK imports.",
+    "evidenceLines": [
+      7,
+      9,
+      75,
+      165
+    ],
+    "reviewedAt": "2026-12-10T01:22:06.890180+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          7,
+          15,
+          17,
+          21,
+          190
+        ],
+        "url": "https://github.com/heurist-network/heurist-agent-framework/blob/6207ba3210288a4732c809eecb1f8da3bc7e68e4/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agents/core_agent.py",
+        "blobSha": "61ef0794fdbe29063713b76b82d9c910b7a30517",
+        "lines": [
+          58,
+          59,
+          435,
+          436,
+          437,
+          438,
+          439,
+          440,
+          450,
+          452,
+          617,
+          629,
+          630,
+          632
+        ],
+        "url": "https://github.com/heurist-network/heurist-agent-framework/blob/6207ba3210288a4732c809eecb1f8da3bc7e68e4/agents/core_agent.py"
+      }
+    ],
+    "verificationIndex": 2150
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 834,
+    "pushedAt": "2026-12-07T05:47:18Z",
+    "sampledAt": "2026-12-09T22:46:50.964312+00:00",
+    "release": null
+  }
+}

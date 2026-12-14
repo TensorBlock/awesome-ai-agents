@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-izzetyoung-cami-3d2390fb",
+  "links": {
+    "docs": "https://github.com/IzzetYoung/CAMI/blob/831954a206865eed6ffadd140c3bb34316d4b24a/README.md"
+  },
+  "repository": {
+    "databaseId": 824889081,
+    "defaultBranch": "main",
+    "commit": "831954a206865eed6ffadd140c3bb34316d4b24a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.036279+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1004",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 13,
+    "pushedAt": "2025-08-04T03:36:29Z",
+    "sampledAt": "2026-12-09T22:05:07.036279+00:00",
+    "release": null
+  }
+}

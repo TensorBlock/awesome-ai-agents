@@ -1,0 +1,55 @@
+{
+  "id": "github-ebimsv-aitutoragent-bbd40c34",
+  "name": "Ebimsv/AITutorAgent",
+  "description": "An interactive AI-powered tutoring system built with LangGraph that can teach users about any subject through structured tutorials, Q&A sessions, and knowledge evaluation.",
+  "category": "Education & Learning",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/education--learning.md",
+    "line": 14
+  },
+  "links": {
+    "primary": "https://github.com/Ebimsv/AITutorAgent",
+    "repo": "https://github.com/Ebimsv/AITutorAgent",
+    "docs": "https://github.com/Ebimsv/AITutorAgent/blob/09fdd6722f1e73f1179c997b2a9433a44758ee44/README.md"
+  },
+  "repository": {
+    "databaseId": 995286333,
+    "defaultBranch": "main",
+    "commit": "09fdd6722f1e73f1179c997b2a9433a44758ee44",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.268595+00:00",
+    "sources": [
+      {
+        "repository": "Damitoyinbo/open-source-ai-agents-directory",
+        "url": "https://github.com/Damitoyinbo/open-source-ai-agents-directory/blob/main/README.md#L83",
+        "sourceBlobSha": "f539a30c926e1d7066db3b9b25593f08d525e26a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15,
+    "pushedAt": "2025-06-03T09:14:42Z",
+    "sampledAt": "2026-12-09T22:04:52.268595+00:00",
+    "release": null
+  }
+}

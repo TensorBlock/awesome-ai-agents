@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kburrus64-max-anansi-haven-8212a619",
+  "links": {
+    "docs": "https://github.com/kburrus64-max/anansi-haven/blob/335aed01aed66563b8fa7339179cd5db50b07741/README.md",
+    "homepage": "https://anansi-haven.anansidata.workers.dev"
+  },
+  "repository": {
+    "databaseId": 1404674330,
+    "defaultBranch": "main",
+    "commit": "335aed01aed66563b8fa7339179cd5db50b07741",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:09.725288+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "面向Agent的工具目录、名录与工具集，仓库含src与test；含代币积分机制，描述只保留事实部分",
+    "evidenceLines": [
+      5,
+      9,
+      10,
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-11-24T14:07:12Z",
+    "sampledAt": "2026-12-09T22:05:09.725288+00:00",
+    "release": null
+  }
+}

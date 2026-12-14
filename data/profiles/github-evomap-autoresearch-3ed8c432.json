@@ -1,0 +1,60 @@
+{
+  "id": "github-evomap-autoresearch-3ed8c432",
+  "name": "EvoMap/AutoResearch",
+  "description": "AI/ML research agents from idea to paper-ready evidence. An EvoMap open-source project.",
+  "category": "Science & ML Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/science--ml-research.md",
+    "line": 22
+  },
+  "links": {
+    "primary": "https://github.com/EvoMap/AutoResearch",
+    "repo": "https://github.com/EvoMap/AutoResearch",
+    "docs": "https://github.com/EvoMap/AutoResearch/blob/21f591298aca78690722686c38984ac2b7d6f7e6/README.md"
+  },
+  "repository": {
+    "databaseId": 1334897143,
+    "defaultBranch": "main",
+    "commit": "21f591298aca78690722686c38984ac2b7d6f7e6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:32.189837+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      36
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3126,
+    "pushedAt": "2026-09-16T08:13:08Z",
+    "sampledAt": "2026-12-09T22:46:32.189837+00:00",
+    "release": null
+  }
+}

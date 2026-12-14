@@ -1,0 +1,90 @@
+{
+  "id": "github-carlosplanchon-spidercreator-8f210007",
+  "name": "carlosplanchon/spidercreator",
+  "description": "Experimental agent that browses sites, plans and tests scraper candidates, and generates reusable Playwright spiders.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 67
+  },
+  "links": {
+    "primary": "https://github.com/carlosplanchon/spidercreator",
+    "repo": "https://github.com/carlosplanchon/spidercreator",
+    "docs": "https://github.com/carlosplanchon/spidercreator/blob/40feaafd798c730027baf9809111b56f1e7876b9/README.md"
+  },
+  "repository": {
+    "databaseId": 933816617,
+    "defaultBranch": "main",
+    "commit": "40feaafd798c730027baf9809111b56f1e7876b9",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:43.979239+00:00",
+    "sources": [
+      {
+        "repository": "steel-dev/awesome-web-agents",
+        "path": "README.md",
+        "blob_sha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a",
+        "line": 176,
+        "labels": [
+          "Awesome Web Agents",
+          "AI Web Scrapers/Crawlers"
+        ],
+        "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:44:31.098497+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Experimental agent that browses sites, plans and tests scraper candidates, and generates reusable Playwright spiders.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          167,
+          168,
+          175,
+          179,
+          180
+        ],
+        "url": "https://github.com/carlosplanchon/spidercreator/blob/40feaafd798c730027baf9809111b56f1e7876b9/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "main.py",
+        "blobSha": "e8a9c56e8b83e819c71948d6b9030e91f5dc66ea",
+        "lines": [
+          13,
+          37
+        ],
+        "url": "https://github.com/carlosplanchon/spidercreator/blob/40feaafd798c730027baf9809111b56f1e7876b9/main.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "exec_funcs.py",
+        "blobSha": "af19f880fbef898809393e7a859cdfd32091ac06",
+        "lines": [
+          54
+        ],
+        "url": "https://github.com/carlosplanchon/spidercreator/blob/40feaafd798c730027baf9809111b56f1e7876b9/exec_funcs.py"
+      }
+    ],
+    "verificationIndex": 123
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

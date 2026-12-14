@@ -1,0 +1,58 @@
+{
+  "id": "github-fainir-recall-a5c98aa2",
+  "name": "fainir/recall",
+  "description": "Reads and writes Claude Code's per-project Markdown memory files for other agents over MCP or from code.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 61
+  },
+  "links": {
+    "primary": "https://github.com/fainir/recall",
+    "repo": "https://github.com/fainir/recall",
+    "docs": "https://github.com/fainir/recall/blob/ef2ceb7fb8265ac9f0eeaab233eccf485a95b108/README.md"
+  },
+  "repository": {
+    "databaseId": 1253361916,
+    "defaultBranch": "main",
+    "commit": "ef2ceb7fb8265ac9f0eeaab233eccf485a95b108",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:56.179610+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-11-27T08:29:46Z",
+    "sampledAt": "2026-12-09T22:04:56.179610+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-11-01T06:35:50Z"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "github-rogue-security-rogue-93583168",
+  "name": "rogue-security/rogue",
+  "description": "AI Agent Evaluator & Red Team Platform.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 186
+  },
+  "links": {
+    "primary": "https://github.com/rogue-security/rogue",
+    "repo": "https://github.com/rogue-security/rogue",
+    "docs": "https://github.com/rogue-security/rogue/blob/e1c5b56318706ad74ce446d1153f877d9f5269b9/README.md",
+    "homepage": "https://qualifire.ai"
+  },
+  "repository": {
+    "databaseId": 997037661,
+    "defaultBranch": "main",
+    "commit": "e1c5b56318706ad74ce446d1153f877d9f5269b9",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:13.659520+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1079,
+    "pushedAt": "2026-08-04T07:52:34Z",
+    "sampledAt": "2026-12-09T22:48:13.659520+00:00",
+    "release": {
+      "tagName": "v0.6.4",
+      "publishedAt": "2026-04-29T12:21:09Z"
+    }
+  }
+}

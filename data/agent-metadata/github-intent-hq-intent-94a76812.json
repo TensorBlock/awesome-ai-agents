@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-intent-hq-intent-94a76812",
+  "links": {
+    "docs": "https://github.com/intent-hq/intent/blob/3e02a449614791caee036454666d2426f603320c/README.md",
+    "homepage": "https://intentapp.dev"
+  },
+  "repository": {
+    "databaseId": 1272295916,
+    "defaultBranch": "main",
+    "commit": "3e02a449614791caee036454666d2426f603320c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:06.401425+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent工作区"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 502,
+    "pushedAt": "2026-12-09T21:48:57Z",
+    "sampledAt": "2026-12-09T22:05:06.401425+00:00",
+    "release": null
+  }
+}

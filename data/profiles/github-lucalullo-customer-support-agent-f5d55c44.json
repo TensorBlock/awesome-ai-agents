@@ -1,0 +1,63 @@
+{
+  "id": "github-lucalullo-customer-support-agent-f5d55c44",
+  "name": "lucalullo/customer-support-agent",
+  "description": "About Kaggle Hackathon Capstone Project - Customer Support Agent.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 26
+  },
+  "links": {
+    "primary": "https://github.com/lucalullo/customer-support-agent",
+    "repo": "https://github.com/lucalullo/customer-support-agent",
+    "docs": "https://github.com/lucalullo/customer-support-agent/blob/9b016e0f7c3927dd29b6671209d4935a4e24ac5d/README.md"
+  },
+  "repository": {
+    "databaseId": 1275271214,
+    "defaultBranch": "main",
+    "commit": "9b016e0f7c3927dd29b6671209d4935a4e24ac5d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:26.154794+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      9,
+      11,
+      45,
+      173
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-08-20T08:00:10Z",
+    "sampledAt": "2026-12-09T22:47:26.154794+00:00",
+    "release": null
+  }
+}

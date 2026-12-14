@@ -1,0 +1,65 @@
+{
+  "id": "github-desplega-ai-agent-swarm-8999a59c",
+  "name": "desplega-ai/agent-swarm",
+  "description": "Your Company Agentic Operating System.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 101
+  },
+  "links": {
+    "primary": "https://github.com/desplega-ai/agent-swarm",
+    "repo": "https://github.com/desplega-ai/agent-swarm",
+    "docs": "https://github.com/desplega-ai/agent-swarm/blob/f53b70299272b38faa1249f9e534c1ee3a773c0e/README.md",
+    "homepage": "https://agent-swarm.dev"
+  },
+  "repository": {
+    "databaseId": 1119736729,
+    "defaultBranch": "main",
+    "commit": "f53b70299272b38faa1249f9e534c1ee3a773c0e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:49.602064+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L76",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L34",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "自托管AI公司操作系统，运行lead/worker agent"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1192,
+    "pushedAt": "2026-12-09T19:44:46Z",
+    "sampledAt": "2026-12-09T22:04:49.602064+00:00",
+    "release": {
+      "tagName": "v2.18.0",
+      "publishedAt": "2026-12-09T03:04:46Z"
+    }
+  }
+}

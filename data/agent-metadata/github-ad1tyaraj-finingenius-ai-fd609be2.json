@@ -1,0 +1,91 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ad1tyaraj-finingenius-ai-fd609be2",
+  "links": {
+    "docs": "https://github.com/Ad1tyaRaj/finingenius-Ai/blob/17e3223b383662f18af3f6f3a6851acf8b3071f5/README.md"
+  },
+  "repository": {
+    "databaseId": 946808056,
+    "defaultBranch": "main",
+    "commit": "17e3223b383662f18af3f6f3a6851acf8b3071f5",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.097239+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "data-analysis"
+        ],
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:36.129648+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T01:44:59.715058+00:00",
+    "notes": "The pinned team_app.py defines a DuckDuckGo web Agent and a YFinance finance Agent, then combines them in a team configured for sourced, current investment research. The README describes user queries and a runnable Flask interface, connecting the implementation to a concrete finance-research use case.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3,
+          9,
+          10,
+          11,
+          12,
+          18,
+          26,
+          37,
+          38
+        ],
+        "url": "https://github.com/Ad1tyaRaj/finingenius-Ai/blob/17e3223b383662f18af3f6f3a6851acf8b3071f5/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "team_app.py",
+        "blobSha": "1b38dac221c85f17233008d9da8a5470819e0129",
+        "lines": [
+          14,
+          18,
+          19,
+          24,
+          29,
+          35,
+          37,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          47,
+          48
+        ],
+        "url": "https://github.com/Ad1tyaRaj/finingenius-Ai/blob/17e3223b383662f18af3f6f3a6851acf8b3071f5/team_app.py"
+      }
+    ],
+    "verificationIndex": 19
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

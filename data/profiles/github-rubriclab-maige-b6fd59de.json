@@ -1,0 +1,66 @@
+{
+  "id": "github-rubriclab-maige-b6fd59de",
+  "name": "RubricLab/maige",
+  "description": "GitHub maintenance agent that interprets issue commands and applies labels and assignments through a GitHub App.",
+  "category": "Workflow Automation",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/workflow-automation.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/RubricLab/maige",
+    "repo": "https://github.com/RubricLab/maige",
+    "docs": "https://github.com/RubricLab/maige/blob/57e39b53a12286c6f433b4a431da69625ba193ee/README.md",
+    "homepage": "https://maige.app"
+  },
+  "repository": {
+    "databaseId": 612356020,
+    "defaultBranch": "main",
+    "commit": "57e39b53a12286c6f433b4a431da69625ba193ee",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:37.979894+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1921",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "README gives executable self-hosting steps, GitHub App integration and natural-language issue actions, while noting unsupported self-hosting",
+    "evidenceLines": [
+      5,
+      11,
+      20,
+      47,
+      48,
+      49,
+      50
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 107,
+    "pushedAt": "2026-10-24T19:32:46Z",
+    "sampledAt": "2026-12-09T22:05:37.979894+00:00",
+    "release": null
+  }
+}

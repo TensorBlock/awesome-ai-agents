@@ -1,0 +1,60 @@
+{
+  "id": "github-edem-ai-agentchord-721ede00",
+  "name": "EDEM-AI/AgentChord",
+  "description": "RSS 2026 ''From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation'' Official Repository.",
+  "category": "Robotics & Embodied Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/robotics--embodied.md",
+    "line": 10
+  },
+  "links": {
+    "primary": "https://github.com/EDEM-AI/AgentChord",
+    "repo": "https://github.com/EDEM-AI/AgentChord",
+    "docs": "https://github.com/EDEM-AI/AgentChord/blob/74fe7dd756964b737952d26e9e65d4d5e2e29ec3/README.md"
+  },
+  "repository": {
+    "databaseId": 1239532231,
+    "defaultBranch": "main",
+    "commit": "74fe7dd756964b737952d26e9e65d4d5e2e29ec3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.559765+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      68
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 77,
+    "pushedAt": "2026-05-15T07:27:09Z",
+    "sampledAt": "2026-12-09T22:46:26.559765+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dvnghiem-flowdeck-1b4f2937",
+  "links": {
+    "docs": "https://github.com/DVNghiem/FlowDeck/blob/584b662daf228eecb02550183e5e55ccf8c94f52/README.md"
+  },
+  "repository": {
+    "databaseId": 1225102492,
+    "defaultBranch": "main",
+    "commit": "584b662daf228eecb02550183e5e55ccf8c94f52",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.195965+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 44,
+    "pushedAt": "2026-12-07T14:35:55Z",
+    "sampledAt": "2026-12-09T22:46:26.195965+00:00",
+    "release": {
+      "tagName": "0.8.0",
+      "publishedAt": "2026-11-13T13:59:07Z"
+    }
+  }
+}

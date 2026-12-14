@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-josh-xt-agixt-8c31fe20",
+  "links": {
+    "docs": "https://github.com/Josh-XT/AGiXT/blob/3a3202419a962aa815d139849d6f218d3f81c998/docs/README.md",
+    "homepage": "https://agixt.com"
+  },
+  "repository": {
+    "databaseId": 629177820,
+    "defaultBranch": "main",
+    "commit": "3a3202419a962aa815d139849d6f218d3f81c998",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:18:27.790728+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L31",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L43",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3215,
+    "pushedAt": "2026-07-28T05:57:41Z",
+    "sampledAt": "2026-12-09T22:18:27.790728+00:00",
+    "release": {
+      "tagName": "v1.9.4",
+      "publishedAt": "2026-04-08T13:33:07Z"
+    }
+  }
+}

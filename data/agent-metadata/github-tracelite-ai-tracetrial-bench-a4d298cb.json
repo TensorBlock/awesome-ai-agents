@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tracelite-ai-tracetrial-bench-a4d298cb",
+  "links": {
+    "docs": "https://github.com/TraceLite-AI/TraceTrial-Bench/blob/d2cc7280265b398f750ad2a85347e8cb60709cf6/README.md",
+    "homepage": "https://tracelite.ai/trial-by-trace.html"
+  },
+  "repository": {
+    "databaseId": 1415211102,
+    "defaultBranch": "main",
+    "commit": "d2cc7280265b398f750ad2a85347e8cb60709cf6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.105911+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 31,
+    "pushedAt": "2026-12-08T09:41:59Z",
+    "sampledAt": "2026-12-09T22:05:51.105911+00:00",
+    "release": null
+  }
+}

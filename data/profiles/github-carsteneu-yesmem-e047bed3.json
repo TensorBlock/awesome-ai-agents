@@ -1,0 +1,64 @@
+{
+  "id": "github-carsteneu-yesmem-e047bed3",
+  "name": "carsteneu/yesmem",
+  "description": "Persistent memory system for Coding Agents (Claude, Opencode, Codex), infinite context, learning extraction, persona modeling and so much more!",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 33
+  },
+  "links": {
+    "primary": "https://github.com/carsteneu/yesmem",
+    "repo": "https://github.com/carsteneu/yesmem",
+    "docs": "https://github.com/carsteneu/yesmem/blob/d0bba3f401ae21cd02797ca9fbfca3eb4fec5d7a/README.md",
+    "homepage": "https://yesmem.io"
+  },
+  "repository": {
+    "databaseId": 1206406442,
+    "defaultBranch": "main",
+    "commit": "d0bba3f401ae21cd02797ca9fbfca3eb4fec5d7a",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:04.553690+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 48,
+    "pushedAt": "2026-12-02T20:57:03Z",
+    "sampledAt": "2026-12-09T22:46:04.553690+00:00",
+    "release": {
+      "tagName": "v2.5.1",
+      "publishedAt": "2026-11-10T20:34:36Z"
+    }
+  }
+}

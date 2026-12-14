@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-seekskyworld-open-browser-b04a89da",
+  "links": {
+    "docs": "https://github.com/seekskyworld/open-browser/blob/743002c22ee8e5cac6ac617917b0c0fc8bcb2f2e/README.md"
+  },
+  "repository": {
+    "databaseId": 1472887141,
+    "defaultBranch": "main",
+    "commit": "743002c22ee8e5cac6ac617917b0c0fc8bcb2f2e",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:22.069802+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      7,
+      84,
+      148
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 58,
+    "pushedAt": "2026-12-09T22:36:14Z",
+    "sampledAt": "2026-12-09T22:48:22.069802+00:00",
+    "release": {
+      "tagName": "v0.3.2",
+      "publishedAt": "2026-12-03T04:44:02Z"
+    }
+  }
+}

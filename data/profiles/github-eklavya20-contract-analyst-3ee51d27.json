@@ -1,0 +1,60 @@
+{
+  "id": "github-eklavya20-contract-analyst-3ee51d27",
+  "name": "Eklavya20/contract-analyst",
+  "description": "Agentic RAG system for analyzing legal contracts. Chat with agreements, extract clauses, flag risks, and compare terms using a local LLM.",
+  "category": "Legal & Compliance",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/legal--compliance.md",
+    "line": 19
+  },
+  "links": {
+    "primary": "https://github.com/Eklavya20/contract-analyst",
+    "repo": "https://github.com/Eklavya20/contract-analyst",
+    "docs": "https://github.com/Eklavya20/contract-analyst/blob/d751e420ef2d59fb424adb2bebbae1011644f585/README.md"
+  },
+  "repository": {
+    "databaseId": 1192799330,
+    "defaultBranch": "main",
+    "commit": "d751e420ef2d59fb424adb2bebbae1011644f585",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.487102+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      51
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-03-29T13:40:52Z",
+    "sampledAt": "2026-12-09T22:46:29.487102+00:00",
+    "release": null
+  }
+}

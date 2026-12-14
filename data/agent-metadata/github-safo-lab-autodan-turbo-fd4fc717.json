@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-safo-lab-autodan-turbo-fd4fc717",
+  "links": {
+    "docs": "https://github.com/SaFo-Lab/AutoDAN-Turbo/blob/389df844439888fc44ea7f5e8e95fd2b5c82ea64/README.md"
+  },
+  "repository": {
+    "databaseId": 763230384,
+    "defaultBranch": "main",
+    "commit": "389df844439888fc44ea7f5e8e95fd2b5c82ea64",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.660042+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L389",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "红队研究实现，Agent自主探索并复用策略",
+    "evidenceLines": [
+      5,
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 399,
+    "pushedAt": "2025-10-08T04:24:51Z",
+    "sampledAt": "2026-12-09T22:05:39.660042+00:00",
+    "release": null
+  }
+}

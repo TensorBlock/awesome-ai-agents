@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-neeltom92-sre-copilot-2da6ff0a",
+  "links": {
+    "docs": "https://github.com/neeltom92/sre-copilot/blob/2b51deb5494932220cc625e0984b686a66c83adf/README.md"
+  },
+  "repository": {
+    "databaseId": 1136645076,
+    "defaultBranch": "main",
+    "commit": "2b51deb5494932220cc625e0984b686a66c83adf",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:47.472403+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      178,
+      194,
+      488
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 16,
+    "pushedAt": "2026-01-18T05:28:54Z",
+    "sampledAt": "2026-12-09T22:47:47.472403+00:00",
+    "release": null
+  }
+}

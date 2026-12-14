@@ -1,0 +1,62 @@
+{
+  "id": "github-fox-in-the-box-ai-hermes-best-models-1c5d901e",
+  "name": "fox-in-the-box-ai/hermes-best-models",
+  "description": "LLM evals for Hermes agents. Benchmark to find the best models for Hermes.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 68
+  },
+  "links": {
+    "primary": "https://github.com/fox-in-the-box-ai/hermes-best-models",
+    "repo": "https://github.com/fox-in-the-box-ai/hermes-best-models",
+    "docs": "https://github.com/fox-in-the-box-ai/hermes-best-models/blob/f258b3aaf9c85404fad3f105b97105d23e72c8ab/README.md"
+  },
+  "repository": {
+    "databaseId": 1246577741,
+    "defaultBranch": "main",
+    "commit": "f258b3aaf9c85404fad3f105b97105d23e72c8ab",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:36.906491+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      5,
+      47
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 27,
+    "pushedAt": "2026-05-22T10:41:06Z",
+    "sampledAt": "2026-12-09T22:46:36.906491+00:00",
+    "release": null
+  }
+}

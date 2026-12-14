@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-georgi-claude-pipe-e16f068c",
+  "links": {
+    "docs": "https://github.com/georgi/claude-pipe/blob/7289035bb0d1157260def533dca64c7c88b27a90/README.md"
+  },
+  "repository": {
+    "databaseId": 1152805327,
+    "defaultBranch": "main",
+    "commit": "7289035bb0d1157260def533dca64c7c88b27a90",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.778114+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22personal+assistant%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"personal assistant\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35,
+    "pushedAt": "2026-11-01T22:32:36Z",
+    "sampledAt": "2026-12-09T22:46:41.778114+00:00",
+    "release": null
+  }
+}

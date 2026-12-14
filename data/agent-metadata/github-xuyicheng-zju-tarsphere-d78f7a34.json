@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-xuyicheng-zju-tarsphere-d78f7a34",
+  "links": {
+    "docs": "https://github.com/xuyicheng-zju/TARSphere/blob/2efe5e09bc0b4fa087cab633d49bf2a4e2e3ebb2/README.md",
+    "homepage": "https://xuyicheng-zju.github.io/TARSphere/"
+  },
+  "repository": {
+    "databaseId": 1428644947,
+    "defaultBranch": "main",
+    "commit": "2efe5e09bc0b4fa087cab633d49bf2a4e2e3ebb2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:57.295979+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      61,
+      28,
+      40
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 37,
+    "pushedAt": "2026-11-23T08:35:41Z",
+    "sampledAt": "2026-12-09T22:48:57.295979+00:00",
+    "release": {
+      "tagName": "media-v1",
+      "publishedAt": "2026-10-21T16:43:23Z"
+    }
+  }
+}

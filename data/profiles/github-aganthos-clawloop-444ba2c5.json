@@ -1,0 +1,61 @@
+{
+  "id": "github-aganthos-clawloop-444ba2c5",
+  "name": "aganthos/clawloop",
+  "description": "Uses agent interaction records to improve routing, execution strategies and model weights.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/aganthos/clawloop",
+    "repo": "https://github.com/aganthos/clawloop",
+    "docs": "https://github.com/aganthos/clawloop/blob/efadfe7b1af764734ddfdb66cd71c873726f0725/README.md",
+    "homepage": "https://aganthos.com"
+  },
+  "repository": {
+    "databaseId": 1194113268,
+    "defaultBranch": "main",
+    "commit": "efadfe7b1af764734ddfdb66cd71c873726f0725",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.047384+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 48,
+    "pushedAt": "2026-06-12T00:54:55Z",
+    "sampledAt": "2026-12-09T22:45:36.047384+00:00",
+    "release": null
+  }
+}

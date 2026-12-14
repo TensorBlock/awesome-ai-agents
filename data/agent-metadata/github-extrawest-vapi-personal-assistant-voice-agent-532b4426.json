@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-extrawest-vapi-personal-assistant-voice-agent-532b4426",
+  "links": {
+    "docs": "https://github.com/extrawest/vapi_personal_assistant_voice_agent/blob/a0083b8a646c9613bf2d4a26131791061af92d08/README.md"
+  },
+  "repository": {
+    "databaseId": 987698416,
+    "defaultBranch": "main",
+    "commit": "a0083b8a646c9613bf2d4a26131791061af92d08",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:33.114231+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22personal+assistant%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"personal assistant\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2025-06-13T17:17:03Z",
+    "sampledAt": "2026-12-09T22:46:33.114231+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-openvoicex-voice-marketing-agent-be983acb",
+  "links": {
+    "docs": "https://github.com/OpenVoiceX/Voice-Marketing-Agent/blob/ac315069fdab9c93afb1723446615799d4c1746b/README.md"
+  },
+  "repository": {
+    "databaseId": 1018200822,
+    "defaultBranch": "main",
+    "commit": "ac315069fdab9c93afb1723446615799d4c1746b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:56.932411+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      32,
+      79
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 21,
+    "pushedAt": "2025-10-16T10:04:40Z",
+    "sampledAt": "2026-12-09T22:47:56.932411+00:00",
+    "release": null
+  }
+}

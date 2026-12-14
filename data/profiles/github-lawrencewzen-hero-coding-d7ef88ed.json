@@ -1,0 +1,62 @@
+{
+  "id": "github-lawrencewzen-hero-coding-d7ef88ed",
+  "name": "lawrencewzen/hero-coding",
+  "description": "Minimal harness for autonomous coding agents that turns user stories dropped in an inbox into git commits.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 41
+  },
+  "links": {
+    "primary": "https://github.com/lawrencewzen/hero-coding",
+    "repo": "https://github.com/lawrencewzen/hero-coding",
+    "docs": "https://github.com/lawrencewzen/hero-coding/blob/e91aef4714ab0f2c5503b6ffeba9f6ced5610fee/README.md"
+  },
+  "repository": {
+    "databaseId": 1223599621,
+    "defaultBranch": "main",
+    "commit": "e91aef4714ab0f2c5503b6ffeba9f6ced5610fee",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:19.255368+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      9,
+      42
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 41,
+    "pushedAt": "2026-10-11T14:24:40Z",
+    "sampledAt": "2026-12-09T22:47:19.255368+00:00",
+    "release": null
+  }
+}

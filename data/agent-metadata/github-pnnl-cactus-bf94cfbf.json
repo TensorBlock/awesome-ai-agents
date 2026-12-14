@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-pnnl-cactus-bf94cfbf",
+  "links": {
+    "docs": "https://github.com/pnnl/cactus/blob/21846395564ce143a3162591263602c57ec2ddaf/README.md"
+  },
+  "repository": {
+    "databaseId": 794341052,
+    "defaultBranch": "main",
+    "commit": "21846395564ce143a3162591263602c57ec2ddaf",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:33.360161+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L261",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "BSD-2-Clause",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 53,
+    "pushedAt": "2026-04-07T20:47:00Z",
+    "sampledAt": "2026-12-09T22:05:33.360161+00:00",
+    "release": null
+  }
+}

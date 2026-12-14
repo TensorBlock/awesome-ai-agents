@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-multica-ai-multica-1c299b0d",
+  "links": {
+    "docs": "https://github.com/multica-ai/multica/blob/75c985740372473c680082ce7540cc6e5c81f0f4/README.md",
+    "homepage": "https://multica.ai"
+  },
+  "repository": {
+    "databaseId": 1133707766,
+    "defaultBranch": "main",
+    "commit": "75c985740372473c680082ce7540cc6e5c81f0f4",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:22.374862+00:00",
+    "sources": [
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L142",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent团队工作区"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 59844,
+    "pushedAt": "2026-12-09T20:35:04Z",
+    "sampledAt": "2026-12-09T22:05:22.374862+00:00",
+    "release": {
+      "tagName": "v0.14.3",
+      "publishedAt": "2026-12-09T09:56:29Z"
+    }
+  }
+}

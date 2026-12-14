@@ -1,0 +1,56 @@
+{
+  "id": "github-meisnerdan-mission-control-6ee8fd95",
+  "name": "MeisnerDan/mission-control",
+  "description": "Open-source task management for the agentic era. The command center for solo entrepreneurs who delegate work to AI agents.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 201
+  },
+  "links": {
+    "primary": "https://github.com/MeisnerDan/mission-control",
+    "repo": "https://github.com/MeisnerDan/mission-control",
+    "docs": "https://github.com/MeisnerDan/mission-control/blob/2b8c402bb4ab04f6c2a3291f832e25a7482ab472/README.md"
+  },
+  "repository": {
+    "databaseId": 1165224485,
+    "defaultBranch": "main",
+    "commit": "2b8c402bb4ab04f6c2a3291f832e25a7482ab472",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:17.433281+00:00",
+    "sources": [
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L296",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "agent任务管理指挥中心"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 980,
+    "pushedAt": "2026-04-01T15:41:26Z",
+    "sampledAt": "2026-12-09T22:05:17.433281+00:00",
+    "release": null
+  }
+}

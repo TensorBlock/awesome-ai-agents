@@ -1,0 +1,64 @@
+{
+  "id": "github-decapodlabs-decapod-c05c4bf3",
+  "name": "DecapodLabs/decapod",
+  "description": "decapodlabs.ai - Metacognition for AI agents. A repo-native agent-agnostic governance kernel for bounded, convergent, proof-backed work.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 38
+  },
+  "links": {
+    "primary": "https://github.com/DecapodLabs/decapod",
+    "repo": "https://github.com/DecapodLabs/decapod",
+    "docs": "https://github.com/DecapodLabs/decapod/blob/31265b06a8951e201d855adc02987a407583a744/README.md",
+    "homepage": "https://decapodlabs.ai"
+  },
+  "repository": {
+    "databaseId": 1155300084,
+    "defaultBranch": "master",
+    "commit": "31265b06a8951e201d855adc02987a407583a744",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.191453+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      34
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 243,
+    "pushedAt": "2026-12-09T14:29:30Z",
+    "sampledAt": "2026-12-09T22:46:18.191453+00:00",
+    "release": {
+      "tagName": "v0.182.6",
+      "publishedAt": "2026-12-09T13:10:31Z"
+    }
+  }
+}

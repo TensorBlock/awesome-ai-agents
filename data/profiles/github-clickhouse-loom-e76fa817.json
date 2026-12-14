@@ -1,0 +1,69 @@
+{
+  "id": "github-clickhouse-loom-e76fa817",
+  "name": "ClickHouse/loom",
+  "description": "Self-hosted MCP server linking agent lessons to code symbols and files, flagging them when the code changes.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 37
+  },
+  "links": {
+    "primary": "https://github.com/ClickHouse/loom",
+    "repo": "https://github.com/ClickHouse/loom",
+    "docs": "https://github.com/ClickHouse/loom/blob/18d37c07523f4526585cdfc9928fbf7a6b59d233/README.md",
+    "homepage": "https://loom.clickhouse.com/docs"
+  },
+  "repository": {
+    "databaseId": 1410331061,
+    "defaultBranch": "main",
+    "commit": "18d37c07523f4526585cdfc9928fbf7a6b59d233",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:44.459505+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L279",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L232",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 303,
+    "pushedAt": "2026-12-09T22:00:43Z",
+    "sampledAt": "2026-12-09T22:04:44.459505+00:00",
+    "release": {
+      "tagName": "v1.4.2",
+      "publishedAt": "2026-12-03T19:22:25Z"
+    }
+  }
+}

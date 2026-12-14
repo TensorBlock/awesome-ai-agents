@@ -1,0 +1,59 @@
+{
+  "id": "github-agnt-gg-agnt-75e4f986",
+  "name": "agnt-gg/agnt",
+  "description": "The local-first operating system for building, running, and improving AI agents, workflows, and autonomous goals.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 31
+  },
+  "links": {
+    "primary": "https://github.com/agnt-gg/agnt",
+    "repo": "https://github.com/agnt-gg/agnt",
+    "docs": "https://github.com/agnt-gg/agnt/blob/cbba71038e75eed337877452518dd88b7b67a531/README.md",
+    "homepage": "https://agnt.gg/"
+  },
+  "repository": {
+    "databaseId": 948140489,
+    "defaultBranch": "main",
+    "commit": "cbba71038e75eed337877452518dd88b7b67a531",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:31.640923+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 600,
+    "pushedAt": "2026-12-08T04:55:30Z",
+    "sampledAt": "2026-12-09T22:04:31.640923+00:00",
+    "release": {
+      "tagName": "v0.7.0",
+      "publishedAt": "2026-12-03T01:57:25Z"
+    }
+  }
+}

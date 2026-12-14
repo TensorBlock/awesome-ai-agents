@@ -1,0 +1,63 @@
+{
+  "id": "github-jawwad-ali-ai-customer-support-agent-4c49e3a0",
+  "name": "jawwad-ali/ai-customer-support-agent",
+  "description": "AI customer support agent with semantic search — handles Gmail, WhatsApp & web via OpenAI Agents SDK + FastAPI.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 23
+  },
+  "links": {
+    "primary": "https://github.com/jawwad-ali/ai-customer-support-agent",
+    "repo": "https://github.com/jawwad-ali/ai-customer-support-agent",
+    "docs": "https://github.com/jawwad-ali/ai-customer-support-agent/blob/f3b7a3f82688cfe374b3a478d0c01111ce27544b/README.md"
+  },
+  "repository": {
+    "databaseId": 1163515691,
+    "defaultBranch": "main",
+    "commit": "f3b7a3f82688cfe374b3a478d0c01111ce27544b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:04.318462+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      3,
+      188,
+      299
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15,
+    "pushedAt": "2026-06-23T07:23:52Z",
+    "sampledAt": "2026-12-09T22:47:04.318462+00:00",
+    "release": null
+  }
+}

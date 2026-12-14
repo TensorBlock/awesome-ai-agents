@@ -1,0 +1,60 @@
+{
+  "id": "github-cshaitao-legalagentbench-931ab9a0",
+  "name": "CSHaitao/LegalAgentBench",
+  "description": "The official repo for our paper: LegalAgentBench: Evaluating LLM Agents in Legal Domainl.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 51
+  },
+  "links": {
+    "primary": "https://github.com/CSHaitao/LegalAgentBench",
+    "repo": "https://github.com/CSHaitao/LegalAgentBench",
+    "docs": "https://github.com/CSHaitao/LegalAgentBench/blob/ec14d8ab1fc439bfd99cbefba08d8e27dafca534/README.md"
+  },
+  "repository": {
+    "databaseId": 902770096,
+    "defaultBranch": "main",
+    "commit": "ec14d8ab1fc439bfd99cbefba08d8e27dafca534",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:12.406830+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 55,
+    "pushedAt": "2026-04-10T10:03:56Z",
+    "sampledAt": "2026-12-09T22:46:12.406830+00:00",
+    "release": null
+  }
+}

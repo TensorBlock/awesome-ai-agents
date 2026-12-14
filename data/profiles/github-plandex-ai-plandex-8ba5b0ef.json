@@ -1,0 +1,70 @@
+{
+  "id": "github-plandex-ai-plandex-8ba5b0ef",
+  "name": "plandex-ai/plandex",
+  "description": "Open source AI coding agent. Designed for large projects and real world tasks.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 45
+  },
+  "links": {
+    "primary": "https://github.com/plandex-ai/plandex",
+    "repo": "https://github.com/plandex-ai/plandex",
+    "docs": "https://github.com/plandex-ai/plandex/blob/e2d772072efadbe41d2946d97d79be55532dbab5/README.md",
+    "homepage": "https://plandex.ai"
+  },
+  "repository": {
+    "databaseId": 709538270,
+    "defaultBranch": "main",
+    "commit": "e2d772072efadbe41d2946d97d79be55532dbab5",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:32.710415+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L120",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L572",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15937,
+    "pushedAt": "2025-10-03T21:49:58Z",
+    "sampledAt": "2026-12-09T22:05:32.710415+00:00",
+    "release": {
+      "tagName": "cli/v2.2.1",
+      "publishedAt": "2025-07-16T16:54:55Z"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "github-krishansubudhi-michelin-c29979c7",
+  "name": "krishansubudhi/michelin",
+  "description": "LLM-judged CUJ eval harness for AI agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 116
+  },
+  "links": {
+    "primary": "https://github.com/krishansubudhi/michelin",
+    "repo": "https://github.com/krishansubudhi/michelin",
+    "docs": "https://github.com/krishansubudhi/michelin/blob/71cb0c9b9a0649da7952364c2bf8c45e91507735/README.md"
+  },
+  "repository": {
+    "databaseId": 1460508753,
+    "defaultBranch": "main",
+    "commit": "71cb0c9b9a0649da7952364c2bf8c45e91507735",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:10.652641+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T09:11:34Z",
+    "sampledAt": "2026-12-09T22:05:10.652641+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-11-18T08:08:58Z"
+    }
+  }
+}

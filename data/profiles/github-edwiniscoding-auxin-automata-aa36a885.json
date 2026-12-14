@@ -1,0 +1,63 @@
+{
+  "id": "github-edwiniscoding-auxin-automata-aa36a885",
+  "name": "EdwinIsCoding/Auxin_Automata",
+  "description": "Middleware for devices that pay for AI inference with Solana wallets and record telemetry hashes on-chain.",
+  "category": "Robotics & Embodied Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/robotics--embodied.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/EdwinIsCoding/Auxin_Automata",
+    "repo": "https://github.com/EdwinIsCoding/Auxin_Automata",
+    "docs": "https://github.com/EdwinIsCoding/Auxin_Automata/blob/7150dd43f4ba33b2cde55c75124e033737c3b59d/README.md"
+  },
+  "repository": {
+    "databaseId": 1209347893,
+    "defaultBranch": "main",
+    "commit": "7150dd43f4ba33b2cde55c75124e033737c3b59d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:28.563139+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      32
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 24,
+    "pushedAt": "2026-09-08T12:59:16Z",
+    "sampledAt": "2026-12-09T22:46:28.563139+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-05-21T22:59:00Z"
+    }
+  }
+}

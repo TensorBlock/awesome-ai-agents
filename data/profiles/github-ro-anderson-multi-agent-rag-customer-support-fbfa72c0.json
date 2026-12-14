@@ -1,0 +1,62 @@
+{
+  "id": "github-ro-anderson-multi-agent-rag-customer-support-fbfa72c0",
+  "name": "ro-anderson/multi-agent-rag-customer-support",
+  "description": "Multi-Agent Retrieval-Augmented Generation (RAG) Customer Support System using Python, LangChain, and LangGraph.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 34
+  },
+  "links": {
+    "primary": "https://github.com/ro-anderson/multi-agent-rag-customer-support",
+    "repo": "https://github.com/ro-anderson/multi-agent-rag-customer-support",
+    "docs": "https://github.com/ro-anderson/multi-agent-rag-customer-support/blob/86b17b603e0fd9d453203664134475d136f1c2ed/README.md"
+  },
+  "repository": {
+    "databaseId": 856579936,
+    "defaultBranch": "main",
+    "commit": "86b17b603e0fd9d453203664134475d136f1c2ed",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:11.701049+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      7,
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 152,
+    "pushedAt": "2024-10-03T13:24:34Z",
+    "sampledAt": "2026-12-09T22:48:11.701049+00:00",
+    "release": null
+  }
+}

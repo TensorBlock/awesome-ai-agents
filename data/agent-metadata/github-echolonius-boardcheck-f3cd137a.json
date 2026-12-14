@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-echolonius-boardcheck-f3cd137a",
+  "links": {
+    "docs": "https://github.com/Echolonius/boardcheck/blob/58c9d9ed7949c897403d1bc5e4a0b83277e7abf7/README.md",
+    "homepage": "https://echolonius.github.io/boardcheck/"
+  },
+  "repository": {
+    "databaseId": 1297150225,
+    "defaultBranch": "main",
+    "commit": "58c9d9ed7949c897403d1bc5e4a0b83277e7abf7",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.268956+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-11-11T22:24:32Z",
+    "sampledAt": "2026-12-09T22:04:52.268956+00:00",
+    "release": {
+      "tagName": "v0.8.1",
+      "publishedAt": "2026-11-11T22:24:32Z"
+    }
+  }
+}

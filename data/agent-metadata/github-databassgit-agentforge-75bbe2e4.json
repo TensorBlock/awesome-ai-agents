@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-databassgit-agentforge-75bbe2e4",
+  "links": {
+    "docs": "https://github.com/DataBassGit/AgentForge/blob/4777277050a242238cfc394e95a6299c54076075/README.md"
+  },
+  "repository": {
+    "databaseId": 625297895,
+    "defaultBranch": "main",
+    "commit": "4777277050a242238cfc394e95a6299c54076075",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:48.064885+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L117",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L135",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 864,
+    "pushedAt": "2026-12-08T18:05:40Z",
+    "sampledAt": "2026-12-09T22:04:48.064885+00:00",
+    "release": {
+      "tagName": "v0.5.1",
+      "publishedAt": "2025-02-09T20:55:32Z"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "github-task-force-for-ai-agents-in-healthcare-haarf-823c3b0a",
+  "name": "Task-force-for-AI-agents-in-Healthcare/haarf",
+  "description": "⚕️ the unified, lifecycle-centric regulatory framework specifically designed for autonomous AI agents in medical environments (270+ requirements, 3 risk categories).",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 111
+  },
+  "links": {
+    "primary": "https://github.com/Task-force-for-AI-agents-in-Healthcare/haarf",
+    "repo": "https://github.com/Task-force-for-AI-agents-in-Healthcare/haarf",
+    "docs": "https://github.com/Task-force-for-AI-agents-in-Healthcare/haarf/blob/d2682c6245ae751b435046e219a65fd35d1d9cc8/README.md",
+    "homepage": "https://www.medrxiv.org/content/10.64898/2026.04.09.26350519v1"
+  },
+  "repository": {
+    "databaseId": 1047540507,
+    "defaultBranch": "main",
+    "commit": "d2682c6245ae751b435046e219a65fd35d1d9cc8",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:36.435144+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      3,
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 27,
+    "pushedAt": "2026-06-11T03:45:21Z",
+    "sampledAt": "2026-12-09T22:48:36.435144+00:00",
+    "release": {
+      "tagName": "v0.12",
+      "publishedAt": "2025-08-31T21:57:45Z"
+    }
+  }
+}

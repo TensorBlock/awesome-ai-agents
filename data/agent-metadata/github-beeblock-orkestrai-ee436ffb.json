@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-beeblock-orkestrai-ee436ffb",
+  "links": {
+    "docs": "https://github.com/beeblock/orkestrai/blob/d98519b0a5d2ce307e71e772c5cd57351483f2a1/README.md",
+    "homepage": "https://orkestrai.app"
+  },
+  "repository": {
+    "databaseId": 1265212944,
+    "defaultBranch": "main",
+    "commit": "d98519b0a5d2ce307e71e772c5cd57351483f2a1",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:57.151081+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+devops+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent devops in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      37
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 30,
+    "pushedAt": "2026-12-09T10:42:05Z",
+    "sampledAt": "2026-12-09T22:45:57.151081+00:00",
+    "release": {
+      "tagName": "v0.59.1",
+      "publishedAt": "2026-12-09T11:14:13Z"
+    }
+  }
+}

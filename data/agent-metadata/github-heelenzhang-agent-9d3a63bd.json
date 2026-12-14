@@ -1,0 +1,100 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-heelenzhang-agent-9d3a63bd",
+  "links": {
+    "docs": "https://github.com/heelenzhang/Agent/blob/7e81a7f386dc2d53da10309e652c02a0197dc861/README.md"
+  },
+  "repository": {
+    "databaseId": 520465979,
+    "defaultBranch": "main",
+    "commit": "7e81a7f386dc2d53da10309e652c02a0197dc861",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:49.911652+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22education%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"education\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "README gives an explicit data-initialization and run.py usage path for an educational drawing assistant. Its actual src/Agent.py defines student lookup, lesson planning, image creation and evaluation tools, with an action parser and LangChain AgentExecutor; run.py dispatches user tasks through that executor. Retain as a focused educational Agent prototype.",
+    "evidenceLines": [
+      3,
+      12,
+      17
+    ],
+    "reviewedAt": "2026-12-10T01:19:22.999067+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3,
+          12,
+          17,
+          18
+        ],
+        "url": "https://github.com/heelenzhang/Agent/blob/7e81a7f386dc2d53da10309e652c02a0197dc861/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "run.py",
+        "blobSha": "6614ce683c83c929fc152585447accc871d01170",
+        "lines": [
+          4,
+          9,
+          11,
+          12
+        ],
+        "url": "https://github.com/heelenzhang/Agent/blob/7e81a7f386dc2d53da10309e652c02a0197dc861/run.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/Agent.py",
+        "blobSha": "86cebfdf784c97eda61de73f27f6c28b1a41a174",
+        "lines": [
+          129,
+          131,
+          139,
+          141,
+          149,
+          151,
+          159,
+          161,
+          185,
+          189,
+          193,
+          194
+        ],
+        "url": "https://github.com/heelenzhang/Agent/blob/7e81a7f386dc2d53da10309e652c02a0197dc861/src/Agent.py"
+      }
+    ],
+    "verificationIndex": 2143
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2023-12-11T00:53:35Z",
+    "sampledAt": "2026-12-09T22:46:49.911652+00:00",
+    "release": null
+  }
+}

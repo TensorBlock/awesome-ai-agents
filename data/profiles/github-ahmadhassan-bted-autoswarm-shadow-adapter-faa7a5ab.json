@@ -1,0 +1,64 @@
+{
+  "id": "github-ahmadhassan-bted-autoswarm-shadow-adapter-faa7a5ab",
+  "name": "AhmadHassan-BTed/AutoSwarm-Shadow-Adapter",
+  "description": "Zero-modification Human-in-the-Loop adapter for OpenOPC's agentic DAG runtime.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 14
+  },
+  "links": {
+    "primary": "https://github.com/AhmadHassan-BTed/AutoSwarm-Shadow-Adapter",
+    "repo": "https://github.com/AhmadHassan-BTed/AutoSwarm-Shadow-Adapter",
+    "docs": "https://github.com/AhmadHassan-BTed/AutoSwarm-Shadow-Adapter/blob/8656e21ba4c6e1f18a820c3e0b5fb41db44a8da6/README.md",
+    "homepage": "https://pypi.org/project/AutoSwarm-shadow-adapter/"
+  },
+  "repository": {
+    "databaseId": 1311850318,
+    "defaultBranch": "main",
+    "commit": "8656e21ba4c6e1f18a820c3e0b5fb41db44a8da6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:39.700639+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5143,
+    "pushedAt": "2026-11-09T09:30:44Z",
+    "sampledAt": "2026-12-09T22:45:39.700639+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-08-20T20:13:58Z"
+    }
+  }
+}

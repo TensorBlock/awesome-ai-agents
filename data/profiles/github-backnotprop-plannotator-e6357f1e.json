@@ -1,0 +1,59 @@
+{
+  "id": "github-backnotprop-plannotator-e6357f1e",
+  "name": "backnotprop/plannotator",
+  "description": "Browser interface for annotating agent plans, documents and code changes and returning feedback to the agent.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 29
+  },
+  "links": {
+    "primary": "https://github.com/backnotprop/plannotator",
+    "repo": "https://github.com/backnotprop/plannotator",
+    "docs": "https://github.com/backnotprop/plannotator/blob/2b96e600f1f194b052d21513e4bf75c127e30c40/README.md",
+    "homepage": "https://plannotator.ai"
+  },
+  "repository": {
+    "databaseId": 1123956658,
+    "defaultBranch": "main",
+    "commit": "2b96e600f1f194b052d21513e4bf75c127e30c40",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:40.185554+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L420",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17051,
+    "pushedAt": "2026-12-09T22:01:53Z",
+    "sampledAt": "2026-12-09T22:04:40.185554+00:00",
+    "release": {
+      "tagName": "v0.29.27",
+      "publishedAt": "2026-12-09T21:03:07Z"
+    }
+  }
+}

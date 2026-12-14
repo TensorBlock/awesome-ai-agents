@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-skyworkai-deepresearchagent-757d9b54",
+  "links": {
+    "docs": "https://github.com/SkyworkAI/DeepResearchAgent/blob/5e3c95d14266f8c4aa6a5deae1fe165c7cd1b87b/README.md",
+    "homepage": "https://skyworkai.github.io/DeepResearchAgent/"
+  },
+  "repository": {
+    "databaseId": 986717063,
+    "defaultBranch": "main",
+    "commit": "5e3c95d14266f8c4aa6a5deae1fe165c7cd1b87b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:25.600727+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      7,
+      12,
+      16
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3570,
+    "pushedAt": "2026-05-04T09:15:39Z",
+    "sampledAt": "2026-12-09T22:48:25.600727+00:00",
+    "release": {
+      "tagName": "v2.0.0",
+      "publishedAt": "2026-02-24T07:57:55Z"
+    }
+  }
+}

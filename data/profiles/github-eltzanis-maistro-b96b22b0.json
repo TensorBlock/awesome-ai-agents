@@ -1,0 +1,60 @@
+{
+  "id": "github-eltzanis-maistro-b96b22b0",
+  "name": "eltzanis/mAIstro",
+  "description": "A multi-agent framework for autonomous end-to-end development of radiomics and deep learning models for medical imaging.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 22
+  },
+  "links": {
+    "primary": "https://github.com/eltzanis/mAIstro",
+    "repo": "https://github.com/eltzanis/mAIstro",
+    "docs": "https://github.com/eltzanis/mAIstro/blob/44c7cbe27008ee51cb552628f0842274ab69b902/README.md"
+  },
+  "repository": {
+    "databaseId": 974972602,
+    "defaultBranch": "main",
+    "commit": "44c7cbe27008ee51cb552628f0842274ab69b902",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.074037+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 88,
+    "pushedAt": "2026-09-01T06:33:39Z",
+    "sampledAt": "2026-12-09T22:46:29.074037+00:00",
+    "release": null
+  }
+}

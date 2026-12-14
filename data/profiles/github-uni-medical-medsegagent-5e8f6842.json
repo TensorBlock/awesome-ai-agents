@@ -1,0 +1,63 @@
+{
+  "id": "github-uni-medical-medsegagent-5e8f6842",
+  "name": "uni-medical/MedSegAgent",
+  "description": "IEEE JBHI 2026 | MedSegAgent: A Universal and Scalable Multi-Agent System for Instructive Medical Image Segmentation.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 72
+  },
+  "links": {
+    "primary": "https://github.com/uni-medical/MedSegAgent",
+    "repo": "https://github.com/uni-medical/MedSegAgent",
+    "docs": "https://github.com/uni-medical/MedSegAgent/blob/08dfcf3bffd45a8594d8fc06cc1b3af903fe93d8/README.md",
+    "homepage": "https://ieeexplore.ieee.org/document/11455620"
+  },
+  "repository": {
+    "databaseId": 987515680,
+    "defaultBranch": "main",
+    "commit": "08dfcf3bffd45a8594d8fc06cc1b3af903fe93d8",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:46.154321+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      3,
+      16
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 51,
+    "pushedAt": "2026-10-08T03:53:07Z",
+    "sampledAt": "2026-12-09T22:48:46.154321+00:00",
+    "release": null
+  }
+}

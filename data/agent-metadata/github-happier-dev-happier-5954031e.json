@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-happier-dev-happier-5954031e",
+  "links": {
+    "docs": "https://github.com/happier-dev/happier/blob/b7095c7c88b8c1c454db435a0fd087e849c28614/README.md",
+    "homepage": "https://happier.dev"
+  },
+  "repository": {
+    "databaseId": 1117388084,
+    "defaultBranch": "dev",
+    "commit": "b7095c7c88b8c1c454db435a0fd087e849c28614",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:02.419764+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L179",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "多设备编码agent客户端/控制室"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2698,
+    "pushedAt": "2026-12-09T22:02:31Z",
+    "sampledAt": "2026-12-09T22:05:02.419764+00:00",
+    "release": {
+      "tagName": "ui-web-v0.2.28",
+      "publishedAt": "2026-12-07T04:24:00Z"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-stablyai-orca-0a8884ba",
+  "links": {
+    "docs": "https://github.com/stablyai/orca/blob/45b82e6bc82612ba04e80d1f11eda619a5829377/README.md",
+    "homepage": "https://orca.dev"
+  },
+  "repository": {
+    "databaseId": 1183888342,
+    "defaultBranch": "main",
+    "commit": "45b82e6bc82612ba04e80d1f11eda619a5829377",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:46.462842+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L118",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L139",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L243",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "桌面/移动端agent舰队应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 169247,
+    "pushedAt": "2026-12-09T22:03:29Z",
+    "sampledAt": "2026-12-09T22:05:46.462842+00:00",
+    "release": {
+      "tagName": "v1.4.302",
+      "publishedAt": "2026-12-09T20:08:25Z"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "github-miromindai-mirorl-e93be942",
+  "name": "MiroMindAI/MiroRL",
+  "description": "MiroRL is an MCP-first reinforcement learning framework for deep research agent.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 171
+  },
+  "links": {
+    "primary": "https://github.com/MiroMindAI/MiroRL",
+    "repo": "https://github.com/MiroMindAI/MiroRL",
+    "docs": "https://github.com/MiroMindAI/MiroRL/blob/5073693549ffe05a157a1886e87650ef3be6606e/README.md"
+  },
+  "repository": {
+    "databaseId": 1034228975,
+    "defaultBranch": "main",
+    "commit": "5073693549ffe05a157a1886e87650ef3be6606e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:39.711899+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      2,
+      22,
+      31,
+      36
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 247,
+    "pushedAt": "2025-08-27T09:41:54Z",
+    "sampledAt": "2026-12-09T22:47:39.711899+00:00",
+    "release": {
+      "tagName": "v0.1",
+      "publishedAt": "2025-08-08T05:18:23Z"
+    }
+  }
+}

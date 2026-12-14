@@ -1,0 +1,65 @@
+{
+  "id": "github-memtensor-memos-f6f3765d",
+  "name": "MemTensor/MemOS",
+  "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 109
+  },
+  "links": {
+    "primary": "https://github.com/MemTensor/MemOS",
+    "repo": "https://github.com/MemTensor/MemOS",
+    "docs": "https://github.com/MemTensor/MemOS/blob/3a16e5fe3048a209f722806f4123fa2e533588fd/README.md",
+    "homepage": "https://memos.openmem.net"
+  },
+  "repository": {
+    "databaseId": 1014729376,
+    "defaultBranch": "main",
+    "commit": "3a16e5fe3048a209f722806f4123fa2e533588fd",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:17.434979+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L447",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12607,
+    "pushedAt": "2026-12-09T10:38:56Z",
+    "sampledAt": "2026-12-09T22:05:17.434979+00:00",
+    "release": {
+      "tagName": "v2.0.36",
+      "publishedAt": "2026-11-09T12:35:22Z"
+    }
+  }
+}

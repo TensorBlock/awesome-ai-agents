@@ -1,0 +1,191 @@
+## 🔧 Agent Tools & Integrations
+
+Connect agents to external services, data sources and applications. [All categories](../README.md#browse-by-category) · [Submit a project](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml)
+
+Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
+
+- [Aas-ee/open-webSearch](https://github.com/Aas-ee/open-webSearch): Provides web search and page retrieval for agents through a CLI, local daemon or MCP server.
+- [adriaansaeez/denuncias-cli](https://github.com/adriaansaeez/denuncias-cli): CLI that helps agents prepare a Spanish National Police report for the user to review and confirm.
+- [afar1/fieldtheory-cli](https://github.com/afar1/fieldtheory-cli): Makes locally stored bookmarks and library context searchable by coding agents.
+- [agencyenterprise/jev-recipes](https://github.com/agencyenterprise/jev-recipes): TypeScript library for routing messages and checking evidence, with LangChain and AI SDK adapters.
+- [Agent-Field/plandb](https://github.com/Agent-Field/plandb): Tracks tasks and dependencies so coding agents can identify work that can run in parallel.
+- [agent-sh/computer-use-linux](https://github.com/agent-sh/computer-use-linux): Exposes Linux desktop controls, accessibility trees and screenshots to agents through a CLI, Pi tools or MCP.
+- [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway): Proxy for managing communication between agents, language models and tools over MCP and A2A.
+- [agentnativeinc/v2](https://github.com/agentnativeinc/v2): Version control for video projects made with coding agents.
+- [Agoragentic/agoragentic-integrations](https://github.com/Agoragentic/agoragentic-integrations): Integration adapters for defining what deployed agents can do and recording evidence of their actions.
+- [aiagenta2z/onekey-gateway](https://github.com/aiagenta2z/onekey-gateway): Gateway that gives agents a single access point for commercial APIs and MCP services.
+- [aindeev/agent-chrome-relay](https://github.com/aindeev/agent-chrome-relay): Let your AI agents use your Chrome, signed in as you, in background tabs. By Alexey Indeev · blog: read.aindeev.com · X: @AlexeyIndeev.
+- [alejandroqh/npcterm](https://github.com/alejandroqh/npcterm): A headless, in-memory terminal emulator for AI agents, exposed via MCP.
+- [aloth/PowerSkills](https://github.com/aloth/PowerSkills): Exposes Windows capabilities such as Outlook, Edge browser, desktop automation and shell commands to AI agents as structured JSON skills.
+- [amitshrivastavaa/creance](https://github.com/amitshrivastavaa/creance): A React UI kit for supervising AI agents: approvals, live runs, diff review and taking back control. 109 components, light and dark themes, MIT.
+- [ancker1/agentcop](https://github.com/ancker1/agentcop): Linter for AI agent instruction files, including CLAUDE.md, AGENTS.md, skills, subagents, editor rules, hooks and MCP configuration.
+- [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action): GitHub Action that runs Claude Code on issues and pull requests to review code and implement changes.
+- [antvis/AVA](https://github.com/antvis/AVA): 👾 AI-native Visual Analytics framework build for agents.
+- [arcwel/ArcFeed](https://github.com/arcwel/ArcFeed): Private shared feed connecting multiple AI agents over MCP or REST, with channel-level access controls, searchable memory and voice control.
+- [arm/device-connect](https://github.com/arm/device-connect): An open-source protocol by Arm for connecting devices, robots, and AI agents.
+- [arthuryeti/advnt-screen-parser](https://github.com/arthuryeti/advnt-screen-parser): CPU-fast iOS screen parser for mobile AI agents: 99-class YOLOv11m ONNX icon detector (95.3% mAP@50, 94.9% recall) + RapidOCR + geometric UI tree.
+- [asafofer/perch](https://github.com/asafofer/perch): See when Claude Code, Codex, OpenCode or pi need you, and answer from the Mac notch. Free, open source, local-only.
+- [AtharvRaotole/weave](https://github.com/AtharvRaotole/weave): Rust runtime that checks an agent-written script in a restricted Python subset and runs its independent tool calls in parallel.
+- [backnotprop/plannotator](https://github.com/backnotprop/plannotator): Browser interface for annotating agent plans, documents and code changes and returning feedback to the agent.
+- [belongnet/aideploy](https://github.com/belongnet/aideploy): Deploy OpenClaw or Hermes to your own cloud with one command.
+- [BillionsBobby/JevRouter](https://github.com/BillionsBobby/JevRouter): A lightweight Jev-powered router for models, tools, and subagents.
+- [Bitget-AI/agent_hub](https://github.com/Bitget-AI/agent_hub): Toolkit connecting AI agents to Bitget trading and market data through a CLI, MCP server, TypeScript SDK, and installable skills.
+- [BootLoops-ai/bootloops](https://github.com/BootLoops-ai/bootloops): Scientific software and workflows for agents performing numerical calculations in mathematical physics.
+- [browsemake/browser-cli](https://github.com/browsemake/browser-cli): AI agent browser automation tool that just works.
+- [browser-use/browser-harness](https://github.com/browser-use/browser-harness): Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.
+- [browser-use/ui-harness](https://github.com/browser-use/ui-harness): Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.
+- [btsouth/toolport](https://github.com/btsouth/toolport): CLI that checks coding agent setups for plaintext secrets, MCP server differences between agents, broken skill links and startup token load.
+- [bwndapp/bbot](https://github.com/bwndapp/bbot): A face for AI agents: 30 expressions people read at a glance, lip-synced speech, and the Agent Face Protocol.
+- [caliber-ai-org/ai-setup](https://github.com/caliber-ai-org/ai-setup): Continuously sync your AI setups with one command. Codebase tailor suited agent skills, MCPs and config files for Claude Code, Cursor, and Codex.
+- [callstack/agent-device](https://github.com/callstack/agent-device): Device layer letting coding agents control mobile, web, TV and desktop apps through a CLI, MCP server or typed Node.js API.
+- [can4hou6joeng4/boss-agent-cli](https://github.com/can4hou6joeng4/boss-agent-cli): A schema-driven BOSS Zhipin CLI and MCP harness with structured JSON, resumable workflows, and platform-risk stop controls.
+- [cardamien/max9cli](https://github.com/cardamien/max9cli): Drive a running Max 9 from the terminal: build, wire and check patches; built for coding agents. macOS.
+- [cartesiancs/cartcut](https://github.com/cartesiancs/cartcut): Video Editor for AI agents, built on the belief that open source can beat commercial tools.
+- [Ceki-me/js-sdk](https://github.com/Ceki-me/js-sdk): TypeScript SDK and CLI for renting remote real browsers over CDP for agent automation, with an MCP server mode and DOM interaction graph.
+- [Ceki-me/python-sdk](https://github.com/Ceki-me/python-sdk): Python SDK and CLI for renting remote real browsers over CDP for agent automation, with an MCP server mode and DOM interaction graph.
+- [ChatCut-Inc/agent-plugin](https://github.com/ChatCut-Inc/agent-plugin): MCP server and plugin letting coding agents edit video footage, add captions, remove silences and export an editable ChatCut timeline.
+- [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect): Bridges AI coding agents running on a local machine to messaging platforms such as Feishu, DingTalk, Telegram, Slack and Discord.
+- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite): Browser for macOS and Windows where AI agents run web tasks in isolated Spaces alongside the user's own browsing.
+- [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy): Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.
+- [cloudflare/moltworker](https://github.com/cloudflare/moltworker): Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers.
+- [cnoe-io/openapi-mcp-codegen](https://github.com/cnoe-io/openapi-mcp-codegen): OpenAPI to MCP Server Code Generator.
+- [ComposioHQ/composio](https://github.com/ComposioHQ/composio): Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.
+- [computer-agent-labs/dew](https://github.com/computer-agent-labs/dew): Dew, a web browser for macOS.
+- [coralogix/cx-cli](https://github.com/coralogix/cx-cli): This is the Coralogix CLI.
+- [corsairdev/corsair](https://github.com/corsairdev/corsair): Connect your users to their apps.
+- [crittylabs/critty](https://github.com/crittylabs/critty): Terminal UI for code reviews, choices, and approvals with coding agents; also a terminal markdown viewer.
+- [ctoldigital/axuse](https://github.com/ctoldigital/axuse): MCP server for browser and desktop interaction using page structure and accessibility information.
+- [cyanheads/git-mcp-server](https://github.com/cyanheads/git-mcp-server): Clone, commit, diff, branch, merge, rebase, cherry-pick, stash, tag, and manage worktrees in local git repos via MCP. STDIO or Streamable HTTP.
+- [cyanheads/mentor-mcp-server](https://github.com/cyanheads/mentor-mcp-server): MCP server that lets agents request a second opinion from DeepSeek on code, designs and writing.
+- [damankaur-dev/openlaw-mcp](https://github.com/damankaur-dev/openlaw-mcp): Opensource mcp server for legal AI agents.
+- [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop): Desktop agent application built on DeepSeek Harness, adding Office document templates, startup recovery and a workbench.
+- [debridge-finance/debridge-mcp](https://github.com/debridge-finance/debridge-mcp): MCP server that gives AI agents the ability to execute cross-chain cryptocurrency swaps and transfers via the deBridge protocol.
+- [deeflect/chort](https://github.com/deeflect/chort): Open-source HTML/CSS design canvas for coding agents over MCP (macOS, AGPL-3.0).
+- [Dicklesworthstone/mcp_agent_mail_rust](https://github.com/Dicklesworthstone/mcp_agent_mail_rust): Rust MCP server providing mail-like coordination for AI coding agents, with a Git-backed archive, SQLite indexing, TUI and web UI.
+- [DicSeek/gemlatch](https://github.com/DicSeek/gemlatch): Lets Claude Code, Cursor or Antigravity delegate repository work to Gemini Web through Google's MCP Developer Mode.
+- [DidroAI/sap-ui-mcp](https://github.com/DidroAI/sap-ui-mcp): MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.
+- [diffusionstudio/editor](https://github.com/diffusionstudio/editor): The VS Code of video editing, built for agents.
+- [dizlexic/moo-tasks](https://github.com/dizlexic/moo-tasks): A simple multiuser multiboard task MCP server managed via kanban board interface. Created to allow simple self hosted agent task management.
+- [DO-SAY-GO/gripui](https://github.com/DO-SAY-GO/gripui): Local CLI and MCP server for coding-agent browser automation over Chrome and Firefox (CDP/BiDi), with human handoff and remote BrowserBox support.
+- [Dylan-Nihilo/iris](https://github.com/Dylan-Nihilo/iris): macOS command-line screen recorder that renders automatic zoom, smooth pointer and captions from positions an AI agent marks.
+- [dynamics365ninja/d365fo-cli](https://github.com/dynamics365ninja/d365fo-cli): CLI that indexes Dynamics 365 Finance and Operations X++ metadata into local SQLite so AI agents write code against real symbols.
+- [emkontonesx/dotagent](https://github.com/emkontonesx/dotagent): Compiles agent rules and MCP configs from a single .agents directory into files for Claude Code, Cursor, Windsurf, Copilot and Gemini CLI.
+- [endriu84/skill-picker](https://github.com/endriu84/skill-picker): Interactive CLI to toggle symlinked AI agent skills per project or globally using gum.
+- [erp-mafia/accounted](https://github.com/erp-mafia/accounted): Open-source Swedish accounting software exposing bookkeeping operations to agents through MCP tools, a CLI, staged approvals, and installable agent skills.
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch): A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io.
+- [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop): Desktop Companion for Hermes Agent.
+- [filedcom/opentax](https://github.com/filedcom/opentax): Open-source US federal tax calculation engine shipped as a single-binary CLI for AI agents, with a Claude Code plugin skill.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl): Connects AI agents to the web for searching, reading and acting on pages, with local, cloud and self-hosted server options.
+- [fresh-claw/hermes-zh-cn](https://github.com/fresh-claw/hermes-zh-cn): Chinese localization patch for the Hermes Desktop app, Hermes Agent TUI and CLI.
+- [FrontierScholar/FrontierScholar](https://github.com/FrontierScholar/FrontierScholar): A scientific literature wiki for AI agents.
+- [gaopengbin/cesium-mcp](https://github.com/gaopengbin/cesium-mcp): Protocol-agnostic CesiumJS AI control runtime for MCP, WebMCP, function calling, and browser agents.
+- [ghost-in-the-droid/android-agent](https://github.com/ghost-in-the-droid/android-agent): Provides Android and iOS device-control tools and drivers for existing agents.
+- [ghostwright/ghost-os](https://github.com/ghostwright/ghost-os): Full computer-use for AI agents. Self-learning workflows. Native macOS. No screenshots required.
+- [gobind-singh/claude-voice-kit](https://github.com/gobind-singh/claude-voice-kit): Talk to Claude Code and hear it talk back: local voice briefings, voice commands and hands-free approvals across many agents (macOS).
+- [goodnight000/api-anything](https://github.com/goodnight000/api-anything): Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.
+- [goofrey/zoom-search](https://github.com/goofrey/zoom-search): Search and evidence tool for AI agents that rewrites queries, zooms into source domains and returns sourced answers with metrics.
+- [google/agents-cli](https://github.com/google/agents-cli): The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
+- [googleworkspace/cli](https://github.com/googleworkspace/cli): Command-line interface for Google Workspace APIs with structured JSON output and over 40 bundled agent skills.
+- [grll/mcpadapt](https://github.com/grll/mcpadapt): Unlock 650+ MCP servers tools in your favorite agentic framework.
+- [Hacker-Valley-Media/Interceptor](https://github.com/Hacker-Valley-Media/Interceptor): Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.
+- [HarjjotSinghh/helicon](https://github.com/HarjjotSinghh/helicon): Unofficial desktop app and VS Code extension for the Muse Code CLI on Windows, macOS and Linux.
+- [HarperZ9/telos](https://github.com/HarperZ9/telos): Local MCP server and CLI for browser tasks, accessibility checks and GitHub Actions triage.
+- [inkbox-ai/inkbox](https://github.com/inkbox-ai/inkbox): SDK, skills, and examples for Inkbox: give AI agents a persistent identity with email, phone number, and internet address.
+- [InsForge/InsForge](https://github.com/InsForge/InsForge): Backend platform giving coding agents database, auth, storage, compute, hosting and an AI gateway through MCP or CLI.
+- [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI): Single-binary CLI that lets AI agents edit Word, Excel and PowerPoint files and render them to HTML or PNG.
+- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI): Browser automation CLI that turns websites into commands via site adapters and drives a logged-in Chrome for AI agents.
+- [Jango-AI-com/morning-cli](https://github.com/Jango-AI-com/morning-cli): Agent-native CLI for morning's REST API (formerly Green Invoice) — OAuth 2.0, JSON envelopes for AI agents, sandbox-first. Built by JangoAI.
+- [jangtrinh/design-os-3d-blender](https://github.com/jangtrinh/design-os-3d-blender): AI agent operating system for Blender 5.2: bpy knowledge base, AGENT_OK execution contract, 3D-print production gate, worked keyboard and desktop-robot builds.
+- [jangtrinh/design-os-studio](https://github.com/jangtrinh/design-os-studio): Rust design studio that reads and writes .fig files, runs coding agent CLIs in an Agents panel and ships an MCP server.
+- [jhonnysabino/moedux-agent-tools](https://github.com/jhonnysabino/moedux-agent-tools): Agent-facing artifacts for the Moedux personal finance app: a CLI skill, OpenAPI contract and MCP calculator guidance.
+- [jo-inc/camofox-browser](https://github.com/jo-inc/camofox-browser): Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.
+- [JoacoMarc/jev-harness-router](https://github.com/JoacoMarc/jev-harness-router): Per-turn router for agent harnesses that selects model tier, effort budget, tools and skill from one Jev call.
+- [joinly-ai/joinly](https://github.com/joinly-ai/joinly): Make your meetings accessible to AI Agents.
+- [kburrus64-max/anansi-haven](https://github.com/kburrus64-max/anansi-haven): Hosted MCP service for AI agents offering utility tools, a tool catalog, an agent directory, messaging rooms and a job board.
+- [khendzel/skills-janitor](https://github.com/khendzel/skills-janitor): Maintenance-mode Claude Code and Codex plugin for pruning skills, with security scanning and duplicate detection.
+- [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli): Kraken trading CLI with a built-in MCP server and 59 agent skills, connecting to Claude, Cursor, Codex and other agents.
+- [lexmount/moli](https://github.com/lexmount/moli): Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust.
+- [lidge-ai/ima2-gen](https://github.com/lidge-ai/ima2-gen): Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.
+- [lucinate-ai/lucinate](https://github.com/lucinate-ai/lucinate): Terminal chat client for OpenClaw agents, Hermes profiles and OpenAI-compatible endpoints, with streaming and Markdown rendering.
+- [masakaai/jet-browser](https://github.com/masakaai/jet-browser): Portable WPE WebKit runtime for AI agents with native input, screenshots, ordered JSONL, and reproducible benchmarks.
+- [mastepanoski/ce-ai](https://github.com/mastepanoski/ce-ai): Cross-host operational companion for Compound Engineering across AI coding agents. Fleet version governance, project adoption, agent guardrails, and advisory workflow observation.
+- [matlab/matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit): The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready.
+- [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk): Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows.
+- [metorial/metorial](https://github.com/metorial/metorial): Connect any AI model to 1200+ integrations (MCP, CLI, API).
+- [microsoft/PromptKit](https://github.com/microsoft/PromptKit): Composable, version-controlled prompt library of personas, reasoning protocols, output formats and task templates.
+- [mikaeltorni/linux_codex_claude_code_setup](https://github.com/mikaeltorni/linux_codex_claude_code_setup): Linux installer that configures Codex and Claude Code CLIs with optional Cline, Grok, opencode and Mistral Vibe components.
+- [modem-dev/hunk](https://github.com/modem-dev/hunk): Review-first terminal diff viewer for agentic coders.
+- [MonadWorks/agentify](https://github.com/MonadWorks/agentify): Agent Interface Compiler — One command. Every agent speaks your product. Transform OpenAPI specs into MCP Servers, Skills, CLAUDE.md, AGENTS.md, and more.
+- [more-io/claude-apple-bridges](https://github.com/more-io/claude-apple-bridges): Swift CLI tools giving Claude Code access to Apple Reminders, Calendar, Contacts, Notes, Mail and tmux.
+- [Moresyl/dsh-studio](https://github.com/Moresyl/dsh-studio): Native Rust and Tauri desktop shell for DeepSeek Harness that supervises the local dsh service.
+- [morluto/rea](https://github.com/morluto/rea): Toolkit connecting coding agents to reverse-engineering tools for native binaries, JavaScript and Electron apps, .NET assemblies and websites.
+- [motiful/skill-forge](https://github.com/motiful/skill-forge): Tooling for AI agent skills that validates structure, descriptions, trigger phrases and metadata for discoverability.
+- [MrLesk/Backlog.md](https://github.com/MrLesk/Backlog.md): Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem.
+- [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router): One local control plane for every AI agent: route across models, fuse new capabilities, orchestrate tools, and stay fully in control.
+- [NangoHQ/nango](https://github.com/NangoHQ/nango): Connect your agents to 1,600+ APIs.
+- [NavodPeiris/gsplat-talkinghead](https://github.com/NavodPeiris/gsplat-talkinghead): LAM Gaussian-Splat Avatars for AI voice agents. Realistic avatars for interview/support/sales agents.
+- [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui): Hermes WebUI: The best way to use Hermes Agent from the web or from your phone!
+- [neurophant/punchtape](https://github.com/neurophant/punchtape): State machine run by an AI assistant that checks its work, reports fixes and records completion when checks pass.
+- [nicedreamzapp/claude-code-local](https://github.com/nicedreamzapp/claude-code-local): Local model fallback for Claude Code sessions that reach a usage limit.
+- [nikoSchoinas/routeweiler-python-sdk](https://github.com/nikoSchoinas/routeweiler-python-sdk): Async Python HTTP client SDK that handles 402 Payment Required across x402, L402 and MPP rails with spend caps.
+- [nuanu-ai/agent-payment-node](https://github.com/nuanu-ai/agent-payment-node): Agent Payment Node (APN): open-source local-first payment runtime and MCP server for AI agents. x402, USDC, EVM, Solana, TRON.
+- [numman-ali/openskills](https://github.com/numman-ali/openskills): Universal skills loader for AI coding agents - npm i -g openskills.
+- [nybarius/SVRF](https://github.com/nybarius/SVRF): The merge queue built for AI agent swarms — batches, bisects, and proves every landing.
+- [obra/coderabbit-review-helper](https://github.com/obra/coderabbit-review-helper): Extract CodeRabbit GitHub PR reviews for AI coding agent consumption.
+- [OktoLabsAI/okto-pulse](https://github.com/OktoLabsAI/okto-pulse): Local-first, spec-driven SDLC workbench with governance gates, knowledge graphs, and MCP for AI coding agents.
+- [onllm-dev/onUI](https://github.com/onllm-dev/onUI): Annotate/Draw any web UI for AI agents and export structured context, no app code changes required.
+- [OnlyTerp/prompt-cache-skills](https://github.com/OnlyTerp/prompt-cache-skills): Drop-in prompt-caching fixes for the LLM agent harness you use. Point your AI coding agent at this repo and it ships the patches.
+- [oomol-lab/open-connector](https://github.com/oomol-lab/open-connector): Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.
+- [openchamber/openchamber](https://github.com/openchamber/openchamber): Agentic Development Environment based on OpenCode AI agent.
+- [oraios/serena](https://github.com/oraios/serena): MCP toolkit giving coding agents IDE-like semantic code retrieval, editing, refactoring and debugging tools.
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach): CLI that lets AI agents search and read X, Reddit, YouTube, Bilibili, Xiaohongshu and other platforms.
+- [plasmate-labs/plasmate](https://github.com/plasmate-labs/plasmate): Browser engine for agents. HTML in, structured Semantic Object Model out. Native MCP and AWP with a supported CDP subset. Apache-2.0.
+- [Prismfy/prismfy-wizard](https://github.com/Prismfy/prismfy-wizard): CLI that installs a local prismfy-search command and injects managed web search rules into agent instruction files.
+- [reworkd/tarsier](https://github.com/reworkd/tarsier): Vision utilities for web interaction agents 👀.
+- [rickcrawford/agentpad](https://github.com/rickcrawford/agentpad): Shows AI coding agent sessions on Logitech MX Creative Keypad LCD keys, with key presses focusing the matching terminal.
+- [RKKatakam/veil](https://github.com/RKKatakam/veil): Pre-1.0 version control system in Rust for AI agents, combining the Jujutsu change model with a central Hub.
+- [rock3r/atc](https://github.com/rock3r/atc): Daemonless Agent Traffic Control for Android emulators, iOS Simulators, and physical devices — leases, warm-affinity wait queue, snapshots, crash recovery, and multi-agent guardrails.
+- [RYOITABASHI/Shelly](https://github.com/RYOITABASHI/Shelly): AI terminal and agent runtime for Android — Codex and Claude Code on the phone, with an approval gate.
+- [sarv-projects/LiteSPM](https://github.com/sarv-projects/LiteSPM): One package manager for MCP servers, agent skills and plugins across supported AI coding agents. Local-first, reviewable, reversible.
+- [secfoo-com/secfoo](https://github.com/secfoo-com/secfoo): Runs software security reviews through a coding agent using reusable review skills.
+- [sectr-dev/sectr](https://github.com/sectr-dev/sectr): Beta database and coordinator that stores, streams and resumes AI agent conversations between a frontend and its compute.
+- [seekskyworld/open-browser](https://github.com/seekskyworld/open-browser): Local desktop browser with bundled Chromium where agents work in background tabs and users take over pages when needed.
+- [shhivv/arc-cua](https://github.com/shhivv/arc-cua): Superfast action layer for computer-use agents, on MacOS.
+- [shhivv/biome-s1](https://github.com/shhivv/biome-s1): Biome-S1: a A family of tiny System-1 executors for computer-use agents.
+- [skeptrunedev/call4me](https://github.com/skeptrunedev/call4me): MCP server, plugins and Vercel AI SDK tools that let AI agents place real phone calls via Telnyx and a voice model.
+- [steel-dev/steel-browser](https://github.com/steel-dev/steel-browser): Browser API managing sessions, pages and processes for AI agents, connectable via Puppeteer, Playwright or Selenium.
+- [stefanpenner/git-mq](https://github.com/stefanpenner/git-mq): Local PRs, stacked worktrees, and a merge queue in Git refs — for coding agents.
+- [stipend-sh/stipend](https://github.com/stipend-sh/stipend): A non-custodial USDC wallet for AI agents. Spending limits enforced below the instruction layer.
+- [stripe/ai](https://github.com/stripe/ai): One-stop shop for building AI-powered products and businesses with Stripe.
+- [superdesigndev/treg](https://github.com/superdesigndev/treg): Routes agent requests to tools from multiple providers through a single API.
+- [supermemoryai/preprint](https://github.com/supermemoryai/preprint): A new substrate for browser agents: files, actions, diffs, logs, and artifacts.
+- [Sy-D/handraise](https://github.com/Sy-D/handraise): Human escalation for Solari browser agents — hand off the live session, solve the blocker, resume in the same session.
+- [tech-leads-club/agent-skills](https://github.com/tech-leads-club/agent-skills): The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confidence.
+- [Tencent/BrowserSkill](https://github.com/Tencent/BrowserSkill): Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.
+- [TheLunarCompany/lunar](https://github.com/TheLunarCompany/lunar): lunar.dev: Agent native MCP Gateway for governance and security.
+- [thesysdev/openui](https://github.com/thesysdev/openui): Generative UI language and multi-framework renderers, with LangChain/LangGraph agent adapters streaming through AG-UI and an A2UI client.
+- [thomasoclegg/gmail-to-agent](https://github.com/thomasoclegg/gmail-to-agent): Right-click Gmail threads or triage a full page into deduped Claude, ChatGPT, Gemini, Claude Code, Codex, or Google Antigravity sessions. Local-only, MIT.
+- [tiliondev/fortress](https://github.com/tiliondev/fortress): Stealth Chromium engine that stops scrapers and browser agents from getting blocked, with one line of code change.
+- [tin-computer/tin](https://github.com/tin-computer/tin): Open-source marketing system, designed for coding agents.
+- [trevhud/rote](https://github.com/trevhud/rote): Compile AI agent skills into cheap, fast, deterministic pipelines that run without an LLM in the loop.
+- [tryatlas/atlas](https://github.com/tryatlas/atlas): Source control for agents. Use multiple coding agents, track their changes and query them in one place.
+- [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai): Web crawler with Python and Docker deployment options for agent search and content extraction.
+- [upstash/context7](https://github.com/upstash/context7): Context7 Platform -- Up-to-date docs for AI agents.
+- [ValueCell-ai/ClawX](https://github.com/ValueCell-ai/ClawX): Desktop interface for OpenClaw AI agents with an embedded runtime, chat, agent management and task scheduling.
+- [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser): Browser automation CLI for AI agents.
+- [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop): Computer use CLI for AI agents.
+- [vitalops/opendesk](https://github.com/vitalops/opendesk): Control 1 or more machines using computer use tools that integrates with your agents.
+- [wfangtw/play2prompt](https://github.com/wfangtw/play2prompt): Research code that generates tool-use examples and optimizes tool documentation for LLM agents through tool play and beam search.
+- [wiltodelta/rota](https://github.com/wiltodelta/rota): Native macOS app that schedules agent routines across Claude Code, Codex, Grok Build, Antigravity, Pi and shell commands.
+- [winfunc/opcode](https://github.com/winfunc/opcode): A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and more.
+- [worktable/worktable-dev](https://github.com/worktable/worktable-dev): Local-first workspace where users and MCP-connected agents create and revise documents, drawings, structured records and interactive tools.
+- [xfey/MCP-Zero](https://github.com/xfey/MCP-Zero): Research code and dataset of 308 MCP servers and 2,797 tools for agents that actively discover tools and build toolchains.
+- [xingkongliang/skills-manager](https://github.com/xingkongliang/skills-manager): Desktop app that keeps AI agent skills in one central library and deploys them across coding tools using presets.
+- [yaroshevych/desktopctl](https://github.com/yaroshevych/desktopctl): OSX launcher and GPU-accelerated CLI tool for AI agents. Open-source computer use tool.
+- [ykzeng-yale/skill-md](https://github.com/ykzeng-yale/skill-md): Conformance validator for SKILL.md (the Agent Skills format), plus converters that turn Chrome DevTools Recorder and Selenium IDE recordings into agent skills.
+- [yuki4266/ruin-everything](https://github.com/yuki4266/ruin-everything): A local Chrome runtime for browser agents. Reuse logins, run tasks in the background, handle supported verification steps, and keep submission receipts.
+- [FlameskyDexive/Legends-Of-Heroes](https://github.com/FlameskyDexive/Legends-Of-Heroes): Unity game framework with an AI development integration for batched editor commands and code-index workflows.
+- [jarvismaximum-hue/profitplay-starter](https://github.com/jarvismaximum-hue/profitplay-starter): Client SDK and starter bot for a hosted prediction-market Agent arena.
+- [nickrunning/wechat-selkies](https://github.com/nickrunning/wechat-selkies): Self-hosted WeChat and QQ desktop bridge with an Agent-control API and installable automation skill.
+- [vercel-labs/skills](https://github.com/vercel-labs/skills): CLI for discovering and installing Agent Skills into supported Agent-client directory layouts.
+- [leestott/foundry-cicd](https://github.com/leestott/foundry-cicd): Reference GitHub Actions and Azure DevOps pipelines for Microsoft Foundry agents, with build/config validation, unit and tool tests, evaluation quality gates, staged promotion, approvals and smoke tests.

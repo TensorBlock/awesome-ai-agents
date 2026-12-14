@@ -1,0 +1,65 @@
+{
+  "id": "github-ceki-me-js-sdk-a46a39e8",
+  "name": "Ceki-me/js-sdk",
+  "description": "TypeScript SDK and CLI for renting remote real browsers over CDP for agent automation, with an MCP server mode and DOM interaction graph.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 44
+  },
+  "links": {
+    "primary": "https://github.com/Ceki-me/js-sdk",
+    "repo": "https://github.com/Ceki-me/js-sdk",
+    "docs": "https://github.com/Ceki-me/js-sdk/blob/6c8f14b2b79ae44832d4322292f75c3140aad498/README.md"
+  },
+  "repository": {
+    "databaseId": 1212238463,
+    "defaultBranch": "master",
+    "commit": "6c8f14b2b79ae44832d4322292f75c3140aad498",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:43.980811+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "面向Agent的浏览器接入SDK，含MCP模式和为Agent设计的页面图。",
+    "evidenceLines": [
+      5,
+      38,
+      57,
+      321
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T20:11:41Z",
+    "sampledAt": "2026-12-09T22:04:43.980811+00:00",
+    "release": {
+      "tagName": "v1.23.0",
+      "publishedAt": "2026-12-09T20:11:41Z"
+    }
+  }
+}

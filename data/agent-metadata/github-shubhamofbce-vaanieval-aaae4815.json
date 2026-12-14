@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-shubhamofbce-vaanieval-aaae4815",
+  "links": {
+    "docs": "https://github.com/shubhamofbce/vaanieval/blob/f6574061ef1405818c9b617e49d4584ea0077d8b/README.md",
+    "homepage": "https://vaanieval.com"
+  },
+  "repository": {
+    "databaseId": 1184523302,
+    "defaultBranch": "main",
+    "commit": "f6574061ef1405818c9b617e49d4584ea0077d8b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:21.195116+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      33
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 23,
+    "pushedAt": "2026-08-18T05:15:11Z",
+    "sampledAt": "2026-12-09T22:48:21.195116+00:00",
+    "release": null
+  }
+}

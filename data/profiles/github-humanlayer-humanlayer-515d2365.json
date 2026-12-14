@@ -1,0 +1,66 @@
+{
+  "id": "github-humanlayer-humanlayer-515d2365",
+  "name": "humanlayer/humanlayer",
+  "description": "multiplayer coding agent workspace.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 155
+  },
+  "links": {
+    "primary": "https://github.com/humanlayer/humanlayer",
+    "repo": "https://github.com/humanlayer/humanlayer",
+    "docs": "https://github.com/humanlayer/humanlayer/blob/08f6748f390ce95281da36eb2e568ae04f55b09f/README.md",
+    "homepage": "https://humanlayer.dev/code"
+  },
+  "repository": {
+    "databaseId": 838542536,
+    "defaultBranch": "main",
+    "commit": "08f6748f390ce95281da36eb2e568ae04f55b09f",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:04.384993+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L782",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "团队编码agent工作区(桌面/Web/daemon)"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 13017,
+    "pushedAt": "2026-12-06T20:36:41Z",
+    "sampledAt": "2026-12-09T22:05:04.384993+00:00",
+    "release": {
+      "tagName": "pro-0.20.0",
+      "publishedAt": "2025-12-23T05:08:05Z"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "github-miulab-ai-miu-life-bench-lite-fe51c331",
+  "name": "miulab-ai/miu-life-bench-lite",
+  "description": "Personal agent benchmark for Chinese daily life with simulated apps covering shopping, travel, finance and government services.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 145
+  },
+  "links": {
+    "primary": "https://github.com/miulab-ai/miu-life-bench-lite",
+    "repo": "https://github.com/miulab-ai/miu-life-bench-lite",
+    "docs": "https://github.com/miulab-ai/miu-life-bench-lite/blob/451c04cc4d08c36d25c8ccf2167af3f6b8ef6707/README.md",
+    "homepage": "https://miulab.ai/lifebench/"
+  },
+  "repository": {
+    "databaseId": 1470016879,
+    "defaultBranch": "main",
+    "commit": "451c04cc4d08c36d25c8ccf2167af3f6b8ef6707",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:38.852913+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      7,
+      148,
+      205
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 81,
+    "pushedAt": "2026-12-04T07:59:10Z",
+    "sampledAt": "2026-12-09T22:47:38.852913+00:00",
+    "release": {
+      "tagName": "traces-2026-12-04",
+      "publishedAt": "2026-12-04T07:45:36Z"
+    }
+  }
+}

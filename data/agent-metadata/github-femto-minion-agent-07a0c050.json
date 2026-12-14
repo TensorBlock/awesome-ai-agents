@@ -1,0 +1,95 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-femto-minion-agent-07a0c050",
+  "links": {
+    "docs": "https://github.com/femto/minion-agent/blob/935107da1fe130e620828c3517b954ec84eb1893/README.md"
+  },
+  "repository": {
+    "databaseId": 969133063,
+    "defaultBranch": "main",
+    "commit": "935107da1fe130e620828c3517b954ec84eb1893",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:33.964225+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "README provides minion-agent-x installation and browser/code/MCP framework usage. The managed-agent example constructs browser and parent agents with explicit tools and runs tasks through run_async, supporting an Agent framework listing.",
+    "evidenceLines": [
+      10,
+      20
+    ],
+    "reviewedAt": "2026-12-10T01:16:54.115796+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          10,
+          20,
+          25,
+          29,
+          31
+        ],
+        "url": "https://github.com/femto/minion-agent/blob/935107da1fe130e620828c3517b954ec84eb1893/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "example_with_managed_agents.py",
+        "blobSha": "d18f5af05dfb6c74415d55d7396b94b569508207",
+        "lines": [
+          30,
+          31,
+          56,
+          59,
+          65,
+          68,
+          85
+        ],
+        "url": "https://github.com/femto/minion-agent/blob/935107da1fe130e620828c3517b954ec84eb1893/example_with_managed_agents.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "example.py",
+        "blobSha": "a32587345c658e664d5c43a9416aa20da06a28cc",
+        "lines": [
+          42,
+          43,
+          59,
+          61
+        ],
+        "url": "https://github.com/femto/minion-agent/blob/935107da1fe130e620828c3517b954ec84eb1893/example.py"
+      }
+    ],
+    "verificationIndex": 2100
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 400,
+    "pushedAt": "2026-11-14T03:00:16Z",
+    "sampledAt": "2026-12-09T22:46:33.964225+00:00",
+    "release": null
+  }
+}

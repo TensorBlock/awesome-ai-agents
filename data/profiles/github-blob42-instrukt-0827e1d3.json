@@ -1,0 +1,65 @@
+{
+  "id": "github-blob42-instrukt-0827e1d3",
+  "name": "blob42/Instrukt",
+  "description": "Integrated AI environment in the terminal. Build, test and instruct agents.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 68
+  },
+  "links": {
+    "primary": "https://github.com/blob42/Instrukt",
+    "repo": "https://github.com/blob42/Instrukt",
+    "docs": "https://github.com/blob42/Instrukt/blob/8df84aa4d0a44bee398f0527f7aba68ccd25e2a3/README.md",
+    "homepage": "https://blob42.github.io/Instrukt/"
+  },
+  "repository": {
+    "databaseId": 623737874,
+    "defaultBranch": "master",
+    "commit": "8df84aa4d0a44bee398f0527f7aba68ccd25e2a3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:40.731287+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L4397",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L4414",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "终端内的AI集成环境(TUI应用)，非被引入的库"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 329,
+    "pushedAt": "2025-05-14T03:06:35Z",
+    "sampledAt": "2026-12-09T22:04:40.731287+00:00",
+    "release": {
+      "tagName": "v0.6.2",
+      "publishedAt": "2023-09-01T10:25:00Z"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "github-hkustdial-deepear-50b60320",
+  "name": "HKUSTDial/DeepEar",
+  "description": "Deep research framework that turns public opinion and news into investment logic chains, sentiment signals and reports.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 25
+  },
+  "links": {
+    "primary": "https://github.com/HKUSTDial/DeepEar",
+    "repo": "https://github.com/HKUSTDial/DeepEar",
+    "docs": "https://github.com/HKUSTDial/DeepEar/blob/b309725c3797e603f3a62e84eccbccf2197e535d/README.md",
+    "homepage": "https://rkiding.github.io/signalflux/"
+  },
+  "repository": {
+    "databaseId": 1124659098,
+    "defaultBranch": "main",
+    "commit": "b309725c3797e603f3a62e84eccbccf2197e535d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.257601+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L190",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 302,
+    "pushedAt": "2026-08-22T14:09:29Z",
+    "sampledAt": "2026-12-09T22:05:03.257601+00:00",
+    "release": null
+  }
+}

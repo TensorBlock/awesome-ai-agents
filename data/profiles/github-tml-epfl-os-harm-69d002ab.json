@@ -1,0 +1,64 @@
+{
+  "id": "github-tml-epfl-os-harm-69d002ab",
+  "name": "tml-epfl/os-harm",
+  "description": "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents NeurIPS 2025 Spotlight.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 228
+  },
+  "links": {
+    "primary": "https://github.com/tml-epfl/os-harm",
+    "repo": "https://github.com/tml-epfl/os-harm",
+    "docs": "https://github.com/tml-epfl/os-harm/blob/c0fa95e75bafb00ac05d2eb4ac5418b9913475ee/README.md",
+    "homepage": "https://arxiv.org/abs/2506.14866"
+  },
+  "repository": {
+    "databaseId": 935693068,
+    "defaultBranch": "main",
+    "commit": "c0fa95e75bafb00ac05d2eb4ac5418b9913475ee",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:41.221483+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      12,
+      28,
+      46
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 79,
+    "pushedAt": "2025-09-18T17:48:35Z",
+    "sampledAt": "2026-12-09T22:48:41.221483+00:00",
+    "release": null
+  }
+}

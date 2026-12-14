@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ordewell-ordewell-e478dbc2",
+  "links": {
+    "docs": "https://github.com/ordewell/ordewell/blob/52e62751ea0000f043c50e117667d99a10d965be/README.md",
+    "homepage": "https://ordewell.ai"
+  },
+  "repository": {
+    "databaseId": 1318483994,
+    "defaultBranch": "main",
+    "commit": "52e62751ea0000f043c50e117667d99a10d965be",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:29.625372+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L159",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编排编码agent的终端/VS Code应用"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 225,
+    "pushedAt": "2026-12-09T22:00:26Z",
+    "sampledAt": "2026-12-09T22:05:29.625372+00:00",
+    "release": {
+      "tagName": "v0.16.0",
+      "publishedAt": "2026-12-08T01:30:02Z"
+    }
+  }
+}

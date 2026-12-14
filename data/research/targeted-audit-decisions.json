@@ -1,0 +1,703 @@
+{
+  "models": [
+    "claude-fable-5-2"
+  ],
+  "changes": [
+    {
+      "index": 2,
+      "action": "move",
+      "category": "frameworks--sdks",
+      "reason": "构建文本/语音/视频Agent的Go后端+多语言SDK，是框架而非语音Agent应用"
+    },
+    {
+      "index": 3,
+      "action": "move",
+      "category": "frameworks--sdks",
+      "reason": "README自述为开源voice agent framework，是代码框架"
+    },
+    {
+      "index": 9,
+      "action": "move",
+      "category": "frameworks--sdks",
+      "reason": "实时多模态对话AI框架，非Agent应用"
+    },
+    {
+      "index": 10,
+      "action": "move",
+      "category": "frameworks--sdks",
+      "reason": "构建语音LLM agent的模块化库"
+    },
+    {
+      "index": 12,
+      "action": "move",
+      "category": "frameworks--sdks",
+      "reason": "自述为机器人runtime/SDK/操作系统，是开发框架而非Agent本体"
+    },
+    {
+      "index": 13,
+      "action": "move",
+      "category": "frameworks--sdks",
+      "reason": "自述为具身AI的agent framework"
+    },
+    {
+      "index": 31,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "通过Web界面/REST API构建、运行、治理Agent的平台"
+    },
+    {
+      "index": 37,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "终端内的AI集成环境(TUI应用)，非被引入的库"
+    },
+    {
+      "index": 62,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管always-on Agent工作台，非SDK"
+    },
+    {
+      "index": 99,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "组合/调试/观测/部署AI运行时的meta-harness平台，带IDE扩展和云部署"
+    },
+    {
+      "index": 127,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管的Agent运行编排服务"
+    },
+    {
+      "index": 129,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "把CLI agent作为持久服务运行的自托管团队控制台"
+    },
+    {
+      "index": 130,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "多Agent团队工作台应用"
+    },
+    {
+      "index": 131,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "跨终端连接/监控/启动编码agent的CLI会话工具"
+    },
+    {
+      "index": 133,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "运行自有queen/worker agent群的运行时应用"
+    },
+    {
+      "index": 137,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "管理agent小队的CLI"
+    },
+    {
+      "index": 140,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "团队级编码agent控制面(看板/审计/成本)"
+    },
+    {
+      "index": 141,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管Web UI，管理多种编码CLI"
+    },
+    {
+      "index": 142,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent桌面应用"
+    },
+    {
+      "index": 143,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "团队agent消息与仪表盘"
+    },
+    {
+      "index": 144,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "人与agent共享房间的协作应用"
+    },
+    {
+      "index": 145,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "在本机设备上编排编码CLI的应用"
+    },
+    {
+      "index": 146,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "桌面应用，协调多个编码agent"
+    },
+    {
+      "index": 147,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管agent间消息协作平台"
+    },
+    {
+      "index": 148,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "并行agent与工作流的桌面应用"
+    },
+    {
+      "index": 149,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent运营层(看板+管理agent)"
+    },
+    {
+      "index": 151,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent看板工作台"
+    },
+    {
+      "index": 155,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编排多agent的桌面应用"
+    },
+    {
+      "index": 156,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent会话控制面/桌面应用"
+    },
+    {
+      "index": 159,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "并行编码agent桌面应用"
+    },
+    {
+      "index": 160,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管AI公司操作系统，运行lead/worker agent"
+    },
+    {
+      "index": 162,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent桌面收件箱应用"
+    },
+    {
+      "index": 164,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent会话桌面环境"
+    },
+    {
+      "index": 165,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "通过job API批量运行沙箱agent的服务"
+    },
+    {
+      "index": 166,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "多编码CLI的tmux工作区(TUI/Web/CLI)"
+    },
+    {
+      "index": 168,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "管理Claude Code会话的Web/桌面应用"
+    },
+    {
+      "index": 169,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "agent桌面工作区应用"
+    },
+    {
+      "index": 172,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "多端agentic开发环境应用"
+    },
+    {
+      "index": 174,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "多设备编码agent客户端/控制室"
+    },
+    {
+      "index": 175,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "agent团队桌面应用"
+    },
+    {
+      "index": 176,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent终端会话运行时/复用器"
+    },
+    {
+      "index": 178,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "团队编码agent工作区(桌面/Web/daemon)"
+    },
+    {
+      "index": 179,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "本地桌面聊天室与工程控制面"
+    },
+    {
+      "index": 180,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "管理大量Claude Code/Codex会话的hub应用"
+    },
+    {
+      "index": 182,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent原生工作区应用"
+    },
+    {
+      "index": 184,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent工作区"
+    },
+    {
+      "index": 185,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管编码agent工作区"
+    },
+    {
+      "index": 186,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "多agent Cowork桌面应用"
+    },
+    {
+      "index": 187,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "带Web看板的本地编码agent编排器"
+    },
+    {
+      "index": 188,
+      "action": "move",
+      "category": "skills--plugins",
+      "reason": "README明确为Claude Code插件"
+    },
+    {
+      "index": 193,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "团队协作的编码agent桌面客户端"
+    },
+    {
+      "index": 195,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "本地编码编排应用(工单到PR、人工把关)"
+    },
+    {
+      "index": 196,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "always-on agent控制面"
+    },
+    {
+      "index": 199,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "多CLI团队工作区"
+    },
+    {
+      "index": 200,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "ACP编码agent桌面应用"
+    },
+    {
+      "index": 202,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "团队与agent的自托管Hub/管理台/客户端"
+    },
+    {
+      "index": 203,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "agent任务管理指挥中心"
+    },
+    {
+      "index": 206,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管多agent工作区套件"
+    },
+    {
+      "index": 207,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "并行编码agent仪表盘/控制面"
+    },
+    {
+      "index": 208,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent团队工作区"
+    },
+    {
+      "index": 209,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "桌面端Claude Code工作台"
+    },
+    {
+      "index": 210,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "可视化DAG多agent编码工作台"
+    },
+    {
+      "index": 211,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "带GUI的长期AI团队平台"
+    },
+    {
+      "index": 213,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管的人与bot协作工作区"
+    },
+    {
+      "index": 214,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管多编码CLI工作区"
+    },
+    {
+      "index": 215,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "跨harness会话管理与多端协作应用"
+    },
+    {
+      "index": 217,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "人与agent协作工作区"
+    },
+    {
+      "index": 220,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "2.0自述为零代码多agent平台"
+    },
+    {
+      "index": 221,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "本地编码agent会话运行时/CLI"
+    },
+    {
+      "index": 222,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "多agent桌面终端应用"
+    },
+    {
+      "index": 223,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "在Kubernetes上运行编码agent的软件工厂平台"
+    },
+    {
+      "index": 225,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent舰队桌面工作区"
+    },
+    {
+      "index": 226,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编排编码agent的终端/VS Code应用"
+    },
+    {
+      "index": 227,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编排多个CLI agent的命令行工具"
+    },
+    {
+      "index": 228,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "管理agent团队的服务器+UI(公司控制台)"
+    },
+    {
+      "index": 229,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "并行编码agent工作区"
+    },
+    {
+      "index": 231,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "本地多引擎agent桌面仪表盘"
+    },
+    {
+      "index": 232,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent控制面应用"
+    },
+    {
+      "index": 234,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent的Mac桌面GUI"
+    },
+    {
+      "index": 236,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "基于Matrix的agent协作房间应用"
+    },
+    {
+      "index": 237,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "运行编码agent的本地工作区"
+    },
+    {
+      "index": 238,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "agent团队群聊应用"
+    },
+    {
+      "index": 239,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编排agent的桌面应用"
+    },
+    {
+      "index": 242,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "agent团队管理仪表盘"
+    },
+    {
+      "index": 243,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管AI workforce平台(Web+CLI)"
+    },
+    {
+      "index": 245,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "把多种agent引擎作为bot运行的桌面聊天应用"
+    },
+    {
+      "index": 247,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管多agent任务队列+Web仪表盘"
+    },
+    {
+      "index": 248,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编排Claude/Codex等的客户端应用"
+    },
+    {
+      "index": 249,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "管理多个终端agent的TUI"
+    },
+    {
+      "index": 250,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "让现有编码agent协同的本地工作站应用"
+    },
+    {
+      "index": 251,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent群聊+任务板应用"
+    },
+    {
+      "index": 252,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "并行编码agent的CLI/TUI会话管理器"
+    },
+    {
+      "index": 253,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "桌面/移动端agent舰队应用"
+    },
+    {
+      "index": 254,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "带Web仪表盘的编码agent团队平台"
+    },
+    {
+      "index": 255,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编排编码agent的Web仪表盘与运行时"
+    },
+    {
+      "index": 256,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "自托管agent运行时+仪表盘"
+    },
+    {
+      "index": 257,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "团队与agent的项目工作区"
+    },
+    {
+      "index": 258,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "团队与agent共享的工作区"
+    },
+    {
+      "index": 260,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent桌面GUI/ADE"
+    },
+    {
+      "index": 261,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "agent会话桌面指挥中心"
+    },
+    {
+      "index": 262,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "agent团队运营工作台(源自Paperclip)"
+    },
+    {
+      "index": 264,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent终端复用器TUI"
+    },
+    {
+      "index": 266,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "agent舰队任务管理控制面"
+    },
+    {
+      "index": 267,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "agent会话终端工作区"
+    },
+    {
+      "index": 270,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "面向团队的多人agent服务(Slack/Web)"
+    },
+    {
+      "index": 271,
+      "action": "move",
+      "category": "skills--plugins",
+      "reason": "Claude Code插件(marketplace安装)"
+    },
+    {
+      "index": 272,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "agent作为一等成员的团队聊天应用"
+    },
+    {
+      "index": 273,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "本地agent通信协作工作区"
+    },
+    {
+      "index": 274,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "与agent协作的自托管聊天应用"
+    },
+    {
+      "index": 277,
+      "action": "move",
+      "category": "browser--web-agents",
+      "reason": "README现为Chrome侧边栏里的AI agent本体"
+    },
+    {
+      "index": 286,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "在自有机器上运行并远程控制编码agent的平台"
+    },
+    {
+      "index": 299,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "管理多个Claude Code会话的桌面IDE"
+    },
+    {
+      "index": 300,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "编码agent的tmux IDE/会话管理"
+    },
+    {
+      "index": 305,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "手机端运行/控制编码agent会话的app+daemon"
+    },
+    {
+      "index": 314,
+      "action": "move",
+      "category": "platforms--builders",
+      "reason": "在Slack等中以容器运行Claude Code/Codex的自托管网关"
+    },
+    {
+      "index": 352,
+      "action": "move",
+      "category": "skills--plugins",
+      "reason": "本身是把书籍编译成skill的agent skill"
+    }
+  ]
+}

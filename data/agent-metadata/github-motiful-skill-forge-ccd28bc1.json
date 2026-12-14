@@ -1,0 +1,93 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-motiful-skill-forge-ccd28bc1",
+  "links": {
+    "docs": "https://github.com/motiful/skill-forge/blob/07c336491907a985c545f8535cb170a9025fbdfb/README.md"
+  },
+  "repository": {
+    "databaseId": 1173218451,
+    "defaultBranch": "main",
+    "commit": "07c336491907a985c545f8535cb170a9025fbdfb",
+    "archived": false,
+    "isFork": false,
+    "language": "Shell"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:42.679782+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "Cited primary purpose and sampled implementation/definition support the existing listing.",
+    "evidenceLines": [
+      33,
+      37,
+      50
+    ],
+    "reviewedAt": "2026-12-10T00:31:09.380321+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          9
+        ],
+        "url": "https://github.com/motiful/skill-forge/blob/07c336491907a985c545f8535cb170a9025fbdfb/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          61
+        ],
+        "url": "https://github.com/motiful/skill-forge/blob/07c336491907a985c545f8535cb170a9025fbdfb/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": ".claude/skills/maintenance-rules/SKILL.md",
+        "blobSha": "c80b433a1fa53cb1d648679a3f014d504deb6d70",
+        "lines": [
+          2,
+          10
+        ],
+        "url": "https://github.com/motiful/skill-forge/blob/07c336491907a985c545f8535cb170a9025fbdfb/.claude/skills/maintenance-rules/SKILL.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "SKILL.md",
+        "blobSha": "a34096915b77c895f4c5e3bed8387b959f4b9e58",
+        "lines": [
+          2,
+          12
+        ],
+        "url": "https://github.com/motiful/skill-forge/blob/07c336491907a985c545f8535cb170a9025fbdfb/SKILL.md"
+      }
+    ],
+    "verificationIndex": 2587
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 47,
+    "pushedAt": "2026-07-12T23:03:32Z",
+    "sampledAt": "2026-12-09T22:47:42.679782+00:00",
+    "release": null
+  }
+}

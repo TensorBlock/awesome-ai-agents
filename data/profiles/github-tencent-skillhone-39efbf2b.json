@@ -1,0 +1,62 @@
+{
+  "id": "github-tencent-skillhone-39efbf2b",
+  "name": "Tencent/SkillHone",
+  "description": "Captures evidence of failing Agent Skills, repairs the Skill repository and returns a tested local PR with decision history.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 254
+  },
+  "links": {
+    "primary": "https://github.com/Tencent/SkillHone",
+    "repo": "https://github.com/Tencent/SkillHone",
+    "docs": "https://github.com/Tencent/SkillHone/blob/773d54d11aaa6c00d45720e2e501b6d8bfa8f590/README.md",
+    "homepage": "https://arxiv.org/abs/2606.08671"
+  },
+  "repository": {
+    "databaseId": 1263731684,
+    "defaultBranch": "main",
+    "commit": "773d54d11aaa6c00d45720e2e501b6d8bfa8f590",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:37.590476+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      22
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 203,
+    "pushedAt": "2026-11-04T17:41:15Z",
+    "sampledAt": "2026-12-09T22:48:37.590476+00:00",
+    "release": null
+  }
+}

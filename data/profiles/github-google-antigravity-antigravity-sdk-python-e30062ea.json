@@ -1,0 +1,61 @@
+{
+  "id": "github-google-antigravity-antigravity-sdk-python-e30062ea",
+  "name": "google-antigravity/antigravity-sdk-python",
+  "description": "A Python library for building AI agents that leverage the full power of Google Antigravity.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 98
+  },
+  "links": {
+    "primary": "https://github.com/google-antigravity/antigravity-sdk-python",
+    "repo": "https://github.com/google-antigravity/antigravity-sdk-python",
+    "docs": "https://github.com/google-antigravity/antigravity-sdk-python/blob/97c5c53d0741c601ea8c2401497cad3b5ee8dc98/README.md",
+    "homepage": "https://antigravity.google/product/antigravity-sdk/"
+  },
+  "repository": {
+    "databaseId": 1225005463,
+    "defaultBranch": "main",
+    "commit": "97c5c53d0741c601ea8c2401497cad3b5ee8dc98",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:46.110172+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4498,
+    "pushedAt": "2026-11-19T15:43:05Z",
+    "sampledAt": "2026-12-09T22:46:46.110172+00:00",
+    "release": null
+  }
+}

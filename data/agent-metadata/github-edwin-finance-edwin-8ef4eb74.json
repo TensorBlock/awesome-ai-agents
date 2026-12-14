@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-edwin-finance-edwin-8ef4eb74",
+  "links": {
+    "docs": "https://github.com/edwin-finance/edwin/blob/3ef65bc1875ac7aadf1fda0d34e8f76cbb9c241c/README.md",
+    "homepage": "https://docs.edwin.finance/"
+  },
+  "repository": {
+    "databaseId": 918664127,
+    "defaultBranch": "main",
+    "commit": "3ef65bc1875ac7aadf1fda0d34e8f76cbb9c241c",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.561472+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 66,
+    "pushedAt": "2025-11-11T13:29:40Z",
+    "sampledAt": "2026-12-09T22:46:26.561472+00:00",
+    "release": null
+  }
+}

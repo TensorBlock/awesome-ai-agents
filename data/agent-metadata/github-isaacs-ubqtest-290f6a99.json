@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-isaacs-ubqtest-290f6a99",
+  "links": {
+    "docs": "https://github.com/isaacs/ubqtest/blob/3403b4c6231881b9c26bb1a4d4a6f1c2081160cc/README.md",
+    "homepage": "https://ubq.dev"
+  },
+  "repository": {
+    "databaseId": 1454539262,
+    "defaultBranch": "main",
+    "commit": "3403b4c6231881b9c26bb1a4d4a6f1c2081160cc",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:01.530802+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A5..49&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "BlueOak-1.0.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-12-09T21:00:09Z",
+    "sampledAt": "2026-12-09T22:47:01.530802+00:00",
+    "release": {
+      "tagName": "v1.5.0",
+      "publishedAt": "2026-12-09T19:52:40Z"
+    }
+  }
+}

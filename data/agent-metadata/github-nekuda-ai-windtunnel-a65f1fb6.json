@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-nekuda-ai-windtunnel-a65f1fb6",
+  "links": {
+    "docs": "https://github.com/nekuda-ai/WindTunnel/blob/26c60834c3125d00f8019b05acbc48e5a39444d7/README.md"
+  },
+  "repository": {
+    "databaseId": 1313895034,
+    "defaultBranch": "main",
+    "commit": "26c60834c3125d00f8019b05acbc48e5a39444d7",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:47.473329+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      10,
+      24,
+      12,
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 95,
+    "pushedAt": "2026-11-13T11:54:02Z",
+    "sampledAt": "2026-12-09T22:47:47.473329+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "github-lidge-ai-ima2-gen-50fd5f76",
+  "name": "lidge-ai/ima2-gen",
+  "description": "Local-first visual generation runtime and studio for people and coding agents, with reproducible image and video workflows across multiple providers.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 108
+  },
+  "links": {
+    "primary": "https://github.com/lidge-ai/ima2-gen",
+    "repo": "https://github.com/lidge-ai/ima2-gen",
+    "docs": "https://github.com/lidge-ai/ima2-gen/blob/37592256f03469cb8ee1065ebca2764ef20a125b/README.md",
+    "homepage": "https://lidge-ai.github.io/ima2-gen/"
+  },
+  "repository": {
+    "databaseId": 1217345178,
+    "defaultBranch": "dev",
+    "commit": "37592256f03469cb8ee1065ebca2764ef20a125b",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:22.571571+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22video%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"video\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      82,
+      210,
+      413
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 942,
+    "pushedAt": "2026-12-03T08:25:29Z",
+    "sampledAt": "2026-12-09T22:47:22.571571+00:00",
+    "release": {
+      "tagName": "v3.26.10",
+      "publishedAt": "2026-11-27T05:52:07Z"
+    }
+  }
+}

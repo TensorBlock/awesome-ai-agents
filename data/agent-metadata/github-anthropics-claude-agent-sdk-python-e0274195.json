@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-anthropics-claude-agent-sdk-python-e0274195",
+  "links": {
+    "docs": "https://github.com/anthropics/claude-agent-sdk-python/blob/57b4e4bec917aa2f040e0c4d904b121759abe55e/README.md"
+  },
+  "repository": {
+    "databaseId": 1000486904,
+    "defaultBranch": "main",
+    "commit": "57b4e4bec917aa2f040e0c4d904b121759abe55e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.603540+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L74",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L126",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "按代码库使用的Agent SDK，含工具调用与权限控制。",
+    "evidenceLines": [
+      3,
+      35,
+      59,
+      102,
+      106
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8757,
+    "pushedAt": "2026-12-07T21:33:56Z",
+    "sampledAt": "2026-12-09T22:04:36.603540+00:00",
+    "release": {
+      "tagName": "v0.2.190",
+      "publishedAt": "2026-12-04T20:32:18Z"
+    }
+  }
+}

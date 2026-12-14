@@ -1,0 +1,64 @@
+{
+  "id": "github-obieda-hussien-omnidev-workspace-7308602e",
+  "name": "obieda-hussien/OmniDev-Workspace",
+  "description": "Android AI workspace combining chat, tool-assisted tasks, agent teams, local code retrieval, learned tasks and on-screen assistance.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 220
+  },
+  "links": {
+    "primary": "https://github.com/obieda-hussien/OmniDev-Workspace",
+    "repo": "https://github.com/obieda-hussien/OmniDev-Workspace",
+    "docs": "https://github.com/obieda-hussien/OmniDev-Workspace/blob/435a34fc772deb4df6bae9edb1de68386489aaea/README.md",
+    "homepage": "https://github.com/obieda-hussien/OmniDev-Workspace#readme"
+  },
+  "repository": {
+    "databaseId": 1170742247,
+    "defaultBranch": "main",
+    "commit": "435a34fc772deb4df6bae9edb1de68386489aaea",
+    "archived": false,
+    "isFork": false,
+    "language": "Kotlin"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:53.553503+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+voice+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent voice in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      16,
+      3,
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T22:16:29Z",
+    "sampledAt": "2026-12-09T22:47:53.553503+00:00",
+    "release": null
+  }
+}

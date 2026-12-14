@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bidingcc-buildingai-79986310",
+  "links": {
+    "docs": "https://github.com/BidingCC/BuildingAI/blob/adc5c7f43c8bd4663bff1089c99077b12b5e8009/README.md",
+    "homepage": "https://www.buildingai.cc"
+  },
+  "repository": {
+    "databaseId": 948430889,
+    "defaultBranch": "master",
+    "commit": "adc5c7f43c8bd4663bff1089c99077b12b5e8009",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:58.245817+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E5%AE%A2%E6%9C%8D+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "客服 智能体 in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      66
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1952,
+    "pushedAt": "2026-11-17T08:18:32Z",
+    "sampledAt": "2026-12-09T22:45:58.245817+00:00",
+    "release": {
+      "tagName": "26.1.4",
+      "publishedAt": "2026-11-17T08:18:32Z"
+    }
+  }
+}

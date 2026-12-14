@@ -1,0 +1,60 @@
+{
+  "id": "github-billionsbobby-jevrouter-fc308ade",
+  "name": "BillionsBobby/JevRouter",
+  "description": "A lightweight Jev-powered router for models, tools, and subagents.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 31
+  },
+  "links": {
+    "primary": "https://github.com/BillionsBobby/JevRouter",
+    "repo": "https://github.com/BillionsBobby/JevRouter",
+    "docs": "https://github.com/BillionsBobby/JevRouter/blob/f4365e1d2aa01e577c79459c6124bfcd37864824/README.md"
+  },
+  "repository": {
+    "databaseId": 1375641268,
+    "defaultBranch": "main",
+    "commit": "f4365e1d2aa01e577c79459c6124bfcd37864824",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:59.374930+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22subagents%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"subagents\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 475,
+    "pushedAt": "2026-11-29T09:52:50Z",
+    "sampledAt": "2026-12-09T22:45:59.374930+00:00",
+    "release": null
+  }
+}

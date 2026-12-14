@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-devvmhq-devvm-f3149ceb",
+  "links": {
+    "docs": "https://github.com/devvmhq/devvm/blob/406ce535ae2adeb21c1ba931f6736feb1409a54e/README.md",
+    "homepage": "https://devvm.dev"
+  },
+  "repository": {
+    "databaseId": 1447939618,
+    "defaultBranch": "main",
+    "commit": "406ce535ae2adeb21c1ba931f6736feb1409a54e",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:49.602540+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L277",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 882,
+    "pushedAt": "2026-12-02T23:39:19Z",
+    "sampledAt": "2026-12-09T22:04:49.602540+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-11-06T16:23:11Z"
+    }
+  }
+}

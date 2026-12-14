@@ -1,0 +1,55 @@
+{
+  "id": "github-jennyzzt-dgm-d9d91dda",
+  "name": "jennyzzt/dgm",
+  "description": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents.",
+  "category": "Science & ML Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/science--ml-research.md",
+    "line": 34
+  },
+  "links": {
+    "primary": "https://github.com/jennyzzt/dgm",
+    "repo": "https://github.com/jennyzzt/dgm",
+    "docs": "https://github.com/jennyzzt/dgm/blob/a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2/README.md"
+  },
+  "repository": {
+    "databaseId": 989082703,
+    "defaultBranch": "main",
+    "commit": "a565fd2d1dca504ef5104a7cc0f3bdc4ab9b4fd2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.565366+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L280",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2598,
+    "pushedAt": "2025-08-13T10:40:14Z",
+    "sampledAt": "2026-12-09T22:05:07.565366+00:00",
+    "release": null
+  }
+}

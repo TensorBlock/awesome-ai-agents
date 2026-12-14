@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-morluto-rea-458c04cd",
+  "links": {
+    "docs": "https://github.com/morluto/rea/blob/e0e729542032abeaad69aa4ef592624f4a43352d/README.md",
+    "homepage": "https://rea.tools"
+  },
+  "repository": {
+    "databaseId": 1209966933,
+    "defaultBranch": "main",
+    "commit": "e0e729542032abeaad69aa4ef592624f4a43352d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:21.915832+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L474",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "为编码Agent接入逆向分析工具，提供按Agent选择的setup入口",
+    "evidenceLines": [
+      9,
+      36,
+      37,
+      58
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 494639,
+    "pushedAt": "2026-12-09T22:03:11Z",
+    "sampledAt": "2026-12-09T22:05:21.915832+00:00",
+    "release": {
+      "tagName": "rea-agents-7.0.0",
+      "publishedAt": "2026-11-30T04:45:17Z"
+    }
+  }
+}

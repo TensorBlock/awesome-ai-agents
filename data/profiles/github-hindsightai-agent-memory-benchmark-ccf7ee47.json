@@ -1,0 +1,60 @@
+{
+  "id": "github-hindsightai-agent-memory-benchmark-ccf7ee47",
+  "name": "hindsightai/agent-memory-benchmark",
+  "description": "Agent Memory Benchmark.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 89
+  },
+  "links": {
+    "primary": "https://github.com/hindsightai/agent-memory-benchmark",
+    "repo": "https://github.com/hindsightai/agent-memory-benchmark",
+    "docs": "https://github.com/hindsightai/agent-memory-benchmark/blob/d0c47a0b5d84e06ffe4df0ebba1bee13d04c04b1/README.md"
+  },
+  "repository": {
+    "databaseId": 1179100197,
+    "defaultBranch": "main",
+    "commit": "d0c47a0b5d84e06ffe4df0ebba1bee13d04c04b1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:51.828321+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 177,
+    "pushedAt": "2026-12-07T16:18:12Z",
+    "sampledAt": "2026-12-09T22:46:51.828321+00:00",
+    "release": null
+  }
+}

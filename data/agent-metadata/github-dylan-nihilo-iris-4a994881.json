@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dylan-nihilo-iris-4a994881",
+  "links": {
+    "docs": "https://github.com/Dylan-Nihilo/iris/blob/835362566c895962d8f791ec1e9df3a1d0885e4a/README.md"
+  },
+  "repository": {
+    "databaseId": 1459522597,
+    "defaultBranch": "main",
+    "commit": "835362566c895962d8f791ec1e9df3a1d0885e4a",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.196538+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      55
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 104,
+    "pushedAt": "2026-11-17T06:47:40Z",
+    "sampledAt": "2026-12-09T22:46:26.196538+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-11-16T05:59:22Z"
+    }
+  }
+}

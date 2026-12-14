@@ -1,0 +1,64 @@
+{
+  "id": "github-arthuryeti-advnt-screen-parser-9a304414",
+  "name": "arthuryeti/advnt-screen-parser",
+  "description": "CPU-fast iOS screen parser for mobile AI agents: 99-class YOLOv11m ONNX icon detector (95.3% mAP@50, 94.9% recall) + RapidOCR + geometric UI tree.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 26
+  },
+  "links": {
+    "primary": "https://github.com/arthuryeti/advnt-screen-parser",
+    "repo": "https://github.com/arthuryeti/advnt-screen-parser",
+    "docs": "https://github.com/arthuryeti/advnt-screen-parser/blob/c689a1491c50c653ff042cdec58866be6216b872/README.md",
+    "homepage": "https://huggingface.co/arthuryeti/advnt-screen-parser"
+  },
+  "repository": {
+    "databaseId": 1472990387,
+    "defaultBranch": "main",
+    "commit": "c689a1491c50c653ff042cdec58866be6216b872",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.250873+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-11-26T19:34:18Z",
+    "sampledAt": "2026-12-09T22:45:49.250873+00:00",
+    "release": {
+      "tagName": "v3.0.0",
+      "publishedAt": "2026-11-26T10:13:45Z"
+    }
+  }
+}

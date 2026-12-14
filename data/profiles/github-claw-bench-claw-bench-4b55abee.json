@@ -1,0 +1,61 @@
+{
+  "id": "github-claw-bench-claw-bench-4b55abee",
+  "name": "claw-bench/claw-bench",
+  "description": "The Definitive AI Agent Benchmark.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 45
+  },
+  "links": {
+    "primary": "https://github.com/claw-bench/claw-bench",
+    "repo": "https://github.com/claw-bench/claw-bench",
+    "docs": "https://github.com/claw-bench/claw-bench/blob/1fc25add8fe77aa498d58fb564ea91a87307da76/README.md",
+    "homepage": "https://www.clawbench.net"
+  },
+  "repository": {
+    "databaseId": 1181802720,
+    "defaultBranch": "main",
+    "commit": "1fc25add8fe77aa498d58fb564ea91a87307da76",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:08.183274+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 181,
+    "pushedAt": "2026-06-17T03:24:42Z",
+    "sampledAt": "2026-12-09T22:46:08.183274+00:00",
+    "release": null
+  }
+}

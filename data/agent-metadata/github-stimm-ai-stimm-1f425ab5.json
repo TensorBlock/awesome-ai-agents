@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-stimm-ai-stimm-1f425ab5",
+  "links": {
+    "docs": "https://github.com/stimm-ai/stimm/blob/9af17a3af33b3844381839c80fb68a8698127707/README.md",
+    "homepage": "https://stimm.ai/"
+  },
+  "repository": {
+    "databaseId": 1109753883,
+    "defaultBranch": "main",
+    "commit": "9af17a3af33b3844381839c80fb68a8698127707",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:29.898203+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      30,
+      35,
+      64
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 53,
+    "pushedAt": "2026-12-09T19:41:29Z",
+    "sampledAt": "2026-12-09T22:48:29.898203+00:00",
+    "release": {
+      "tagName": "stimm-v0.1.14",
+      "publishedAt": "2026-10-07T11:54:42Z"
+    }
+  }
+}

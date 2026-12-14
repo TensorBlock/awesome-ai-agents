@@ -1,0 +1,60 @@
+{
+  "id": "github-aiurda-devcontext-38423e26",
+  "name": "aiurda/devcontext",
+  "description": "MCP server that retrieves project context from code and conversations for coding assistants.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/aiurda/devcontext",
+    "repo": "https://github.com/aiurda/devcontext",
+    "docs": "https://github.com/aiurda/devcontext/blob/40c927cf636332a053086fc96b7d64e420e82249/README.md"
+  },
+  "repository": {
+    "databaseId": 979284424,
+    "defaultBranch": "main",
+    "commit": "40c927cf636332a053086fc96b7d64e420e82249",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:42.403784+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2025-05-30T11:32:43Z",
+    "sampledAt": "2026-12-09T22:45:42.403784+00:00",
+    "release": null
+  }
+}

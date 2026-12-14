@@ -1,0 +1,65 @@
+{
+  "id": "github-semanser-codel-e2d7d16a",
+  "name": "semanser/codel",
+  "description": "✨ Fully autonomous AI Agent that can perform complicated tasks and projects using terminal, browser, and editor.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 51
+  },
+  "links": {
+    "primary": "https://github.com/semanser/codel",
+    "repo": "https://github.com/semanser/codel",
+    "docs": "https://github.com/semanser/codel/blob/fe1e846c9e04f41209498ed0d88e92b15dcdfad2/README.md",
+    "homepage": "https://discord.gg/uMaGSHNjzc"
+  },
+  "repository": {
+    "databaseId": 773950709,
+    "defaultBranch": "main",
+    "commit": "fe1e846c9e04f41209498ed0d88e92b15dcdfad2",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.417597+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L121",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2477,
+    "pushedAt": "2024-04-29T17:53:58Z",
+    "sampledAt": "2026-12-09T22:05:43.417597+00:00",
+    "release": {
+      "tagName": "0.2.2",
+      "publishedAt": "2024-04-05T13:59:25Z"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "github-besser-pearl-besser-60742d6a",
+  "name": "BESSER-PEARL/BESSER",
+  "description": "Model-driven low-code Python platform that generates backends, frontends and agents from UML models.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 64
+  },
+  "links": {
+    "primary": "https://github.com/BESSER-PEARL/BESSER",
+    "repo": "https://github.com/BESSER-PEARL/BESSER",
+    "docs": "https://github.com/BESSER-PEARL/BESSER/blob/fa384ec26443c01ee7c93930f7f5c4651735a702/README.md",
+    "homepage": "https://besser.readthedocs.io/en/latest/"
+  },
+  "repository": {
+    "databaseId": 539531969,
+    "defaultBranch": "master",
+    "commit": "fa384ec26443c01ee7c93930f7f5c4651735a702",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:58.244107+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      74
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 220,
+    "pushedAt": "2026-12-09T22:29:05Z",
+    "sampledAt": "2026-12-09T22:45:58.244107+00:00",
+    "release": {
+      "tagName": "v8.11.0",
+      "publishedAt": "2026-12-02T15:23:00Z"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "github-oraios-serena-2009754a",
+  "name": "oraios/serena",
+  "description": "MCP toolkit giving coding agents IDE-like semantic code retrieval, editing, refactoring and debugging tools.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 140
+  },
+  "links": {
+    "primary": "https://github.com/oraios/serena",
+    "repo": "https://github.com/oraios/serena",
+    "docs": "https://github.com/oraios/serena/blob/ea2578fd3a9e4c6e4ecd6ecabca5b303a5621950/README.md",
+    "homepage": "https://oraios.github.io/serena"
+  },
+  "repository": {
+    "databaseId": 953683578,
+    "defaultBranch": "main",
+    "commit": "ea2578fd3a9e4c6e4ecd6ecabca5b303a5621950",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:29.624468+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L571",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "明确为Agent设计的语义代码工具集，属Agent专用工具",
+    "evidenceLines": [
+      17,
+      21,
+      62
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 32086,
+    "pushedAt": "2026-12-04T10:19:52Z",
+    "sampledAt": "2026-12-09T22:05:29.624468+00:00",
+    "release": {
+      "tagName": "v2.1.0",
+      "publishedAt": "2026-10-19T17:30:43Z"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-0x0funky-agent-game-forge-efe75ccd",
+  "name": "0x0funky/agent-game-forge",
+  "description": "The local-first, bring-your-own-agent 2D game IDE. Codex or Claude Code drives, multi-engine on the roadmap.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/0x0funky/agent-game-forge",
+    "repo": "https://github.com/0x0funky/agent-game-forge",
+    "docs": "https://github.com/0x0funky/agent-game-forge/blob/96c8e15e450fc6fa4c96c60d1ddef41b0df43276/README.md"
+  },
+  "repository": {
+    "databaseId": 1227019873,
+    "defaultBranch": "main",
+    "commit": "96c8e15e450fc6fa4c96c60d1ddef41b0df43276",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.539975+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      39
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 235,
+    "pushedAt": "2026-05-20T13:51:40Z",
+    "sampledAt": "2026-12-09T22:45:32.539975+00:00",
+    "release": null
+  }
+}

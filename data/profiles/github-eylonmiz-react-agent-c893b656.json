@@ -1,0 +1,59 @@
+{
+  "id": "github-eylonmiz-react-agent-c893b656",
+  "name": "eylonmiz/react-agent",
+  "description": "The open-source React.js Autonomous LLM Agent.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 31
+  },
+  "links": {
+    "primary": "https://github.com/eylonmiz/react-agent",
+    "repo": "https://github.com/eylonmiz/react-agent",
+    "docs": "https://github.com/eylonmiz/react-agent/blob/501fac03da356dab849e6c3eef7f7d342b686490/README.md",
+    "homepage": "https://reactagent.io/"
+  },
+  "repository": {
+    "databaseId": 639499319,
+    "defaultBranch": "main",
+    "commit": "501fac03da356dab849e6c3eef7f7d342b686490",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:55.435427+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2392",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1655,
+    "pushedAt": "2024-04-12T13:38:37Z",
+    "sampledAt": "2026-12-09T22:04:55.435427+00:00",
+    "release": {
+      "tagName": "initial-release",
+      "publishedAt": "2023-05-11T19:33:33Z"
+    }
+  }
+}

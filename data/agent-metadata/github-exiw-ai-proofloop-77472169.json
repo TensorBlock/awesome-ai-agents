@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-exiw-ai-proofloop-77472169",
+  "links": {
+    "docs": "https://github.com/exiw-ai/proofloop/blob/81d460ddd9faa1b26882059f0e9c2e8fc1fcabb6/README.md"
+  },
+  "repository": {
+    "databaseId": 1131607133,
+    "defaultBranch": "main",
+    "commit": "81d460ddd9faa1b26882059f0e9c2e8fc1fcabb6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:33.113690+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      31
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 37,
+    "pushedAt": "2026-04-18T06:43:04Z",
+    "sampledAt": "2026-12-09T22:46:33.113690+00:00",
+    "release": null
+  }
+}

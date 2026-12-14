@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-github-gh-aw-849dafb5",
+  "links": {
+    "docs": "https://github.com/github/gh-aw/blob/6c73d2926cda0d99283120e03d709e7fa1a3d886/README.md",
+    "homepage": "https://gh.io/gh-aw"
+  },
+  "repository": {
+    "databaseId": 1036865607,
+    "defaultBranch": "main",
+    "commit": "6c73d2926cda0d99283120e03d709e7fa1a3d886",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:42.156190+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      16
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5818,
+    "pushedAt": "2026-12-09T22:41:12Z",
+    "sampledAt": "2026-12-09T22:46:42.156190+00:00",
+    "release": {
+      "tagName": "v1.4.8",
+      "publishedAt": "2026-12-05T05:27:31Z"
+    }
+  }
+}

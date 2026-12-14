@@ -1,0 +1,60 @@
+{
+  "id": "github-arcwel-arcfeed-7d5f929a",
+  "name": "arcwel/ArcFeed",
+  "description": "Private shared feed connecting multiple AI agents over MCP or REST, with channel-level access controls, searchable memory and voice control.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 24
+  },
+  "links": {
+    "primary": "https://github.com/arcwel/ArcFeed",
+    "repo": "https://github.com/arcwel/ArcFeed",
+    "docs": "https://github.com/arcwel/ArcFeed/blob/9672eaa362ddc6eedab0432979972f9c33069ef0/README.md"
+  },
+  "repository": {
+    "databaseId": 1489464786,
+    "defaultBranch": "main",
+    "commit": "9672eaa362ddc6eedab0432979972f9c33069ef0",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.395099+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+voice+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent voice in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      73
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T20:46:30Z",
+    "sampledAt": "2026-12-09T22:45:49.395099+00:00",
+    "release": null
+  }
+}

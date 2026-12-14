@@ -1,0 +1,59 @@
+{
+  "id": "github-nocobase-nocobase-9d32d4ef",
+  "name": "nocobase/nocobase",
+  "description": "Source code for NocoBase Core, an application foundation for building business systems with coding agents.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 218
+  },
+  "links": {
+    "primary": "https://github.com/nocobase/nocobase",
+    "repo": "https://github.com/nocobase/nocobase",
+    "docs": "https://github.com/nocobase/nocobase/blob/6ce66a233c3a820220f39cd09194d4ff3c9b9424/README.md",
+    "homepage": "https://www.nocobase.com"
+  },
+  "repository": {
+    "databaseId": 306829688,
+    "defaultBranch": "v3",
+    "commit": "6ce66a233c3a820220f39cd09194d4ff3c9b9424",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:25.282065+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L668",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 25193,
+    "pushedAt": "2026-12-09T15:56:07Z",
+    "sampledAt": "2026-12-09T22:05:25.282065+00:00",
+    "release": {
+      "tagName": "v2.2.53",
+      "publishedAt": "2026-11-25T02:24:18Z"
+    }
+  }
+}

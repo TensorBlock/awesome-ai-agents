@@ -1,0 +1,71 @@
+{
+  "id": "github-n8n-io-n8n-c37165a3",
+  "name": "n8n-io/n8n",
+  "description": "Workflow automation platform with a visual canvas for building and deploying AI agents and multi-step workflows, self-hosted or cloud.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 208
+  },
+  "links": {
+    "primary": "https://github.com/n8n-io/n8n",
+    "repo": "https://github.com/n8n-io/n8n",
+    "docs": "https://github.com/n8n-io/n8n/blob/68c19ba333c6b561173831e0bea53d7a811e0676/README.md",
+    "homepage": "https://n8n.io"
+  },
+  "repository": {
+    "databaseId": 193215554,
+    "defaultBranch": "master",
+    "commit": "68c19ba333c6b561173831e0bea53d7a811e0676",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:23.021385+00:00",
+    "sources": [
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L291",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://n8n.io/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "README明确以可视化界面构建并运行多步Agent，属平台",
+    "evidenceLines": [
+      3,
+      5,
+      11,
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 213586,
+    "pushedAt": "2026-12-09T21:24:08Z",
+    "sampledAt": "2026-12-09T22:05:23.021385+00:00",
+    "release": {
+      "tagName": "n8n@3.5.5",
+      "publishedAt": "2026-12-09T08:33:42Z"
+    }
+  }
+}

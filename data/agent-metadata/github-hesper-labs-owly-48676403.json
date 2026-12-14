@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-hesper-labs-owly-48676403",
+  "links": {
+    "docs": "https://github.com/Hesper-Labs/owly/blob/430c646e51aea8367d1e1a88953e9b56d059fa8d/README.md",
+    "homepage": "https://github.com/hsperus/owly/wiki"
+  },
+  "repository": {
+    "databaseId": 1201596922,
+    "defaultBranch": "main",
+    "commit": "430c646e51aea8367d1e1a88953e9b56d059fa8d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:50.964010+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      37,
+      101
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 154,
+    "pushedAt": "2026-04-14T17:31:46Z",
+    "sampledAt": "2026-12-09T22:46:50.964010+00:00",
+    "release": {
+      "tagName": "v0.2.2",
+      "publishedAt": "2026-04-07T07:46:13Z"
+    }
+  }
+}

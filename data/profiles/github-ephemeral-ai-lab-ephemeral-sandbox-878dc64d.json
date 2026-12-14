@@ -1,0 +1,64 @@
+{
+  "id": "github-ephemeral-ai-lab-ephemeral-sandbox-878dc64d",
+  "name": "Ephemeral-AI-Lab/ephemeral-sandbox",
+  "description": "Open-source agent sandbox infrastructure for parallel coding agents: isolated workspaces, MCP/CLI control, observability, and atomic publication.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 43
+  },
+  "links": {
+    "primary": "https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox",
+    "repo": "https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox",
+    "docs": "https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox/blob/e28e35d20f64c4f83cdd04e8b17fa20470cf5137/README.md",
+    "homepage": "https://ephemeral-sandbox.com/"
+  },
+  "repository": {
+    "databaseId": 1201577876,
+    "defaultBranch": "main",
+    "commit": "e28e35d20f64c4f83cdd04e8b17fa20470cf5137",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.659437+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 129,
+    "pushedAt": "2026-08-09T09:04:31Z",
+    "sampledAt": "2026-12-09T22:46:29.659437+00:00",
+    "release": {
+      "tagName": "v0.1.4",
+      "publishedAt": "2026-07-30T01:45:40Z"
+    }
+  }
+}

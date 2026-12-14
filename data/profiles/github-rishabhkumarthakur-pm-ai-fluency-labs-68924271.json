@@ -1,0 +1,63 @@
+{
+  "id": "github-rishabhkumarthakur-pm-ai-fluency-labs-68924271",
+  "name": "RishabhKumarThakur/PM-AI-Fluency-Labs",
+  "description": "Progressive 4-Lab AI Fluency Portal & Companion Python Kit for Program Managers (Microsoft Agent Framework, Azure AI Search, Grounded Citations & Human-in-the-Loop SRE Diagnostics).",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 219
+  },
+  "links": {
+    "primary": "https://github.com/RishabhKumarThakur/PM-AI-Fluency-Labs",
+    "repo": "https://github.com/RishabhKumarThakur/PM-AI-Fluency-Labs",
+    "docs": "https://github.com/RishabhKumarThakur/PM-AI-Fluency-Labs/blob/fc89e4c56adde4ac98287e5f829a5ae85cc3290a/README.md",
+    "homepage": "https://rishabhkumarthakur.github.io/PM-AI-Fluency-Labs/"
+  },
+  "repository": {
+    "databaseId": 1486829189,
+    "defaultBranch": "main",
+    "commit": "fc89e4c56adde4ac98287e5f829a5ae85cc3290a",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:11.365336+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      26,
+      91
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-07T09:40:56Z",
+    "sampledAt": "2026-12-09T22:48:11.365336+00:00",
+    "release": null
+  }
+}

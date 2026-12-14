@@ -1,0 +1,66 @@
+{
+  "id": "github-liliang-cn-cortexdb-53d45528",
+  "name": "liliang-cn/cortexdb",
+  "description": "Local-first AI agent memory with a knowledge graph, ontology constraints, and traceable reasoning—all in one SQLite file.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 96
+  },
+  "links": {
+    "primary": "https://github.com/liliang-cn/cortexdb",
+    "repo": "https://github.com/liliang-cn/cortexdb",
+    "docs": "https://github.com/liliang-cn/cortexdb/blob/b57c0c091042a07bea9f3c5dd3aaec5d206fb677/README.md",
+    "homepage": "https://liliang-cn.github.io/cortexdb/"
+  },
+  "repository": {
+    "databaseId": 1033618518,
+    "defaultBranch": "main",
+    "commit": "b57c0c091042a07bea9f3c5dd3aaec5d206fb677",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:22.573211+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      21,
+      52
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 539,
+    "pushedAt": "2026-12-07T07:28:53Z",
+    "sampledAt": "2026-12-09T22:47:22.573211+00:00",
+    "release": {
+      "tagName": "v2.179.4",
+      "publishedAt": "2026-12-07T08:01:39Z"
+    }
+  }
+}

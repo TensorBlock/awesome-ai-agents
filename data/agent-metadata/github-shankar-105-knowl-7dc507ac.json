@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-shankar-105-knowl-7dc507ac",
+  "links": {
+    "docs": "https://github.com/Shankar-105/knowl/blob/283f555334795df00ab98116c8ef48342006f8fe/README.md",
+    "homepage": "https://knowl-six.vercel.app"
+  },
+  "repository": {
+    "databaseId": 1182935739,
+    "defaultBranch": "main",
+    "commit": "283f555334795df00ab98116c8ef48342006f8fe",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:21.709712+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      15,
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 26,
+    "pushedAt": "2026-03-22T13:58:49Z",
+    "sampledAt": "2026-12-09T22:48:21.709712+00:00",
+    "release": null
+  }
+}

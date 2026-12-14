@@ -1,0 +1,97 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-finchvox-finchvox-49d31c2a",
+  "links": {
+    "docs": "https://github.com/finchvox/finchvox/blob/b6d82927b2756cf56638605cc6a68a5f83946279/README.md",
+    "homepage": "https://finchvox.dev"
+  },
+  "repository": {
+    "databaseId": 1124153791,
+    "defaultBranch": "main",
+    "commit": "b6d82927b2756cf56638605cc6a68a5f83946279",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:35.501587+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "README targets local Pipecat voice-Agent debugging and supplies pip installation. The server connects audio/log/span writers, collector endpoints and OTLP trace/log services to its UI. This dedicated voice-Agent observability function supports infrastructure admission without requiring its own Agent loop.",
+    "evidenceLines": [
+      3
+    ],
+    "reviewedAt": "2026-12-10T01:16:54.121299+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3,
+          5,
+          32
+        ],
+        "url": "https://github.com/finchvox/finchvox/blob/b6d82927b2756cf56638605cc6a68a5f83946279/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/finchvox/cli.py",
+        "blobSha": "6675e599869dfd32018b32eec55a14d223665d17",
+        "lines": [
+          5,
+          13,
+          59
+        ],
+        "url": "https://github.com/finchvox/finchvox/blob/b6d82927b2756cf56638605cc6a68a5f83946279/src/finchvox/cli.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/finchvox/server.py",
+        "blobSha": "b553bbf9e2c690f35bc6ce162e24782be982bf4a",
+        "lines": [
+          71,
+          72,
+          73,
+          98,
+          101,
+          113,
+          114,
+          117,
+          118
+        ],
+        "url": "https://github.com/finchvox/finchvox/blob/b6d82927b2756cf56638605cc6a68a5f83946279/src/finchvox/server.py"
+      }
+    ],
+    "verificationIndex": 2107
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35,
+    "pushedAt": "2026-08-05T14:07:52Z",
+    "sampledAt": "2026-12-09T22:46:35.501587+00:00",
+    "release": {
+      "tagName": "v0.0.17",
+      "publishedAt": "2026-04-10T14:00:16Z"
+    }
+  }
+}

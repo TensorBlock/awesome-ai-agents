@@ -1,0 +1,64 @@
+{
+  "id": "github-tencentcloud-cubesandbox-022c4327",
+  "name": "TencentCloud/CubeSandbox",
+  "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 96
+  },
+  "links": {
+    "primary": "https://github.com/TencentCloud/CubeSandbox",
+    "repo": "https://github.com/TencentCloud/CubeSandbox",
+    "docs": "https://github.com/TencentCloud/CubeSandbox/blob/75ae33217a3a63a146bde28a62e8f23228ac98eb/README.md",
+    "homepage": "https://cubesandbox.com"
+  },
+  "repository": {
+    "databaseId": 1206553433,
+    "defaultBranch": "master",
+    "commit": "75ae33217a3a63a146bde28a62e8f23228ac98eb",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:49.982876+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L275",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L359",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 13593,
+    "pushedAt": "2026-12-09T17:11:20Z",
+    "sampledAt": "2026-12-09T22:05:49.982876+00:00",
+    "release": {
+      "tagName": "kernel-release-20261208-1",
+      "publishedAt": "2026-12-08T02:53:56Z"
+    }
+  }
+}

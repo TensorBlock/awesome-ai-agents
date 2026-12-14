@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-pku-aicare-ehrflow-348b6321",
+  "links": {
+    "docs": "https://github.com/PKU-AICare/EHRFlow/blob/b832fe0df3bba7c8f0ee3527ea53a952ae2ac9a4/README.md"
+  },
+  "repository": {
+    "databaseId": 770421087,
+    "defaultBranch": "main",
+    "commit": "b832fe0df3bba7c8f0ee3527ea53a952ae2ac9a4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:32.709913+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L862",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "README列出规划、工具调用、代码执行和审查四类Agent",
+    "evidenceLines": [
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2024-09-29T12:36:14Z",
+    "sampledAt": "2026-12-09T22:05:32.709913+00:00",
+    "release": null
+  }
+}

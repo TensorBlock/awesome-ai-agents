@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-gaopengbin-cesium-mcp-ebdefc76",
+  "links": {
+    "docs": "https://github.com/gaopengbin/cesium-mcp/blob/6572b727ff86aa28f1ddfd234539dd82af2fcd33/README.md",
+    "homepage": "https://gaopengbin.github.io/cesium-mcp/"
+  },
+  "repository": {
+    "databaseId": 1181761989,
+    "defaultBranch": "main",
+    "commit": "6572b727ff86aa28f1ddfd234539dd82af2fcd33",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.326789+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 156,
+    "pushedAt": "2026-12-09T03:28:59Z",
+    "sampledAt": "2026-12-09T22:46:41.326789+00:00",
+    "release": {
+      "tagName": "cesium-mcp-runtime@1.147.1",
+      "publishedAt": "2026-11-06T13:02:05Z"
+    }
+  }
+}

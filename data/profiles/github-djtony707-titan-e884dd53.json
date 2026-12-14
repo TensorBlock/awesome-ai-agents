@@ -1,0 +1,66 @@
+{
+  "id": "github-djtony707-titan-e884dd53",
+  "name": "Djtony707/TITAN",
+  "description": "Local-first TypeScript agent framework where specialist agents with their own models share memory, with council-style advisor aggregation and tool use.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 29
+  },
+  "links": {
+    "primary": "https://github.com/Djtony707/TITAN",
+    "repo": "https://github.com/Djtony707/TITAN",
+    "docs": "https://github.com/Djtony707/TITAN/blob/a17b28a7bad4f092093ad83415743f881321f3af/README.md",
+    "homepage": "https://lakelogicai.net/"
+  },
+  "repository": {
+    "databaseId": 1156709522,
+    "defaultBranch": "main",
+    "commit": "a17b28a7bad4f092093ad83415743f881321f3af",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:51.465318+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "README自述为Agent框架并有多Agent协作和工具调用；节选未含quickstart，框架/平台边界待复核。",
+    "evidenceLines": [
+      3,
+      21,
+      61,
+      161
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-11-21T07:47:14Z",
+    "sampledAt": "2026-12-09T22:04:51.465318+00:00",
+    "release": {
+      "tagName": "v8.0.0",
+      "publishedAt": "2026-08-16T01:31:10Z"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "github-ivul-kaust-medcta-c1ed8f45",
+  "name": "IVUL-KAUST/MedCTA",
+  "description": "MedCTA: A Benchmark for Clinical Tool Agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 105
+  },
+  "links": {
+    "primary": "https://github.com/IVUL-KAUST/MedCTA",
+    "repo": "https://github.com/IVUL-KAUST/MedCTA",
+    "docs": "https://github.com/IVUL-KAUST/MedCTA/blob/95d0b0adecc5b88264f8de97d7c18439131635ce/README.md",
+    "homepage": "https://ivul-kaust.github.io/MedCTA/"
+  },
+  "repository": {
+    "databaseId": 1237814092,
+    "defaultBranch": "main",
+    "commit": "95d0b0adecc5b88264f8de97d7c18439131635ce",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.035608+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L166",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1147",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-12-02T19:43:23Z",
+    "sampledAt": "2026-12-09T22:05:07.035608+00:00",
+    "release": null
+  }
+}

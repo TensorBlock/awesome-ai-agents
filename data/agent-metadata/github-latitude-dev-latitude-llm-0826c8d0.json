@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-latitude-dev-latitude-llm-0826c8d0",
+  "links": {
+    "docs": "https://github.com/latitude-dev/latitude-llm/blob/56d5346b479591812ec50f50b43901ed15bfbd45/README.md",
+    "homepage": "https://latitude.so"
+  },
+  "repository": {
+    "databaseId": 821360765,
+    "defaultBranch": "development",
+    "commit": "56d5346b479591812ec50f50b43901ed15bfbd45",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:12.273635+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L101",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4768,
+    "pushedAt": "2026-12-09T10:24:58Z",
+    "sampledAt": "2026-12-09T22:05:12.273635+00:00",
+    "release": {
+      "tagName": "cli-7.18.0",
+      "publishedAt": "2026-10-27T12:48:29Z"
+    }
+  }
+}

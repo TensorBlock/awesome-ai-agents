@@ -1,0 +1,60 @@
+{
+  "id": "github-phinn-kinetaios-89f35756",
+  "name": "phinn/KinetAios",
+  "description": "Local-first agent dashboard for Windows and macOS running concurrent sessions across built-in ReAct engines, Claude Code and Codex.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 243
+  },
+  "links": {
+    "primary": "https://github.com/phinn/KinetAios",
+    "repo": "https://github.com/phinn/KinetAios",
+    "docs": "https://github.com/phinn/KinetAios/blob/45b6f808a0c2d9e05a95435e56181d02d67bf667/README.md",
+    "homepage": "https://phinn.github.io/KinetAios/"
+  },
+  "repository": {
+    "databaseId": 1295422829,
+    "defaultBranch": "main",
+    "commit": "45b6f808a0c2d9e05a95435e56181d02d67bf667",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:30.900279+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "本地多引擎agent桌面仪表盘"
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17,
+    "pushedAt": "2026-12-09T14:52:21Z",
+    "sampledAt": "2026-12-09T22:05:30.900279+00:00",
+    "release": {
+      "tagName": "v4.2.9",
+      "publishedAt": "2026-12-08T12:59:25Z"
+    }
+  }
+}

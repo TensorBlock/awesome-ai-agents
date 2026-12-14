@@ -1,0 +1,60 @@
+{
+  "id": "github-elflodge-elflodge-d2bfa82c",
+  "name": "elflodge/elflodge",
+  "description": "Job API that runs sandboxed Pi agent jobs in batches and returns JSON checked against your output schema.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 115
+  },
+  "links": {
+    "primary": "https://github.com/elflodge/elflodge",
+    "repo": "https://github.com/elflodge/elflodge",
+    "docs": "https://github.com/elflodge/elflodge/blob/e279937957d439c35b9abd963d72a3d5455230e1/README.md",
+    "homepage": "https://elflodge.com"
+  },
+  "repository": {
+    "databaseId": 1432585542,
+    "defaultBranch": "main",
+    "commit": "e279937957d439c35b9abd963d72a3d5455230e1",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.743524+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "通过job API批量运行沙箱agent的服务"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12,
+    "pushedAt": "2026-12-07T09:59:37Z",
+    "sampledAt": "2026-12-09T22:04:52.743524+00:00",
+    "release": {
+      "tagName": "v0.11.0",
+      "publishedAt": "2026-12-01T15:19:44Z"
+    }
+  }
+}

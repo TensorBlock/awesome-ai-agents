@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-eust-w-opengeniemaster-a108f4e7",
+  "links": {
+    "docs": "https://github.com/eust-w/opengeniemaster/blob/81b2cf1d8d7227e5caae5e68f3177878782a643e/README.md"
+  },
+  "repository": {
+    "databaseId": 1435635551,
+    "defaultBranch": "main",
+    "commit": "81b2cf1d8d7227e5caae5e68f3177878782a643e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:32.187532+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 507,
+    "pushedAt": "2026-12-06T22:05:33Z",
+    "sampledAt": "2026-12-09T22:46:32.187532+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-12-06T22:05:34Z"
+    }
+  }
+}

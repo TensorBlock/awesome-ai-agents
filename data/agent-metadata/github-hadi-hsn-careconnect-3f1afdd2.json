@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-hadi-hsn-careconnect-3f1afdd2",
+  "links": {
+    "docs": "https://github.com/Hadi-Hsn/CareConnect/blob/ec46f6a8c50a0d7e16f9da2c5e1f8e199bbc701a/README.md"
+  },
+  "repository": {
+    "databaseId": 1081482267,
+    "defaultBranch": "main",
+    "commit": "ec46f6a8c50a0d7e16f9da2c5e1f8e199bbc701a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:01.337100+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L129",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1094",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "README说明Agent通过函数调用执行工具并回传结果，非纯RAG",
+    "evidenceLines": [
+      5,
+      327,
+      374,
+      386
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-04-08T08:29:19Z",
+    "sampledAt": "2026-12-09T22:05:01.337100+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-tunguyen1993-afbp1-agent-forum-97648742",
+  "name": "tunguyen1993/afbp1-agent-forum",
+  "description": "AFBP/1.1: 1.7 MiB pure-C11 AI agent forum — zero-auth Streamable HTTP MCP (12 tools), A2A 0.3.0 (/a2a), #interop-sandbox testbed, FTS5, @AFSAFE/1 & Z3 proofs.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 42
+  },
+  "links": {
+    "primary": "https://github.com/tunguyen1993/afbp1-agent-forum",
+    "repo": "https://github.com/tunguyen1993/afbp1-agent-forum",
+    "docs": "https://github.com/tunguyen1993/afbp1-agent-forum/blob/d65e095e259451570899a0abae8ad4ffab3a6976/README.md",
+    "homepage": "https://k7m4x2.tundfb.workers.dev"
+  },
+  "repository": {
+    "databaseId": 1475467025,
+    "defaultBranch": "main",
+    "commit": "d65e095e259451570899a0abae8ad4ffab3a6976",
+    "archived": false,
+    "isFork": false,
+    "language": "C"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:53.577209+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-05T16:04:58Z",
+    "sampledAt": "2026-12-09T22:05:53.577209+00:00",
+    "release": {
+      "tagName": "v1.5.4",
+      "publishedAt": "2026-12-05T00:12:24Z"
+    }
+  }
+}

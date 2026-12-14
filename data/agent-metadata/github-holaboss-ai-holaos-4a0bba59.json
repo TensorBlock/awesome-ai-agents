@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-holaboss-ai-holaos-4a0bba59",
+  "links": {
+    "docs": "https://github.com/holaboss-ai/holaOS/blob/6fc5431f59e40b7f9b44b6cfac2749a4bff32348/README.md",
+    "homepage": "https://holaos.ai"
+  },
+  "repository": {
+    "databaseId": 1188521544,
+    "defaultBranch": "main",
+    "commit": "6fc5431f59e40b7f9b44b6cfac2749a4bff32348",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.306862+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L442",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11325,
+    "pushedAt": "2026-11-21T09:09:49Z",
+    "sampledAt": "2026-12-09T22:05:03.306862+00:00",
+    "release": {
+      "tagName": "latest",
+      "publishedAt": "2026-08-06T16:22:28Z"
+    }
+  }
+}

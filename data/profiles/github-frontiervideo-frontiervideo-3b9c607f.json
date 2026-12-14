@@ -1,0 +1,61 @@
+{
+  "id": "github-frontiervideo-frontiervideo-3b9c607f",
+  "name": "FrontierVideo/FrontierVideo",
+  "description": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 70
+  },
+  "links": {
+    "primary": "https://github.com/FrontierVideo/FrontierVideo",
+    "repo": "https://github.com/FrontierVideo/FrontierVideo",
+    "docs": "https://github.com/FrontierVideo/FrontierVideo/blob/0b0f48481b94244366e358fe81e05f0e5eeeddb1/README.md",
+    "homepage": "https://frontiervideo.github.io/"
+  },
+  "repository": {
+    "databaseId": 1413587650,
+    "defaultBranch": "main",
+    "commit": "0b0f48481b94244366e358fe81e05f0e5eeeddb1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:37.148860+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      34
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 241,
+    "pushedAt": "2026-12-03T11:16:29Z",
+    "sampledAt": "2026-12-09T22:46:37.148860+00:00",
+    "release": null
+  }
+}

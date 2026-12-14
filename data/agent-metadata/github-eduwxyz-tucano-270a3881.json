@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-eduwxyz-tucano-270a3881",
+  "links": {
+    "docs": "https://github.com/eduwxyz/tucano/blob/3a8b3db3b7a794020ebb4f7cc9c4464106578906/README.md",
+    "homepage": "https://tucano.sh"
+  },
+  "repository": {
+    "databaseId": 1436596754,
+    "defaultBranch": "main",
+    "commit": "3a8b3db3b7a794020ebb4f7cc9c4464106578906",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.561378+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 533,
+    "pushedAt": "2026-12-08T19:57:20Z",
+    "sampledAt": "2026-12-09T22:46:26.561378+00:00",
+    "release": {
+      "tagName": "v0.3.7",
+      "publishedAt": "2026-12-08T17:00:21Z"
+    }
+  }
+}

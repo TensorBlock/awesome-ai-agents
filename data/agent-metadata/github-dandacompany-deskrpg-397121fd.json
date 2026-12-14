@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dandacompany-deskrpg-397121fd",
+  "links": {
+    "docs": "https://github.com/dandacompany/deskrpg/blob/5d80963ab055048779b4f112b41a5a533de1cf1d/README.md",
+    "homepage": "https://deskrpg.com"
+  },
+  "repository": {
+    "databaseId": 1192216774,
+    "defaultBranch": "master",
+    "commit": "5d80963ab055048779b4f112b41a5a533de1cf1d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:15.301581+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 239,
+    "pushedAt": "2026-10-19T23:33:09Z",
+    "sampledAt": "2026-12-09T22:46:15.301581+00:00",
+    "release": {
+      "tagName": "2026.1019.1",
+      "publishedAt": "2026-10-19T14:22:50Z"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "github-google-artemis-3c87705c",
+  "name": "google/artemis",
+  "description": "Runs Android testing workflows from natural-language instructions, with MCP integration for collecting Logcat output and screenshots.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 18
+  },
+  "links": {
+    "primary": "https://github.com/google/artemis",
+    "repo": "https://github.com/google/artemis",
+    "docs": "https://github.com/google/artemis/blob/351ca8422f7b5b54e80a9c1ce03a222e02415b6b/README.md"
+  },
+  "repository": {
+    "databaseId": 1333399642,
+    "defaultBranch": "main",
+    "commit": "351ca8422f7b5b54e80a9c1ce03a222e02415b6b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.977657+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L142",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 18797,
+    "pushedAt": "2026-10-01T21:37:15Z",
+    "sampledAt": "2026-12-09T22:04:59.977657+00:00",
+    "release": null
+  }
+}

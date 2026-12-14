@@ -1,0 +1,63 @@
+{
+  "id": "github-konstantinosmpouros-magenticx-c35746c1",
+  "name": "konstantinosmpouros/magenticx",
+  "description": "LangGraph workspace for coordinating multiple agents, retrieving documents and tracking tool use in chat.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 176
+  },
+  "links": {
+    "primary": "https://github.com/konstantinosmpouros/magenticx",
+    "repo": "https://github.com/konstantinosmpouros/magenticx",
+    "docs": "https://github.com/konstantinosmpouros/magenticx/blob/e5892486ed13e7c839d9d00da295cf02ea9edf41/README.md",
+    "homepage": "https://agents.magenticx.com"
+  },
+  "repository": {
+    "databaseId": 956069058,
+    "defaultBranch": "main",
+    "commit": "e5892486ed13e7c839d9d00da295cf02ea9edf41",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:16.213995+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+voice+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent voice in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      11,
+      32,
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T22:32:41Z",
+    "sampledAt": "2026-12-09T22:47:16.213995+00:00",
+    "release": null
+  }
+}

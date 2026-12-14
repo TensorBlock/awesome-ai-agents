@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-joinly-ai-joinly-516a7b5d",
+  "links": {
+    "docs": "https://github.com/joinly-ai/joinly/blob/4ea1259de329aa6965d9fdb806db64a7cdeeb683/README.md",
+    "homepage": "https://joinly.ai"
+  },
+  "repository": {
+    "databaseId": 992325192,
+    "defaultBranch": "main",
+    "commit": "4ea1259de329aa6965d9fdb806db64a7cdeeb683",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.568378+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L225",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 577,
+    "pushedAt": "2026-09-01T11:27:36Z",
+    "sampledAt": "2026-12-09T22:05:07.568378+00:00",
+    "release": {
+      "tagName": "v0.5.4",
+      "publishedAt": "2026-09-01T10:29:44Z"
+    }
+  }
+}

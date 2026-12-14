@@ -1,0 +1,67 @@
+{
+  "id": "github-okf-memory-okf-agent-memory-44a79585",
+  "name": "okf-memory/okf-agent-memory",
+  "description": "Git-native persistent project memory for AI agents based on the Open Knowledge Format, with selectively retrieved knowledge bundles.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 124
+  },
+  "links": {
+    "primary": "https://github.com/okf-memory/okf-agent-memory",
+    "repo": "https://github.com/okf-memory/okf-agent-memory",
+    "docs": "https://github.com/okf-memory/okf-agent-memory/blob/3e9d4c8e10683accd9bc76ed9087977133e680ad/README.md",
+    "homepage": "https://okf-memory.dev"
+  },
+  "repository": {
+    "databaseId": 1358571386,
+    "defaultBranch": "develop",
+    "commit": "3e9d4c8e10683accd9bc76ed9087977133e680ad",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:53.588235+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      17,
+      79,
+      92
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 888,
+    "pushedAt": "2026-11-29T09:09:08Z",
+    "sampledAt": "2026-12-09T22:47:53.588235+00:00",
+    "release": {
+      "tagName": "v0.9.1",
+      "publishedAt": "2026-11-29T09:10:54Z"
+    }
+  }
+}

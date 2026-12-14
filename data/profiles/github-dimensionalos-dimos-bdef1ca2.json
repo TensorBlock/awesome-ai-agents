@@ -1,0 +1,60 @@
+{
+  "id": "github-dimensionalos-dimos-bdef1ca2",
+  "name": "dimensionalOS/dimos",
+  "description": "Robotics runtime and SDK exposing navigation, manipulation, perception, and spatial memory primitives to agents across hardware.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 72
+  },
+  "links": {
+    "primary": "https://github.com/dimensionalOS/dimos",
+    "repo": "https://github.com/dimensionalOS/dimos",
+    "docs": "https://github.com/dimensionalOS/dimos/blob/63cb3835f2916b7c71fc901560afa1c9d965685f/README.md",
+    "homepage": "https://dimensional.org"
+  },
+  "repository": {
+    "databaseId": 875378461,
+    "defaultBranch": "main",
+    "commit": "63cb3835f2916b7c71fc901560afa1c9d965685f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:51.464687+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L44",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "自述为机器人runtime/SDK/操作系统，是开发框架而非Agent本体"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4815,
+    "pushedAt": "2026-12-09T22:02:43Z",
+    "sampledAt": "2026-12-09T22:04:51.464687+00:00",
+    "release": {
+      "tagName": "v0.0.16",
+      "publishedAt": "2026-11-25T16:23:50Z"
+    }
+  }
+}

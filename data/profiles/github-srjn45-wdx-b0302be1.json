@@ -1,0 +1,60 @@
+{
+  "id": "github-srjn45-wdx-b0302be1",
+  "name": "srjn45/wdx",
+  "description": "Runs several AI coding agents locally on Linux and macOS, each in its own Git worktree, with diff review and merge.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 272
+  },
+  "links": {
+    "primary": "https://github.com/srjn45/wdx",
+    "repo": "https://github.com/srjn45/wdx",
+    "docs": "https://github.com/srjn45/wdx/blob/2aaf113b7146ed57ac45f585ee28f046dc64a3b7/README.md",
+    "homepage": "https://srjn45.github.io/wdx/"
+  },
+  "repository": {
+    "databaseId": 1436989926,
+    "defaultBranch": "main",
+    "commit": "2aaf113b7146ed57ac45f585ee28f046dc64a3b7",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:46.462434+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "并行编码agent的CLI/TUI会话管理器"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-11-13T15:06:06Z",
+    "sampledAt": "2026-12-09T22:05:46.462434+00:00",
+    "release": {
+      "tagName": "v0.5.0",
+      "publishedAt": "2026-11-11T10:54:32Z"
+    }
+  }
+}

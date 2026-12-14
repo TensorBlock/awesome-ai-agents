@@ -1,0 +1,60 @@
+{
+  "id": "github-0717376-cowork-bench-c02a9916",
+  "name": "0717376/cowork_bench",
+  "description": "Tests agents on office workflows that span multiple MCP tools, from querying data to creating documents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 7
+  },
+  "links": {
+    "primary": "https://github.com/0717376/cowork_bench",
+    "repo": "https://github.com/0717376/cowork_bench",
+    "docs": "https://github.com/0717376/cowork_bench/blob/d943e75bc0fc8e3b27141979300cd8cbcd1e890d/README.md"
+  },
+  "repository": {
+    "databaseId": 1298252663,
+    "defaultBranch": "main",
+    "commit": "d943e75bc0fc8e3b27141979300cd8cbcd1e890d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.539389+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11,
+    "pushedAt": "2026-08-08T12:40:36Z",
+    "sampledAt": "2026-12-09T22:45:32.539389+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "github-lightfeed-browser-agent-6bb75971",
+  "name": "lightfeed/browser-agent",
+  "description": "Replayable Browser Agent.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 18
+  },
+  "links": {
+    "primary": "https://github.com/lightfeed/browser-agent",
+    "repo": "https://github.com/lightfeed/browser-agent",
+    "docs": "https://github.com/lightfeed/browser-agent/blob/8022b6ba0272707e96b53cdece87977bcf6c35e8/README.md"
+  },
+  "repository": {
+    "databaseId": 1000442755,
+    "defaultBranch": "main",
+    "commit": "8022b6ba0272707e96b53cdece87977bcf6c35e8",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:22.572266+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      20,
+      159,
+      166
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17,
+    "pushedAt": "2026-04-24T08:56:07Z",
+    "sampledAt": "2026-12-09T22:47:22.572266+00:00",
+    "release": {
+      "tagName": "v0.2.3",
+      "publishedAt": "2026-04-24T08:52:33Z"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-agenticenv-agent-sdk-go-e40ccfd6",
+  "name": "agenticenv/agent-sdk-go",
+  "description": "Durable execution framework for AI agents in Go. Keeps agent state, tool calls, and execution loops resilient across process crashes.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/agenticenv/agent-sdk-go",
+    "repo": "https://github.com/agenticenv/agent-sdk-go",
+    "docs": "https://github.com/agenticenv/agent-sdk-go/blob/f1d56217b3d718f0fb764ba689b660d5e18e2edc/README.md",
+    "homepage": "https://docs.agenticenv.ai/"
+  },
+  "repository": {
+    "databaseId": 1180653673,
+    "defaultBranch": "main",
+    "commit": "f1d56217b3d718f0fb764ba689b660d5e18e2edc",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:28.858624+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L77",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 70,
+    "pushedAt": "2026-12-09T06:53:26Z",
+    "sampledAt": "2026-12-09T22:04:28.858624+00:00",
+    "release": {
+      "tagName": "v0.3.9",
+      "publishedAt": "2026-12-07T01:02:39Z"
+    }
+  }
+}

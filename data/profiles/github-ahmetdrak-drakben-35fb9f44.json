@@ -1,0 +1,63 @@
+{
+  "id": "github-ahmetdrak-drakben-35fb9f44",
+  "name": "ahmetdrak/drakben",
+  "description": "Autonomous AI pentesting agent that understands natural language. Self-healing, self-evolving, multi-LLM powered.",
+  "category": "Security Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/security-agents.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/ahmetdrak/drakben",
+    "repo": "https://github.com/ahmetdrak/drakben",
+    "docs": "https://github.com/ahmetdrak/drakben/blob/a541a0913c3b36455d6c9c7b9dc15d2086d9d2f9/README.md"
+  },
+  "repository": {
+    "databaseId": 1136897133,
+    "defaultBranch": "main",
+    "commit": "a541a0913c3b36455d6c9c7b9dc15d2086d9d2f9",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:39.701880+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 31,
+    "pushedAt": "2026-02-16T18:13:55Z",
+    "sampledAt": "2026-12-09T22:45:39.701880+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-01-18T16:26:07Z"
+    }
+  }
+}

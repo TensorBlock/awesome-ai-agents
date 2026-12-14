@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-farama-foundation-chatarena-962ea444",
+  "links": {
+    "docs": "https://github.com/Farama-Foundation/ChatArena/blob/a15802dd89c0d69165bb0b07e70c2bac5a7c4e36/README.md"
+  },
+  "repository": {
+    "databaseId": 610487003,
+    "defaultBranch": "main",
+    "commit": "a15802dd89c0d69165bb0b07e70c2bac5a7c4e36",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:56.179864+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L882",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L896",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1576,
+    "pushedAt": "2025-08-11T20:19:17Z",
+    "sampledAt": "2026-12-09T22:04:56.179864+00:00",
+    "release": {
+      "tagName": "v0.1.18",
+      "publishedAt": "2023-12-21T00:41:25Z"
+    }
+  }
+}

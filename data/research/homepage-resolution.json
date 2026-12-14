@@ -1,0 +1,777 @@
+{
+  "source": "tioraicom/awesome-ai-agents",
+  "method": "Primary project homepages provide discovery links only; extracted repositories still require relevance review.",
+  "projects": [
+    {
+      "project": "Aider",
+      "homepage": "https://aider.chat/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "Aider-AI/aider"
+      ]
+    },
+    {
+      "project": "Claude Code",
+      "homepage": "https://www.claude.com/product/claude-code",
+      "finalUrl": "https://claude.com/product/claude-code",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "anthropics/claude-code"
+      ]
+    },
+    {
+      "project": "Cline",
+      "homepage": "https://cline.bot/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "cline/cline"
+      ]
+    },
+    {
+      "project": "Codex CLI",
+      "homepage": "https://developers.openai.com/codex/cli/",
+      "finalUrl": "https://learn.chatgpt.com/docs/codex/cli",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "openai/openai-cookbook"
+      ]
+    },
+    {
+      "project": "Devin",
+      "homepage": "https://devin.ai/",
+      "status": "non-html",
+      "repositories": []
+    },
+    {
+      "project": "Goose",
+      "homepage": "https://block.github.io/goose/",
+      "finalUrl": "https://block.github.io/goose/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Jules",
+      "homepage": "https://jules.google/",
+      "finalUrl": "https://jules.google/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "OpenHands",
+      "homepage": "https://www.all-hands.dev/",
+      "finalUrl": "https://www.openhands.dev/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "OpenHands/OpenHands"
+      ]
+    },
+    {
+      "project": "Roo Code",
+      "homepage": "https://roocode.com/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "RooCodeInc/Roo-Code"
+      ]
+    },
+    {
+      "project": "SWE-agent",
+      "homepage": "https://swe-agent.com/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "SWE-agent/SWE-agent"
+      ]
+    },
+    {
+      "project": "Browserbase",
+      "homepage": "https://www.browserbase.com/",
+      "finalUrl": "https://www.browserbase.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Browser Use",
+      "homepage": "https://browser-use.com/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "browser-use/browser-use",
+        "browser-use/web-ui"
+      ]
+    },
+    {
+      "project": "Hyperbrowser",
+      "homepage": "https://www.hyperbrowser.ai/",
+      "finalUrl": "https://www.hyperbrowser.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Notte",
+      "homepage": "https://notte.cc/",
+      "finalUrl": "https://www.notte.cc/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "nottelabs/notte"
+      ]
+    },
+    {
+      "project": "Playwright MCP",
+      "homepage": "https://github.com/microsoft/playwright-mcp",
+      "status": "direct-github",
+      "repositories": [
+        "microsoft/playwright-mcp"
+      ]
+    },
+    {
+      "project": "Skyvern",
+      "homepage": "https://www.skyvern.com/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "Skyvern-AI/skyvern"
+      ]
+    },
+    {
+      "project": "Stagehand",
+      "homepage": "https://www.stagehand.dev/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "browserbase/stagehand"
+      ]
+    },
+    {
+      "project": "Steel",
+      "homepage": "https://steel.dev/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "steel-dev/atlas",
+        "steel-dev/steel-browser"
+      ]
+    },
+    {
+      "project": "Consensus",
+      "homepage": "https://consensus.app/",
+      "finalUrl": "https://consensus.app/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Elicit",
+      "homepage": "https://elicit.com/",
+      "finalUrl": "https://elicit.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "GPT Researcher",
+      "homepage": "https://gptr.dev/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "assafelovic/gpt-researcher"
+      ]
+    },
+    {
+      "project": "Perplexity",
+      "homepage": "https://www.perplexity.ai/",
+      "status": "unresolved",
+      "error": "HTTPError",
+      "repositories": []
+    },
+    {
+      "project": "STORM",
+      "homepage": "https://storm.genie.stanford.edu/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "stanford-oval/storm"
+      ]
+    },
+    {
+      "project": "Undermind",
+      "homepage": "https://www.undermind.ai/",
+      "finalUrl": "https://www.undermind.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "You.com",
+      "homepage": "https://you.com/",
+      "finalUrl": "https://you.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Ada",
+      "homepage": "https://www.ada.cx/",
+      "status": "unresolved",
+      "error": "HTTPError",
+      "repositories": []
+    },
+    {
+      "project": "Decagon",
+      "homepage": "https://decagon.ai/",
+      "finalUrl": "https://decagon.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Fin",
+      "homepage": "https://fin.ai/",
+      "finalUrl": "https://fin.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Forethought",
+      "homepage": "https://forethought.ai/",
+      "finalUrl": "https://forethought.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Gorgias",
+      "homepage": "https://www.gorgias.com/",
+      "finalUrl": "https://www.gorgias.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Parloa",
+      "homepage": "https://www.parloa.com/",
+      "finalUrl": "https://www.parloa.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Sierra",
+      "homepage": "https://sierra.ai/",
+      "finalUrl": "https://sierra.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Zendesk AI agents",
+      "homepage": "https://www.zendesk.com/service/ai/",
+      "finalUrl": "https://www.zendesk.com/service/ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "11x",
+      "homepage": "https://www.11x.ai/",
+      "finalUrl": "https://www.11x.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "AiSDR",
+      "homepage": "https://aisdr.com/",
+      "finalUrl": "https://aisdr.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Artisan",
+      "homepage": "https://www.artisan.co/",
+      "finalUrl": "https://www.artisan.co/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Clay",
+      "homepage": "https://www.clay.com/",
+      "finalUrl": "https://www.clay.com/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "clay-run/agent-plugins"
+      ]
+    },
+    {
+      "project": "Qualified",
+      "homepage": "https://www.qualified.com/",
+      "finalUrl": "https://www.qualified.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Regie.ai",
+      "homepage": "https://www.regie.ai/",
+      "finalUrl": "https://regie.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Unify",
+      "homepage": "https://www.unifygtm.com/",
+      "finalUrl": "https://www.unifygtm.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Databricks Genie",
+      "homepage": "https://www.databricks.com/product/ai-bi",
+      "finalUrl": "https://www.databricks.com/product/business-intelligence",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "newrelic/newrelic-browser-agent"
+      ]
+    },
+    {
+      "project": "Hex",
+      "homepage": "https://hex.tech/",
+      "status": "unresolved",
+      "error": "HTTPError",
+      "repositories": []
+    },
+    {
+      "project": "Julius",
+      "homepage": "https://julius.ai/",
+      "finalUrl": "https://julius.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Vanna",
+      "homepage": "https://vanna.ai/",
+      "finalUrl": "https://vanna.ai/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "vanna-ai/vanna",
+        "vanna-ai/vanna-user-agents"
+      ]
+    },
+    {
+      "project": "Wren AI",
+      "homepage": "https://getwren.ai/",
+      "finalUrl": "https://www.getwren.ai/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "Canner/WrenAI"
+      ]
+    },
+    {
+      "project": "Activepieces",
+      "homepage": "https://www.activepieces.com/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "activepieces/activepieces"
+      ]
+    },
+    {
+      "project": "Dify",
+      "homepage": "https://dify.ai/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "langgenius/dify"
+      ]
+    },
+    {
+      "project": "Gumloop",
+      "homepage": "https://www.gumloop.com/",
+      "finalUrl": "https://www.gumloop.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Lindy",
+      "homepage": "https://www.lindy.ai/",
+      "finalUrl": "https://www.lindy.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Make",
+      "homepage": "https://www.make.com/",
+      "finalUrl": "https://www.make.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "n8n",
+      "homepage": "https://n8n.io/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "n8n-io/n8n",
+        "n8n-io/self-hosted-ai-starter-kit"
+      ]
+    },
+    {
+      "project": "Relay.app",
+      "homepage": "https://www.relay.app/",
+      "finalUrl": "https://relay.app/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Zapier Agents",
+      "homepage": "https://zapier.com/agents",
+      "finalUrl": "https://zapier.com/agents",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Amazon Bedrock Agents",
+      "homepage": "https://aws.amazon.com/bedrock/agents/",
+      "finalUrl": "https://aws.amazon.com/bedrock/agents/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Botpress",
+      "homepage": "https://botpress.com/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "botpress/botpress"
+      ]
+    },
+    {
+      "project": "Copilot Studio",
+      "homepage": "https://www.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-studio",
+      "finalUrl": "https://www.microsoft.com/en-us/copilot/products/copilot-studio",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Dust",
+      "homepage": "https://dust.tt/",
+      "finalUrl": "https://dust.tt/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "DataDog/browser-sdk",
+        "dust-tt/dust"
+      ]
+    },
+    {
+      "project": "Flowise",
+      "homepage": "https://flowiseai.com/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "FlowiseAI/Flowise"
+      ]
+    },
+    {
+      "project": "Langflow",
+      "homepage": "https://www.langflow.org/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "langflow-ai/langflow"
+      ]
+    },
+    {
+      "project": "Vellum",
+      "homepage": "https://www.vellum.ai/",
+      "finalUrl": "https://www.vellum.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Vertex AI Agent Builder",
+      "homepage": "https://cloud.google.com/products/agent-builder",
+      "finalUrl": "https://cloud.google.com/gemini/platform",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Agno",
+      "homepage": "https://www.agno.com/",
+      "finalUrl": "https://www.agno.com/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "agno-agi/agno"
+      ]
+    },
+    {
+      "project": "Google ADK",
+      "homepage": "https://google.github.io/adk-docs/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "google/adk-go",
+        "google/adk-python"
+      ]
+    },
+    {
+      "project": "Haystack",
+      "homepage": "https://haystack.deepset.ai/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "deepset-ai/haystack"
+      ]
+    },
+    {
+      "project": "LangChain",
+      "homepage": "https://www.langchain.com/",
+      "finalUrl": "https://www.langchain.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "LlamaIndex",
+      "homepage": "https://www.llamaindex.ai/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "run-llama/llama-agents"
+      ]
+    },
+    {
+      "project": "Mastra",
+      "homepage": "https://mastra.ai/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "mastra-ai/mastra"
+      ]
+    },
+    {
+      "project": "OpenAI Agents SDK",
+      "homepage": "https://openai.github.io/openai-agents-python/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "openai/openai-agents-python"
+      ]
+    },
+    {
+      "project": "Pydantic AI",
+      "homepage": "https://ai.pydantic.dev/",
+      "finalUrl": "https://pydantic.dev/docs/ai/overview/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "pydantic/genai-prices",
+        "pydantic/monty",
+        "pydantic/pydantic-ai"
+      ]
+    },
+    {
+      "project": "Semantic Kernel",
+      "homepage": "https://learn.microsoft.com/en-us/semantic-kernel/",
+      "finalUrl": "https://learn.microsoft.com/en-us/semantic-kernel/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "MicrosoftDocs/semantic-kernel-docs",
+        "MicrosoftDocs/semantic-kernel-pr",
+        "microsoft/semantic-kernel"
+      ]
+    },
+    {
+      "project": "smolagents",
+      "homepage": "https://huggingface.co/docs/smolagents/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "huggingface/smolagents"
+      ]
+    },
+    {
+      "project": "Strands Agents",
+      "homepage": "https://strandsagents.com/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "strands-agents/harness-sdk"
+      ]
+    },
+    {
+      "project": "AutoGen",
+      "homepage": "https://microsoft.github.io/autogen/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "microsoft/autogen"
+      ]
+    },
+    {
+      "project": "CAMEL",
+      "homepage": "https://www.camel-ai.org/",
+      "finalUrl": "https://www.camel-ai.org/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "camel-ai/agent-trust",
+        "camel-ai/camel",
+        "camel-ai/crab",
+        "camel-ai/loong",
+        "camel-ai/oasis",
+        "camel-ai/owl",
+        "camel-ai/seta",
+        "camel-ai/seta-env"
+      ]
+    },
+    {
+      "project": "CrewAI",
+      "homepage": "https://www.crewai.com/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "crewAIInc/crewAI"
+      ]
+    },
+    {
+      "project": "LangGraph",
+      "homepage": "https://www.langchain.com/langgraph",
+      "finalUrl": "https://www.langchain.com/langgraph",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "langchain-ai/langgraph"
+      ]
+    },
+    {
+      "project": "MetaGPT",
+      "homepage": "https://www.deepwisdom.ai/",
+      "finalUrl": "https://atoms.dev/metagpt",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "FoundationAgents/MetaGPT",
+        "FoundationAgents/OpenManus"
+      ]
+    },
+    {
+      "project": "OpenAI Swarm",
+      "homepage": "https://github.com/openai/swarm",
+      "status": "direct-github",
+      "repositories": [
+        "openai/swarm"
+      ]
+    },
+    {
+      "project": "OpenServ",
+      "homepage": "https://openserv.ai/",
+      "finalUrl": "https://www.openserv.ai/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Arcade",
+      "homepage": "https://www.arcade.dev/",
+      "finalUrl": "https://www.arcade.dev/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Composio",
+      "homepage": "https://composio.dev/",
+      "finalUrl": "https://composio.dev/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "composiohq/composio"
+      ]
+    },
+    {
+      "project": "Daytona",
+      "homepage": "https://www.daytona.io/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "daytonaio/daytona"
+      ]
+    },
+    {
+      "project": "E2B",
+      "homepage": "https://e2b.dev/",
+      "finalUrl": "https://e2b.dev/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "e2b-dev/E2B",
+        "e2b-dev/code-interpreter",
+        "e2b-dev/desktop",
+        "e2b-dev/fragments",
+        "e2b-dev/runtime",
+        "e2b-dev/surf"
+      ]
+    },
+    {
+      "project": "Letta",
+      "homepage": "https://www.letta.com/",
+      "finalUrl": "https://www.letta.com/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "letta-ai/letta"
+      ]
+    },
+    {
+      "project": "Mem0",
+      "homepage": "https://mem0.ai/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "mem0ai/mem0"
+      ]
+    },
+    {
+      "project": "Modal",
+      "homepage": "https://modal.com/",
+      "finalUrl": "https://modal.com/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Model Context Protocol",
+      "homepage": "https://modelcontextprotocol.io/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "modelcontextprotocol/modelcontextprotocol"
+      ]
+    },
+    {
+      "project": "Temporal",
+      "homepage": "https://temporal.io/",
+      "finalUrl": "https://temporal.io/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "temporalio/temporal"
+      ]
+    },
+    {
+      "project": "Zep",
+      "homepage": "https://www.getzep.com/",
+      "finalUrl": "https://www.getzep.com/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "getzep/graphiti"
+      ]
+    },
+    {
+      "project": "AgentOps",
+      "homepage": "https://www.agentops.ai/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "AgentOps-AI/agentops"
+      ]
+    },
+    {
+      "project": "Braintrust",
+      "homepage": "https://www.braintrust.dev/",
+      "finalUrl": "https://www.braintrust.dev/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "braintrustdata/-desc"
+      ]
+    },
+    {
+      "project": "Helicone",
+      "homepage": "https://www.helicone.ai/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "Helicone/helicone"
+      ]
+    },
+    {
+      "project": "Langfuse",
+      "homepage": "https://langfuse.com/",
+      "status": "matched-existing-homepage",
+      "repositories": [
+        "langfuse/langfuse"
+      ]
+    },
+    {
+      "project": "LangSmith",
+      "homepage": "https://www.langchain.com/langsmith",
+      "finalUrl": "https://www.langchain.com/langsmith/observability",
+      "status": "homepage-reviewed",
+      "repositories": []
+    },
+    {
+      "project": "Phoenix",
+      "homepage": "https://phoenix.arize.com/",
+      "finalUrl": "https://arize.com/phoenix/",
+      "status": "homepage-reviewed",
+      "repositories": [
+        "Arize-ai/phoenix"
+      ]
+    },
+    {
+      "project": "Weights & Biases Weave",
+      "homepage": "https://wandb.ai/site/weave/",
+      "finalUrl": "https://wandb.ai/site/weave/",
+      "status": "homepage-reviewed",
+      "repositories": []
+    }
+  ]
+}

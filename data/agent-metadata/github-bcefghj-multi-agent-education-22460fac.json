@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bcefghj-multi-agent-education-22460fac",
+  "links": {
+    "docs": "https://github.com/bcefghj/multi-agent-education/blob/cb91b6a2a0b17d5cd0fe937672c877433e248c00/README.md"
+  },
+  "repository": {
+    "databaseId": 1202737353,
+    "defaultBranch": "main",
+    "commit": "cb91b6a2a0b17d5cd0fe937672c877433e248c00",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:56.500874+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22education%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"education\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 172,
+    "pushedAt": "2026-04-06T10:48:54Z",
+    "sampledAt": "2026-12-09T22:45:56.500874+00:00",
+    "release": null
+  }
+}

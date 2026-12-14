@@ -1,0 +1,62 @@
+{
+  "id": "github-huggingface-physics-intern-v0-42334af1",
+  "name": "huggingface/physics-intern-v0",
+  "description": "An agentic framework for solving scientific research problems.",
+  "category": "Science & ML Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/science--ml-research.md",
+    "line": 29
+  },
+  "links": {
+    "primary": "https://github.com/huggingface/physics-intern-v0",
+    "repo": "https://github.com/huggingface/physics-intern-v0",
+    "docs": "https://github.com/huggingface/physics-intern-v0/blob/3dfec37e6db27ff2df1d030f1a844592c878f97d/README.md",
+    "homepage": "https://huggingface.co/spaces/huggingface/physics-intern"
+  },
+  "repository": {
+    "databaseId": 1177102698,
+    "defaultBranch": "master",
+    "commit": "3dfec37e6db27ff2df1d030f1a844592c878f97d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:53.860300+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 50,
+    "pushedAt": "2026-10-14T18:15:58Z",
+    "sampledAt": "2026-12-09T22:46:53.860300+00:00",
+    "release": null
+  }
+}

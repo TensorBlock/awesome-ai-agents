@@ -1,0 +1,60 @@
+{
+  "id": "github-a-evo-lab-a-evolve-c925f3b5",
+  "name": "A-EVO-Lab/a-evolve",
+  "description": "Framework for running experiments that improve agents using different evolution algorithms.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/A-EVO-Lab/a-evolve",
+    "repo": "https://github.com/A-EVO-Lab/a-evolve",
+    "docs": "https://github.com/A-EVO-Lab/a-evolve/blob/48c4814e9236753160388a7cf14a70fe646793d0/README.md"
+  },
+  "repository": {
+    "databaseId": 1162297170,
+    "defaultBranch": "main",
+    "commit": "48c4814e9236753160388a7cf14a70fe646793d0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.464266+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 875,
+    "pushedAt": "2026-11-06T00:54:46Z",
+    "sampledAt": "2026-12-09T22:45:32.464266+00:00",
+    "release": null
+  }
+}

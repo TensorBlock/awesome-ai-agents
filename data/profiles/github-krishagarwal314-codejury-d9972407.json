@@ -1,0 +1,69 @@
+{
+  "id": "github-krishagarwal314-codejury-d9972407",
+  "name": "krishagarwal314/CodeJury",
+  "description": "Terminal-first, knowledge-grounded multi-agent software delivery pipeline: scope requirements, implement changes, run tests, and gate pull requests with deterministic QA and ensemble code review.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 39
+  },
+  "links": {
+    "primary": "https://github.com/krishagarwal314/CodeJury",
+    "repo": "https://github.com/krishagarwal314/CodeJury",
+    "docs": "https://github.com/krishagarwal314/CodeJury/blob/4062ea3747e400289d7cc9dfcdf787765551ac7d/README.md"
+  },
+  "repository": {
+    "databaseId": 1310889382,
+    "defaultBranch": "main",
+    "commit": "4062ea3747e400289d7cc9dfcdf787765551ac7d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:16.215351+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      12,
+      16,
+      189,
+      357
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 151,
+    "pushedAt": "2026-08-06T14:26:40Z",
+    "sampledAt": "2026-12-09T22:47:16.215351+00:00",
+    "release": null
+  }
+}

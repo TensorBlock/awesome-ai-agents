@@ -1,0 +1,59 @@
+{
+  "id": "github-nikoschoinas-routeweiler-python-sdk-4665a139",
+  "name": "nikoSchoinas/routeweiler-python-sdk",
+  "description": "Async Python HTTP client SDK that handles 402 Payment Required across x402, L402 and MPP rails with spend caps.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 130
+  },
+  "links": {
+    "primary": "https://github.com/nikoSchoinas/routeweiler-python-sdk",
+    "repo": "https://github.com/nikoSchoinas/routeweiler-python-sdk",
+    "docs": "https://github.com/nikoSchoinas/routeweiler-python-sdk/blob/809bc696114d4dc0b925a3569fb86be52df0ca9f/README.md",
+    "homepage": "https://www.routeweiler.com/"
+  },
+  "repository": {
+    "databaseId": 1222893298,
+    "defaultBranch": "main",
+    "commit": "809bc696114d4dc0b925a3569fb86be52df0ca9f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:25.276656+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 34,
+    "pushedAt": "2026-07-26T08:01:50Z",
+    "sampledAt": "2026-12-09T22:05:25.276656+00:00",
+    "release": {
+      "tagName": "v0.1.2",
+      "publishedAt": "2026-05-25T10:40:28Z"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kubernetes-sigs-agent-sandbox-ecae2bfa",
+  "links": {
+    "docs": "https://github.com/kubernetes-sigs/agent-sandbox/blob/90768ca427cb0e1b97f84b0dbd67378949ceda53/README.md",
+    "homepage": "https://agent-sandbox.sigs.k8s.io"
+  },
+  "repository": {
+    "databaseId": 1036441713,
+    "defaultBranch": "main",
+    "commit": "90768ca427cb0e1b97f84b0dbd67378949ceda53",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:17.297239+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      15,
+      20,
+      233
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4872,
+    "pushedAt": "2026-12-09T21:13:24Z",
+    "sampledAt": "2026-12-09T22:47:17.297239+00:00",
+    "release": {
+      "tagName": "v1.0.13",
+      "publishedAt": "2026-12-03T22:44:32Z"
+    }
+  }
+}

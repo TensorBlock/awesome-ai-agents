@@ -1,0 +1,63 @@
+{
+  "id": "github-agent-sh-agent-workspace-linux-e134e863",
+  "name": "agent-sh/agent-workspace-linux",
+  "description": "Provides separate Linux desktops that agents can control over MCP without taking over the user's active desktop.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 10
+  },
+  "links": {
+    "primary": "https://github.com/agent-sh/agent-workspace-linux",
+    "repo": "https://github.com/agent-sh/agent-workspace-linux",
+    "docs": "https://github.com/agent-sh/agent-workspace-linux/blob/c9ad68120f1ffd5603a9586c51685cb717a64944/README.md"
+  },
+  "repository": {
+    "databaseId": 1247893483,
+    "defaultBranch": "main",
+    "commit": "c9ad68120f1ffd5603a9586c51685cb717a64944",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.975456+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 240,
+    "pushedAt": "2026-12-09T19:00:56Z",
+    "sampledAt": "2026-12-09T22:45:35.975456+00:00",
+    "release": {
+      "tagName": "v0.8.0",
+      "publishedAt": "2026-12-09T18:55:04Z"
+    }
+  }
+}

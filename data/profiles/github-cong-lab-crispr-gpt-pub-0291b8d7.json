@@ -1,0 +1,63 @@
+{
+  "id": "github-cong-lab-crispr-gpt-pub-0291b8d7",
+  "name": "cong-lab/crispr-gpt-pub",
+  "description": "LLM agent system that plans and automates CRISPR gene-editing experiment design using planner, executor, user-proxy agents and external tools.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 18
+  },
+  "links": {
+    "primary": "https://github.com/cong-lab/crispr-gpt-pub",
+    "repo": "https://github.com/cong-lab/crispr-gpt-pub",
+    "docs": "https://github.com/cong-lab/crispr-gpt-pub/blob/01abb74dfa449f1986901847c3a8ebe96ab9e99f/README.md"
+  },
+  "repository": {
+    "databaseId": 855249248,
+    "defaultBranch": "main",
+    "commit": "01abb74dfa449f1986901847c3a8ebe96ab9e99f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:46.582446+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L820",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "有任务分解、执行和外部工具调用的明确Agent架构及代码。",
+    "evidenceLines": [
+      41,
+      43,
+      53,
+      54,
+      56
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 185,
+    "pushedAt": "2025-08-15T16:35:55Z",
+    "sampledAt": "2026-12-09T22:04:46.582446+00:00",
+    "release": null
+  }
+}

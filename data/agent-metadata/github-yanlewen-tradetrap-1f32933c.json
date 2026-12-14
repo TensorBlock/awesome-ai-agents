@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-yanlewen-tradetrap-1f32933c",
+  "links": {
+    "docs": "https://github.com/Yanlewen/TradeTrap/blob/7e40c233a074b93f5f4de429361837ca0aab54b4/README.md",
+    "homepage": "https://github.com/Yanlewen/TradeTrap"
+  },
+  "repository": {
+    "databaseId": 1090688682,
+    "defaultBranch": "main",
+    "commit": "7e40c233a074b93f5f4de429361837ca0aab54b4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:59.989017+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L494",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 82,
+    "pushedAt": "2025-11-27T09:04:06Z",
+    "sampledAt": "2026-12-09T22:05:59.989017+00:00",
+    "release": null
+  }
+}

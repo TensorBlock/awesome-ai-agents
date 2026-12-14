@@ -1,0 +1,65 @@
+{
+  "id": "github-msoedov-agentic-security-a3f15e27",
+  "name": "msoedov/agentic_security",
+  "description": "Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 76
+  },
+  "links": {
+    "primary": "https://github.com/msoedov/agentic_security",
+    "repo": "https://github.com/msoedov/agentic_security",
+    "docs": "https://github.com/msoedov/agentic_security/blob/d0c0b16caece29d457e7f63306828dda691c9435/Readme.md",
+    "homepage": "https://agentic-security.vercel.app"
+  },
+  "repository": {
+    "databaseId": 785334631,
+    "defaultBranch": "main",
+    "commit": "d0c0b16caece29d457e7f63306828dda691c9435",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:22.370942+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L308",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2067,
+    "pushedAt": "2026-12-09T13:04:17Z",
+    "sampledAt": "2026-12-09T22:05:22.370942+00:00",
+    "release": {
+      "tagName": "0.7.5",
+      "publishedAt": "2026-06-03T12:14:04Z"
+    }
+  }
+}

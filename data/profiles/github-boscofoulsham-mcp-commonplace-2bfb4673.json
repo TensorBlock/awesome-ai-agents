@@ -1,0 +1,60 @@
+{
+  "id": "github-boscofoulsham-mcp-commonplace-2bfb4673",
+  "name": "boscofoulsham/mcp-commonplace",
+  "description": "Remote MCP memory server on Cloudflare Workers with GitHub sign-in, storing shared agent memory as Markdown in a private repo.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 30
+  },
+  "links": {
+    "primary": "https://github.com/boscofoulsham/mcp-commonplace",
+    "repo": "https://github.com/boscofoulsham/mcp-commonplace",
+    "docs": "https://github.com/boscofoulsham/mcp-commonplace/blob/f365902b2ff385c4dbb0ebf2ce63e3c0ccb994cc/README.md"
+  },
+  "repository": {
+    "databaseId": 1484592396,
+    "defaultBranch": "main",
+    "commit": "f365902b2ff385c4dbb0ebf2ce63e3c0ccb994cc",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:00.282623+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A0..4&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T22:40:10Z",
+    "sampledAt": "2026-12-09T22:46:00.282623+00:00",
+    "release": null
+  }
+}

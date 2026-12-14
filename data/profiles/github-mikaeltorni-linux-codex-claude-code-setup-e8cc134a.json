@@ -1,0 +1,62 @@
+{
+  "id": "github-mikaeltorni-linux-codex-claude-code-setup-e8cc134a",
+  "name": "mikaeltorni/linux_codex_claude_code_setup",
+  "description": "Linux installer that configures Codex and Claude Code CLIs with optional Cline, Grok, opencode and Mistral Vibe components.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 116
+  },
+  "links": {
+    "primary": "https://github.com/mikaeltorni/linux_codex_claude_code_setup",
+    "repo": "https://github.com/mikaeltorni/linux_codex_claude_code_setup",
+    "docs": "https://github.com/mikaeltorni/linux_codex_claude_code_setup/blob/bb7a8e5ce2b7ae7a093f71d88f2009ea986c43a5/README.md",
+    "homepage": "https://github.com/mikaeltorni/linux_codex_claude_code_setup#quick-start-for-codex-and-claude-code"
+  },
+  "repository": {
+    "databaseId": 1275789203,
+    "defaultBranch": "master",
+    "commit": "bb7a8e5ce2b7ae7a093f71d88f2009ea986c43a5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:36.566522+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+support+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent support in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T20:01:25Z",
+    "sampledAt": "2026-12-09T22:47:36.566522+00:00",
+    "release": null
+  }
+}

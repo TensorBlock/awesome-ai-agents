@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-jskswamy-aide-3f4ab45b",
+  "links": {
+    "docs": "https://github.com/jskswamy/aide/blob/f4372af23f45febe6602c1b0e5b78ef49306b90c/README.md",
+    "homepage": "https://getaide.dev/"
+  },
+  "repository": {
+    "databaseId": 1188097881,
+    "defaultBranch": "main",
+    "commit": "f4372af23f45febe6602c1b0e5b78ef49306b90c",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:09.379495+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      15,
+      19,
+      31
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 20,
+    "pushedAt": "2026-12-08T02:30:45Z",
+    "sampledAt": "2026-12-09T22:47:09.379495+00:00",
+    "release": {
+      "tagName": "v3.9.0",
+      "publishedAt": "2026-12-08T02:51:37Z"
+    }
+  }
+}

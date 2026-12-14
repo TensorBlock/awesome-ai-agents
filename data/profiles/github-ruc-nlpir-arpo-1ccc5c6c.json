@@ -1,0 +1,58 @@
+{
+  "id": "github-ruc-nlpir-arpo-1ccc5c6c",
+  "name": "RUC-NLPIR/ARPO",
+  "description": "ICLR 2026 Agentic Reinforced Policy Optimization (ARPO).",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 189
+  },
+  "links": {
+    "primary": "https://github.com/RUC-NLPIR/ARPO",
+    "repo": "https://github.com/RUC-NLPIR/ARPO",
+    "docs": "https://github.com/RUC-NLPIR/ARPO/blob/e484f1ddc7b158acbc9c8cf5d03e8e2ccc6b4349/README.md"
+  },
+  "repository": {
+    "databaseId": 1024219540,
+    "defaultBranch": "main",
+    "commit": "e484f1ddc7b158acbc9c8cf5d03e8e2ccc6b4349",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:37.980456+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L173",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1149,
+    "pushedAt": "2026-10-11T17:40:42Z",
+    "sampledAt": "2026-12-09T22:05:37.980456+00:00",
+    "release": {
+      "tagName": "bug",
+      "publishedAt": "2025-08-31T08:31:14Z"
+    }
+  }
+}

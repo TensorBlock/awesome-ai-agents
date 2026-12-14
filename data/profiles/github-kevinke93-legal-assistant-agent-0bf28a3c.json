@@ -1,0 +1,68 @@
+{
+  "id": "github-kevinke93-legal-assistant-agent-0bf28a3c",
+  "name": "KevinKE93/Legal-Assistant_agent",
+  "description": "AI legal workbench for matter analysis, contract work, legal research, strategy planning, and report delivery.",
+  "category": "Legal & Compliance",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/legal--compliance.md",
+    "line": 23
+  },
+  "links": {
+    "primary": "https://github.com/KevinKE93/Legal-Assistant_agent",
+    "repo": "https://github.com/KevinKE93/Legal-Assistant_agent",
+    "docs": "https://github.com/KevinKE93/Legal-Assistant_agent/blob/54a4e8610e792c0d26a2d679983fc226be98c864/README.md"
+  },
+  "repository": {
+    "databaseId": 1234472497,
+    "defaultBranch": "main",
+    "commit": "54a4e8610e792c0d26a2d679983fc226be98c864",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:13.145748+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%B3%95%E5%BE%8B+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "法律 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      25,
+      125
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-05-13T16:19:30Z",
+    "sampledAt": "2026-12-09T22:47:13.145748+00:00",
+    "release": null
+  }
+}

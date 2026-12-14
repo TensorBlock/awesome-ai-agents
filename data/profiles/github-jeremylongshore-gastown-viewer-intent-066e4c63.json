@@ -1,0 +1,64 @@
+{
+  "id": "github-jeremylongshore-gastown-viewer-intent-066e4c63",
+  "name": "jeremylongshore/gastown-viewer-intent",
+  "description": "Real-time agent observability dashboard. View beads tasks, agent activity, and system health in TUI or React web interface. Go + React.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 51
+  },
+  "links": {
+    "primary": "https://github.com/jeremylongshore/gastown-viewer-intent",
+    "repo": "https://github.com/jeremylongshore/gastown-viewer-intent",
+    "docs": "https://github.com/jeremylongshore/gastown-viewer-intent/blob/7aed2648aee10f970e879f32e0c0969707ac9498/README.md"
+  },
+  "repository": {
+    "databaseId": 1126480077,
+    "defaultBranch": "master",
+    "commit": "7aed2648aee10f970e879f32e0c0969707ac9498",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:05.630782+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      86,
+      104
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 31,
+    "pushedAt": "2026-10-14T05:07:34Z",
+    "sampledAt": "2026-12-09T22:47:05.630782+00:00",
+    "release": {
+      "tagName": "v0.6.0",
+      "publishedAt": "2026-05-26T02:19:04Z"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "github-truefoundry-trueforge-da9d91cf",
+  "name": "truefoundry/trueforge",
+  "description": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 269
+  },
+  "links": {
+    "primary": "https://github.com/truefoundry/trueforge",
+    "repo": "https://github.com/truefoundry/trueforge",
+    "docs": "https://github.com/truefoundry/trueforge/blob/3e208c40c6433e022f1a640ec4ae6a4e2543a2b6/README.md",
+    "homepage": "https://trueforge.dev"
+  },
+  "repository": {
+    "databaseId": 1309751899,
+    "defaultBranch": "main",
+    "commit": "3e208c40c6433e022f1a640ec4ae6a4e2543a2b6",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:53.574645+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L84",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6721,
+    "pushedAt": "2026-12-09T21:39:08Z",
+    "sampledAt": "2026-12-09T22:05:53.574645+00:00",
+    "release": {
+      "tagName": "@truefoundry/trueforge-ui@0.189.0",
+      "publishedAt": "2026-12-09T11:26:18Z"
+    }
+  }
+}

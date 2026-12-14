@@ -1,0 +1,64 @@
+{
+  "id": "github-cerlancism-agent-timeline-62faf28a",
+  "name": "Cerlancism/agent-timeline",
+  "description": "Browser-based viewer turning Claude Code and Codex transcripts into interactive agent maps, timelines, and step-by-step session replay.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 22
+  },
+  "links": {
+    "primary": "https://github.com/Cerlancism/agent-timeline",
+    "repo": "https://github.com/Cerlancism/agent-timeline",
+    "docs": "https://github.com/Cerlancism/agent-timeline/blob/9afdf3158e7553dbf3f640508b672307fd035f91/README.md",
+    "homepage": "https://cerlancism.github.io/agent-timeline/app"
+  },
+  "repository": {
+    "databaseId": 1443193223,
+    "defaultBranch": "main",
+    "commit": "9afdf3158e7553dbf3f640508b672307fd035f91",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:05.095404+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-11-19T15:23:42Z",
+    "sampledAt": "2026-12-09T22:46:05.095404+00:00",
+    "release": {
+      "tagName": "v1.1.0",
+      "publishedAt": "2026-11-04T14:38:22Z"
+    }
+  }
+}

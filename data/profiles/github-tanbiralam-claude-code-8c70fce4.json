@@ -1,0 +1,64 @@
+{
+  "id": "github-tanbiralam-claude-code-8c70fce4",
+  "name": "tanbiralam/claude-code",
+  "description": "Unofficial repository whose README describes the contents as leaked source code for the Claude Code CLI.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 55
+  },
+  "links": {
+    "primary": "https://github.com/tanbiralam/claude-code",
+    "repo": "https://github.com/tanbiralam/claude-code",
+    "docs": "https://github.com/tanbiralam/claude-code/blob/6f6f12b37f529488b10e53928dd5508bb93535c7/README.md",
+    "homepage": "https://x.com/Fried_rice/status/2038894956459290963"
+  },
+  "repository": {
+    "databaseId": 1197079556,
+    "defaultBranch": "main",
+    "commit": "6f6f12b37f529488b10e53928dd5508bb93535c7",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:35.950339+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      3,
+      134,
+      138
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2403,
+    "pushedAt": "2026-05-06T19:36:40Z",
+    "sampledAt": "2026-12-09T22:48:35.950339+00:00",
+    "release": null
+  }
+}

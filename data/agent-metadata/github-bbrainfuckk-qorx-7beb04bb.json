@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bbrainfuckk-qorx-7beb04bb",
+  "links": {
+    "docs": "https://github.com/bbrainfuckk/qorx/blob/636b8d41114e30d0e42237f6221b95b27e358b8a/README.md",
+    "homepage": "https://apps.microsoft.com/detail/9NDC66CH9VL8?cid=qorx_github_repo"
+  },
+  "repository": {
+    "databaseId": 1260205382,
+    "defaultBranch": "main",
+    "commit": "636b8d41114e30d0e42237f6221b95b27e358b8a",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:39.769425+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-12-03T07:29:24Z",
+    "sampledAt": "2026-12-09T22:04:39.769425+00:00",
+    "release": {
+      "tagName": "v1.0.7",
+      "publishedAt": "2026-11-21T05:07:36Z"
+    }
+  }
+}

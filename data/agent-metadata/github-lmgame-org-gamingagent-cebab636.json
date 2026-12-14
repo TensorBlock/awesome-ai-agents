@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-lmgame-org-gamingagent-cebab636",
+  "links": {
+    "docs": "https://github.com/lmgame-org/GamingAgent/blob/996d848ae5e3bf68433d663f38ef4da5bdfe5332/README.md",
+    "homepage": "http://lmgame.org/"
+  },
+  "repository": {
+    "databaseId": 939763313,
+    "defaultBranch": "main",
+    "commit": "996d848ae5e3bf68433d663f38ef4da5bdfe5332",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:25.405414+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      10,
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1018,
+    "pushedAt": "2025-11-16T20:16:05Z",
+    "sampledAt": "2026-12-09T22:47:25.405414+00:00",
+    "release": null
+  }
+}

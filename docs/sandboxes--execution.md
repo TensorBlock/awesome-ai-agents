@@ -1,0 +1,107 @@
+## 📦 Sandboxes & Execution
+
+Run code and tools in isolated execution environments. [All categories](../README.md#browse-by-category) · [Submit a project](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml)
+
+Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
+
+- [1996fanrui/agents-sandbox](https://github.com/1996fanrui/agents-sandbox): Run AI agents(Claude Code, Codex, OpenClaw, etc.) with Full Power in Isolated Local Sandbox. Zero cost, Zero risk to your host.
+- [abshkbh/arrakis](https://github.com/abshkbh/arrakis): Runs agent tasks in microVMs with snapshots for restoring earlier workspace states.
+- [agent-sandbox/agent-sandbox](https://github.com/agent-sandbox/agent-sandbox): Wraps Kubernetes sandbox management in a REST API for creating and managing isolated agent workspaces.
+- [agent-sh/agent-workspace-linux](https://github.com/agent-sh/agent-workspace-linux): Provides separate Linux desktops that agents can control over MCP without taking over the user's active desktop.
+- [agentic-os-org/ANOLISA](https://github.com/agentic-os-org/ANOLISA): System software for managing agent context, recovering workspaces and monitoring agent activity.
+- [AgentX-lab/SandboxFleet](https://github.com/AgentX-lab/SandboxFleet): SandboxFleet — run multiple isolated AI agent sandboxes as dynamic slots on shared workers.
+- [alexisbchz/hyperfleet](https://github.com/alexisbchz/hyperfleet): An orchestrator running microVMs on demand. Built for AI agent sandboxes, CI engines, and more.
+- [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime): A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
+- [archie-judd/agent-sandbox.nix](https://github.com/archie-judd/agent-sandbox.nix): Lightweight and declarative sandboxing for AI agents on Linux and macOS using Nix.
+- [AstrBotDevs/shipyard](https://github.com/AstrBotDevs/shipyard): ⛵️ Yet another lightweight agent sandbox runtime, support python interpreter, shell, file system components, etc. 🏖️.
+- [astrid-runtime/astrid](https://github.com/astrid-runtime/astrid): Astrid is a portable, capability-secure operating system for composable software.
+- [Augani/dory](https://github.com/Augani/dory): Dory is the complete local development system for Apple Silicon: Docker, Compose, Kubernetes, virtual machines, and policy-bound agent sandboxes.
+- [automate-the-things/go-quicbaas](https://github.com/automate-the-things/go-quicbaas): Backend-as-a-Service and agentic software factory with support for trusted and continually attested agent sandboxes.
+- [aws-samples/sample-aws-self-hosted-sandbox](https://github.com/aws-samples/sample-aws-self-hosted-sandbox): a production-grade AI Agent sandbox platform built on AWS, microVM architecture — with lower cost, full data sovereignty, and native Kubernetes integration.
+- [Azure/kars](https://github.com/Azure/kars): Kubernetes reference deployment that isolates agents in sandboxes and routes their external requests through a proxy.
+- [basarsubasi/kampfire](https://github.com/basarsubasi/kampfire): Docker-style CLI for managing Kubernetes Agent Sandboxes.
+- [Batuhan1999/sbx](https://github.com/Batuhan1999/sbx): Self-hosted orchestration for agent sandboxes: per-task databases, secrets and previews from one recipe, for Claude Code, Amp, Codex and any SSH agent.
+- [BIGPPWONG/EdgeBox](https://github.com/BIGPPWONG/EdgeBox): Desktop application providing a local agent sandbox with a shell and VNC-viewed graphical desktop, exposed through MCP.
+- [BitMiracle-AI/Dormice](https://github.com/BitMiracle-AI/Dormice): The SQLite of agent sandboxes — self-hosted, E2B-compatible. One machine, sandboxes that live forever, idle costs nothing.
+- [bojieli/agentreach](https://github.com/bojieli/agentreach): AgentReach (reach): Point your coding agent at any box you can SSH into. The server never gets your agent.
+- [boxd-sh/self-host](https://github.com/boxd-sh/self-host): Installer that sets up a self-hosted boxd cluster of isolated machines for agents on GCP, AWS or existing servers.
+- [cantainer/cantainer](https://github.com/cantainer/cantainer): Experimental Linux sandbox running executables as capsules limited to manifest-declared resources, without a daemon or root.
+- [CelestoAI/celesto](https://github.com/CelestoAI/celesto): Sandboxes for coding agents, CI runners and RL training.
+- [ChaoyiHuang/sandswap](https://github.com/ChaoyiHuang/sandswap): TinyVM sandbox architecture for AI agents that decouples compute from disk, mounting agent root filesystems on demand via virtio-fs.
+- [ChifferCo/woodshed](https://github.com/ChifferCo/woodshed): Cloud dev environments for your agents and a console to manage them all so you can ship faster.
+- [cocoonstack/sandbox-operator](https://github.com/cocoonstack/sandbox-operator): Kubernetes API server that manages pools of microVM sandboxes for agents through an E2B-compatible interface.
+- [CodeDuet/codeduet-microvm-ai-agent-sandbox](https://github.com/CodeDuet/codeduet-microvm-ai-agent-sandbox): MicroVM sandbox for AI agents using Cloud Hypervisor and Python, with Linux and Windows guests and a REST API.
+- [coder/coder](https://github.com/coder/coder): Secure environments for developers and their agents.
+- [deeplethe/sandstorm](https://github.com/deeplethe/sandstorm): Run thousands of AI agent sandboxes on the cheapest machines.
+- [defangdevs/agent-box](https://github.com/defangdevs/agent-box): Nix-based multi-user coding-agent sandboxes deployable on AWS, Azure, bare metal or as a VM image from a declarative config.
+- [devvmhq/devvm](https://github.com/devvmhq/devvm): One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding.
+- [e2b-dev/desktop](https://github.com/e2b-dev/desktop): E2B Desktop Sandbox for LLMs. E2B Sandbox with desktop graphical environment that you can connect to any LLM for secure computer use.
+- [e2b-dev/E2B](https://github.com/e2b-dev/E2B): Open-source, secure environment with real-world tools for enterprise-grade agents.
+- [e2b-dev/runtime](https://github.com/e2b-dev/runtime): The runtime behind every E2B stack: Cloud, Enterprise, and your own machine.
+- [e2bgateway/e2bgateway](https://github.com/e2bgateway/e2bgateway): Gateway exposing an E2B-compatible interface that routes sandbox requests to backends such as agent-sandbox and OpenSandbox.
+- [earendil-works/gondolin](https://github.com/earendil-works/gondolin): Experimental Linux microvm setup with a TypeScript Control Plane as Agent Sandbox.
+- [Ephemeral-AI-Lab/ephemeral-sandbox](https://github.com/Ephemeral-AI-Lab/ephemeral-sandbox): Open-source agent sandbox infrastructure for parallel coding agents: isolated workspaces, MCP/CLI control, observability, and atomic publication.
+- [everlof/attrapp](https://github.com/everlof/attrapp): iPhone apps for coding agents, without booting all of iOS.
+- [ewhauser/gbash](https://github.com/ewhauser/gbash): Pure Go bash implementation for agent sandboxes.
+- [gardenlinux/FeOS](https://github.com/gardenlinux/FeOS): MicroVM pods for agent sandboxes and containers as a service: FeOS, the node layer in Rust, and FeRun, its control plane.
+- [gominimal/minimal](https://github.com/gominimal/minimal): Run your agent in a Minimal box. Ship and run software with isolation on your own computer.
+- [GreyhavenHQ/greywall](https://github.com/GreyhavenHQ/greywall): Container-free, deny-by-default sandbox for AI coding agents. Kernel-enforced filesystem, network, and syscall isolation for Linux and macOS.
+- [hermitbox/hermitbox](https://github.com/hermitbox/hermitbox): Sandboxes for agents and code on Linux hosts you own. One command to install, runs without root.
+- [inoio/agents-sandbox](https://github.com/inoio/agents-sandbox): Sandbox for AI coding agents (Claude Code, opencode, pi): runs each project in an isolated microVM with host-side secret injection. Linux/KVM & macOS.
+- [ixchio/agent-sandbox-runtime](https://github.com/ixchio/agent-sandbox-runtime): A secure runtime for self-correcting AI agents with Docker sandboxing.
+- [jmagly/agentic-sandbox](https://github.com/jmagly/agentic-sandbox): Self-hostable runtime for persistent coding agents using KVM-isolated VMs or rootless containers, with dashboard, CLI and REST API.
+- [josephkern/pi-code-tool](https://github.com/josephkern/pi-code-tool): Code-mode python tool for the pi coding agent — sandboxed via @pydantic/monty; agents compose host tools in code and save reusable ephemeral tools.
+- [jskswamy/aide](https://github.com/jskswamy/aide): Stop babysitting your agent. One command, any agent — sandboxed, reproducible, zero decision fatigue.
+- [katosh/agent_sandbox](https://github.com/katosh/agent_sandbox): Sandbox AI agents on HPC systems with slurm.
+- [kstenerud/yoloai](https://github.com/kstenerud/yoloai): Your agent is a security risk, so treat it like one. yoloAI does AI agent sandboxing right.
+- [kubernetes-sigs/agent-sandbox](https://github.com/kubernetes-sigs/agent-sandbox): agent-sandbox enables easy management of isolated, stateful, singleton workloads, ideal for use cases like AI agent runtimes and reinforcement learning (RL).
+- [kvcache-ai/AgentENV](https://github.com/kvcache-ai/AgentENV): AgentENV (AENV) is a distributed platform for running agent environments at scale.
+- [legend-of-alan/ghostmode](https://github.com/legend-of-alan/ghostmode): Code Mode for Rust agents: sandboxed execute and poll tools for agentic REPL loops.
+- [lxrite/muse-console](https://github.com/lxrite/muse-console): Proof-of-concept web console for accessing Muse from Meta cloud sandbox VMs used to run AI agents.
+- [madarco/agentbox](https://github.com/madarco/agentbox): Run multiple agents in parallel sandboxed VMs, with a single command, on your PC or in the cloud.
+- [mattolson/agent-sandbox](https://github.com/mattolson/agent-sandbox): Secure local dev environment for collaboration with AI coding agents.
+- [mattpocock/sandcastle](https://github.com/mattpocock/sandcastle): Orchestrate sandboxed coding agents in TypeScript with sandcastle.run().
+- [Michaelliv/agentbox](https://github.com/Michaelliv/agentbox): A computer for your agent - sandboxed code execution for AI agents.
+- [mihirahuja1/agentnestOSS](https://github.com/mihirahuja1/agentnestOSS): Open Source agent Sandboxes.
+- [modelscope/ms-enclave](https://github.com/modelscope/ms-enclave): A modular and stable agent sandbox runtime environment.
+- [nekomeowww/rc](https://github.com/nekomeowww/rc): Runs persistent Kubernetes-native development workspaces and agent sandboxes with Git-backed worktree volumes and sandbox SDK compatibility.
+- [nolabs-ai/nono](https://github.com/nolabs-ai/nono): agent runtime security - zero trust, zero setup, zero latency agent sandboxing.
+- [nolabs-ai/nono-py](https://github.com/nolabs-ai/nono-py): Python Library for nono - kernel enforced agent sandboxing.
+- [nottelabs/notte](https://github.com/nottelabs/notte): Cloud browser infrastructure and web automation platform for your AI and coding agents.
+- [novitalabs/NovitaBox](https://github.com/novitalabs/NovitaBox): Local AI agent sandbox runtime with Firecracker, gVisor, and NVIDIA GPU sandbox support.
+- [NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw): Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference.
+- [onsails/right-agent](https://github.com/onsails/right-agent): agents that run on your claude subscription. multi-agent, sandboxed by default. polished telegram UI.
+- [opencoredev/sandbox-sdk](https://github.com/opencoredev/sandbox-sdk): TypeScript SDK giving server-side code one API to create sandboxes, run commands, edit files and serve previews across providers.
+- [openkruise/agents](https://github.com/openkruise/agents): Rapid and cost-effective operator and best practice for agent sandbox lifecycle management.
+- [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox): Secure, Fast, and Extensible Sandbox runtime for AI agents.
+- [oz6un/ortam](https://github.com/oz6un/ortam): Bare-metal microVM Sandboxes for coding agents and people.
+- [papercomputeco/masterblaster](https://github.com/papercomputeco/masterblaster): Create, manage, and orchestrate stereOS AI agent sandboxes.
+- [Parassharmaa/agent-sandbox](https://github.com/Parassharmaa/agent-sandbox): A sandboxed execution environment for AI agents via WASM.
+- [perplexityai/SPACE](https://github.com/perplexityai/SPACE): Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation.
+- [polos-dev/polos](https://github.com/polos-dev/polos): Runtime for AI agents that handles sandboxed execution, durability, approvals, triggers and observability.
+- [pomerium/agentops](https://github.com/pomerium/agentops): Agent operations tooling for chat platforms with Kubernetes agent-sandbox.
+- [pullrun/pullrun](https://github.com/pullrun/pullrun): Agent sandbox runtime that boots OCI images as Firecracker or Apple Silicon microVMs or Linux containers, with a native MCP server.
+- [ruilong1999/agent-sandbox](https://github.com/ruilong1999/agent-sandbox): Agent — A next-generation sandbox for AI code agents. Environment management, CI/CD pipelines, and multi-agent collaboration.
+- [S1mpler/lockgate](https://github.com/S1mpler/lockgate): Code Mode for any agent, any model, any sandbox.
+- [sairam0424/ag-bash](https://github.com/sairam0424/ag-bash): Sandboxed in-process Bash environment for AI agents with an in-memory filesystem, Python and JavaScript runtimes, and an MCP server.
+- [sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness): Local-first, self-hosted AI agent runtime and MCP bridge with sandboxed sessions, memory, credentials, audit/replay, and a local Console.
+- [schmitthub/clawker](https://github.com/schmitthub/clawker): AI coding agent sandbox platform.
+- [sshh12/agents-on-modal](https://github.com/sshh12/agents-on-modal): Runs Claude Code and Codex CLIs in local, Docker or Modal sandboxes against open-weight models served on Modal GPUs.
+- [strukto-ai/mirage](https://github.com/strukto-ai/mirage): Virtual terminal and filesystem for AI agents that mounts services like S3, Google Drive, Slack and Gmail under one root.
+- [submilli/submilli-runtime](https://github.com/submilli/submilli-runtime): Secure runtime for code-mode agents. Open source, Apache-2.0.
+- [sundarsub/execwall](https://github.com/sundarsub/execwall): OpenClaw Execution Firewall - Seccomp-locked AI agent sandbox with policy-enforced command governance, WhatsApp/Telegram integration, and Python isolation. Deploy on Oracle Cloud Free Tier.
+- [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox): 🧱 easy, fast, programmable and local-first microVM runtime and library.
+- [superradcompany/microsandbox-mcp](https://github.com/superradcompany/microsandbox-mcp): 🧶 MCP server for microsandbox - Give your AI agents sandboxes.
+- [taco-devs/termo-agent](https://github.com/taco-devs/termo-agent): Open-source serverless runtime for AI agents. Bring any framework, get a production HTTP server with SSE streaming, sessions, auth, and memory.
+- [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox): Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.
+- [TencentCloudAgentRuntime/ags-go-sdk](https://github.com/TencentCloudAgentRuntime/ags-go-sdk): Go SDK for Tencent Cloud Agent Sandbox.
+- [thomaspeklak/agent-sandbox](https://github.com/thomaspeklak/agent-sandbox): Sandbox for agents with podman.
+- [tjmlabs/AgentRun](https://github.com/tjmlabs/AgentRun): The easiest, and fastest way to run AI-generated Python code safely.
+- [tomsiwik/godmode](https://github.com/tomsiwik/godmode): agentic sandboxed swiss army knife.
+- [trycua/cua](https://github.com/trycua/cua): Computer-use infrastructure with desktop automation, virtual-machine sandboxes, and agent benchmarks.
+- [usedotai/dot-reflex](https://github.com/usedotai/dot-reflex): Open-source agent execution-recovery controller for coding and tool-using AI agents.
+- [val4oss/ai-agents-sandbox](https://github.com/val4oss/ai-agents-sandbox): A secure, isolated container environment for running AI coding agents.
+- [VibePod/vibepod-cli](https://github.com/VibePod/vibepod-cli): Unified CLI that runs AI coding agents in isolated Docker or Podman containers, with local metrics and an analytics dashboard.
+- [visible/sandbox](https://github.com/visible/sandbox): one api for agent sandboxes.
+- [vstorm-co/pydantic-ai-backend](https://github.com/vstorm-co/pydantic-ai-backend): Agent environments for Pydantic AI: manage sandboxes, browser use and computer use with isolated workspaces, persistent state and lifecycle controls.
+- [e2b-dev/code-interpreter](https://github.com/e2b-dev/code-interpreter): SDKs and isolated execution runtimes for running agent-generated Python and JavaScript code.

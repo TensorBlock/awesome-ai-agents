@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-anthod0-pontia-075c6d3b",
+  "links": {
+    "docs": "https://github.com/anthod0/pontia/blob/06e267d918239580ab1c19c3e6bb89e09bb5c7d8/README.md",
+    "homepage": "https://pontia.dev/"
+  },
+  "repository": {
+    "databaseId": 1218962369,
+    "defaultBranch": "main",
+    "commit": "06e267d918239580ab1c19c3e6bb89e09bb5c7d8",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.603061+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "在本机设备上编排编码CLI的应用"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-12-09T12:39:35Z",
+    "sampledAt": "2026-12-09T22:04:36.603061+00:00",
+    "release": {
+      "tagName": "v0.11.15",
+      "publishedAt": "2026-12-09T12:39:35Z"
+    }
+  }
+}

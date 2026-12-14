@@ -1,0 +1,66 @@
+{
+  "id": "github-minedojo-voyager-3df3d69f",
+  "name": "MineDojo/Voyager",
+  "description": "An Open-Ended Embodied Agent with Large Language Models.",
+  "category": "Games & Simulation",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/games--simulation.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/MineDojo/Voyager",
+    "repo": "https://github.com/MineDojo/Voyager",
+    "docs": "https://github.com/MineDojo/Voyager/blob/55e45a880755d0c8c66ca7fb5fe7962ac8974f89/README.md",
+    "homepage": "https://voyager.minedojo.org/"
+  },
+  "repository": {
+    "databaseId": 645471238,
+    "defaultBranch": "main",
+    "commit": "55e45a880755d0c8c66ca7fb5fe7962ac8974f89",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:20.676862+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L252",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L657",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2747",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7360,
+    "pushedAt": "2024-04-03T18:51:36Z",
+    "sampledAt": "2026-12-09T22:05:20.676862+00:00",
+    "release": null
+  }
+}

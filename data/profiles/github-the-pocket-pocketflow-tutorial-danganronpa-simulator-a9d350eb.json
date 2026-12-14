@@ -1,0 +1,62 @@
+{
+  "id": "github-the-pocket-pocketflow-tutorial-danganronpa-simulator-a9d350eb",
+  "name": "The-Pocket/PocketFlow-Tutorial-Danganronpa-Simulator",
+  "description": "Danganronpa Simulator: Play Among Us-like Game with AI Agents.",
+  "category": "Games & Simulation",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/games--simulation.md",
+    "line": 29
+  },
+  "links": {
+    "primary": "https://github.com/The-Pocket/PocketFlow-Tutorial-Danganronpa-Simulator",
+    "repo": "https://github.com/The-Pocket/PocketFlow-Tutorial-Danganronpa-Simulator",
+    "docs": "https://github.com/The-Pocket/PocketFlow-Tutorial-Danganronpa-Simulator/blob/1bebf7a6f30886a57d58e627b40ec598deb8e29f/README.md"
+  },
+  "repository": {
+    "databaseId": 980791025,
+    "defaultBranch": "main",
+    "commit": "1bebf7a6f30886a57d58e627b40ec598deb8e29f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:38.599967+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22tutor%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"tutor\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      8,
+      123
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 38,
+    "pushedAt": "2025-05-11T22:58:39Z",
+    "sampledAt": "2026-12-09T22:48:38.599967+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "github-timecopilot-timecopilot-63b423dc",
+  "name": "TimeCopilot/timecopilot",
+  "description": "Forecasting agent combining LLMs with time series foundation models to automate and explain forecasting workflows.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 265
+  },
+  "links": {
+    "primary": "https://github.com/TimeCopilot/timecopilot",
+    "repo": "https://github.com/TimeCopilot/timecopilot",
+    "docs": "https://github.com/TimeCopilot/timecopilot/blob/829a1293bf3fe9db6b6d5d3a09fa47cf8c5da0a2/README.md",
+    "homepage": "https://docs.timecopilot.dev/timecopilot"
+  },
+  "repository": {
+    "databaseId": 1003987503,
+    "defaultBranch": "main",
+    "commit": "829a1293bf3fe9db6b6d5d3a09fa47cf8c5da0a2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:41.595307+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      18,
+      250
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 644,
+    "pushedAt": "2026-12-06T20:55:38Z",
+    "sampledAt": "2026-12-09T22:48:41.595307+00:00",
+    "release": {
+      "tagName": "v0.0.43",
+      "publishedAt": "2026-12-06T20:55:39Z"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "github-solirinai-geobenchx-19087aed",
+  "name": "Solirinai/GeoBenchX",
+  "description": "LLM-agents benchmark set of geospatial tasks requiring multi-step tool use; and LLM-as-Judge based evaluation framework.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 208
+  },
+  "links": {
+    "primary": "https://github.com/Solirinai/GeoBenchX",
+    "repo": "https://github.com/Solirinai/GeoBenchX",
+    "docs": "https://github.com/Solirinai/GeoBenchX/blob/0edf6109ea5dca3e70fdfe081d39c9ccd0f832fb/README.md"
+  },
+  "repository": {
+    "databaseId": 953211347,
+    "defaultBranch": "main",
+    "commit": "0edf6109ea5dca3e70fdfe081d39c9ccd0f832fb",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:28.643327+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      16,
+      22,
+      1,
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35,
+    "pushedAt": "2026-08-30T01:08:36Z",
+    "sampledAt": "2026-12-09T22:48:28.643327+00:00",
+    "release": null
+  }
+}

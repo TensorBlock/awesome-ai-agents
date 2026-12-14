@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agent-threat-rule-agent-threat-rules-5978ec85",
+  "links": {
+    "docs": "https://github.com/Agent-Threat-Rule/agent-threat-rules/blob/4b7f89b918b14b31e76a6e84e8991dd25264adc1/README.md",
+    "homepage": "https://agentthreatrule.org"
+  },
+  "repository": {
+    "databaseId": 1176619039,
+    "defaultBranch": "main",
+    "commit": "4b7f89b918b14b31e76a6e84e8991dd25264adc1",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.976216+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 449,
+    "pushedAt": "2026-12-09T20:38:40Z",
+    "sampledAt": "2026-12-09T22:45:35.976216+00:00",
+    "release": {
+      "tagName": "v4.3.1",
+      "publishedAt": "2026-11-09T02:14:13Z"
+    }
+  }
+}

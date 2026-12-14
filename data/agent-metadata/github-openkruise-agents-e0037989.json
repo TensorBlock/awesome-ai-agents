@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-openkruise-agents-e0037989",
+  "links": {
+    "docs": "https://github.com/openkruise/agents/blob/1ffae803b05593813962d4b41f51bbb6aede01d9/README.md",
+    "homepage": "https://openkruise.io/kruiseagents/introduction"
+  },
+  "repository": {
+    "databaseId": 1104368322,
+    "defaultBranch": "master",
+    "commit": "1ffae803b05593813962d4b41f51bbb6aede01d9",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:56.185008+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 328,
+    "pushedAt": "2026-12-09T10:37:23Z",
+    "sampledAt": "2026-12-09T22:47:56.185008+00:00",
+    "release": {
+      "tagName": "v0.6.0",
+      "publishedAt": "2026-10-09T05:18:26Z"
+    }
+  }
+}

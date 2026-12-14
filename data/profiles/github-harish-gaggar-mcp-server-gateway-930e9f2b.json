@@ -1,0 +1,62 @@
+{
+  "id": "github-harish-gaggar-mcp-server-gateway-930e9f2b",
+  "name": "harish-gaggar/mcp-server-gateway",
+  "description": "MCP gateway & OAuth MCP servers. LangGraph agent: memory, eval/tracking, PII guard, context trimming. Docker quick start for enterprise agents.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 78
+  },
+  "links": {
+    "primary": "https://github.com/harish-gaggar/mcp-server-gateway",
+    "repo": "https://github.com/harish-gaggar/mcp-server-gateway",
+    "docs": "https://github.com/harish-gaggar/mcp-server-gateway/blob/f9698059ef79a4e06681b16e7430e175d7f39792/README.md"
+  },
+  "repository": {
+    "databaseId": 1337350458,
+    "defaultBranch": "main",
+    "commit": "f9698059ef79a4e06681b16e7430e175d7f39792",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:49.781508+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      13,
+      36
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 585,
+    "pushedAt": "2026-10-03T22:57:08Z",
+    "sampledAt": "2026-12-09T22:46:49.781508+00:00",
+    "release": null
+  }
+}

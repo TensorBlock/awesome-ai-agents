@@ -1,0 +1,63 @@
+{
+  "id": "github-taoidle-plan-cascade-21a911ca",
+  "name": "Taoidle/plan-cascade",
+  "description": "AI-powered cascading development framework. Decompose complex projects into parallel executable tasks with auto-generated PRDs, design docs, and multi-agent collaboration (Claude Code, Codex, Aider).",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 251
+  },
+  "links": {
+    "primary": "https://github.com/Taoidle/plan-cascade",
+    "repo": "https://github.com/Taoidle/plan-cascade",
+    "docs": "https://github.com/Taoidle/plan-cascade/blob/5223f821b6ec1bfa826842382530f656d4621ba0/README.md"
+  },
+  "repository": {
+    "databaseId": 1140373907,
+    "defaultBranch": "master",
+    "commit": "5223f821b6ec1bfa826842382530f656d4621ba0",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:36.433104+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      13,
+      87,
+      7,
+      34
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 135,
+    "pushedAt": "2026-03-14T05:38:58Z",
+    "sampledAt": "2026-12-09T22:48:36.433104+00:00",
+    "release": null
+  }
+}

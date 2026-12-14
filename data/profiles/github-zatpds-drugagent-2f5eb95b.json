@@ -1,0 +1,64 @@
+{
+  "id": "github-zatpds-drugagent-2f5eb95b",
+  "name": "zatpds/drugagent",
+  "description": "Multi-agent LLM system for drug-target interaction prediction, with coordinator, ML prediction, knowledge graph, search and reasoning agents.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 82
+  },
+  "links": {
+    "primary": "https://github.com/zatpds/drugagent",
+    "repo": "https://github.com/zatpds/drugagent",
+    "docs": "https://github.com/zatpds/drugagent/blob/ed1b036eac453a00e696fae141e5470c96ccffc4/README.md"
+  },
+  "repository": {
+    "databaseId": 1007564261,
+    "defaultBranch": "main",
+    "commit": "ed1b036eac453a00e696fae141e5470c96ccffc4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.146244+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1084",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "多Agent研究实现，有明确的运行入口",
+    "evidenceLines": [
+      5,
+      15,
+      16,
+      18,
+      19,
+      48
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2025-06-24T07:34:07Z",
+    "sampledAt": "2026-12-09T22:06:02.146244+00:00",
+    "release": null
+  }
+}

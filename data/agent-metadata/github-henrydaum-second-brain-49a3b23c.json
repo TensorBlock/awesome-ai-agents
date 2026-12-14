@@ -1,0 +1,101 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-henrydaum-second-brain-49a3b23c",
+  "links": {
+    "docs": "https://github.com/henrydaum/second-brain/blob/ef47632dd17963cb0165c5e1604213f6c30d6c93/README.md"
+  },
+  "repository": {
+    "databaseId": 1060250935,
+    "defaultBranch": "main",
+    "commit": "ef47632dd17963cb0165c5e1604213f6c30d6c93",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:50.963156+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "README documents a plugin kernel/SDK and a main.py terminal or headless entry. The original shallow sample only showed a generic process loop, so I fetched the full pinned inventory and actual bundled Agent plugin: it repeatedly asks the model, dispatches returned tool calls, logs call/answer state, and applies before/after tool hooks. Retain as an Agent runtime framework with a narrower description.",
+    "evidenceLines": [
+      3,
+      5
+    ],
+    "reviewedAt": "2026-12-10T01:27:26.337285+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3,
+          5,
+          6,
+          8,
+          12,
+          13
+        ],
+        "url": "https://github.com/henrydaum/second-brain/blob/ef47632dd17963cb0165c5e1604213f6c30d6c93/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "main.py",
+        "blobSha": "f306bfc3a629352aa9752bc0e5bf109d24b96cb9",
+        "lines": [
+          38,
+          81,
+          82
+        ],
+        "url": "https://github.com/henrydaum/second-brain/blob/ef47632dd17963cb0165c5e1604213f6c30d6c93/main.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "bundled/plugins/agent/plugin.py",
+        "blobSha": "ae089cb1cba12ff973377e72a6c26f2ee1304dcf",
+        "lines": [
+          324,
+          328,
+          333,
+          344,
+          346,
+          349,
+          493,
+          497,
+          498,
+          501,
+          516,
+          521,
+          522
+        ],
+        "url": "https://github.com/henrydaum/second-brain/blob/ef47632dd17963cb0165c5e1604213f6c30d6c93/bundled/plugins/agent/plugin.py"
+      }
+    ],
+    "verificationIndex": 2146
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 694,
+    "pushedAt": "2026-12-09T22:00:20Z",
+    "sampledAt": "2026-12-09T22:46:50.963156+00:00",
+    "release": null
+  }
+}

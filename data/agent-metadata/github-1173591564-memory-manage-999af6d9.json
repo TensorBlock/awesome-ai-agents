@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-1173591564-memory-manage-999af6d9",
+  "links": {
+    "docs": "https://github.com/1173591564/memory-manage/blob/c3b5846d40ae79fd86385c37ec3eaaa514cbc2df/README.md"
+  },
+  "repository": {
+    "databaseId": 1371325370,
+    "defaultBranch": "mvp-3",
+    "commit": "c3b5846d40ae79fd86385c37ec3eaaa514cbc2df",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.541302+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      4
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 185,
+    "pushedAt": "2026-12-09T16:00:18Z",
+    "sampledAt": "2026-12-09T22:45:32.541302+00:00",
+    "release": null
+  }
+}

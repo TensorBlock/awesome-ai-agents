@@ -1,0 +1,64 @@
+{
+  "id": "github-arcjet-arcjet-js-4a601898",
+  "name": "arcjet/arcjet-js",
+  "description": "JavaScript packages for agent permissions, sensitive data redaction and runtime security checks.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 24
+  },
+  "links": {
+    "primary": "https://github.com/arcjet/arcjet-js",
+    "repo": "https://github.com/arcjet/arcjet-js",
+    "docs": "https://github.com/arcjet/arcjet-js/blob/8392a782fb1a40c69d4a66d02a5e7fa578dcd736/README.md",
+    "homepage": "https://arcjet.com"
+  },
+  "repository": {
+    "databaseId": 725458907,
+    "defaultBranch": "main",
+    "commit": "8392a782fb1a40c69d4a66d02a5e7fa578dcd736",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.394817+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      17
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 704,
+    "pushedAt": "2026-12-04T18:05:31Z",
+    "sampledAt": "2026-12-09T22:45:49.394817+00:00",
+    "release": {
+      "tagName": "v1.17.0",
+      "publishedAt": "2026-12-01T18:59:48Z"
+    }
+  }
+}

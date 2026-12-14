@@ -1,0 +1,66 @@
+{
+  "id": "github-kcsinclair-kaos-control-da881ae9",
+  "name": "kcsinclair/kaos-control",
+  "description": "Self-hosted Go orchestrator driving Claude Code agents through a role-gated plan, build, test and release lifecycle with sandboxing.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 172
+  },
+  "links": {
+    "primary": "https://github.com/kcsinclair/kaos-control",
+    "repo": "https://github.com/kcsinclair/kaos-control",
+    "docs": "https://github.com/kcsinclair/kaos-control/blob/a3d6eeff8932c9e2cda81efc77f8c3e9711d7dc6/README.md",
+    "homepage": "https://kaos-control.io"
+  },
+  "repository": {
+    "databaseId": 1219701824,
+    "defaultBranch": "main",
+    "commit": "a3d6eeff8932c9e2cda81efc77f8c3e9711d7dc6",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:12.025997+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      17,
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-11-27T07:38:50Z",
+    "sampledAt": "2026-12-09T22:47:12.025997+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-11-27T03:06:21Z"
+    }
+  }
+}

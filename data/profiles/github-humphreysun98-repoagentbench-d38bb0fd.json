@@ -1,0 +1,62 @@
+{
+  "id": "github-humphreysun98-repoagentbench-d38bb0fd",
+  "name": "HumphreySun98/repoagentbench",
+  "description": "Turns a repository's merged pull requests into reproducible coding-agent benchmarks run against the project's real test suite.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 97
+  },
+  "links": {
+    "primary": "https://github.com/HumphreySun98/repoagentbench",
+    "repo": "https://github.com/HumphreySun98/repoagentbench",
+    "docs": "https://github.com/HumphreySun98/repoagentbench/blob/133e58416f7a6ff29fbd78de47477c90dc9974ee/README.md"
+  },
+  "repository": {
+    "databaseId": 1224218617,
+    "defaultBranch": "main",
+    "commit": "133e58416f7a6ff29fbd78de47477c90dc9974ee",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:53.993213+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      10,
+      12,
+      86
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 27,
+    "pushedAt": "2026-04-30T06:27:42Z",
+    "sampledAt": "2026-12-09T22:46:53.993213+00:00",
+    "release": null
+  }
+}

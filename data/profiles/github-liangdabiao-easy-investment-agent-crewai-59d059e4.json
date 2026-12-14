@@ -1,0 +1,56 @@
+{
+  "id": "github-liangdabiao-easy-investment-agent-crewai-59d059e4",
+  "name": "liangdabiao/easy_investment_Agent_crewai",
+  "description": "A-share analysis platform built on AKShare and CrewAI, with collaborating agents covering market, financials, sentiment and strategy.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 33
+  },
+  "links": {
+    "primary": "https://github.com/liangdabiao/easy_investment_Agent_crewai",
+    "repo": "https://github.com/liangdabiao/easy_investment_Agent_crewai",
+    "docs": "https://github.com/liangdabiao/easy_investment_Agent_crewai/blob/ec73a6cb337ff8d6d18040c4893efe16bada5df3/README.md",
+    "homepage": "https://skillhub.cn/skills/user_8bb4b4f5/stock-deep-research-skill"
+  },
+  "repository": {
+    "databaseId": 1064664023,
+    "defaultBranch": "main",
+    "commit": "ec73a6cb337ff8d6d18040c4893efe16bada5df3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.359391+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L246",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 681,
+    "pushedAt": "2026-05-07T01:07:08Z",
+    "sampledAt": "2026-12-09T22:05:16.359391+00:00",
+    "release": null
+  }
+}

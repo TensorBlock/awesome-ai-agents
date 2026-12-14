@@ -1,0 +1,64 @@
+{
+  "id": "github-golutra-golutra-a1fe4fe2",
+  "name": "golutra/golutra",
+  "description": "Tauri desktop workspace coordinating CLI coding agents in separate terminal sessions with task dispatch and custom workflows.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 142
+  },
+  "links": {
+    "primary": "https://github.com/golutra/golutra",
+    "repo": "https://github.com/golutra/golutra",
+    "docs": "https://github.com/golutra/golutra/blob/52dbff2b7546e099fcb60a4af2b49994fa6d3dc1/README.md",
+    "homepage": "https://www.golutra.com"
+  },
+  "repository": {
+    "databaseId": 1158449837,
+    "defaultBranch": "master",
+    "commit": "52dbff2b7546e099fcb60a4af2b49994fa6d3dc1",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:43.834765+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      92
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3892,
+    "pushedAt": "2026-11-19T11:42:19Z",
+    "sampledAt": "2026-12-09T22:46:43.834765+00:00",
+    "release": {
+      "tagName": "v0.3.5",
+      "publishedAt": "2026-11-19T09:44:22Z"
+    }
+  }
+}

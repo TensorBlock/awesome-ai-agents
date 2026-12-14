@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-gradium-ai-gradbot-b7c4f8cd",
+  "links": {
+    "docs": "https://github.com/gradium-ai/gradbot/blob/5db5cc8823800c12e07baf10917164554489fc91/README.md"
+  },
+  "repository": {
+    "databaseId": 1211424294,
+    "defaultBranch": "main",
+    "commit": "5db5cc8823800c12e07baf10917164554489fc91",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:01.335140+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "README自述为开源voice agent framework，是代码框架"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 167,
+    "pushedAt": "2026-11-16T18:28:42Z",
+    "sampledAt": "2026-12-09T22:05:01.335140+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-07-31T14:46:33Z"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-vrraj-aina-veris-85ddb178",
+  "links": {
+    "docs": "https://github.com/vrraj/aina-veris/blob/d06703425e734bb753fd80488890fcb66e8270c7/README.md"
+  },
+  "repository": {
+    "databaseId": 1342383795,
+    "defaultBranch": "main",
+    "commit": "d06703425e734bb753fd80488890fcb66e8270c7",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:51.540102+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+support+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent support in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      10,
+      33,
+      25,
+      88
+    ]
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T21:47:39Z",
+    "sampledAt": "2026-12-09T22:48:51.540102+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-08-22T03:01:31Z"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bootloops-ai-bootloops-2db97b03",
+  "links": {
+    "docs": "https://github.com/BootLoops-ai/bootloops/blob/95dfb7251f00d05a1c5a5184bde1a2ce5ebad270/README.md"
+  },
+  "repository": {
+    "databaseId": 1400250107,
+    "defaultBranch": "main",
+    "commit": "95dfb7251f00d05a1c5a5184bde1a2ce5ebad270",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:59.547051+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 454,
+    "pushedAt": "2026-10-22T19:20:00Z",
+    "sampledAt": "2026-12-09T22:45:59.547051+00:00",
+    "release": {
+      "tagName": "v1.0",
+      "publishedAt": "2026-10-05T14:16:54Z"
+    }
+  }
+}

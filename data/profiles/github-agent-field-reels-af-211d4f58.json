@@ -1,0 +1,60 @@
+{
+  "id": "github-agent-field-reels-af-211d4f58",
+  "name": "Agent-Field/reels-af",
+  "description": "Automate viral reel/tik-tok videos via AI multi-agent system. ~$0.1/reel.",
+  "category": "Content & Media",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/content--media.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/Agent-Field/reels-af",
+    "repo": "https://github.com/Agent-Field/reels-af",
+    "docs": "https://github.com/Agent-Field/reels-af/blob/8fc6cde0f7c90acec899e750674fa4bbdd0840c3/README.md"
+  },
+  "repository": {
+    "databaseId": 1255362378,
+    "defaultBranch": "main",
+    "commit": "8fc6cde0f7c90acec899e750674fa4bbdd0840c3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.048338+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 132,
+    "pushedAt": "2026-06-05T03:09:23Z",
+    "sampledAt": "2026-12-09T22:45:36.048338+00:00",
+    "release": null
+  }
+}

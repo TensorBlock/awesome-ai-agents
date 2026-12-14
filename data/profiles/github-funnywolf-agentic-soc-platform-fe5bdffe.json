@@ -1,0 +1,64 @@
+{
+  "id": "github-funnywolf-agentic-soc-platform-fe5bdffe",
+  "name": "FunnyWolf/agentic-soc-platform",
+  "description": "Agentic SOC Platform: A powerful, flexible, open-source, and agent-centric automated security operations platform (AI SOC).",
+  "category": "Security Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/security-agents.md",
+    "line": 10
+  },
+  "links": {
+    "primary": "https://github.com/FunnyWolf/agentic-soc-platform",
+    "repo": "https://github.com/FunnyWolf/agentic-soc-platform",
+    "docs": "https://github.com/FunnyWolf/agentic-soc-platform/blob/2da9bb33a62bcc73fbfac364b1051da069b457ee/README.md",
+    "homepage": "https://asp.viperrtp.com"
+  },
+  "repository": {
+    "databaseId": 1052094299,
+    "defaultBranch": "master",
+    "commit": "2da9bb33a62bcc73fbfac364b1051da069b457ee",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:37.149910+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1258,
+    "pushedAt": "2026-09-29T07:07:16Z",
+    "sampledAt": "2026-12-09T22:46:37.149910+00:00",
+    "release": {
+      "tagName": "v0.6.0",
+      "publishedAt": "2026-09-29T07:08:55Z"
+    }
+  }
+}

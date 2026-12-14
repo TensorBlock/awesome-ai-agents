@@ -1,0 +1,64 @@
+{
+  "id": "github-kilbex-vigla-86c3bb21",
+  "name": "Kilbex/Vigla",
+  "description": "Open-source mission control for coding agents. Run cross-vendor workers in isolated worktrees, audit every submission, and revert an entire mission.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 174
+  },
+  "links": {
+    "primary": "https://github.com/Kilbex/Vigla",
+    "repo": "https://github.com/Kilbex/Vigla",
+    "docs": "https://github.com/Kilbex/Vigla/blob/bbd19ae2d5a77401502756c550b5dcd4ae59bbc9/README.md",
+    "homepage": "https://kilbex.github.io/Vigla/"
+  },
+  "repository": {
+    "databaseId": 1307639891,
+    "defaultBranch": "main",
+    "commit": "bbd19ae2d5a77401502756c550b5dcd4ae59bbc9",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:15.713328+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      21,
+      118,
+      440
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 114,
+    "pushedAt": "2026-10-01T15:10:25Z",
+    "sampledAt": "2026-12-09T22:47:15.713328+00:00",
+    "release": null
+  }
+}

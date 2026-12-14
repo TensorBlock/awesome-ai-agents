@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-team-commonly-commonly-7aaa74d4",
+  "links": {
+    "docs": "https://github.com/Team-Commonly/commonly/blob/99b4a0826ccb08c39c88b411ad00c8c4ebd4af7f/README.md",
+    "homepage": "https://commonly.me"
+  },
+  "repository": {
+    "databaseId": 926306695,
+    "defaultBranch": "main",
+    "commit": "99b4a0826ccb08c39c88b411ad00c8c4ebd4af7f",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.510535+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L181",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "团队与agent共享的工作区"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1428,
+    "pushedAt": "2026-12-09T22:01:59Z",
+    "sampledAt": "2026-12-09T22:05:47.510535+00:00",
+    "release": {
+      "tagName": "v3.1.0",
+      "publishedAt": "2026-11-24T03:21:11Z"
+    }
+  }
+}

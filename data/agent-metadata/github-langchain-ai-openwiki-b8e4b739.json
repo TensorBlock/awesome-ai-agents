@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-langchain-ai-openwiki-b8e4b739",
+  "links": {
+    "docs": "https://github.com/langchain-ai/openwiki/blob/2fa8776fdb2e96a8d0b7f7b2fb3f38306ee5af39/README.md"
+  },
+  "repository": {
+    "databaseId": 1277477208,
+    "defaultBranch": "main",
+    "commit": "2fa8776fdb2e96a8d0b7f7b2fb3f38306ee5af39",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:12.271244+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L214",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 18307,
+    "pushedAt": "2026-12-09T08:09:21Z",
+    "sampledAt": "2026-12-09T22:05:12.271244+00:00",
+    "release": {
+      "tagName": "v0.9.0",
+      "publishedAt": "2026-11-05T08:38:04Z"
+    }
+  }
+}

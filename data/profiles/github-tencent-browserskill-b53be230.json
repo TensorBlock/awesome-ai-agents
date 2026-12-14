@@ -1,0 +1,63 @@
+{
+  "id": "github-tencent-browserskill-b53be230",
+  "name": "Tencent/BrowserSkill",
+  "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 164
+  },
+  "links": {
+    "primary": "https://github.com/Tencent/BrowserSkill",
+    "repo": "https://github.com/Tencent/BrowserSkill",
+    "docs": "https://github.com/Tencent/BrowserSkill/blob/e870a062cd507a983e371fb21955909e826e86c6/README.md"
+  },
+  "repository": {
+    "databaseId": 1276665883,
+    "defaultBranch": "main",
+    "commit": "e870a062cd507a983e371fb21955909e826e86c6",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:49.982193+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L145",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L616",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11013,
+    "pushedAt": "2026-12-07T08:07:58Z",
+    "sampledAt": "2026-12-09T22:05:49.982193+00:00",
+    "release": {
+      "tagName": "cli-v0.6.0",
+      "publishedAt": "2026-11-30T06:59:56Z"
+    }
+  }
+}

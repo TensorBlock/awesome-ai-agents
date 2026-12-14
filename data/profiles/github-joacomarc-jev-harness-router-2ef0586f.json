@@ -1,0 +1,59 @@
+{
+  "id": "github-joacomarc-jev-harness-router-2ef0586f",
+  "name": "JoacoMarc/jev-harness-router",
+  "description": "Per-turn router for agent harnesses that selects model tier, effort budget, tools and skill from one Jev call.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 102
+  },
+  "links": {
+    "primary": "https://github.com/JoacoMarc/jev-harness-router",
+    "repo": "https://github.com/JoacoMarc/jev-harness-router",
+    "docs": "https://github.com/JoacoMarc/jev-harness-router/blob/25d2b1601e5768e16b8ea23ccdb17bc1a3785146/README.md",
+    "homepage": "https://www.npmjs.com/package/jev-harness-router"
+  },
+  "repository": {
+    "databaseId": 1376143321,
+    "defaultBranch": "main",
+    "commit": "25d2b1601e5768e16b8ea23ccdb17bc1a3785146",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.567865+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-09-21T00:14:25Z",
+    "sampledAt": "2026-12-09T22:05:07.567865+00:00",
+    "release": {
+      "tagName": "v1.1.1",
+      "publishedAt": "2026-09-21T00:05:31Z"
+    }
+  }
+}

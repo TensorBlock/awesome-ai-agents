@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-h4dex-opc-nexus-59a51872",
+  "links": {
+    "docs": "https://github.com/h4dex/opc-nexus/blob/0040c2521b4e974cfaef031c06ecafdce5ad0d17/README.md",
+    "homepage": "https://www.apptq.com"
+  },
+  "repository": {
+    "databaseId": 1318562243,
+    "defaultBranch": "main",
+    "commit": "0040c2521b4e974cfaef031c06ecafdce5ad0d17",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:48.011042+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      64
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 244,
+    "pushedAt": "2026-09-03T16:58:08Z",
+    "sampledAt": "2026-12-09T22:46:48.011042+00:00",
+    "release": {
+      "tagName": "v2.0.1",
+      "publishedAt": "2026-08-24T10:24:36Z"
+    }
+  }
+}

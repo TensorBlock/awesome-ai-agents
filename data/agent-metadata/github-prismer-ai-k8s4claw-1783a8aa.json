@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-prismer-ai-k8s4claw-1783a8aa",
+  "links": {
+    "docs": "https://github.com/Prismer-AI/k8s4claw/blob/513849e404e2d494e892850462b519af44fc2424/README.md",
+    "homepage": "https://github.com/Prismer-AI/k8s4claw"
+  },
+  "repository": {
+    "databaseId": 1172104394,
+    "defaultBranch": "main",
+    "commit": "513849e404e2d494e892850462b519af44fc2424",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:34.263344+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11,
+    "pushedAt": "2026-10-13T08:56:40Z",
+    "sampledAt": "2026-12-09T22:05:34.263344+00:00",
+    "release": {
+      "tagName": "v0.2.1",
+      "publishedAt": "2026-04-20T09:22:12Z"
+    }
+  }
+}

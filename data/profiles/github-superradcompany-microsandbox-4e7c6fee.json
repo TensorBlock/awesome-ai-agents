@@ -1,0 +1,59 @@
+{
+  "id": "github-superradcompany-microsandbox-4e7c6fee",
+  "name": "superradcompany/microsandbox",
+  "description": "🧱 easy, fast, programmable and local-first microVM runtime and library.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 93
+  },
+  "links": {
+    "primary": "https://github.com/superradcompany/microsandbox",
+    "repo": "https://github.com/superradcompany/microsandbox",
+    "docs": "https://github.com/superradcompany/microsandbox/blob/d9ab0630f6915e4c956e81f457c44412f59376aa/README.md",
+    "homepage": "https://docs.microsandbox.dev"
+  },
+  "repository": {
+    "databaseId": 867192625,
+    "defaultBranch": "main",
+    "commit": "d9ab0630f6915e4c956e81f457c44412f59376aa",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.527072+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L358",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9390,
+    "pushedAt": "2026-12-09T21:52:53Z",
+    "sampledAt": "2026-12-09T22:05:47.527072+00:00",
+    "release": {
+      "tagName": "v0.8.4",
+      "publishedAt": "2026-11-30T14:17:52Z"
+    }
+  }
+}

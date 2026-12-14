@@ -1,0 +1,66 @@
+{
+  "id": "github-swe-bench-swe-bench-8ecd8d70",
+  "name": "SWE-bench/SWE-bench",
+  "description": "SWE-bench: Can Language Models Resolve Real-world Github Issues?",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 218
+  },
+  "links": {
+    "primary": "https://github.com/SWE-bench/SWE-bench",
+    "repo": "https://github.com/SWE-bench/SWE-bench",
+    "docs": "https://github.com/SWE-bench/SWE-bench/blob/02e7a74ffd0b707aab73d203fe87bdc7c76afc8e/README.md",
+    "homepage": "https://www.swebench.com"
+  },
+  "repository": {
+    "databaseId": 700117650,
+    "defaultBranch": "main",
+    "commit": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:33.363053+00:00",
+    "sources": [
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L492",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L159",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      },
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L348",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6316,
+    "pushedAt": "2026-09-18T05:08:56Z",
+    "sampledAt": "2026-12-09T22:05:33.363053+00:00",
+    "release": null
+  }
+}

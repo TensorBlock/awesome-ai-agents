@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tomortec-cryptotradingagents-57f47073",
+  "links": {
+    "docs": "https://github.com/Tomortec/CryptoTradingAgents/blob/df6703a5763aaa6f6ac13ea52eaadb986c178f56/README.md",
+    "homepage": "https://arxiv.org/pdf/2412.20138"
+  },
+  "repository": {
+    "databaseId": 1007627710,
+    "defaultBranch": "main",
+    "commit": "df6703a5763aaa6f6ac13ea52eaadb986c178f56",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.105161+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L247",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 288,
+    "pushedAt": "2025-12-22T10:20:24Z",
+    "sampledAt": "2026-12-09T22:05:51.105161+00:00",
+    "release": {
+      "tagName": "v0.2.0-preview",
+      "publishedAt": "2025-07-22T08:57:36Z"
+    }
+  }
+}

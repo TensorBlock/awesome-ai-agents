@@ -1,0 +1,97 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-jesuscopado-fastrtc-groq-voice-agent-10fe8e03",
+  "links": {
+    "docs": "https://github.com/jesuscopado/fastrtc-groq-voice-agent/blob/583b0319e7c6d704831bdafabbe8f8770e1a1b68/README.md"
+  },
+  "repository": {
+    "databaseId": 984793990,
+    "defaultBranch": "main",
+    "commit": "583b0319e7c6d704831bdafabbe8f8770e1a1b68",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:04.479470+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "voice"
+        ],
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:03.449842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.283241+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: A simple voice agent using FastRTC and Groq.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/jesuscopado/fastrtc-groq-voice-agent/blob/583b0319e7c6d704831bdafabbe8f8770e1a1b68/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          7
+        ],
+        "url": "https://github.com/jesuscopado/fastrtc-groq-voice-agent/blob/583b0319e7c6d704831bdafabbe8f8770e1a1b68/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "pyproject.toml",
+        "blobSha": "4197b33d69b2d251bc0be5455c74ae0df0a98353",
+        "lines": [
+          11
+        ],
+        "url": "https://github.com/jesuscopado/fastrtc-groq-voice-agent/blob/583b0319e7c6d704831bdafabbe8f8770e1a1b68/pyproject.toml"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/fastrtc_groq_voice_stream.py",
+        "blobSha": "1095822612ab7f85b5ee4bd9b6ea73cd57982910",
+        "lines": [
+          31,
+          50
+        ],
+        "url": "https://github.com/jesuscopado/fastrtc-groq-voice-agent/blob/583b0319e7c6d704831bdafabbe8f8770e1a1b68/src/fastrtc_groq_voice_stream.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/simple_math_agent.py",
+        "blobSha": "47a911108e37d28bd77d06fae77e8c29096f323e",
+        "lines": [
+          36,
+          2
+        ],
+        "url": "https://github.com/jesuscopado/fastrtc-groq-voice-agent/blob/583b0319e7c6d704831bdafabbe8f8770e1a1b68/src/simple_math_agent.py"
+      }
+    ],
+    "verificationIndex": 519
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

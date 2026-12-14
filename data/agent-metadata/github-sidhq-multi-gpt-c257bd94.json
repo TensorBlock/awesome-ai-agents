@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-sidhq-multi-gpt-c257bd94",
+  "links": {
+    "docs": "https://github.com/sidhq/Multi-GPT/blob/bdba61e0e08541d9543dc70892b064bd11d5ca25/README.md"
+  },
+  "repository": {
+    "databaseId": 628316782,
+    "defaultBranch": "master",
+    "commit": "bdba61e0e08541d9543dc70892b064bd11d5ca25",
+    "archived": false,
+    "isFork": true,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.908771+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L2109",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-and-upstream-comparison-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README excerpts and upstream changed-file comparison; no execution",
+    "notes": "primary-readme-and-independent-fork-changes-reviewed",
+    "evidenceLines": [
+      11,
+      69
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 563,
+    "pushedAt": "2023-10-10T20:38:15Z",
+    "sampledAt": "2026-12-09T22:05:39.908771+00:00",
+    "release": null
+  }
+}

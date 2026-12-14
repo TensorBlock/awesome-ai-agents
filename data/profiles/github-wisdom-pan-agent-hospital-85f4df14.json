@@ -1,0 +1,55 @@
+{
+  "id": "github-wisdom-pan-agent-hospital-85f4df14",
+  "name": "wisdom-pan/Agent_Hospital",
+  "description": "Simulates doctor agents questioning patients, ordering examinations, and diagnosing, with an attending physician grading them.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 75
+  },
+  "links": {
+    "primary": "https://github.com/wisdom-pan/Agent_Hospital",
+    "repo": "https://github.com/wisdom-pan/Agent_Hospital",
+    "docs": "https://github.com/wisdom-pan/Agent_Hospital/blob/54b78840c96ec690ff11b48035b49b26e0faed7a/README.md"
+  },
+  "repository": {
+    "databaseId": 863504656,
+    "defaultBranch": "main",
+    "commit": "54b78840c96ec690ff11b48035b49b26e0faed7a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:57.865327+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1200",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 63,
+    "pushedAt": "2024-09-26T12:23:03Z",
+    "sampledAt": "2026-12-09T22:05:57.865327+00:00",
+    "release": null
+  }
+}

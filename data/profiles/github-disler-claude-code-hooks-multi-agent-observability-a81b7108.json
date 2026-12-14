@@ -1,0 +1,60 @@
+{
+  "id": "github-disler-claude-code-hooks-multi-agent-observability-a81b7108",
+  "name": "disler/claude-code-hooks-multi-agent-observability",
+  "description": "Real-time monitoring for Claude Code agents through simple hook event tracking.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 28
+  },
+  "links": {
+    "primary": "https://github.com/disler/claude-code-hooks-multi-agent-observability",
+    "repo": "https://github.com/disler/claude-code-hooks-multi-agent-observability",
+    "docs": "https://github.com/disler/claude-code-hooks-multi-agent-observability/blob/8a6e5cf795df50767cea7123703751282a819697/README.md"
+  },
+  "repository": {
+    "databaseId": 1019046491,
+    "defaultBranch": "main",
+    "commit": "8a6e5cf795df50767cea7123703751282a819697",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:22.422826+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1589,
+    "pushedAt": "2026-02-08T23:59:13Z",
+    "sampledAt": "2026-12-09T22:46:22.422826+00:00",
+    "release": null
+  }
+}

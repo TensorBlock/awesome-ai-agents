@@ -1,0 +1,64 @@
+{
+  "id": "github-deepractice-promptx-b623c993",
+  "name": "Deepractice/PromptX",
+  "description": "MCP-based platform giving AI applications role creation, tool development and cognitive memory capabilities.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 46
+  },
+  "links": {
+    "primary": "https://github.com/Deepractice/PromptX",
+    "repo": "https://github.com/Deepractice/PromptX",
+    "docs": "https://github.com/Deepractice/PromptX/blob/93c1e53556cd5c91215e6eab18bc802dbce5e8a5/README.md",
+    "homepage": "https://promptx.deepractice.ai"
+  },
+  "repository": {
+    "databaseId": 982554785,
+    "defaultBranch": "main",
+    "commit": "93c1e53556cd5c91215e6eab18bc802dbce5e8a5",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:19.111859+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3683,
+    "pushedAt": "2026-05-17T08:01:53Z",
+    "sampledAt": "2026-12-09T22:46:19.111859+00:00",
+    "release": {
+      "tagName": "v2.4.1",
+      "publishedAt": "2026-04-12T06:40:51Z"
+    }
+  }
+}

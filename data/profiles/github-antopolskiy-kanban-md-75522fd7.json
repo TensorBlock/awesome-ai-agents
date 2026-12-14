@@ -1,0 +1,63 @@
+{
+  "id": "github-antopolskiy-kanban-md-75522fd7",
+  "name": "antopolskiy/kanban-md",
+  "description": "File-based kanban board for autonomous agentic loop. CLI and TUI for multi-agent workflows. Skills included.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 46
+  },
+  "links": {
+    "primary": "https://github.com/antopolskiy/kanban-md",
+    "repo": "https://github.com/antopolskiy/kanban-md",
+    "docs": "https://github.com/antopolskiy/kanban-md/blob/5625283f5faa95d36893594b9a3a2e4bf3ca05c6/README.md"
+  },
+  "repository": {
+    "databaseId": 1152162423,
+    "defaultBranch": "main",
+    "commit": "5625283f5faa95d36893594b9a3a2e4bf3ca05c6",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:47.665287+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 236,
+    "pushedAt": "2026-12-04T08:29:45Z",
+    "sampledAt": "2026-12-09T22:45:47.665287+00:00",
+    "release": {
+      "tagName": "v0.40.0",
+      "publishedAt": "2026-12-04T08:36:30Z"
+    }
+  }
+}

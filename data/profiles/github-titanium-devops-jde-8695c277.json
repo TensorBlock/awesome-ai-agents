@@ -1,0 +1,64 @@
+{
+  "id": "github-titanium-devops-jde-8695c277",
+  "name": "Titanium-Devops/jde",
+  "description": "Decision engine that checks an agent's completion claims against task parts and tool-log receipts, usable as MCP server or in agent loops.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 116
+  },
+  "links": {
+    "primary": "https://github.com/Titanium-Devops/jde",
+    "repo": "https://github.com/Titanium-Devops/jde",
+    "docs": "https://github.com/Titanium-Devops/jde/blob/e8759eb32b55f7651622cef9d70d1b14fcef3210/README.md",
+    "homepage": "https://titaniumcomputing.com"
+  },
+  "repository": {
+    "databaseId": 1378916187,
+    "defaultBranch": "master",
+    "commit": "e8759eb32b55f7651622cef9d70d1b14fcef3210",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.234217+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent专用的完成度校验层，有OpenAI Agents SDK和LangGraph示例",
+    "evidenceLines": [
+      9,
+      69,
+      157,
+      168,
+      171
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-10-31T23:39:18Z",
+    "sampledAt": "2026-12-09T22:05:51.234217+00:00",
+    "release": null
+  }
+}

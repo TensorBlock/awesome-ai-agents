@@ -1,0 +1,60 @@
+{
+  "id": "github-autolab-sai-sjtu-paper2rebuttal-48313dba",
+  "name": "AutoLab-SAI-SJTU/Paper2Rebuttal",
+  "description": "ACL2026 main Official implementation of \"Paper2Rebuttal: A Multi-Agent Framework for Transparent Author Response Assistance\".",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 12
+  },
+  "links": {
+    "primary": "https://github.com/AutoLab-SAI-SJTU/Paper2Rebuttal",
+    "repo": "https://github.com/AutoLab-SAI-SJTU/Paper2Rebuttal",
+    "docs": "https://github.com/AutoLab-SAI-SJTU/Paper2Rebuttal/blob/f521c7f4383643ca237b3041d6b42a72e947322a/README.md"
+  },
+  "repository": {
+    "databaseId": 1137353506,
+    "defaultBranch": "main",
+    "commit": "f521c7f4383643ca237b3041d6b42a72e947322a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.839913+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 572,
+    "pushedAt": "2026-08-04T08:31:18Z",
+    "sampledAt": "2026-12-09T22:45:52.839913+00:00",
+    "release": null
+  }
+}

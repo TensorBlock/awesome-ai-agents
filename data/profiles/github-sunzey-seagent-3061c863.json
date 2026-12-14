@@ -1,0 +1,61 @@
+{
+  "id": "github-sunzey-seagent-3061c863",
+  "name": "SunzeY/SEAgent",
+  "description": "ICML-2026 Official implementation of \"SEAgent: Self-Evolving Computer Use Agent with Autonomous Learning from Experience\".",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 28
+  },
+  "links": {
+    "primary": "https://github.com/SunzeY/SEAgent",
+    "repo": "https://github.com/SunzeY/SEAgent",
+    "docs": "https://github.com/SunzeY/SEAgent/blob/c8887f157352494953b3317047929cf81465defa/README.md"
+  },
+  "repository": {
+    "databaseId": 1033010667,
+    "defaultBranch": "main",
+    "commit": "c8887f157352494953b3317047929cf81465defa",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.526348+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L321",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 264,
+    "pushedAt": "2025-08-07T03:48:48Z",
+    "sampledAt": "2026-12-09T22:05:47.526348+00:00",
+    "release": null
+  }
+}

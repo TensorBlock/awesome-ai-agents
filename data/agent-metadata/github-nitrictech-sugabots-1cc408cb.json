@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-nitrictech-sugabots-1cc408cb",
+  "links": {
+    "docs": "https://github.com/nitrictech/sugabots/blob/48108234d0adb09c9fd454994e213e16296ba56f/README.md",
+    "homepage": "https://sugabots.ai"
+  },
+  "repository": {
+    "databaseId": 1382469566,
+    "defaultBranch": "main",
+    "commit": "48108234d0adb09c9fd454994e213e16296ba56f",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:25.280970+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "自托管的人与bot协作工作区"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 102,
+    "pushedAt": "2026-12-09T21:49:38Z",
+    "sampledAt": "2026-12-09T22:05:25.280970+00:00",
+    "release": {
+      "tagName": "v0.5.0",
+      "publishedAt": "2026-11-06T02:12:17Z"
+    }
+  }
+}

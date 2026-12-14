@@ -1,0 +1,61 @@
+{
+  "id": "github-coasty-ai-open-cowork-3cb3ef6e",
+  "name": "coasty-ai/open-cowork",
+  "description": "Open-source alternative to Claude Co-Work built by Claude. with BYOK.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/coasty-ai/open-cowork",
+    "repo": "https://github.com/coasty-ai/open-cowork",
+    "docs": "https://github.com/coasty-ai/open-cowork/blob/fbbc6713912f28db593b2954cdf270c601f3dd5e/README.md",
+    "homepage": "https://coasty.ai/?view=developers"
+  },
+  "repository": {
+    "databaseId": 1266626193,
+    "defaultBranch": "main",
+    "commit": "fbbc6713912f28db593b2954cdf270c601f3dd5e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:08.989199+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      146
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 153,
+    "pushedAt": "2026-08-02T19:44:42Z",
+    "sampledAt": "2026-12-09T22:46:08.989199+00:00",
+    "release": null
+  }
+}

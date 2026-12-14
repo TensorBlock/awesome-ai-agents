@@ -1,0 +1,62 @@
+{
+  "id": "github-hackcat29-clawdb-c2cc83f7",
+  "name": "hackcat29/ClawDB",
+  "description": "Agent memory runtime with durable storage, retrieval, branching, and synchronization.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 77
+  },
+  "links": {
+    "primary": "https://github.com/hackcat29/ClawDB",
+    "repo": "https://github.com/hackcat29/ClawDB",
+    "docs": "https://github.com/hackcat29/ClawDB/blob/d118a1dea8a0ec49b4b0717dabe7bcad7aa4c234/README.md",
+    "homepage": "https://clawdb.dev"
+  },
+  "repository": {
+    "databaseId": 1451920885,
+    "defaultBranch": "main",
+    "commit": "d118a1dea8a0ec49b4b0717dabe7bcad7aa4c234",
+    "archived": false,
+    "isFork": true,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:01.336956+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-and-upstream-comparison-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README excerpts and upstream changed-file comparison; no execution",
+    "notes": "primary-readme-and-independent-fork-changes-reviewed",
+    "evidenceLines": [
+      16,
+      18,
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-11-10T14:33:42Z",
+    "sampledAt": "2026-12-09T22:05:01.336956+00:00",
+    "release": null
+  }
+}

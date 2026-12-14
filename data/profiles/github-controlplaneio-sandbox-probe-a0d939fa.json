@@ -1,0 +1,64 @@
+{
+  "id": "github-controlplaneio-sandbox-probe-a0d939fa",
+  "name": "controlplaneio/sandbox-probe",
+  "description": "Agentic sandbox enumeration: find security issues, and seed escape automation.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 33
+  },
+  "links": {
+    "primary": "https://github.com/controlplaneio/sandbox-probe",
+    "repo": "https://github.com/controlplaneio/sandbox-probe",
+    "docs": "https://github.com/controlplaneio/sandbox-probe/blob/89c0aaf3c1cdcd795de56f5b54acfb71bce9cccf/README.md",
+    "homepage": "https://control-plane.io"
+  },
+  "repository": {
+    "databaseId": 1148052736,
+    "defaultBranch": "main",
+    "commit": "89c0aaf3c1cdcd795de56f5b54acfb71bce9cccf",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:11.396487+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 28,
+    "pushedAt": "2026-12-09T17:24:05Z",
+    "sampledAt": "2026-12-09T22:46:11.396487+00:00",
+    "release": {
+      "tagName": "v6.31.2",
+      "publishedAt": "2026-11-25T09:55:30Z"
+    }
+  }
+}

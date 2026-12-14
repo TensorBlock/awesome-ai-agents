@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-rasbt-mini-coding-agent-3b6302ee",
+  "links": {
+    "docs": "https://github.com/rasbt/mini-coding-agent/blob/717cae4ff10d01773bd12951f62a575825053414/README.md",
+    "homepage": "https://magazine.sebastianraschka.com/p/components-of-a-coding-agent"
+  },
+  "repository": {
+    "databaseId": 1199057215,
+    "defaultBranch": "main",
+    "commit": "717cae4ff10d01773bd12951f62a575825053414",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:36.775131+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L107",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1276,
+    "pushedAt": "2026-04-07T22:07:26Z",
+    "sampledAt": "2026-12-09T22:05:36.775131+00:00",
+    "release": null
+  }
+}

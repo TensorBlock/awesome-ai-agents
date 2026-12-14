@@ -1,0 +1,59 @@
+{
+  "id": "github-lucinate-ai-lucinate-f319d39c",
+  "name": "lucinate-ai/lucinate",
+  "description": "Terminal chat client for OpenClaw agents, Hermes profiles and OpenAI-compatible endpoints, with streaming and Markdown rendering.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 109
+  },
+  "links": {
+    "primary": "https://github.com/lucinate-ai/lucinate",
+    "repo": "https://github.com/lucinate-ai/lucinate",
+    "docs": "https://github.com/lucinate-ai/lucinate/blob/d7992febdb5c988dcf422f2605d7132d9b8c28e9/README.md",
+    "homepage": "https://lucinate.ai"
+  },
+  "repository": {
+    "databaseId": 1214586312,
+    "defaultBranch": "main",
+    "commit": "d7992febdb5c988dcf422f2605d7132d9b8c28e9",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:13.570448+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 14,
+    "pushedAt": "2026-12-06T09:58:55Z",
+    "sampledAt": "2026-12-09T22:05:13.570448+00:00",
+    "release": {
+      "tagName": "v1.27.0",
+      "publishedAt": "2026-11-30T01:37:24Z"
+    }
+  }
+}

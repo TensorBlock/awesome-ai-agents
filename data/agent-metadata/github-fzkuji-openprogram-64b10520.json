@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-fzkuji-openprogram-64b10520",
+  "links": {
+    "docs": "https://github.com/Fzkuji/OpenProgram/blob/04ac852becee92e9ec1391e18f0c095124aad968/README.md",
+    "homepage": "https://openprogram.io/"
+  },
+  "repository": {
+    "databaseId": 1197436636,
+    "defaultBranch": "main",
+    "commit": "04ac852becee92e9ec1391e18f0c095124aad968",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:58.077961+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L74",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L53",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 432,
+    "pushedAt": "2026-12-09T13:30:02Z",
+    "sampledAt": "2026-12-09T22:04:58.077961+00:00",
+    "release": {
+      "tagName": "v1.11.0",
+      "publishedAt": "2026-12-09T14:20:37Z"
+    }
+  }
+}

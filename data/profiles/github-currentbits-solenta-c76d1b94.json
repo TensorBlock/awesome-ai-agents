@@ -1,0 +1,60 @@
+{
+  "id": "github-currentbits-solenta-c76d1b94",
+  "name": "currentbits/solenta",
+  "description": "Free desktop app to run AI coding agents in parallel: Claude Code, Codex, Cursor, OpenCode, Kimi, Grok. Worktree per thread, shared memory.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 91
+  },
+  "links": {
+    "primary": "https://github.com/currentbits/solenta",
+    "repo": "https://github.com/currentbits/solenta",
+    "docs": "https://github.com/currentbits/solenta/blob/2b85e03a0e4de38cf45a4da7bad8fa0d23cee62b/README.md",
+    "homepage": "https://solenta.app"
+  },
+  "repository": {
+    "databaseId": 1333111033,
+    "defaultBranch": "main",
+    "commit": "2b85e03a0e4de38cf45a4da7bad8fa0d23cee62b",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:47.679627+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "并行编码agent桌面应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 20,
+    "pushedAt": "2026-12-09T18:57:09Z",
+    "sampledAt": "2026-12-09T22:04:47.679627+00:00",
+    "release": {
+      "tagName": "v0.30.0",
+      "publishedAt": "2026-11-28T09:30:50Z"
+    }
+  }
+}

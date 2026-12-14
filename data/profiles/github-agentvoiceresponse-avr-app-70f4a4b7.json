@@ -1,0 +1,61 @@
+{
+  "id": "github-agentvoiceresponse-avr-app-70f4a4b7",
+  "name": "agentvoiceresponse/avr-app",
+  "description": "Administration panel for Agent Voice Response, combining a NestJS API and Next.js interface to manage voice agent containers.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 29
+  },
+  "links": {
+    "primary": "https://github.com/agentvoiceresponse/avr-app",
+    "repo": "https://github.com/agentvoiceresponse/avr-app",
+    "docs": "https://github.com/agentvoiceresponse/avr-app/blob/7bb268cb36a8981b9d26d720d11151b2ea4a403b/README.md",
+    "homepage": "https://agentvoiceresponse.com"
+  },
+  "repository": {
+    "databaseId": 946550006,
+    "defaultBranch": "main",
+    "commit": "7bb268cb36a8981b9d26d720d11151b2ea4a403b",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:38.764372+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      1
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 27,
+    "pushedAt": "2026-06-03T15:42:06Z",
+    "sampledAt": "2026-12-09T22:45:38.764372+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "github-os-copilot-os-omni-ff8daa81",
+  "name": "OS-Copilot/OS-Omni",
+  "description": "NeurIPS 2026 OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 166
+  },
+  "links": {
+    "primary": "https://github.com/OS-Copilot/OS-Omni",
+    "repo": "https://github.com/OS-Copilot/OS-Omni",
+    "docs": "https://github.com/OS-Copilot/OS-Omni/blob/7dbf4b63a8bc1ea6c68f154caceb3ace5aa5ade1/README.md",
+    "homepage": "https://os-copilot.github.io/OS-Omni-Home/"
+  },
+  "repository": {
+    "databaseId": 1232185235,
+    "defaultBranch": "main",
+    "commit": "7dbf4b63a8bc1ea6c68f154caceb3ace5aa5ade1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:57.645410+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      27,
+      78,
+      132
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 133,
+    "pushedAt": "2026-11-28T20:30:56Z",
+    "sampledAt": "2026-12-09T22:47:57.645410+00:00",
+    "release": null
+  }
+}

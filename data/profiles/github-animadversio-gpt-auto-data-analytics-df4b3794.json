@@ -1,0 +1,64 @@
+{
+  "id": "github-animadversio-gpt-auto-data-analytics-df4b3794",
+  "name": "Animadversio/GPT-Auto-Data-Analytics",
+  "description": "Automatize local data analysis with team of tool-using GPT agents.",
+  "category": "Data Analysis & Analytics",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/data-analysis--analytics.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/Animadversio/GPT-Auto-Data-Analytics",
+    "repo": "https://github.com/Animadversio/GPT-Auto-Data-Analytics",
+    "docs": "https://github.com/Animadversio/GPT-Auto-Data-Analytics/blob/7aeb2d505c2ee152da1d515813dcc30f76a057a8/README.md",
+    "homepage": "https://animadversio.github.io/GPT-Auto-Data-Analytics/"
+  },
+  "repository": {
+    "databaseId": 747498791,
+    "defaultBranch": "main",
+    "commit": "7aeb2d505c2ee152da1d515813dcc30f76a057a8",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:46.297543+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17,
+    "pushedAt": "2024-04-01T23:35:17Z",
+    "sampledAt": "2026-12-09T22:45:46.297543+00:00",
+    "release": {
+      "tagName": "publish",
+      "publishedAt": "2024-03-23T06:12:02Z"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-braincompany-sessiongrep-84483f30",
+  "links": {
+    "docs": "https://github.com/braincompany/sessiongrep/blob/e8b94ec57d0a07d96544c87476816801d3e5c740/README.md"
+  },
+  "repository": {
+    "databaseId": 1233224946,
+    "defaultBranch": "main",
+    "commit": "e8b94ec57d0a07d96544c87476816801d3e5c740",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:00.285361+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      8
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-11-09T19:17:45Z",
+    "sampledAt": "2026-12-09T22:46:00.285361+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-10-05T21:01:33Z"
+    }
+  }
+}

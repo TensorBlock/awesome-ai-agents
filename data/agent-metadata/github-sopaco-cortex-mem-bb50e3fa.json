@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-sopaco-cortex-mem-bb50e3fa",
+  "links": {
+    "docs": "https://github.com/sopaco/cortex-mem/blob/82a1c83c4b1c2d03d69d825309040f370dc16635/README.md",
+    "homepage": "https://sopaco.github.io/cortex.github.com/"
+  },
+  "repository": {
+    "databaseId": 1107049068,
+    "defaultBranch": "main",
+    "commit": "82a1c83c4b1c2d03d69d825309040f370dc16635",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:44.257192+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L57",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 321,
+    "pushedAt": "2026-07-22T03:33:42Z",
+    "sampledAt": "2026-12-09T22:05:44.257192+00:00",
+    "release": {
+      "tagName": "2.7.1",
+      "publishedAt": "2026-04-25T15:25:16Z"
+    }
+  }
+}

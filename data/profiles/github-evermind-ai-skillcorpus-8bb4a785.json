@@ -1,0 +1,64 @@
+{
+  "id": "github-evermind-ai-skillcorpus-8bb4a785",
+  "name": "EverMind-AI/SkillCorpus",
+  "description": "Open-source infrastructure that turns scattered SKILL.md files into curated, retrieval-ready agent-skill corpora—with retrieval and evaluation tooling included.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 60
+  },
+  "links": {
+    "primary": "https://github.com/EverMind-AI/SkillCorpus",
+    "repo": "https://github.com/EverMind-AI/SkillCorpus",
+    "docs": "https://github.com/EverMind-AI/SkillCorpus/blob/f9099647cf7e236230f4d2949b9016bccf9bdc89/README.md",
+    "homepage": "https://evermind.ai/skillhub"
+  },
+  "repository": {
+    "databaseId": 1330431542,
+    "defaultBranch": "main",
+    "commit": "f9099647cf7e236230f4d2949b9016bccf9bdc89",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:32.189097+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      27
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 713,
+    "pushedAt": "2026-12-03T04:37:03Z",
+    "sampledAt": "2026-12-09T22:46:32.189097+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-09-17T07:28:42Z"
+    }
+  }
+}

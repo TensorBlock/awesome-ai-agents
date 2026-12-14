@@ -1,0 +1,60 @@
+{
+  "id": "github-aws-samples-sample-nova-sonic-speech2speech-webrtc-7d21939e",
+  "name": "aws-samples/sample-nova-sonic-speech2speech-webrtc",
+  "description": "Sample WebRTC application for real-time voice conversations with Amazon Nova 2 Sonic.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 12
+  },
+  "links": {
+    "primary": "https://github.com/aws-samples/sample-nova-sonic-speech2speech-webrtc",
+    "repo": "https://github.com/aws-samples/sample-nova-sonic-speech2speech-webrtc",
+    "docs": "https://github.com/aws-samples/sample-nova-sonic-speech2speech-webrtc/blob/f6ed6506d41e369708c3b26b45b033bdd2974a99/README.md"
+  },
+  "repository": {
+    "databaseId": 1047388493,
+    "defaultBranch": "main",
+    "commit": "f6ed6506d41e369708c3b26b45b033bdd2974a99",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:54.338744+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      16
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT-0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 20,
+    "pushedAt": "2026-05-16T00:33:50Z",
+    "sampledAt": "2026-12-09T22:45:54.338744+00:00",
+    "release": null
+  }
+}

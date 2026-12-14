@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-systempromptio-systemprompt-template-fa96060d",
+  "links": {
+    "docs": "https://github.com/systempromptio/systemprompt-template/blob/fe4a468b6c5bb0a4c84d39b288ccae1e8c20559c/README.md",
+    "homepage": "https://systemprompt.io"
+  },
+  "repository": {
+    "databaseId": 1114475554,
+    "defaultBranch": "next",
+    "commit": "fe4a468b6c5bb0a4c84d39b288ccae1e8c20559c",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:35.947570+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      68,
+      13,
+      28
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 29,
+    "pushedAt": "2026-12-08T09:29:47Z",
+    "sampledAt": "2026-12-09T22:48:35.947570+00:00",
+    "release": {
+      "tagName": "v0.49.0",
+      "publishedAt": "2026-09-09T21:33:41Z"
+    }
+  }
+}

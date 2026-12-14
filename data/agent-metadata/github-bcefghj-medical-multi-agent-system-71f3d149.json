@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bcefghj-medical-multi-agent-system-71f3d149",
+  "links": {
+    "docs": "https://github.com/bcefghj/medical-multi-agent-system/blob/09936ed696d8f5b1bd6a1cc0c1c9caf05d50f002/README.md"
+  },
+  "repository": {
+    "databaseId": 1202848656,
+    "defaultBranch": "main",
+    "commit": "09936ed696d8f5b1bd6a1cc0c1c9caf05d50f002",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:56.500669+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      75
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 171,
+    "pushedAt": "2026-04-06T13:16:57Z",
+    "sampledAt": "2026-12-09T22:45:56.500669+00:00",
+    "release": null
+  }
+}

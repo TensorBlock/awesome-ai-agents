@@ -1,0 +1,79 @@
+{
+  "id": "github-ur-whitelab-chemcrow-public-aff426d7",
+  "name": "ur-whitelab/chemcrow-public",
+  "description": "LangChain-based chemistry agent using tools such as RDKit, paper-qa, PubChem and RXN4Chem for retrosynthesis planning and reaction prediction.",
+  "category": "Science & ML Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/science--ml-research.md",
+    "line": 44
+  },
+  "links": {
+    "primary": "https://github.com/ur-whitelab/chemcrow-public",
+    "repo": "https://github.com/ur-whitelab/chemcrow-public",
+    "docs": "https://github.com/ur-whitelab/chemcrow-public/blob/e7ebd5193334ac1d8dea137b635721c7cb470d33/README.md"
+  },
+  "repository": {
+    "databaseId": 649361700,
+    "defaultBranch": "main",
+    "commit": "e7ebd5193334ac1d8dea137b635721c7cb470d33",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:53.683733+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L926",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L931",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L944",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L262",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "带化学工具集的Agent，有直接调用入口",
+    "evidenceLines": [
+      22,
+      57,
+      66
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 972,
+    "pushedAt": "2024-12-19T17:47:04Z",
+    "sampledAt": "2026-12-09T22:05:53.683733+00:00",
+    "release": {
+      "tagName": "v0.3.24",
+      "publishedAt": "2024-03-27T04:28:45Z"
+    }
+  }
+}

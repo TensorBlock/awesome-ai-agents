@@ -1,0 +1,67 @@
+{
+  "id": "github-qdevmahesh-chakshu-f245c2f3",
+  "name": "qdevmahesh/chakshu",
+  "description": "Local-first AI agent observability, tool-call tracing, memory analytics, and security monitoring for Codex, Claude Code, Gemini CLI, and Cursor.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 80
+  },
+  "links": {
+    "primary": "https://github.com/qdevmahesh/chakshu",
+    "repo": "https://github.com/qdevmahesh/chakshu",
+    "docs": "https://github.com/qdevmahesh/chakshu/blob/73cde7170cb86b1212883a3129c08f5e0ad8f65d/README.md",
+    "homepage": "https://qdevmahesh.github.io/chakshu/"
+  },
+  "repository": {
+    "databaseId": 1476328087,
+    "defaultBranch": "chakshu",
+    "commit": "73cde7170cb86b1212883a3129c08f5e0ad8f65d",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:06.632657+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      8,
+      20,
+      28
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-12-08T15:31:36Z",
+    "sampledAt": "2026-12-09T22:48:06.632657+00:00",
+    "release": {
+      "tagName": "v0.1.1",
+      "publishedAt": "2026-12-05T20:50:05Z"
+    }
+  }
+}

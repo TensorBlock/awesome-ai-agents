@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-roykollensvendsen-dev-org-7dacad90",
+  "links": {
+    "docs": "https://github.com/roykollensvendsen/dev-org/blob/dcf22cb437cc982eeb6e55c91d297ccbbcd2e437/README.md"
+  },
+  "repository": {
+    "databaseId": 1470776738,
+    "defaultBranch": "main",
+    "commit": "dcf22cb437cc982eeb6e55c91d297ccbbcd2e437",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:15.359461+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A0..4&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      4,
+      427
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T22:37:12Z",
+    "sampledAt": "2026-12-09T22:48:15.359461+00:00",
+    "release": null
+  }
+}

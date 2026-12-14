@@ -1,0 +1,64 @@
+{
+  "id": "github-deepunk42-seclaw-3a8f25d3",
+  "name": "DeePunk42/SecLaw",
+  "description": "SecLaw is an OpenClaw plugin that provides real-time security auditing for AI Agent tool calls.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 40
+  },
+  "links": {
+    "primary": "https://github.com/DeePunk42/SecLaw",
+    "repo": "https://github.com/DeePunk42/SecLaw",
+    "docs": "https://github.com/DeePunk42/SecLaw/blob/551f57ec31976dbb6b3e44244a2b572a6ed740b7/README.md",
+    "homepage": "http://localhost:18789/plugins/seclaw"
+  },
+  "repository": {
+    "databaseId": 1194248276,
+    "defaultBranch": "main",
+    "commit": "551f57ec31976dbb6b3e44244a2b572a6ed740b7",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:19.112050+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22law%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"law\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-03-30T03:19:03Z",
+    "sampledAt": "2026-12-09T22:46:19.112050+00:00",
+    "release": {
+      "tagName": "v1.1.2",
+      "publishedAt": "2026-03-29T03:38:57Z"
+    }
+  }
+}

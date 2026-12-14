@@ -1,0 +1,66 @@
+{
+  "id": "github-pan-chera-multi-agent-cad-a0447b05",
+  "name": "Pan-Chera/Multi-Agent-CAD",
+  "description": "MAC (Multi-Agent CAD): A decoupled multi-agent framework for text-to-CAD generation via constrained test-time compute.",
+  "category": "Content & Media",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/content--media.md",
+    "line": 12
+  },
+  "links": {
+    "primary": "https://github.com/Pan-Chera/Multi-Agent-CAD",
+    "repo": "https://github.com/Pan-Chera/Multi-Agent-CAD",
+    "docs": "https://github.com/Pan-Chera/Multi-Agent-CAD/blob/fa279076cf412d90533144702f9b11bc953fa989/README.md"
+  },
+  "repository": {
+    "databaseId": 1317515426,
+    "defaultBranch": "main",
+    "commit": "fa279076cf412d90533144702f9b11bc953fa989",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:58.675922+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      30,
+      47,
+      70
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1109,
+    "pushedAt": "2026-11-04T10:11:30Z",
+    "sampledAt": "2026-12-09T22:47:58.675922+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-09-24T12:18:22Z"
+    }
+  }
+}

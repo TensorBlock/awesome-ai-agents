@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-alecnielsen-adversarial-review-0c38c636",
+  "links": {
+    "docs": "https://github.com/alecnielsen/adversarial-review/blob/1fc1f7a7afa59aafa3a3268547ac48386295e1fe/README.md"
+  },
+  "repository": {
+    "databaseId": 1140040746,
+    "defaultBranch": "main",
+    "commit": "1fc1f7a7afa59aafa3a3268547ac48386295e1fe",
+    "archived": false,
+    "isFork": false,
+    "language": "Shell"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:42.908296+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 53,
+    "pushedAt": "2026-01-22T18:46:42Z",
+    "sampledAt": "2026-12-09T22:45:42.908296+00:00",
+    "release": null
+  }
+}

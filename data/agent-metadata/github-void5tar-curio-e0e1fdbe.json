@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-void5tar-curio-e0e1fdbe",
+  "links": {
+    "docs": "https://github.com/void5tar/Curio/blob/7921d6d988b39fdf219cfd02840324bd06a0a670/README.md"
+  },
+  "repository": {
+    "databaseId": 1236318314,
+    "defaultBranch": "main",
+    "commit": "7921d6d988b39fdf219cfd02840324bd06a0a670",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:51.744142+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      24,
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 95,
+    "pushedAt": "2026-07-14T17:58:19Z",
+    "sampledAt": "2026-12-09T22:48:51.744142+00:00",
+    "release": {
+      "tagName": "v1.2.0",
+      "publishedAt": "2026-07-14T18:01:23Z"
+    }
+  }
+}

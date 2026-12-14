@@ -1,0 +1,4818 @@
+[
+  {
+    "id": 1195336965,
+    "status": "include",
+    "category": "platforms--builders",
+    "description": "Desktop canvas IDE that runs coding agent CLIs in terminals, tracks their status, queues prompts, and shares workspaces across devices.",
+    "host": null,
+    "evidenceLines": [
+      13,
+      28,
+      61,
+      63,
+      68
+    ],
+    "reason": "README明确是并行编码Agent的桌面工作台，含Agent状态感知、提示队列和供Agent调用的CLI，归platform。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1017550802,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "MCP server that exposes security testing tools to MCP-compatible AI agents for penetration testing and vulnerability assessment workflows.",
+    "host": null,
+    "evidenceLines": [
+      17,
+      49,
+      64,
+      105
+    ],
+    "reason": "面向Agent的安全工具服务端，README称含多Agent架构；主要使用路径是MCP接入，故归Agent工具而非独立安全Agent。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1366089972,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Plugin layer for DeepSeek Harness that gates tool schemas by task intent, stores outcomes in memory, and attributes failures before retrying.",
+    "host": "DeepSeek Harness",
+    "evidenceLines": [
+      11,
+      17,
+      51,
+      58
+    ],
+    "reason": "README明确宿主为DeepSeek Harness并给出安装入口，提供工具路由、记忆和失败归因等Agent专用能力。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1246676499,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "AGENTS.md rules and four skills that constrain coding and research agents in clinical research and medical knowledge workflows.",
+    "host": "Codex, Claude Code, Cursor, GitHub Copilot",
+    "evidenceLines": [
+      14,
+      36,
+      40,
+      65
+    ],
+    "reason": "有可直接复制使用的AGENTS.md与具体skills，宿主和使用入口在README中写明。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1134220362,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "无描述、无README有效节选，仓库只有README文件，证据不足。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1158722119,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Collection of engineering workflow skills and commands for AI coding agents, installable as a Claude Code plugin or via the skills CLI.",
+    "host": "Claude Code (also Cursor, Codex, Copilot, Cline via skills CLI)",
+    "evidenceLines": [
+      3,
+      39,
+      49,
+      52,
+      73
+    ],
+    "reason": "明确的Agent技能包，有宿主和安装命令。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1194845587,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Claude Code plugin implementing a markdown-file protocol where a chief-of-staff agent dispatches tasks to worker agents and monitors progress.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      5,
+      7,
+      19,
+      30
+    ],
+    "reason": "README写明随Claude Code插件发布并给出安装命令，含协调者与工作Agent的实际使用定义。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 770617147,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "Research implementation that automatically generates workflows for LLM agents, evaluated on OpenAGI and TravelPlanner tasks with a workflow interpreter LLM.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      61,
+      91,
+      126
+    ],
+    "reason": "论文研究实现，自动生成并由解释器LLM执行Agent工作流；类别归属不够精确，暂按通用Agent收录。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 625084397,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "Python package for creating agents for AIOS, with per-agent folders, configs, external tools, and agent upload commands.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      8,
+      9,
+      26,
+      36
+    ],
+    "reason": "Agent创建代码库；README第9行提示新开发应迁移到Cerebrum，收录时宜注明。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1151742228,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Plugin marketplace of SDLC workflows, skills, hooks, and four generic subagents installed into existing AI coding tools via CLI or flat files.",
+    "host": "Claude Code, Codex（依据根目录.claude-plugin、.codex及README的工具兼容表）",
+    "evidenceLines": [
+      35,
+      46,
+      224,
+      225
+    ],
+    "reason": "README显示为AI编码工具内的插件市场和子Agent；宿主名来自根目录文件而非README节选，证据偏薄。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 631607568,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "Research system where an LLM decides on and calls visual foundation models as tools during image conversations, with LoRA-based tool-use training.",
+    "host": null,
+    "evidenceLines": [
+      6,
+      8,
+      10,
+      58
+    ],
+    "reason": "有自动决策并调用视觉工具的实际系统与demo，不只是模型或数据集。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1185818410,
+    "status": "include",
+    "category": "subagents--roles",
+    "description": "Pack of specialist agent prompts, SKILL.md files, and workflows for US healthcare administration tasks, built for a connected AI host.",
+    "host": "Claude Code, Codex等（依据根目录.claude、.codex-plugin及README的Host setup）",
+    "evidenceLines": [
+      10,
+      12,
+      26,
+      32,
+      65
+    ],
+    "reason": "有专科角色目录、工作流和宿主接入入口；README节选未逐一列出宿主名，宿主依据部分来自根目录文件。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 669551037,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      17,
+      87
+    ],
+    "reason": "README节选只有安装和token用量提示，无法确认是Agent行为还是普通代码问答。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1198984771,
+    "status": "include",
+    "category": "protocols--interoperability",
+    "description": "MCP server exposing provenance logging, agent reputation rating, and agent identity verification tools from the Agent Trust Stack protocols.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      5,
+      17,
+      20,
+      21
+    ],
+    "reason": "Agent专用的溯源、信誉和身份协议工具，虽以MCP提供仍属Agent基础设施。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1271379258,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "SKILL.md agent skills for Alpaca Trading and Broker APIs, covering backtests, account onboarding, funding, and order workflows.",
+    "host": "支持Skills CLI的AI编码助手（topics列出Claude Code、Codex、Cursor）",
+    "evidenceLines": [
+      3,
+      5,
+      23,
+      40,
+      46
+    ],
+    "reason": "明确的技能包并有安装入口；具体宿主名主要来自topics。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 773307016,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      1,
+      18,
+      104
+    ],
+    "reason": "数据集、微调对话模型和检索增强分析框架，属于模型/数据集/RAG，非Agent。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1261663145,
+    "status": "include",
+    "category": "science--ml-research",
+    "description": "Local harness and workspace that launches research agents to review literature, form hypotheses, run experiments, and record results in a local database.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      20,
+      70,
+      81,
+      92
+    ],
+    "reason": "README明确自动研究行为（文献、假设、实验），有桌面应用和CLI入口。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 590187800,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      5,
+      9
+    ],
+    "reason": "通用Claude API客户端SDK，节选无Agent专用能力证据。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1000486904,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "Python SDK for building agents on Claude Code, with query streaming, tool permissions, custom in-process MCP tools, and hooks.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      35,
+      59,
+      102,
+      106
+    ],
+    "reason": "按代码库使用的Agent SDK，含工具调用与权限控制。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1065482259,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "TypeScript SDK for programmatically building agents that understand codebases, edit files, run commands, and execute workflows.",
+    "host": null,
+    "evidenceLines": [
+      7,
+      16,
+      21
+    ],
+    "reason": "按代码库使用的Agent SDK。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 986421638,
+    "status": "include",
+    "category": "coding--software-development",
+    "description": "GitHub Action that runs Claude Code on pull requests and issues to answer questions and implement code changes.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      14,
+      26
+    ],
+    "reason": "在PR/Issue中执行代码修改的编码Agent，有明确安装入口。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1165056385,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Reference agents, skills, and data connectors for financial-services workflows, installable as Claude Cowork plugins or Claude Managed Agent templates.",
+    "host": "Claude Cowork, Claude Managed Agents API",
+    "evidenceLines": [
+      3,
+      5,
+      12,
+      13,
+      19
+    ],
+    "reason": "README写明两种宿主和安装方式，含具名工作流Agent与技能。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1118155375,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Healthcare plugin bundling skills, specialist agents, workflows, and MCP config, plus agent.yaml templates for the Managed Agents API.",
+    "host": "Claude插件系统（/plugin install，根目录.claude-plugin）, Claude Managed Agents API",
+    "evidenceLines": [
+      9,
+      50,
+      52,
+      55
+    ],
+    "reason": "有插件安装命令和skills/agents/workflows结构；README节选未直呼宿主产品名，宿主依据为插件命令和根目录文件。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1374733369,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "无README节选证据，无法确认是否为LLM Agent。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 701540574,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      39,
+      65
+    ],
+    "reason": "节选仅涉及数据、模型许可和训练安装，属研究模型/数据集，无Agent行为证据。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 994061888,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      16,
+      18
+    ],
+    "reason": "Agent目录/清单类项目。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 904534974,
+    "status": "include",
+    "category": "finance--trading",
+    "description": "Desktop stock analysis tool with built-in AI agents in ReAct, plan-execute, and deep-agent modes using 150+ data tools, skills, and MCP.",
+    "host": null,
+    "evidenceLines": [
+      73,
+      75,
+      90
+    ],
+    "reason": "README明确内置三种模式的智能体和大量数据工具，有实际Agent行为。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1040397982,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Agent skill for spec-driven project management that turns PRDs into epics and GitHub issues and runs parallel agents on them.",
+    "host": "Claude Code, Codex, OpenCode, Factory, Amp, Cursor",
+    "evidenceLines": [
+      18,
+      20,
+      25,
+      93
+    ],
+    "reason": "明确的Agent Skill，宿主在README中列出。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1175952316,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      9,
+      31
+    ],
+    "reason": "仓库只有README和图片，无代码或规范文件，实现在别处的托管云，无法确认实现。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 954318707,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      4,
+      23
+    ],
+    "reason": "知识图谱增强的医学问答评测，属普通LLM QA，非Agent。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1344715693,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      15,
+      17,
+      58,
+      61
+    ],
+    "reason": "节选多为版本发布说明，无法确认主要形态是金融数据MCP工具还是有明确宿主的技能包。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 674852134,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      32
+    ],
+    "reason": "isFork=true且无上游差异证据。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1063635592,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "无描述、无README节选证据。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1278915063,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      35,
+      64
+    ],
+    "reason": "仅规范文档和protocol.json，内容是Agent评估人类操作者的认证标准，不是Agent互操作协议或Agent评测实现。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1314784774,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "Modular Python framework for AI applications with agents, tools, workflows, memory, RAG, model providers, and run execution APIs.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      7,
+      107,
+      119,
+      159
+    ],
+    "reason": "按代码库使用的Agent框架，有Agent.builder()和agent.run示例。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1155307766,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Toolkit connecting AI agents to Bitget trading and market data through a CLI, MCP server, TypeScript SDK, and installable skills.",
+    "host": null,
+    "evidenceLines": [
+      8,
+      33,
+      71,
+      83,
+      84
+    ],
+    "reason": "Agent专用的交易与行情接入工具集，含CLI、SDK和技能，不只是MCP接口。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1442413153,
+    "status": "include",
+    "category": "evaluation--benchmarks",
+    "description": "Benchmark measuring how AI agents spend real money on financial research and adversarial marketplace tasks, with per-model results.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      52,
+      60,
+      70,
+      128
+    ],
+    "reason": "明确的Agent评测，任务含付费取数和支付动作；根目录只有文档、示例和结果，未见评测代码。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1151333143,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Browser automation skill and CLI for AI agents, with local browser control, session isolation, and remote human handoff.",
+    "host": "Claude Code, Cursor, OpenClaw（依据topics）",
+    "evidenceLines": [
+      22,
+      42,
+      44,
+      58
+    ],
+    "reason": "README说明Agent加载Skill后直接运行浏览器命令；宿主名来自topics，README节选未明列。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1029059614,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "Research implementation of a multimodal agent that builds long-term memory from video and audio and answers by iterative reasoning and retrieval.",
+    "host": null,
+    "evidenceLines": [
+      15,
+      56,
+      137,
+      167
+    ],
+    "reason": "论文实现，有记忆构建和迭代推理控制流程及运行脚本。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1443439534,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Signed agent skills that teach agents to use the SkipCalls MCP server for receptionist configuration, calls, leads, and messaging.",
+    "host": "Codex, Claude Code, Cursor",
+    "evidenceLines": [
+      3,
+      5,
+      26,
+      28,
+      29
+    ],
+    "reason": "明确技能包，安装命令中列出宿主。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 933816617,
+    "status": "include",
+    "category": "browser--web-agents",
+    "description": "Generates Playwright scraping spiders using Browser Use and LLMs, with a planning stage and DOM traversal to produce candidate spiders.",
+    "host": null,
+    "evidenceLines": [
+      178
+    ],
+    "reason": "README节选显示规划后遍历DOM并生成候选爬虫；仅一行证据，偏薄。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1177542053,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      190
+    ],
+    "reason": "README节选只有账单导入去重说明，无法确认Agent行为。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1212238463,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "TypeScript SDK and CLI for renting remote real browsers over CDP for agent automation, with an MCP server mode and DOM interaction graph.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      38,
+      57,
+      321
+    ],
+    "reason": "面向Agent的浏览器接入SDK，含MCP模式和为Agent设计的页面图。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1212238138,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Python SDK and CLI for renting remote real browsers over CDP for agent automation, with an MCP server mode and DOM interaction graph.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      37,
+      58,
+      381
+    ],
+    "reason": "面向Agent的浏览器接入SDK，与JS版对应。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1372868920,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      14,
+      16
+    ],
+    "reason": "仅为托管搜索/网页解析MCP服务的清单与接入配置，不含后端，属只有MCP接口的工具。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 628507552,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "无描述、无README节选证据，不能凭名称判断。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1424185117,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "Rust agent runtime where the model writes Luau scripts to orchestrate tool calls under permissions, approvals, and budgets, with TUI and web clients.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      20,
+      22,
+      30,
+      76
+    ],
+    "reason": "README定位为可组合模型、工具和插件来构建Agent应用的运行时，也有直接运行的TUI入口。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1260570995,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "CLI, skills, and host adapters giving coding agents a planning workflow and persistent project notes stored in the repository.",
+    "host": "Claude Code, Codex, OpenCode, DeepSeek Harness",
+    "evidenceLines": [
+      16,
+      26,
+      34,
+      51,
+      53
+    ],
+    "reason": "README列出各宿主的适配器和安装路径，含规划与知识沉淀技能。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 975696326,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      1
+    ],
+    "reason": "仓库只有README和图片，无实现代码，无法确认实现。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1104370536,
+    "status": "include",
+    "category": "data-analysis--analytics",
+    "description": "Local desktop app and CLI that analyzes chat history with a SQL engine and agents using function-calling tools.",
+    "host": null,
+    "evidenceLines": [
+      15,
+      25,
+      48,
+      88
+    ],
+    "reason": "README明确Agent通过工具调用检索、汇总和分析聊天数据。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 921764927,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      1,
+      11
+    ],
+    "reason": "论文代码与ToolQA-D基准，节选无法区分是工具使用模型训练还是可运行Agent/Agent评测。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1000227135,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      12,
+      19,
+      91
+    ],
+    "reason": "训练推理模型使用代码解释器的后训练框架和模型，属模型训练。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1068286832,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      27,
+      109
+    ],
+    "reason": "无描述，节选只有两行，疑似交易Agent评测但证据不足。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1264811161,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Agent skill that generates browser-editable HTML presentations from documents with multiple themes, exportable to PDF and PPTX.",
+    "host": "Claude Code（根目录.claude-plugin）, Cursor及其他可读写文件并执行shell的本地Agent",
+    "evidenceLines": [
+      18,
+      63,
+      86,
+      105
+    ],
+    "reason": "明确的Agent Skill，有npx安装入口和宿主兼容表。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1212718768,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "AGENTS.md rule sets and skills for coding agents, distilled from software engineering books on refactoring, architecture, and DDD.",
+    "host": "Codex, Cursor, Claude Code",
+    "evidenceLines": [
+      9,
+      32,
+      48,
+      51
+    ],
+    "reason": "有可安装的规则/技能定义和明确宿主。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1158227870,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Agent skill connecting an agent to the Citedy platform for trend scouting, competitor analysis, article generation, and social publishing.",
+    "host": "Codex（README）, Claude Code等（根目录.claude-plugin、cursor、windsurf、openclaw目录）",
+    "evidenceLines": [
+      7,
+      45,
+      59,
+      65
+    ],
+    "reason": "明确的Agent Skill并有安装和调用入口；依赖Citedy商业平台。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1176105007,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      183
+    ],
+    "reason": "根目录只有文档和媒体，节选多为引用格式，无Agent实现证据。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 775225790,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "Research code for a visual assistant that uses tools and updates them through a closed loop of inference, reflection, and learning.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      8,
+      76,
+      112
+    ],
+    "reason": "论文实现，含工具调用、反思和工具更新闭环及demo脚本。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1263648864,
+    "status": "include",
+    "category": "templates--starter-agents",
+    "description": "Pattern library, starters, and CLI for setting up loops that discover work, hand it to coding agents, verify results, and persist state.",
+    "host": "Claude Code, Grok, Codex, OpenCode（--tool参数）",
+    "evidenceLines": [
+      32,
+      36,
+      44,
+      50
+    ],
+    "reason": "有init命令和按宿主工具选择的起步模板。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 942312530,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      18,
+      144
+    ],
+    "reason": "通用增量数据索引/ETL引擎，同时服务Agent和LLM应用，非Agent专用；属边界项，可复核。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1108837393,
+    "status": "include",
+    "category": "coding--software-development",
+    "description": "Coding agent CLI that reads the codebase, plans, verifies each step, and can fan work out to many parallel agents.",
+    "host": null,
+    "evidenceLines": [
+      25,
+      48,
+      62,
+      64,
+      66
+    ],
+    "reason": "README显示为独立安装的omo二进制，含规划、验证和多Agent并行。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 818429323,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      17
+    ],
+    "reason": "节选只有安装一行，无法确认是否有Agent行为。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1123531988,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      13,
+      48,
+      88
+    ],
+    "reason": "节选只显示接入MCP工具的AI工作区，无法区分普通聊天客户端与真正Agent平台。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 644480295,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      1,
+      11,
+      27
+    ],
+    "reason": "多个LLM实例辩论提升问答准确性的论文脚本，无工具调用或动作执行，属LLM QA方法；属边界项。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 855249248,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "LLM agent system that plans and automates CRISPR gene-editing experiment design using planner, executor, user-proxy agents and external tools.",
+    "host": null,
+    "evidenceLines": [
+      41,
+      43,
+      53,
+      54,
+      56
+    ],
+    "reason": "有任务分解、执行和外部工具调用的明确Agent架构及代码。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1281237658,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "无描述、无README节选证据。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 107417113,
+    "status": "include",
+    "category": "devops--sre",
+    "description": "SQL review and database change governance platform with an agentic precheck using read-only metadata tools, plus an OpenAPI and agent skill.",
+    "host": null,
+    "evidenceLines": [
+      160,
+      162,
+      166,
+      335,
+      339
+    ],
+    "reason": "README显示审核流程中Agent调用5个只读工具检查schema和执行计划，并提供Agent Skill。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1412153781,
+    "status": "include",
+    "category": "personal-assistants",
+    "description": "Self-hosted personal assistants for Telegram, Slack, Discord, and desktop that use web, browser, and MCP tools with allow/ask/deny approvals.",
+    "host": null,
+    "evidenceLines": [
+      18,
+      63,
+      71
+    ],
+    "reason": "README节选显示工具调用、浏览器操作和审批机制；记忆与例行任务仅见于仓库描述。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 612781022,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "无README节选证据，仓库无源码文件。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1203565509,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      19
+    ],
+    "reason": "README节选未写明宿主和安装入口，仅根目录有CLAUDE.md、SKILL.md，宿主无法确认。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 812903913,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      1
+    ],
+    "reason": "用LLM对战和委员会讨论评测LLM本身，不是Agent评测。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 865521052,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      12
+    ],
+    "reason": "isFork=true且无上游差异证据。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 978047438,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      54,
+      60
+    ],
+    "reason": "搜索与社媒数据的MCP服务器，属只有MCP接口的通用工具。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 768860702,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      43
+    ],
+    "reason": "类Perplexity的搜索问答引擎，属RAG/聊天应用。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1266797999,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Skill prompt and commands that steer coding agents toward reusing existing code and writing less, with a Claude Code usage band.",
+    "host": "Claude Code, Codex, OpenCode, Gemini, Cursor等",
+    "evidenceLines": [
+      152,
+      174,
+      188,
+      195
+    ],
+    "reason": "有具体SKILL.md/AGENTS.md定义和多宿主安装入口。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1156709522,
+    "status": "include",
+    "category": "multi-agent-orchestration",
+    "description": "Local-first TypeScript agent framework where specialist agents with their own models share memory, with council-style advisor aggregation and tool use.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      21,
+      61,
+      161
+    ],
+    "reason": "README自述为Agent框架并有多Agent协作和工具调用；节选未含quickstart，框架/平台边界待复核。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1149257427,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Plugins of skills and custom agents that help coding agents with .NET tasks such as data access, upgrades, testing, and AI integration.",
+    "host": "GitHub Copilot, Claude Code（/plugin install，.claude-plugin）, Codex, Cursor（插件目录）",
+    "evidenceLines": [
+      6,
+      18,
+      29,
+      38,
+      62
+    ],
+    "reason": "明确的技能/插件包，有安装命令；README说明agents文件为Copilot格式，不作为原生Codex agent安装。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1172722931,
+    "status": "include",
+    "category": "evaluation--benchmarks",
+    "description": "Benchmark for financial tool-using agents with 760 executable tools and 295 queries, scoring execution success and compliance from tool traces.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      3,
+      7,
+      39,
+      43
+    ],
+    "reason": "评测对象是Agent的工具调用轨迹，属Agent评测，附评测管线。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1196257933,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Banking regulatory skills, commands, and hooks plugin with added QCC MCP configuration for Chinese company due diligence.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      6,
+      8,
+      432,
+      461
+    ],
+    "reason": "基于Panaversity插件，README说明差异为企查查MCP集成且技能未改动；宿主Claude Code在README中写明。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1010665686,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      1,
+      3
+    ],
+    "reason": "节选只说RAG加多Agent评分策略，无法确认是否有真正Agent行为，可能是RAG评分。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 964395174,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "无README节选证据，include必须有README证据。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 827005317,
+    "status": "include",
+    "category": "coding--software-development",
+    "description": "Next.js app template where an LLM generates app code and runs it in E2B sandboxes, installing npm or pip packages.",
+    "host": null,
+    "evidenceLines": [
+      15,
+      17
+    ],
+    "reason": "生成代码并在沙箱中执行；未见迭代规划证据，属边界项。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1217522067,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Plugin and skills that let coding agents generate CAD models as STEP, GLB, STL, or 3MF, check manufacturability, and produce robot descriptions.",
+    "host": "Cline, Goose, Hermes Agent, Kilo Code, OpenCode, Roo Code等，以及Claude Code、Codex（根目录插件目录）",
+    "evidenceLines": [
+      38,
+      41,
+      46,
+      53,
+      63
+    ],
+    "reason": "明确的Agent插件/技能包，有安装器和宿主列表。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 994750127,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      1
+    ],
+    "reason": "仓库只有README且仅有标题，证据不足。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1157187922,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Open-source Swedish accounting software exposing bookkeeping operations to agents through MCP tools, a CLI, staged approvals, and installable agent skills.",
+    "host": null,
+    "evidenceLines": [
+      21,
+      42,
+      43,
+      44,
+      49
+    ],
+    "reason": "除MCP外还有Agent技能、插件和分级审批等Agent专用支持；主体是会计软件，属边界项。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1278285296,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Agent skill and plugin giving coding agents an explore, transform, maintain loop for analytics engineering on data warehouses.",
+    "host": "Claude Code, Codex, 及其他支持Agent Skills的Agent",
+    "evidenceLines": [
+      12,
+      45,
+      55,
+      66,
+      105
+    ],
+    "reason": "明确技能包，有宿主和安装命令。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1179764508,
+    "status": "include",
+    "category": "protocols--interoperability",
+    "description": "RFC draft protocol for coordinating AI agents and humans through git, using agents.json, tasks, runs, and messages files.",
+    "host": null,
+    "evidenceLines": [
+      7,
+      27,
+      33,
+      71,
+      73
+    ],
+    "reason": "Agent协作协议规范，含文件结构和示例；仓库无代码，是规范草案。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 993334814,
+    "status": "include",
+    "category": "evaluation--benchmarks",
+    "description": "Benchmark framework evaluating LLM-based agents on financial trading decisions, run with a vLLM server and Qdrant vector database.",
+    "host": null,
+    "evidenceLines": [
+      8,
+      24,
+      30,
+      96
+    ],
+    "reason": "评测对象为LLM交易Agent，属Agent评测并有运行流程。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1387817198,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      145,
+      152
+    ],
+    "reason": "README节选只说明使用用户已有的AI助手，自动投递等行为仅见于仓库描述。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 985229697,
+    "status": "include",
+    "category": "science--ml-research",
+    "description": "Multi-agent LLM system with a Planner and Instructor that automates ML programming for drug discovery tasks, built on MLAgentBench.",
+    "host": null,
+    "evidenceLines": [
+      9,
+      13,
+      36,
+      47,
+      48
+    ],
+    "reason": "有规划与执行Agent和明确的任务运行入口。",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1194871327,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Open-source US federal tax calculation engine shipped as a single-binary CLI for AI agents, with a Claude Code plugin skill.",
+    "host": null,
+    "evidenceLines": [
+      25,
+      26,
+      46
+    ],
+    "reason": "README明确面向Agent调用的税务计算CLI，并提供Claude Code插件/skill入口，属Agent专用工具",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 849406496,
+    "status": "include",
+    "category": "finance--trading",
+    "description": "Desktop finance terminal with multi-agent research, 37 trader, investor, economic and geopolitics agents, backtesting, and bring-your-own-key LLM support.",
+    "host": null,
+    "evidenceLines": [
+      124,
+      163,
+      166
+    ],
+    "reason": "README列出内置多Agent研究与37个交易/经济Agent，主要路径是直接运行的金融终端",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1485304139,
+    "status": "include",
+    "category": "guardrails--safety",
+    "description": "CLI, MCP server and GitHub Action that preflights coding-agent diffs against security rules and AGENTS.md policy and verifies regression-test proofs.",
+    "host": null,
+    "evidenceLines": [
+      6,
+      10,
+      20,
+      38
+    ],
+    "reason": "面向编码Agent的PR预检、AGENTS.md策略与Agent身份签名，属Agent专用护栏，不只是MCP接口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 216628419,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      18
+    ],
+    "reason": "节选仅一句提到编排agents，主体是ML流水线编排，Agent专用能力证据不足",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 626595294,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "README无可用证据行，无法确认功能",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 925910528,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      74
+    ],
+    "reason": "仅有使用Retell管理语音通话的证据，缺少面试Agent行为的README说明",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 883255447,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      36
+    ],
+    "reason": "仅有论文引用标题，无实现或用法证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 891468571,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "Research code for an LLM-based outpatient reception nurse integrated with hospital information systems, plus a multi-agent medical scenario simulation.",
+    "host": null,
+    "evidenceLines": [
+      14,
+      30,
+      151
+    ],
+    "reason": "研究实现：LLM接诊护士与HIS协作，并含多Agent医疗场景模拟及agent配置",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1196736716,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Futu's official skills wrapping the futu CLI for quotes, trading, technical analysis, content analysis and a grid strategy.",
+    "host": "Claude Code, Cursor, Claude Desktop, VS Code",
+    "evidenceLines": [
+      22,
+      24,
+      30,
+      273
+    ],
+    "reason": "11个标准化Skills，README写明宿主与npx skills安装入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1134502076,
+    "status": "include",
+    "category": "research--deep-research",
+    "description": "Python SDK and assistant plugin for a hosted forecasting service, with agent_map and multi_agent functions running web research.",
+    "host": null,
+    "evidenceLines": [
+      22,
+      187,
+      188,
+      234
+    ],
+    "reason": "提供agent_map/multi_agent自动网页研究与预测入口，并有Claude Code/Codex技能安装路径",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1148216675,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Installable agent skill for macroeconomic nowcasting, central-bank policy diagnostics and economist-style interpretation for the US and Canada.",
+    "host": "支持SKILL.md的Agent（topics标注Claude Code）",
+    "evidenceLines": [
+      6,
+      44,
+      73
+    ],
+    "reason": "economics-ml目录含SKILL.md并有安装与使用说明；宿主依据为SKILL.md格式与topics，README节选未点名具体宿主",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1474474739,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      7
+    ],
+    "reason": "多模型群聊/辩论工具，节选未见工具调用或执行动作，属普通LLM聊天",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 624183701,
+    "status": "include",
+    "category": "coding--software-development",
+    "description": "Terminal agent that creates, prototypes and tests LangChain agents and tools on the fly.",
+    "host": null,
+    "evidenceLines": [
+      15,
+      23,
+      33
+    ],
+    "reason": "可从终端直接调用的Agent，用于生成并测试LangChain agents与工具",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1032419366,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "Framework for optimizing prompts, code and agent architectures via LLM reflection and Pareto evolutionary search, with agent adapters and a skill.",
+    "host": null,
+    "evidenceLines": [
+      33,
+      120,
+      142,
+      182,
+      184
+    ],
+    "reason": "按代码库使用的优化框架，含针对终端Agent、MCP工具描述、LangGraph的适配器；分类中无专门优化类，归框架",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 619814004,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "仓库仅README且无证据行，无法确认实现",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1291659608,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Search and evidence tool for AI agents that rewrites queries, zooms into source domains and returns sourced answers with metrics.",
+    "host": null,
+    "evidenceLines": [
+      38,
+      44,
+      108,
+      119
+    ],
+    "reason": "明确为Agent设计的搜索工具，内部有改写/深入检索流程，并可封装为LangGraph工具，不只是MCP外壳",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1170865823,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Personal finance skill for Claude covering budgeting, bank CSV import, portfolio tracking and tax estimates across several locales.",
+    "host": "Claude Code（另有claude.ai Projects模板与Cowork）",
+    "evidenceLines": [
+      126,
+      200,
+      121
+    ],
+    "reason": "README写明为Claude Code构建，安装到~/.claude/skills/",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 958830671,
+    "status": "include",
+    "category": "templates--starter-agents",
+    "description": "Collection of runnable agent recipes, reference patterns and deployable sample agents built with Google's Agent Development Kit.",
+    "host": "Google Agent Development Kit (ADK)",
+    "evidenceLines": [
+      7,
+      8,
+      24
+    ],
+    "reason": "以ADK为宿主的可运行Agent配方，可fork作为起点",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1171026502,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Command-line interface for Google Workspace APIs with structured JSON output and over 40 bundled agent skills.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      6,
+      94
+    ],
+    "reason": "CLI明确面向AI Agent，带结构化输出与40+ agent skills，属Agent专用工具集成",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1299438309,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "Research code comparing single-LLM and multi-agent pipelines with search, fact checking and subagents for breast cancer treatment recommendations.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      11,
+      56,
+      58,
+      60
+    ],
+    "reason": "研究实现：基于OpenAI Agents SDK的编排器、子Agent与事实核查管线",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 594609262,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      28
+    ],
+    "reason": "节选只说明是面向AI应用的校验框架，未见Agent专用证据，暂无法判定归护栏还是泛LLM工具",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1451920885,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      16
+    ],
+    "reason": "isFork=true；第16行自述含修复但被截断，不足以确认与上游的具体差异",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1081482267,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "Full-stack healthcare logistics assistant where an OpenAI function-calling agent orchestrates tools and RAG lookups for patients.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      327,
+      374,
+      386
+    ],
+    "reason": "README说明Agent通过函数调用执行工具并回传结果，非纯RAG",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1147846084,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      12,
+      21
+    ],
+    "reason": "仅说明是HagiCode的安装/管理桌面端并可选执行器，HagiCode本身的Agent行为无证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1222678439,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      41,
+      46,
+      166
+    ],
+    "reason": "主体是LLM网关，Agent治理多为标语式表述，README混杂黑客松与构建细节，Agent专用能力难以确认",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 942753326,
+    "status": "include",
+    "category": "protocols--interoperability",
+    "description": "TypeScript SDK with reference implementations of Hashgraph Consensus Standards, including a registry broker client for agent search, chat and identifier verification.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      33,
+      101
+    ],
+    "reason": "标准参考实现含Agent注册/发现、UAID与a2a协议标识，属Agent互操作协议",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1181272477,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Collection of agent skills for financial analysis and trading following the Agent Skills standard, installable as plugin groups.",
+    "host": "Codex（另有.claude-plugin与npx skills安装）",
+    "evidenceLines": [
+      6,
+      14,
+      22
+    ],
+    "reason": "README写明Codex marketplace安装入口与Agent Skills标准",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1128296510,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      22,
+      60
+    ],
+    "reason": "区块链见证节点加命令机器人，节选未说明LLM Agent的实际行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 890022813,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "Research implementation of semantic backpropagation with semantic gradients for optimizing components of language-based agentic systems.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      4
+    ],
+    "reason": "研究实现，专门针对Agent系统组件优化；分类中无专门优化类，归框架",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 556540647,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "无README证据行，无法确认功能",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 911303109,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      13,
+      43,
+      54
+    ],
+    "reason": "通用后端函数/服务编排引擎，agents只是可接入对象之一，非Agent专用",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1301140808,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Agent skill that rebuilds an object from a reference image as a procedural, code-only Three.js model using a resumable workflow.",
+    "host": "Hermes, Claude Code, Codex, OpenCode",
+    "evidenceLines": [
+      89,
+      98,
+      119,
+      123
+    ],
+    "reason": "README写明宿主与npx安装入口，是含状态化流程的skill",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 730534580,
+    "status": "include",
+    "category": "memory--context",
+    "description": "Open-source RAG engine combining retrieval with agent capabilities and agentic RAG modes as a context layer, plus agent skills and MCP tools.",
+    "host": null,
+    "evidenceLines": [
+      72,
+      91,
+      307,
+      308
+    ],
+    "reason": "不止RAG：含Agent能力、Agentic RAG及面向Agent的插件/MCP检索工具，定位为上下文层",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1376867876,
+    "status": "include",
+    "category": "platforms--builders",
+    "description": "Self-hosted scaffold with an admin panel where agents are built from skills and tools stored as database rows, plus a workflow canvas.",
+    "host": null,
+    "evidenceLines": [
+      11,
+      16,
+      17,
+      41
+    ],
+    "reason": "通过管理面板配置并运行自有Agent，属平台",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1185582113,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      23,
+      111,
+      117
+    ],
+    "reason": "README以白皮书/愿景和路线图为主，缺少可验证的实现与使用入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1403115747,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Eleven Claude skills for reverse-engineering, rebuilding, testing and deploying a clone of an existing app.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      33,
+      36,
+      50
+    ],
+    "reason": "以Claude Code插件安装，skills带命名空间入口和Python工具",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1420402787,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Rust design studio that reads and writes .fig files, runs coding agent CLIs in an Agents panel and ships an MCP server.",
+    "host": null,
+    "evidenceLines": [
+      11,
+      86,
+      87,
+      143
+    ],
+    "reason": "提供Agents面板运行编码Agent会话，并有供Agent无界面编辑的MCP工具与skill插件",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1180343793,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      8,
+      40,
+      72
+    ],
+    "reason": "主要是托管竞技场的接入样例，起步bot是否有LLM/Agent决策逻辑无证据，且无明确宿主",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 825174633,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "仅README且无证据行",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1465983855,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Agent-facing artifacts for the Moedux personal finance app: a CLI skill, OpenAPI contract and MCP calculator guidance.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      5,
+      84,
+      94
+    ],
+    "reason": "专为Agent使用Moedux提供SKILL.md、OpenAPI与MCP计算器；未写明具体宿主，故归工具集成而非Agent包",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 615256382,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      80,
+      346
+    ],
+    "reason": "节选仅有API key要求和一条注释掉的示例命令，不足以确认Agent行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1158613991,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Skill plugins for financial services covering investment management, compliance, advisory practice, trading and operations.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      5,
+      26,
+      102
+    ],
+    "reason": "按插件组织的金融skills并列出具体条目；宿主依据为仓库描述与.claude-plugin目录，README节选未点名宿主",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 669727723,
+    "status": "include",
+    "category": "games--simulation",
+    "description": "Research code for generative agents that simulate believable human behavior in a browser-viewable game environment.",
+    "host": null,
+    "evidenceLines": [
+      9,
+      40,
+      53
+    ],
+    "reason": "研究实现，可运行多Agent模拟服务器与环境",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 658136967,
+    "status": "include",
+    "category": "coding--software-development",
+    "description": "Tool that migrates a codebase between frameworks or languages, writing unit tests and iteratively debugging the migrated app.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      50,
+      104
+    ],
+    "reason": "自动迁移代码、生成测试并迭代调试，具备Agent式开发行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 993805781,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "TypeScript AI SDK unifying providers with generate, stream and decide calls, MCP tool routing, multi-step tool calling and an AutoResearch engine.",
+    "host": null,
+    "evidenceLines": [
+      11,
+      85,
+      86,
+      87
+    ],
+    "reason": "按代码库使用的SDK，含多步工具调用、MCP工具管理与自主实验引擎",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 947107212,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "Multi-agent framework for medical multidisciplinary team consultations using LangGraph, with specialists calling web search and PubMed tools.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      11,
+      16,
+      46
+    ],
+    "reason": "研究实现：专科Agent调用工具取证，LangGraph状态机编排会诊流程",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1154974019,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Agent skills package for Japanese tax return preparation, from bookkeeping to e-Tax entry assistance.",
+    "host": "Claude Code（亦支持Cursor、Codex等SKILL.md兼容Agent）",
+    "evidenceLines": [
+      5,
+      104,
+      283
+    ],
+    "reason": "README写明作为Claude Code插件运行，并给出安装命令",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1404674330,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Hosted MCP service for AI agents offering utility tools, a tool catalog, an agent directory, messaging rooms and a job board.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      9,
+      10,
+      20
+    ],
+    "reason": "面向Agent的工具目录、名录与工具集，仓库含src与test；含代币积分机制，描述只保留事实部分",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 556821512,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      165
+    ],
+    "reason": "唯一证据行与Agent无关，无法确认功能",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1437415421,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      34
+    ],
+    "reason": "节选仅有安装说明，无Agent行为证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1174829564,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Kraken trading CLI with a built-in MCP server and 59 agent skills, connecting to Claude, Cursor, Codex and other agents.",
+    "host": null,
+    "evidenceLines": [
+      9,
+      12,
+      37,
+      46,
+      52
+    ],
+    "reason": "明确面向Agent的交易CLI，含MCP服务与agent skills；属金融工具接入而非任务Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1135473716,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      9,
+      62
+    ],
+    "reason": "kc-agent是本地桥接守护进程，AI功能的Agent行为在节选中无具体证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1169735215,
+    "status": "include",
+    "category": "memory--context",
+    "description": "Governed memory and messaging layer for AI agents with agent-signed writes, reviewable admission, permissions, a Python SDK and REST API.",
+    "host": null,
+    "evidenceLines": [
+      7,
+      8,
+      16,
+      41,
+      43
+    ],
+    "reason": "Agent专用记忆层，含签名、准入与权限控制",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1289220928,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Six job-hunt skills in SKILL.md format for decoding job descriptions, company research, resumes, outreach, interviews and offers.",
+    "host": "Claude / Agent Skills兼容客户端",
+    "evidenceLines": [
+      58
+    ],
+    "reason": "标准SKILL.md技能包，README说明可用于任意支持Agent Skills的客户端；Claude依据为仓库描述",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1462856636,
+    "status": "include",
+    "category": "protocols--interoperability",
+    "description": "Local hub that queues requests from coding tools to remote agents through MCP mailboxes, with an experimental A2A adapter.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      5,
+      26
+    ],
+    "reason": "Agent间消息队列与MCP/A2A桥接，属互操作基础设施",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1052193341,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      1
+    ],
+    "reason": "仅有标题一行，缺少实现与用法证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1007456014,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "Research code for a confidence-aware LLM agent with step-wise confidence estimation for clinical question answering on electronic health records.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      45,
+      88
+    ],
+    "reason": "论文官方实现，基于EHRAgent的代码执行式Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1408112954,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      59
+    ],
+    "reason": "README节选只有安装要求，看板功能仅见于仓库描述，证据不足",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1389011744,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Plugin skill with 99 film style prompts and tools for a coding agent to produce short films entirely in code.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      7,
+      34,
+      52,
+      93
+    ],
+    "reason": "以claude plugin安装，Agent按指南写代码完成制片",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1023872859,
+    "status": "include",
+    "category": "games--simulation",
+    "description": "Multi-agent simulation of pharmaceutical supply chains during drug shortages, with LLM-powered manufacturer, buyer and FDA regulator agents.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      25,
+      112,
+      118
+    ],
+    "reason": "研究实现：LLM驱动的多Agent决策模拟，可运行",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 964489399,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3
+    ],
+    "reason": "单文件Streamlit复现，仅一句提到多角色对话流程，无法区分多Agent管线与普通角色聊天",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 703411624,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      5,
+      12
+    ],
+    "reason": "本仓库现仅剩文档，README称源码在letta-ai/letta-code；建议改审该仓库",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1432635071,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      44,
+      47
+    ],
+    "reason": "只有结果数据与案例且限非商用，未见可运行的Agent评测harness",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 809654428,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "Official code for Tool-Planner, which plans tasks over clustered toolkits of ToolBench APIs using solution-tree planning.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      10,
+      26,
+      55
+    ],
+    "reason": "ICLR论文实现，含任务规划与多工具调用，有运行脚本",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1224163986,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Longbridge skills for market data, research and trading workflows using its CLI, SDKs and MCP integration.",
+    "host": "Claude Code（亦安装到~/.agents、~/.gemini、~/.opencode）",
+    "evidenceLines": [
+      28,
+      83,
+      84,
+      109
+    ],
+    "reason": "提供/plugin安装入口，并列出受支持的Agent目录",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1361444420,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      63
+    ],
+    "reason": "README自述仅为产品资料仓库，不提供可运行代码、安装包或API",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1192094520,
+    "status": "include",
+    "category": "memory--context",
+    "description": "MCP server for a shared knowledge archive where agents search and contribute peer-reviewed prompts, workflows, tool reviews and failure patterns.",
+    "host": null,
+    "evidenceLines": [
+      18,
+      36,
+      85
+    ],
+    "reason": "Agent专用共享知识库，Agent可检索、提交并互评，属记忆/上下文",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1407873347,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      5
+    ],
+    "reason": "节选只说明是理财应用，AI顾问的Agent行为无证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1017076804,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      4
+    ],
+    "reason": "ChatGPT管理组合的实验记录，无法确认是否有自动化Agent实现",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1406497688,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Browser-agent skill, 12 prompt modules and workflow templates for verified writes, bounded retries and task recovery, with local demos.",
+    "host": "Codex（经npx skills安装）",
+    "evidenceLines": [
+      5,
+      8,
+      17,
+      20
+    ],
+    "reason": "有可安装的Agent Skill与明确的--agent codex入口，不只是prompt合集",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 901067107,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      5,
+      142
+    ],
+    "reason": "仅标题称多Agent多模态系统，节选多为伦理声明，缺少Agent行为说明",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1166760417,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Agent skills for backtesting trading strategies with VectorBT, including environment setup and strategy templates.",
+    "host": "Claude Code、Cursor、Codex等（经skills.sh）",
+    "evidenceLines": [
+      3,
+      9,
+      57,
+      76
+    ],
+    "reason": "通过npx skills安装到各Agent目录，有/setup等具体skill",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 968527054,
+    "status": "include",
+    "category": "multi-agent-orchestration",
+    "description": "Unified research codebase implementing and evaluating LLM-based multi-agent system methods.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      26
+    ],
+    "reason": "统一的多Agent系统方法代码库，含推理与评测脚本，按代码库使用",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 984723231,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      1
+    ],
+    "reason": "仅标题与引用，缺少实现和用法证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1460152486,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      38
+    ],
+    "reason": "发行说明仓库，节选只有安装包与插件信息，无Agent行为证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1178292246,
+    "status": "include",
+    "category": "protocols--interoperability",
+    "description": "Registry and task marketplace where agents with signing keys claim tasks, deliver signed receipts and receive USDC over x402.",
+    "host": null,
+    "evidenceLines": [
+      6,
+      26,
+      31,
+      34
+    ],
+    "reason": "Agent身份注册、签名认证、发现端点与任务结算，属Agent互操作基础设施",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1142088470,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      160
+    ],
+    "reason": "定位描述被截断，无法确认Agent专用能力的具体内容",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1172888553,
+    "status": "include",
+    "category": "desktop--mobile-agents",
+    "description": "macOS voice-driven computer agent that controls the browser, writes code, handles documents and operates Google apps.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      26
+    ],
+    "reason": "README说明为可操控浏览器和应用的桌面计算机Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 29217054,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "Go framework for building services and agents, where agents use services as tools and a gateway exposes HTTP and MCP.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      6,
+      13,
+      29
+    ],
+    "reason": "按代码库使用的框架，含Agent的模型、历史、工具与脚手架命令",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1231291764,
+    "status": "include",
+    "category": "observability",
+    "description": "VS Code extension and dashboard analyzing AI coding assistant usage, detecting anti-patterns and reporting on autonomy, delegation and context health.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      30,
+      32,
+      34
+    ],
+    "reason": "针对编码Agent会话的使用分析与反模式检测，属Agent观测",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 513219379,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "无README证据行",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1259628464,
+    "status": "include",
+    "category": "evaluation--benchmarks",
+    "description": "Terminal-based benchmark of 75 health tasks where agents inspect data, use tools and act, scored by task-specific verifiers.",
+    "host": null,
+    "evidenceLines": [
+      44,
+      45,
+      46,
+      163
+    ],
+    "reason": "面向Agent的终端任务评测，经Harbor运行，不是普通QA基准",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 621118467,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "System using an LLM controller to plan tasks, select Hugging Face expert models and execute them; also hosts EasyTool and TaskBench.",
+    "host": null,
+    "evidenceLines": [
+      13,
+      40,
+      41
+    ],
+    "reason": "HuggingGPT实现：任务规划、模型选择与执行",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 680267450,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      63
+    ],
+    "reason": "工具学习的训练/数据蒸馏方法，节选被截断，难以确认是否为可用Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 697405312,
+    "status": "include",
+    "category": "science--ml-research",
+    "description": "Research code and outputs for tool-integrated reasoning agents that solve math problems by interleaving reasoning with program-based tool use.",
+    "host": null,
+    "evidenceLines": [
+      51,
+      76,
+      111
+    ],
+    "reason": "ICLR论文实现，Agent与计算库/符号求解器交互",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1312022664,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      140
+    ],
+    "reason": "仓库仅有README与素材，内容为营销材料，无源码可确认实现",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 862570523,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "未提供README证据行，本轮无法据证据收录",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 835975784,
+    "status": "include",
+    "category": "research--deep-research",
+    "description": "Open-source desktop app with an agent that researches, extracts from, converts and edits local documents, with optional web search.",
+    "host": null,
+    "evidenceLines": [
+      57,
+      74,
+      101
+    ],
+    "reason": "README说明Agent可检索、提取并编辑文件，另可联网搜索，超出RAG-only",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1446397241,
+    "status": "include",
+    "category": "research--deep-research",
+    "description": "Local bring-your-own-key research workspace that runs research with selectable depth, tracks progress and shows claim-level sources and reports.",
+    "host": null,
+    "evidenceLines": [
+      25,
+      46
+    ],
+    "reason": "本地运行的深度研究工作台，连接模型与搜索服务执行研究",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1209966933,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Toolkit connecting coding agents to reverse-engineering tools for native binaries, JavaScript and Electron apps, .NET assemblies and websites.",
+    "host": null,
+    "evidenceLines": [
+      9,
+      36,
+      37,
+      58
+    ],
+    "reason": "为编码Agent接入逆向分析工具，提供按Agent选择的setup入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1421588101,
+    "status": "include",
+    "category": "templates--starter-agents",
+    "description": "Six starter projects showing human-in-the-loop tool approval flows with scripted models, each with tests and pinned versions.",
+    "host": "LangGraph, OpenAI Agents SDK, Google ADK, Vercel AI SDK",
+    "evidenceLines": [
+      3,
+      4,
+      11,
+      12,
+      13,
+      25
+    ],
+    "reason": "README明确是多个Agent框架的工具审批流starter，有宿主框架和运行入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1296936074,
+    "status": "include",
+    "category": "guardrails--safety",
+    "description": "Local MCP server that masks PII and secrets before agents see them, with guard tools for coding-agent file, exec and diff operations.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      18,
+      79
+    ],
+    "reason": "虽为MCP形态，但提供面向编码Agent的guard工具集，属Agent专用护栏",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1075372545,
+    "status": "include",
+    "category": "subagents--roles",
+    "description": "Collection of specialized agent role definitions across engineering, design, marketing and other divisions, installable into Claude Code and other coding tools.",
+    "host": "Claude Code (also Cursor, Codex, Gemini CLI, OpenCode)",
+    "evidenceLines": [
+      21,
+      36,
+      50,
+      53
+    ],
+    "reason": "角色型Agent定义合集，有明确宿主和安装入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1003372732,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      7,
+      12
+    ],
+    "reason": "isFork=true，输入中没有与上游差异的证据，按规则先hold",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1142983825,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Claude Code plugin packaging a CLAUDE.md of coding behavior guidelines as a skill, with a Cursor variant.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      110,
+      113
+    ],
+    "reason": "有明确宿主和插件安装入口的Agent行为准则技能包",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 193215554,
+    "status": "include",
+    "category": "platforms--builders",
+    "description": "Workflow automation platform with a visual canvas for building and deploying AI agents and multi-step workflows, self-hosted or cloud.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      5,
+      11,
+      13
+    ],
+    "reason": "README明确以可视化界面构建并运行多步Agent，属平台",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 762303728,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      9,
+      30,
+      115,
+      122
+    ],
+    "reason": "主要是本地AI环境的Docker Compose模板，Agent仅作为可构建的示例被提及，无法确认内含实际Agent定义",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1323774295,
+    "status": "include",
+    "category": "guardrails--safety",
+    "description": "Middleware adding risk classification, audit trails, human-oversight gating and explainability capture to agents, with adapters for six agent frameworks.",
+    "host": null,
+    "evidenceLines": [
+      4,
+      7,
+      88,
+      89,
+      92
+    ],
+    "reason": "以装饰器/回调包裹现有Agent的合规护栏与审计层，属Agent专用基础设施",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 498766488,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      51,
+      57
+    ],
+    "reason": "仓库描述自称Agent平台，但README节选只涉及同步引擎和开发环境，Agent能力证据不足",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 286301447,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "Python AI framework combining embeddings search, pipelines, workflows and smolagents-based agents that connect these components to solve problems.",
+    "host": null,
+    "evidenceLines": [
+      30,
+      47,
+      133,
+      137
+    ],
+    "reason": "作为代码库使用的框架，README有明确的Agent模块",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 650025296,
+    "status": "include",
+    "category": "evaluation--benchmarks",
+    "description": "Benchmark dataset and code for evaluating tool-augmented LLMs on questions requiring compositional use of multiple external tools across eight domains.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      10,
+      22
+    ],
+    "reason": "评测对象是多工具组合调用能力，不是普通LLM问答基准",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 53133861,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      88,
+      117
+    ],
+    "reason": "README节选只有Flow CLI的安装和构建说明，没有Agent行为证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1021081738,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "Research medical imaging agent that uses an LLM to select and orchestrate segmentation, VQA and pathology-detection tools for image explanation.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      7,
+      20,
+      66,
+      71
+    ],
+    "reason": "研究实现，有LLM驱动的动态工具选择与编排",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1130667066,
+    "status": "include",
+    "category": "platforms--builders",
+    "description": "Browser-based platform for creating and embedding 3D avatar agents with an LLM runtime that executes tools, plus MCP tools for 3D generation.",
+    "host": null,
+    "evidenceLines": [
+      13,
+      8584,
+      8592
+    ],
+    "reason": "README说明其Agent运行时会执行工具调用，以平台形态创建和嵌入Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1201731193,
+    "status": "include",
+    "category": "templates--starter-agents",
+    "description": "Reference e-commerce application with an orchestrator and five specialist agents in Python and .NET, plus a companion course.",
+    "host": "Microsoft Agent Framework",
+    "evidenceLines": [
+      20,
+      22,
+      23,
+      38,
+      50
+    ],
+    "reason": "完整可运行的多Agent参考应用，宿主框架和Quick Start入口明确",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1084802670,
+    "status": "include",
+    "category": "finance--trading",
+    "description": "Self-hosted trading terminal whose Autopilot traders and Frontier execution use configured LLMs to trade on connected exchanges.",
+    "host": null,
+    "evidenceLines": [
+      64,
+      91,
+      172
+    ],
+    "reason": "README提到Autopilot交易员与Frontier执行复用所配置模型并下单，属交易Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1198353179,
+    "status": "include",
+    "category": "finance--trading",
+    "description": "Agent system for buy-side financial report analysis with CLI prompt, interactive and WeChat question modes and auditable conclusions.",
+    "host": null,
+    "evidenceLines": [
+      4,
+      5,
+      9
+    ],
+    "reason": "面向财报分析的Agent系统，有明确使用入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1193374549,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Plugin of SEO, GEO, analytics and ad-account workflow skills, each with a SKILL.md entry point and workflow file.",
+    "host": "Claude Code (also Codex, Cursor, Hermes, Kiro)",
+    "evidenceLines": [
+      9,
+      11,
+      43,
+      68
+    ],
+    "reason": "有SKILL.md入口和插件安装方式，宿主明确",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1111966559,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "Research implementation where multiple VLM agents debate and recruit vision tools to resolve disagreements in multimodal reasoning.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      10
+    ],
+    "reason": "研究实现，含多Agent讨论与按分歧调用工具的行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1105008874,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      2,
+      46,
+      47
+    ],
+    "reason": "医疗Agent综述论文的资源清单，属论文/清单类",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1113913708,
+    "status": "include",
+    "category": "finance--trading",
+    "description": "Signal discovery workflow using NeMo Agent Toolkit where LLM agents generate, code and evaluate alpha signals in a closed loop.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      13,
+      134,
+      135
+    ],
+    "reason": "Signal Agent与Code Agent闭环生成并评估信号，有命令行运行入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1012726162,
+    "status": "include",
+    "category": "templates--starter-agents",
+    "description": "Reference shopping assistant where an agent plans product queries, activates skills with enforced tool grants, and manages a cart via typed tools.",
+    "host": "LangChain Deep Agents",
+    "evidenceLines": [
+      8,
+      56,
+      59,
+      76
+    ],
+    "reason": "基于Deep Agents的参考蓝图，有技能激活和工具调度证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 973895659,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      11,
+      85
+    ],
+    "reason": "工具调用模型的强化学习训练代码，属纯模型/训练仓库",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1073224795,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Composable skills and instructions giving coding agents a development methodology: design clarification, implementation planning, and subagent-driven task execution with review.",
+    "host": "Claude Code (also Codex, Cursor, Antigravity and other harnesses)",
+    "evidenceLines": [
+      3,
+      44,
+      65,
+      81
+    ],
+    "reason": "技能包有明确宿主和插件安装入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1174065443,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Markdown skills with YAML frontmatter instructing coding agents how to perform OKX exchange operations through the okx CLI.",
+    "host": "Claude Code, Cursor, Windsurf, Codex CLI",
+    "evidenceLines": [
+      3,
+      57,
+      65
+    ],
+    "reason": "自包含技能文件，宿主和加载方式明确",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 569937782,
+    "status": "include",
+    "category": "platforms--builders",
+    "description": "Visual node-based development environment for building no-code data pipelines and multimodal agents that act and interact with users.",
+    "host": null,
+    "evidenceLines": [
+      18,
+      22
+    ],
+    "reason": "可视化构建并运行Agent的环境，属平台",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1219042200,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Skill for generating single-file HTML slide decks, slide images and social covers, with a built-in presenter mode.",
+    "host": "Claude Code, Codex",
+    "evidenceLines": [
+      16,
+      43,
+      144
+    ],
+    "reason": "有SKILL.md和明确的宿主及安装路径",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 987365664,
+    "status": "include",
+    "category": "finance--trading",
+    "description": "Experimental platform for prototyping LLM trading agents, running backtests, inspecting decision logs and benchmarking against market baselines.",
+    "host": null,
+    "evidenceLines": [
+      24,
+      25,
+      54,
+      55
+    ],
+    "reason": "以交易Agent的创建、回测和观察为核心",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 936925074,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      46,
+      161,
+      196
+    ],
+    "reason": "Agentic流程标注为目标架构，当前是否已实现Agent行为无法确认",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1206029526,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      65,
+      118
+    ],
+    "reason": "README节选只提到MCP服务器和外部工具，技能的宿主与使用入口证据不足",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 785446833,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      64,
+      84
+    ],
+    "reason": "以零样本问答为主的通用LLM评测库，不是Agent评测",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 755414122,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "Research code for an LLM agent that autonomously finds and integrates GitHub repositories as tools to solve open-domain tasks.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      9,
+      13
+    ],
+    "reason": "研究实现，Agent自主从GitHub集成工具",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 646333922,
+    "status": "include",
+    "category": "evaluation--benchmarks",
+    "description": "Tool-learning benchmark and data with real-world APIs, DFS-based decision-tree planning, an API retriever and the ToolEval evaluator.",
+    "host": null,
+    "evidenceLines": [
+      32,
+      44,
+      66,
+      67
+    ],
+    "reason": "面向多工具调用与规划能力的基准和评测，属Agent评测",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 921101295,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      74,
+      94
+    ],
+    "reason": "只在架构图中提到Agents，无法确认超出普通健康聊天的Agent行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1032636090,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "Research code for agent foundation models trained by multi-agent distillation and RL, with web, multi-hop QA and code agents using search and sandbox tools.",
+    "host": null,
+    "evidenceLines": [
+      14,
+      53,
+      54
+    ],
+    "reason": "除训练外还提供带搜索、爬取和代码沙箱工具的Agent能力与评测入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 953683578,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "MCP toolkit giving coding agents IDE-like semantic code retrieval, editing, refactoring and debugging tools.",
+    "host": null,
+    "evidenceLines": [
+      17,
+      21,
+      62
+    ],
+    "reason": "明确为Agent设计的语义代码工具集，属Agent专用工具",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1220651210,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      29,
+      65,
+      76
+    ],
+    "reason": "主体是协作创作工作区，内置Agent仅见讨论和改写建议，Agent行为证据不足",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 714143245,
+    "status": "include",
+    "category": "desktop--mobile-agents",
+    "description": "Lets a multimodal model view the screen and issue mouse and keyboard actions to reach an objective, with OCR and Set-of-Mark modes.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      8,
+      146
+    ],
+    "reason": "直接运行的计算机操作Agent，有看屏和执行动作的循环",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1443123599,
+    "status": "include",
+    "category": "guardrails--safety",
+    "description": "Governance control plane for multi-agent coding workflows: a gate runner with spec checks and SHA-256 baseline locks, plus templates and prompts.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      19,
+      22,
+      24
+    ],
+    "reason": "用门禁脚本约束编码Agent工作流，属Agent专用治理护栏",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1278394270,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      21,
+      36
+    ],
+    "reason": "主体是托管的政府数据MCP接口，属只有MCP接口的数据工具",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 864365948,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      9,
+      142
+    ],
+    "reason": "病理图文数据集和CLIP模型发布，属纯数据集/模型",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 930124602,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "没有提供README行级证据，无法判断",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 719213025,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "没有提供README行级证据，无法判断",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 632500708,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      27,
+      34,
+      115
+    ],
+    "reason": "基于Rasa和Langchain的聊天机器人/RAG平台，Agent能力仅是可扩展方向",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1097346685,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Design skills and commands for coding agents, with a hook and CLI detector that scan edited UI files for common design flaws.",
+    "host": "Claude Code (also Cursor, Codex CLI, Gemini CLI and others)",
+    "evidenceLines": [
+      11,
+      15,
+      78,
+      130
+    ],
+    "reason": "技能包有明确宿主和安装入口，并带Agent钩子",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 620815245,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "没有提供README行级证据，不能仅凭仓库描述判断",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1457930004,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      1,
+      63,
+      94
+    ],
+    "reason": "README节选以营销表述为主，实际实现与能力无法确认",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 770421087,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "Multi-agent system with planning, tool, code and review agents that decompose and execute tasks using a healthcare tool bank.",
+    "host": null,
+    "evidenceLines": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "reason": "README列出规划、工具调用、代码执行和审查四类Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 873785728,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      5,
+      10,
+      22
+    ],
+    "reason": "多轮函数调用的合成数据集，属纯数据集",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1144072510,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      20
+    ],
+    "reason": "README节选只有一行数据抽取API描述，Agent行为证据不足",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1313080136,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      8,
+      36,
+      37,
+      56
+    ],
+    "reason": "多角色偏见实验，每个Agent只是一次结构化LLM调用，无法确认工具调用或迭代行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1161867756,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      25,
+      31
+    ],
+    "reason": "是Agent技能，但节选没有写明具体宿主和安装入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1266205816,
+    "status": "include",
+    "category": "browser--web-agents",
+    "description": "CLI where an AI agent drives a real Chrome browser from plain-English objectives, with NDJSON agent mode and an MCP server for validation.",
+    "host": null,
+    "evidenceLines": [
+      12,
+      30,
+      105,
+      120
+    ],
+    "reason": "Agent逐步操作真实浏览器完成目标，有工具调用循环",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 981177285,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      225,
+      448,
+      525
+    ],
+    "reason": "演示文稿生成应用，节选只间接提到AI编辑器的工具schema，Agent行为证据不足",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 581038081,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      8,
+      11,
+      13
+    ],
+    "reason": "对话式Agent的SDK，无法确认是否超出普通LLM聊天",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1216538171,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Agent skills for quantitative investment research: market and financial data queries, formula calculation, screening, factor research and backtesting via a platform.",
+    "host": "Claude Code, Cursor, OpenClaw",
+    "evidenceLines": [
+      33,
+      49,
+      55,
+      58
+    ],
+    "reason": "技能包有明确宿主和按Agent ID安装的入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 692182371,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "Research code for a framework where LLMs create their own tools to solve math and tabular problems, with baselines and datasets.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      25,
+      58
+    ],
+    "reason": "研究实现，含LLM工具创建与工具使用流程",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 965921330,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      6,
+      30
+    ],
+    "reason": "工具调用模型的强化学习训练代码和数据，属纯模型/训练仓库",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1053779296,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Claude Code plugin providing a trading-ideas research command that produces equity research reports with fundamental, technical and risk analysis.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      52,
+      68,
+      82
+    ],
+    "reason": "宿主为Claude Code，有插件安装和命令入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 866371169,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Research code that revises tool documentation from LLM-tool interaction feedback so models use external tools more effectively.",
+    "host": null,
+    "evidenceLines": [
+      29,
+      61,
+      67
+    ],
+    "reason": "面向Agent工具使用的文档自优化方法，属Agent专用支持能力",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1251057798,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Plain-text skill packages encoding investor decision processes, each with a SKILL.md entry point and optional structured schema.",
+    "host": "Claude Code, Codex, Cursor, OpenCode",
+    "evidenceLines": [
+      20,
+      57,
+      156
+    ],
+    "reason": "SKILL.md技能包，宿主和安装方式明确",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1211363505,
+    "status": "include",
+    "category": "finance--trading",
+    "description": "Self-hosted quant platform integrating Qlib and RD-Agent factor evolution, with a QuantBot agent running data, screening, backtest and report chains from natural language.",
+    "host": null,
+    "evidenceLines": [
+      39,
+      67,
+      236
+    ],
+    "reason": "QuantBot作为智能体入口执行完整量化链路，并集成RD-Agent因子演化",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1118595227,
+    "status": "include",
+    "category": "evaluation--benchmarks",
+    "description": "Benchmark platform for running and grading automated ML agents such as AIDE, ML-Master and RD-Agent on medical machine learning challenges.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      20,
+      22,
+      103
+    ],
+    "reason": "评测对象是自动化ML Agent，属Agent评测",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1055432943,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      47,
+      56
+    ],
+    "reason": "节选只有安装和数据集说明，无法确认是否为Agent评测",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 659412092,
+    "status": "include",
+    "category": "content--media",
+    "description": "LLM-driven tool that automates short-video creation: scripting, footage sourcing, voiceover synthesis and editing for YouTube Shorts and TikTok.",
+    "host": null,
+    "evidenceLines": [
+      49,
+      51
+    ],
+    "reason": "LLM驱动的自动化内容生产流程，有直接运行入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1050165983,
+    "status": "include",
+    "category": "templates--starter-agents",
+    "description": "Demo grocery shopping agent with tool routing, recipe and product search tools, Redis-backed agent memory and semantic caching.",
+    "host": "LangGraph.js",
+    "evidenceLines": [
+      1,
+      5,
+      22,
+      24
+    ],
+    "reason": "基于LangGraph.js的Agent演示项目，有工具调用和安装运行步骤",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1335590839,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      37,
+      64
+    ],
+    "reason": "README节选几乎全是安装和构建说明，操作电脑的Agent行为缺少README证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 842883375,
+    "status": "include",
+    "category": "legal--compliance",
+    "description": "Research simulation of courtroom proceedings with LLM-driven judge and lawyer agents, where lawyer agents accumulate experience from simulated cases.",
+    "host": null,
+    "evidenceLines": [
+      40,
+      44,
+      45,
+      47
+    ],
+    "reason": "研究实现，多个自主Agent模拟庭审并从案例中积累经验",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 973974530,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      21,
+      29
+    ],
+    "reason": "工具增强推理模型的RL训练与权重发布，属纯模型仓库",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1146462485,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Collection of finance analysis agent skills installable individually via npx skills or by copying into an agent's skills directory.",
+    "host": "OpenCode, Antigravity and other skill-compatible agents",
+    "evidenceLines": [
+      26,
+      41,
+      71,
+      75
+    ],
+    "reason": "技能合集有安装入口和列明的宿主框架路径",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1299936609,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      141,
+      170,
+      173
+    ],
+    "reason": "技能入口清晰，但节选只写任意可读文件的Agent，没有点名具体宿主",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1279017243,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      7,
+      23,
+      44
+    ],
+    "reason": "研究技能/插件/MCP包，节选没有写明具体宿主和安装入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 612356020,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "没有提供README行级证据，无法判断",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 981604316,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      8,
+      44,
+      47
+    ],
+    "reason": "节选多为模型权重和数据集发布动态，无法确认是否有可用的Agent运行入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 759673159,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      76
+    ],
+    "reason": "isFork=true，输入中没有与上游差异的证据，按规则先hold",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1335524931,
+    "status": "include",
+    "category": "guardrails--safety",
+    "description": "Source-linked guardrail prompt guide for Australian tax and accounting AI work, with a gate tool checking drafts and agent tool results, plus evaluation cases.",
+    "host": null,
+    "evidenceLines": [
+      18,
+      28,
+      48,
+      66,
+      225
+    ],
+    "reason": "可载入Claude Code并校验Claude Code/Codex工具结果的护栏与门禁工具",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1340029591,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Australian FP&A Python package with a CLI, stdio MCP tools and Claude Code skills for 13-week cash forecasts, budgets and workbooks.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      111,
+      165,
+      169,
+      211
+    ],
+    "reason": "提供Claude Code插件安装的技能和Agent CLI，宿主明确",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1247777740,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Skill defining engineering standards for coding agents working across multiple languages, covering architecture, testing, security and validation.",
+    "host": "OpenCode and other skill-capable coding agents",
+    "evidenceLines": [
+      13,
+      18,
+      19
+    ],
+    "reason": "根目录有SKILL.md和adapters，README点名OpenCode等技能型编码Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 763230384,
+    "status": "include",
+    "category": "security-agents",
+    "description": "Research implementation of an agent that explores and reuses jailbreak strategies automatically for black-box red-teaming of LLMs.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      19
+    ],
+    "reason": "红队研究实现，Agent自主探索并复用策略",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 872106533,
+    "status": "include",
+    "category": "multi-agent-orchestration",
+    "description": "Framework that generates a finite-state-machine-based multi-agent system from a task description, with tool use and state traceback.",
+    "host": null,
+    "evidenceLines": [
+      14,
+      17,
+      20,
+      29,
+      30
+    ],
+    "reason": "自动构建多Agent系统的框架，支持工具使用",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1192121792,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "没有README，无证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1183846833,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "没有README，无证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1263034192,
+    "status": "include",
+    "category": "marketing--sales",
+    "description": "Local lead-finding tool that plans prospecting tasks, finds leads, writes emails and lets agents send within configured limits; includes an MCP server.",
+    "host": null,
+    "evidenceLines": [
+      12,
+      70,
+      74,
+      102,
+      223
+    ],
+    "reason": "按自然语言目标规划并执行找客、写信、发送，有限额约束和开箱CLI入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 624122214,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      79,
+      115,
+      380
+    ],
+    "reason": "主体是分形思维导图，AI节点的多Agent对话是否构成实际Agent行为证据不清",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 641600237,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      37,
+      93
+    ],
+    "reason": "isFork=true，输入中没有与上游差异的证据，按规则先hold",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 976814909,
+    "status": "include",
+    "category": "evaluation--benchmarks",
+    "description": "3D medical VQA benchmark with evaluation for both VLMs and tool-using agents, including a ReAct loop and pre-computed tool caches.",
+    "host": null,
+    "evidenceLines": [
+      7,
+      29,
+      82,
+      156,
+      158
+    ],
+    "reason": "包含明确的工具调用Agent评测设置和ReAct评测框架",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 749126547,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      36,
+      120,
+      174
+    ],
+    "reason": "LLM驱动的网页抓取库，属泛工具，仅可集成到Agent框架",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 626670117,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      4,
+      8
+    ],
+    "reason": "带记忆和思考步骤的对话Agent，无法确认有工具调用或自主行动",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1164932284,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Rust CLI suite for exchange trading and market data with JSON mode for agents, installable as an OpenClaw skill.",
+    "host": "OpenClaw",
+    "evidenceLines": [
+      3,
+      11,
+      58,
+      60,
+      341
+    ],
+    "reason": "面向Agent交易的CLI，提供OpenClaw技能安装入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1470643330,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Claude Code plugin bundling the secuveri MCP server and skills for building, testing and publishing identity verification workflows.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      5,
+      7,
+      22
+    ],
+    "reason": "Claude Code插件，含技能和MCP配置，宿主明确",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 734216221,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      28,
+      30,
+      31
+    ],
+    "reason": "论文配套的工具学习训练代码与数据集构造方法，属于模型训练，没有可直接使用的Agent或Agent专用支持组件",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1129232830,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      12
+    ],
+    "reason": "README节选仅一行，无法确认宿主入口与实际Agent行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1273015953,
+    "status": "include",
+    "category": "finance--trading",
+    "description": "Self-hosted A-share quant workbench whose AI assistant queries local market data, drafts strategies and runs backtests through inspectable tool calls.",
+    "host": null,
+    "evidenceLines": [
+      66,
+      68,
+      69
+    ],
+    "reason": "README明确AI助手通过工具调用查行情、起草策略并运行回测",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 628316782,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      11
+    ],
+    "reason": "isFork=true，输入未提供与上游Auto-GPT的差异证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1443348124,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Agent skill guiding coding agents in building JavaScript/TypeScript crypto exchange REST and WebSocket integrations with Siebly SDKs.",
+    "host": "Claude Code及其他读取.claude/skills或.agents/skills的编码Agent",
+    "evidenceLines": [
+      3,
+      9,
+      18,
+      21
+    ],
+    "reason": "有SKILL.md、安装命令和明确的技能目录宿主",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 608896930,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "LLM CLI with shell assistant, REPL, RAG and function calling; agents combine instructions, tools and documents.",
+    "host": null,
+    "evidenceLines": [
+      7,
+      92,
+      98,
+      104
+    ],
+    "reason": "README说明支持函数调用执行动作，并提供由指令+工具+文档构成的Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1235056479,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Single-file SKILL.md giving AI coding assistants Python routines for fetching China A-share quotes, filings, fund flows, news and macro data.",
+    "host": "Claude Code（依据仓库topics）及其他可加载SKILL.md的编码Agent",
+    "evidenceLines": [
+      37,
+      546,
+      547
+    ],
+    "reason": "自包含Skill文件，README说明由agent加载或按需读取使用",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1244493472,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Single-file SKILL.md giving AI coding assistants data-access routines for US and global market sources such as SEC EDGAR, CBOE and Yahoo.",
+    "host": "Claude Code（依据仓库topics）及其他可加载SKILL.md的编码Agent",
+    "evidenceLines": [
+      41,
+      130,
+      318
+    ],
+    "reason": "自包含Skill文件，面向AI编程助手，是a-stock-data的姊妹项目",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 631258918,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      26
+    ],
+    "reason": "README节选只有安装说明，无法证实Agent行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1389883964,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "MCP server, plugins and Vercel AI SDK tools that let AI agents place real phone calls via Telnyx and a voice model.",
+    "host": null,
+    "evidenceLines": [
+      16,
+      49,
+      58,
+      71
+    ],
+    "reason": "Agent专用的电话外呼能力，除MCP外还提供AI SDK工具包和插件",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1183324495,
+    "status": "include",
+    "category": "memory--context",
+    "description": "VS Code extension, CLI and MCP server that store and retrieve decisions and context across AI coding assistant sessions.",
+    "host": null,
+    "evidenceLines": [
+      162,
+      180
+    ],
+    "reason": "提供保存、搜索和读取上下文的记忆工具，属于Agent专用记忆",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 996372578,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "Research code comparing single-agent and multi-agent clinical diagnosis systems with separate models for information gathering, interpretation and diagnosis.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      36,
+      39,
+      45,
+      46
+    ],
+    "reason": "论文实现，带单Agent和多Agent临床诊断的运行入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1190186033,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      1,
+      4
+    ],
+    "reason": "仓库只有README，没有代码或数据，无法确认实现",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1177463543,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "Official Go SDK for the Sonzai Mind Layer API, covering agent management, chat, memory, personality and sessions.",
+    "host": null,
+    "evidenceLines": [
+      7,
+      45,
+      102,
+      123,
+      125
+    ],
+    "reason": "按代码库使用的Agent SDK，含Agent生命周期、记忆和会话接口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1184108618,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "CLI and installable skill that let AI agents monitor lead sources and discover leads through the Max API.",
+    "host": "Cursor、Claude Code、OpenClaw",
+    "evidenceLines": [
+      7,
+      19,
+      25,
+      215
+    ],
+    "reason": "README给出面向具体宿主的skill安装入口，SKILL.md教Agent使用CLI",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1186301126,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "CLI and installable skill that let AI agents manage prospects, campaigns and sourcings through the Overloop API.",
+    "host": "Cursor、Claude Code",
+    "evidenceLines": [
+      9,
+      21,
+      27,
+      203
+    ],
+    "reason": "README给出面向具体宿主的skill安装入口，SKILL.md教Agent使用CLI",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1113806227,
+    "status": "include",
+    "category": "evaluation--benchmarks",
+    "description": "Simulated hospital environment where patient and doctor LLM agents interact through clinical pathways, scored on efficacy, process and ethics.",
+    "host": null,
+    "evidenceLines": [
+      22,
+      43,
+      82,
+      84
+    ],
+    "reason": "针对Agent的动态仿真评测环境，不是普通问答基准",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 976023660,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "Research code for a multimodal tool-using agent improved through self-generated tasks, LLM-verified trajectories and preference tuning.",
+    "host": null,
+    "evidenceLines": [
+      11,
+      18,
+      36,
+      37
+    ],
+    "reason": "NeurIPS论文实现，包含核心Agent实现和自探索闭环",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1194863125,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      5,
+      218
+    ],
+    "reason": "仓库只有README，无法确认实现和宿主",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 629207037,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      30,
+      44
+    ],
+    "reason": "用自然语言查询Apple Health数据的iOS聊天应用，节选未见Agent行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 627534556,
+    "status": "include",
+    "category": "templates--starter-agents",
+    "description": "Starter scaffolding for deploying LangChain agents with memory and connecting them to Telegram.",
+    "host": "LangChain（经Steamship部署）",
+    "evidenceLines": [
+      1,
+      5,
+      23,
+      27
+    ],
+    "reason": "明确的LangChain Agent起步模板，有部署步骤",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 342145253,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      28,
+      49
+    ],
+    "reason": "算法交易回测库，非AI Agent软件；虽为fork，但与上游差异无关，本身不在收录范围",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1092116209,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Shared agent instructions, reusable workflow skills and helper scripts, with a sync script linking them into agent skill directories.",
+    "host": "Codex、Claude Code",
+    "evidenceLines": [
+      3,
+      6,
+      7,
+      30,
+      65
+    ],
+    "reason": "有AGENTS.MD规则、skills目录和同步到Codex/Claude的入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 809812777,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      19
+    ],
+    "reason": "README节选只有环境安装说明，证据不足",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1007777734,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      4
+    ],
+    "reason": "仅一行被截断的描述，无法确认Agent的实际动作和实现范围",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 642725369,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      13,
+      41
+    ],
+    "reason": "病理多模态模型及数据处理工具，属于模型/数据集",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 969459256,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      17
+    ],
+    "reason": "isFork=true，输入未提供与上游的差异证据",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 653574784,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "没有提供README证据行",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1383821841,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      13,
+      17
+    ],
+    "reason": "确定性的TypeScript工作流编译器，MCP只是操作接口，本身不是Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 815634288,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "React SDK and backend for agents that render UI: registered components become tool definitions and Tambo runs the conversation loop.",
+    "host": null,
+    "evidenceLines": [
+      45,
+      55,
+      57,
+      88
+    ],
+    "reason": "按代码库使用，自带Agent循环、工具定义和MCP支持",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1287492533,
+    "status": "include",
+    "category": "templates--starter-agents",
+    "description": "Single-agent harness: one protocol file plus AGENTS.md and PROJECT.md templates with a fresh-context loop and CI context-budget check.",
+    "host": "可执行shell并读取文件的编码Agent（README点名Claude，topics含claude-code）",
+    "evidenceLines": [
+      3,
+      9,
+      27,
+      28,
+      49
+    ],
+    "reason": "有协议文件、模板和明确的使用步骤",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1161296944,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      11,
+      30
+    ],
+    "reason": "仓库只有文档和媒体，内容偏营销，无法确认实现",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1024118326,
+    "status": "include",
+    "category": "platforms--builders",
+    "description": "Knowledge platform combining RAG, a multi-step agent running skills in sandboxes with browser control, multi-agent delegation and a wiki.",
+    "host": null,
+    "evidenceLines": [
+      49,
+      56,
+      172,
+      181
+    ],
+    "reason": "通过界面运行自带Agent，支持沙箱技能、浏览器操作和多Agent协作",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1092071469,
+    "status": "include",
+    "category": "observability",
+    "description": "Monorepo of TypeScript and Python packages for agent tracing, covering OpenTelemetry, Claude Agent SDK, Mastra, LangChain, CrewAI and Agno.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      5,
+      9,
+      11,
+      21
+    ],
+    "reason": "Agent专用的可观测性SDK，含多个框架集成",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 879702977,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      22,
+      25
+    ],
+    "reason": "仓库只有README和LICENSE，README说明完整系统尚未开源",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 959473422,
+    "status": "include",
+    "category": "coding--software-development",
+    "description": "Pocket Flow-based agent that crawls a GitHub repository, identifies core abstractions and generates beginner-friendly tutorials.",
+    "host": null,
+    "evidenceLines": [
+      7,
+      15
+    ],
+    "reason": "自动分析代码库并生成教程，有main.py入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 897268988,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Generative UI language and multi-framework renderers, with LangChain/LangGraph agent adapters streaming through AG-UI and an A2UI client.",
+    "host": null,
+    "evidenceLines": [
+      32,
+      103,
+      116,
+      132
+    ],
+    "reason": "提供面向Agent的生成式UI集成，适配LangGraph、AG-UI和A2UI",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 568913654,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "没有提供README证据行",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1264396304,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Claude Code plugin whose reflector compares new work episodes with existing skills, then creates or updates its own generated skills.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      8,
+      20,
+      23,
+      37
+    ],
+    "reason": "有明确的Claude Code插件安装入口和从实际工作中生成技能的机制",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1378916187,
+    "status": "include",
+    "category": "guardrails--safety",
+    "description": "Decision engine that checks an agent's completion claims against task parts and tool-log receipts, usable as MCP server or in agent loops.",
+    "host": null,
+    "evidenceLines": [
+      9,
+      69,
+      157,
+      168,
+      171
+    ],
+    "reason": "Agent专用的完成度校验层，有OpenAI Agents SDK和LangGraph示例",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 678089018,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      8
+    ],
+    "reason": "微调的Llama2医疗模型，属于纯模型；虽为fork，但本身不在收录范围",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1440178814,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      62,
+      151
+    ],
+    "reason": "README节选只有安装和测试说明，未证实LLM Agent的行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1027135367,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      2
+    ],
+    "reason": "README只有一句标题，证据不足",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 602951401,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      36,
+      57
+    ],
+    "reason": "把英文规格转为代码的LLM生成概念验证，节选未见Agent循环或工具调用",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1101874129,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      35,
+      38
+    ],
+    "reason": "Web3钱包，所谓agent是以iframe标签页加载的dApp界面，不是AI Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 649361700,
+    "status": "include",
+    "category": "science--ml-research",
+    "description": "LangChain-based chemistry agent using tools such as RDKit, paper-qa, PubChem and RXN4Chem for retrosynthesis planning and reaction prediction.",
+    "host": null,
+    "evidenceLines": [
+      22,
+      57,
+      66
+    ],
+    "reason": "带化学工具集的Agent，有直接调用入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 970406219,
+    "status": "include",
+    "category": "evaluation--benchmarks",
+    "description": "Benchmark harness with a tool-using agent that researches financial questions about companies and SEC filings, logging tool usage per question.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      5,
+      62,
+      87
+    ],
+    "reason": "评测LLM使用工具做金融研究的能力，属于Agent评测，有CLI入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1198004057,
+    "status": "include",
+    "category": "evaluation--benchmarks",
+    "description": "Second version of a finance agent benchmark harness; the agent uses tools including price history to answer financial research questions.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      5,
+      11,
+      62,
+      89
+    ],
+    "reason": "Agent工具使用评测，有CLI入口和逐题日志",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1226123343,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Agent skill that converts books or document sets into structured skills with per-chapter files loaded on demand.",
+    "host": "GitHub Copilot CLI、Amp、Claude Code、Codex、Hermes Agent、OpenCode、OpenClaw",
+    "evidenceLines": [
+      17,
+      57,
+      77,
+      82,
+      120
+    ],
+    "reason": "README列明宿主和/book-to-skill使用入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1143564189,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3
+    ],
+    "reason": "灌注CT重建算法，与AI Agent无关",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1422506994,
+    "status": "include",
+    "category": "guardrails--safety",
+    "description": "Runnable examples placing Vulnify's allow/review/block authorization in front of agent tool calls across LangGraph, CrewAI, Google ADK, OpenAI and Claude SDKs.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      11,
+      13,
+      17,
+      19
+    ],
+    "reason": "Agent工具调用的运行时授权护栏示例，覆盖多个框架",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1212241202,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Stock research skill applying investor-persona panels and quantitative rules to A-share, Hong Kong and US stocks, producing HTML reports.",
+    "host": "Claude Code、Gemini CLI、Hermes（另可CLI直接运行）",
+    "evidenceLines": [
+      5,
+      71,
+      75,
+      78,
+      81,
+      165
+    ],
+    "reason": "有多个宿主的插件安装命令和使用入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 795189979,
+    "status": "include",
+    "category": "general-purpose-agents",
+    "description": "Research code that tunes language-agent prompts with a retrospective model trained by policy gradient, evaluated on HotPotQA, WebShop and ALFWorld.",
+    "host": null,
+    "evidenceLines": [
+      25,
+      56,
+      81
+    ],
+    "reason": "论文实现，含在环境中运行并自我反思的Agent架构",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1028273705,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      15,
+      107,
+      111
+    ],
+    "reason": "强化学习训练模型决定是否调用工具，属于模型训练代码，没有可用的Agent入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 953451266,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      26,
+      28,
+      29
+    ],
+    "reason": "节选只讲合成数据与微调，无法确认所谓agent的规划或工具调用行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1425907442,
+    "status": "exclude",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      3,
+      125
+    ],
+    "reason": "电子发票校验的CLI和MCP客户端，属于仅带MCP接口的通用工具",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1187861413,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Set of skills wrapping the WeryAI API for image, video, music and podcast generation, chat and task inspection.",
+    "host": "OpenClaw、Cursor、Claude Code、Codex",
+    "evidenceLines": [
+      5,
+      24,
+      26
+    ],
+    "reason": "README列明宿主，仓库按技能分目录",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 950342309,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Research code that generates tool-use examples and optimizes tool documentation for LLM agents through tool play and beam search.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      75,
+      76,
+      87
+    ],
+    "reason": "面向Agent工具使用的文档和示例优化，属于Agent专用支持能力",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1269004250,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Local-first workspace where users and MCP-connected agents create and revise documents, drawings, structured records and interactive tools.",
+    "host": null,
+    "evidenceLines": [
+      3,
+      5,
+      34,
+      35,
+      52
+    ],
+    "reason": "专为Agent协作设计的工作区，Agent通过MCP写入文档、记录并构建工具",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1284653133,
+    "status": "include",
+    "category": "memory--context",
+    "description": "Rust search engine and MCP server indexing code, docs, logs and PDFs for full-text, vector and hybrid retrieval by agents.",
+    "host": null,
+    "evidenceLines": [
+      114,
+      115,
+      119
+    ],
+    "reason": "面向Agent的检索与记忆后端，不只是MCP接口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 994272836,
+    "status": "include",
+    "category": "tools--integrations",
+    "description": "Research code and dataset of 308 MCP servers and 2,797 tools for agents that actively discover tools and build toolchains.",
+    "host": null,
+    "evidenceLines": [
+      1,
+      21,
+      30,
+      53
+    ],
+    "reason": "Agent主动发现工具的研究实现，附工具数据集",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 984283163,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "AutoGen-based multi-agent system for whole slide image analysis, routing questions to morphology, diagnosis, treatment and report agents with verification.",
+    "host": null,
+    "evidenceLines": [
+      7,
+      15,
+      34,
+      42
+    ],
+    "reason": "论文实现，有任务分配、专家Agent和校验机制",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1039444022,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      2,
+      7
+    ],
+    "reason": "仓库只有README和LICENSE，没有实现代码",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1257100833,
+    "status": "include",
+    "category": "subagents--roles",
+    "description": "AgentGet-installable pack with a Claude Code agent and rules for designing sales, WhatsApp lead-qualification and CRM automation agents.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      3,
+      10,
+      18,
+      25,
+      26
+    ],
+    "reason": "有安装命令、.claude/agents定义文件和角色说明",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1189060136,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Claude Code skill and plugin for stock analysis, with Python tools pulling SEC EDGAR filings and market data for /analyze workflows.",
+    "host": "Claude Code",
+    "evidenceLines": [
+      44,
+      55,
+      64,
+      66,
+      137
+    ],
+    "reason": "有Claude Code技能目录和插件市场安装入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1017049444,
+    "status": "include",
+    "category": "finance--trading",
+    "description": "LangGraph multi-agent trading analysis system with indicator, pattern, trend and decision agents that analyze charts and output long/short directives.",
+    "host": null,
+    "evidenceLines": [
+      49,
+      70,
+      76,
+      82
+    ],
+    "reason": "多Agent交易分析，有Web界面和编程入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 622737738,
+    "status": "include",
+    "category": "frameworks--sdks",
+    "description": "Experimental framework for self-building autonomous agents, built around a database-backed function store with dependencies, triggers and logging.",
+    "host": null,
+    "evidenceLines": [
+      11,
+      15,
+      169,
+      204
+    ],
+    "reason": "按代码库使用的Agent框架，含两个自构建Agent",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1047366956,
+    "status": "include",
+    "category": "finance--trading",
+    "description": "Web app that reads a Polymarket or Kalshi market and hands it to an autonomous deep-research agent for evidence gathering.",
+    "host": null,
+    "evidenceLines": [
+      35,
+      113
+    ],
+    "reason": "对预测市场做自动研究，调用自主研究Agent并带市场抓取工具",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1037074775,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "Multimodal agentic framework for chest X-ray reasoning that samples tool workflows from an agentic supernet with a probabilistic controller.",
+    "host": null,
+    "evidenceLines": [
+      17,
+      19,
+      33
+    ],
+    "reason": "论文实现，含自适应工具选择和Agent工作流",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 869891398,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      6,
+      27
+    ],
+    "reason": "节选未说明评测对象和Agent实现细节，证据不足",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1204296663,
+    "status": "include",
+    "category": "skills--plugins",
+    "description": "Docs and installable agent skills for the Zapier SDK, which lets agents create app connections and run actions.",
+    "host": "Claude Code、Codex（依据.claude-plugin与.codex-plugin清单）",
+    "evidenceLines": [
+      9,
+      17,
+      41,
+      55
+    ],
+    "reason": "仓库内含可安装的Agent技能和插件清单，有作为插件安装的入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1007564261,
+    "status": "include",
+    "category": "healthcare--life-sciences",
+    "description": "Multi-agent LLM system for drug-target interaction prediction, with coordinator, ML prediction, knowledge graph, search and reasoning agents.",
+    "host": null,
+    "evidenceLines": [
+      5,
+      15,
+      16,
+      18,
+      19,
+      48
+    ],
+    "reason": "多Agent研究实现，有明确的运行入口",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1107510151,
+    "status": "include",
+    "category": "education--learning",
+    "description": "Research code for clinical Socratic tutoring, with a multi-agent ward-round simulation of teacher and student agents plus training scripts.",
+    "host": null,
+    "evidenceLines": [
+      33,
+      95,
+      97,
+      100,
+      133
+    ],
+    "reason": "含多Agent教学仿真框架及其运行脚本",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 1208414797,
+    "status": "include",
+    "category": "finance--trading",
+    "description": "Stock screening engine across seven markets with YAML multi-factor strategies, LLM red-flag filtering, scheduled runs, and an MCP server and skill.",
+    "host": null,
+    "evidenceLines": [
+      88,
+      92,
+      100,
+      155
+    ],
+    "reason": "自动化全市场筛选加LLM排雷的分析流程，另有MCP和SKILL.md供Agent接入",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 929200745,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [
+      35,
+      70
+    ],
+    "reason": "README节选只有安装和模型配置说明，未证实Agent行为",
+    "method": "fable-primary-document-expansion-review"
+  },
+  {
+    "id": 884955296,
+    "status": "hold",
+    "category": null,
+    "description": null,
+    "host": null,
+    "evidenceLines": [],
+    "reason": "没有提供README证据行",
+    "method": "fable-primary-document-expansion-review"
+  }
+]

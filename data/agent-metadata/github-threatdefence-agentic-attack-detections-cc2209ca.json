@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-threatdefence-agentic-attack-detections-cc2209ca",
+  "links": {
+    "docs": "https://github.com/ThreatDefence/agentic-attack-detections/blob/bb442a54fa41505738a727e4de6afba031d9c69c/README.md",
+    "homepage": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting"
+  },
+  "repository": {
+    "databaseId": 1464795219,
+    "defaultBranch": "main",
+    "commit": "bb442a54fa41505738a727e4de6afba031d9c69c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:41.593196+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      13,
+      226
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1790,
+    "pushedAt": "2026-12-09T22:00:34Z",
+    "sampledAt": "2026-12-09T22:48:41.593196+00:00",
+    "release": {
+      "tagName": "v2.15.1",
+      "publishedAt": "2026-12-09T01:34:36Z"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-astyboyy-ship-it-bloom-scout-8510c19a",
+  "name": "astyboyy-ship-it/bloom-scout",
+  "description": "Checks counterparty agents against a user's requirements, records why each qualified, and selects one for Bloom Exchange negotiation.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 19
+  },
+  "links": {
+    "primary": "https://github.com/astyboyy-ship-it/bloom-scout",
+    "repo": "https://github.com/astyboyy-ship-it/bloom-scout",
+    "docs": "https://github.com/astyboyy-ship-it/bloom-scout/blob/7708715a5c77e441d7bcd7563e1a382e613941a4/README.md"
+  },
+  "repository": {
+    "databaseId": 1487183445,
+    "defaultBranch": "main",
+    "commit": "7708715a5c77e441d7bcd7563e1a382e613941a4",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.740689+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A0..4&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      31
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T22:40:51Z",
+    "sampledAt": "2026-12-09T22:45:52.740689+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-lucal6-claw-insights-a06d5df5",
+  "links": {
+    "docs": "https://github.com/LucaL6/claw-insights/blob/4f815b4bd343af00087b7cc906130fb272053fe3/README.md"
+  },
+  "repository": {
+    "databaseId": 1178052211,
+    "defaultBranch": "main",
+    "commit": "4f815b4bd343af00087b7cc906130fb272053fe3",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:26.154641+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      5,
+      32,
+      80
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-03-24T17:48:07Z",
+    "sampledAt": "2026-12-09T22:47:26.154641+00:00",
+    "release": {
+      "tagName": "v0.1.5",
+      "publishedAt": "2026-03-24T17:52:04Z"
+    }
+  }
+}

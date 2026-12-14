@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-manthan89-py-ai-based-recruitment-system-892ccefa",
+  "links": {
+    "docs": "https://github.com/manthan89-py/AI-Based-Recruitment-System/blob/59c9e29878f24225d95ef333d939713ea36a3540/README.md"
+  },
+  "repository": {
+    "databaseId": 910579883,
+    "defaultBranch": "master",
+    "commit": "59c9e29878f24225d95ef333d939713ea36a3540",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.141915+00:00",
+    "sources": [
+      {
+        "repository": "Damitoyinbo/open-source-ai-agents-directory",
+        "url": "https://github.com/Damitoyinbo/open-source-ai-agents-directory/blob/main/README.md#L102",
+        "sourceBlobSha": "f539a30c926e1d7066db3b9b25593f08d525e26a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2025-01-03T07:18:52Z",
+    "sampledAt": "2026-12-09T22:05:16.141915+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "github-nirholas-three-ws-16e1e8cc",
+  "name": "nirholas/three.ws",
+  "description": "Browser-based platform for creating and embedding 3D avatar agents with an LLM runtime that executes tools, plus MCP tools for 3D generation.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 216
+  },
+  "links": {
+    "primary": "https://github.com/nirholas/three.ws",
+    "repo": "https://github.com/nirholas/three.ws",
+    "docs": "https://github.com/nirholas/three.ws/blob/bbb51f532b81ecfdff29ab535656dc014948f6a6/README.md",
+    "homepage": "https://three.ws"
+  },
+  "repository": {
+    "databaseId": 1130667066,
+    "defaultBranch": "main",
+    "commit": "bbb51f532b81ecfdff29ab535656dc014948f6a6",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:25.279420+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "README说明其Agent运行时会执行工具调用，以平台形态创建和嵌入Agent",
+    "evidenceLines": [
+      13,
+      8584,
+      8592
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 307,
+    "pushedAt": "2026-12-09T21:34:11Z",
+    "sampledAt": "2026-12-09T22:05:25.279420+00:00",
+    "release": {
+      "tagName": "v2026.11.30",
+      "publishedAt": "2026-11-30T15:00:01Z"
+    }
+  }
+}

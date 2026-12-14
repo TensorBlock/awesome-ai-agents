@@ -1,0 +1,66 @@
+{
+  "id": "github-ferosai-feros-b42fc288",
+  "name": "ferosai/feros",
+  "description": "Open-source voice agent OS. Rust runtime, AI-driven builder, sub second latency. Self-host everything.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 126
+  },
+  "links": {
+    "primary": "https://github.com/ferosai/feros",
+    "repo": "https://github.com/ferosai/feros",
+    "docs": "https://github.com/ferosai/feros/blob/02115d0eb109d8b1e1a48f9fec46063b3f8de496/README.md",
+    "homepage": "https://feros.ai"
+  },
+  "repository": {
+    "databaseId": 1202535739,
+    "defaultBranch": "main",
+    "commit": "02115d0eb109d8b1e1a48f9fec46063b3f8de496",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:33.965227+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      12,
+      19,
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 116,
+    "pushedAt": "2026-05-25T11:08:26Z",
+    "sampledAt": "2026-12-09T22:46:33.965227+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-04-20T06:58:58Z"
+    }
+  }
+}

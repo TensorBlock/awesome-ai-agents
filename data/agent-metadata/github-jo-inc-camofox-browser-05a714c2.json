@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-jo-inc-camofox-browser-05a714c2",
+  "links": {
+    "docs": "https://github.com/jo-inc/camofox-browser/blob/31376c27db94204ffdc635ae71a7f61328e91a5e/README.md",
+    "homepage": "https://github.com/jo-inc/camofox-browser#readme"
+  },
+  "repository": {
+    "databaseId": 1142274728,
+    "defaultBranch": "master",
+    "commit": "31376c27db94204ffdc635ae71a7f61328e91a5e",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.567714+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L614",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12663,
+    "pushedAt": "2026-12-03T01:47:25Z",
+    "sampledAt": "2026-12-09T22:05:07.567714+00:00",
+    "release": {
+      "tagName": "camoufox-backup-454829964",
+      "publishedAt": "2026-11-23T03:26:39Z"
+    }
+  }
+}

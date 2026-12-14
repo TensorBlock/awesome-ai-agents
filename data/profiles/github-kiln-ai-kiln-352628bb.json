@@ -1,0 +1,59 @@
+{
+  "id": "github-kiln-ai-kiln-352628bb",
+  "name": "Kiln-AI/Kiln",
+  "description": "Build, Evaluate, and Optimize AI Systems. Includes evals, RAG, agents, fine-tuning, synthetic data generation, dataset management, MCP, and more.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 114
+  },
+  "links": {
+    "primary": "https://github.com/Kiln-AI/Kiln",
+    "repo": "https://github.com/Kiln-AI/Kiln",
+    "docs": "https://github.com/Kiln-AI/Kiln/blob/d311394a083a0e0fda1e4ce2de6d48f2e692051a/README.md",
+    "homepage": "https://kiln.app"
+  },
+  "repository": {
+    "databaseId": 832879402,
+    "defaultBranch": "main",
+    "commit": "d311394a083a0e0fda1e4ce2de6d48f2e692051a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:09.728043+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L109",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5330,
+    "pushedAt": "2026-12-09T21:32:27Z",
+    "sampledAt": "2026-12-09T22:05:09.728043+00:00",
+    "release": {
+      "tagName": "v1.3.1",
+      "publishedAt": "2026-12-03T22:50:13Z"
+    }
+  }
+}

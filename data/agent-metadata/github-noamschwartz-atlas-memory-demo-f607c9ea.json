@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-noamschwartz-atlas-memory-demo-f607c9ea",
+  "links": {
+    "docs": "https://github.com/noamschwartz/atlas-memory-demo/blob/d84f9235a69d45a4fe326aaa691ad024699d0daa/README.md"
+  },
+  "repository": {
+    "databaseId": 1249980876,
+    "defaultBranch": "main",
+    "commit": "d84f9235a69d45a4fe326aaa691ad024699d0daa",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:49.755912+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 97,
+    "pushedAt": "2026-08-12T07:39:17Z",
+    "sampledAt": "2026-12-09T22:47:49.755912+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-z-zihan-chorus-c0bb43ff",
+  "links": {
+    "docs": "https://github.com/z-Zihan/Chorus/blob/c2dfb061a103d4bca707866f3b66af576dd88ced/README.md"
+  },
+  "repository": {
+    "databaseId": 1317949110,
+    "defaultBranch": "main",
+    "commit": "c2dfb061a103d4bca707866f3b66af576dd88ced",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.145292+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "本地agent通信协作工作区"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-12-09T17:54:58Z",
+    "sampledAt": "2026-12-09T22:06:02.145292+00:00",
+    "release": null
+  }
+}

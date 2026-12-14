@@ -1,0 +1,72 @@
+{
+  "id": "github-sinaptik-ai-pandas-ai-be3c84ab",
+  "name": "sinaptik-ai/pandas-ai",
+  "description": "Python library with data-analysis agents that generate and execute code and SQL over connected datasets.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 237
+  },
+  "links": {
+    "primary": "https://github.com/sinaptik-ai/pandas-ai",
+    "repo": "https://github.com/sinaptik-ai/pandas-ai",
+    "docs": "https://github.com/sinaptik-ai/pandas-ai/blob/bbbb771d31062d81f6fa19bafb40620d5cbe48f4/README.md",
+    "homepage": "https://pandas-ai.com"
+  },
+  "repository": {
+    "databaseId": 631258918,
+    "defaultBranch": "main",
+    "commit": "bbbb771d31062d81f6fa19bafb40620d5cbe48f4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.089252+00:00",
+    "sources": [
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L373",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "README usage and pandasai/agent/base.py implementation interfaces inspected; no execution",
+    "notes": "primary Agent implementation exposes memory, code generation, sandboxed execution and SQL tools",
+    "additionalEvidence": [
+      {
+        "url": "https://github.com/sinaptik-ai/pandas-ai/blob/main/pandasai/agent/base.py",
+        "blobSha": "4cca5112b6d86835577bcf824932a4e989a55528"
+      }
+    ],
+    "evidenceLines": [
+      11,
+      47,
+      59,
+      61
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 23987,
+    "pushedAt": "2025-10-28T10:02:13Z",
+    "sampledAt": "2026-12-09T22:05:43.089252+00:00",
+    "release": {
+      "tagName": "v3.0.0",
+      "publishedAt": "2025-10-07T08:22:13Z"
+    }
+  }
+}

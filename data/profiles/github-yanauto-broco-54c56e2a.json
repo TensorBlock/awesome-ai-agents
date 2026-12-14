@@ -1,0 +1,59 @@
+{
+  "id": "github-yanauto-broco-54c56e2a",
+  "name": "yanauto/broco",
+  "description": "Let your AI coding harnesses work together — Claude Code, Codex, Cursor, Antigravity, OpenCode, and Pi. Live quotas, git worktrees, blind review.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 90
+  },
+  "links": {
+    "primary": "https://github.com/yanauto/broco",
+    "repo": "https://github.com/yanauto/broco",
+    "docs": "https://github.com/yanauto/broco/blob/9a7caaa2f0fe887c3aad6ea79e3fb415b0de6439/README.md",
+    "homepage": "https://broco.yanauto.me"
+  },
+  "repository": {
+    "databaseId": 1383574324,
+    "defaultBranch": "main",
+    "commit": "9a7caaa2f0fe887c3aad6ea79e3fb415b0de6439",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:59.988527+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 64,
+    "pushedAt": "2026-12-01T05:06:00Z",
+    "sampledAt": "2026-12-09T22:05:59.988527+00:00",
+    "release": {
+      "tagName": "v1.3.0",
+      "publishedAt": "2026-12-01T05:06:02Z"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "github-aws-solutions-library-samples-guidance-for-multi-agent-orchestration-agent-squad-on-aws-b935361d",
+  "name": "aws-solutions-library-samples/guidance-for-multi-agent-orchestration-agent-squad-on-aws",
+  "description": "Demonstrates AI agents and human support collaborating on e-commerce customer service queries, with Agent Squad routing on AWS.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 18
+  },
+  "links": {
+    "primary": "https://github.com/aws-solutions-library-samples/guidance-for-multi-agent-orchestration-agent-squad-on-aws",
+    "repo": "https://github.com/aws-solutions-library-samples/guidance-for-multi-agent-orchestration-agent-squad-on-aws",
+    "docs": "https://github.com/aws-solutions-library-samples/guidance-for-multi-agent-orchestration-agent-squad-on-aws/blob/3db54fa851d5ea0e9f5e0e87aa9f51157ab8e548/README.md",
+    "homepage": "https://aws.amazon.com/solutions/guidance/multi-agent-orchestration-on-aws"
+  },
+  "repository": {
+    "databaseId": 1021751690,
+    "defaultBranch": "main",
+    "commit": "3db54fa851d5ea0e9f5e0e87aa9f51157ab8e548",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:54.339198+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      1
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT-0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 40,
+    "pushedAt": "2026-02-11T16:56:34Z",
+    "sampledAt": "2026-12-09T22:45:54.339198+00:00",
+    "release": null
+  }
+}

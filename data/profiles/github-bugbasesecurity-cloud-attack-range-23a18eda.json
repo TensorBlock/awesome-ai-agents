@@ -1,0 +1,60 @@
+{
+  "id": "github-bugbasesecurity-cloud-attack-range-23a18eda",
+  "name": "bugbasesecurity/cloud-attack-range",
+  "description": "Self-hosted vulnerable cloud lab for authorized security training and AI-agent benchmarking.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 36
+  },
+  "links": {
+    "primary": "https://github.com/bugbasesecurity/cloud-attack-range",
+    "repo": "https://github.com/bugbasesecurity/cloud-attack-range",
+    "docs": "https://github.com/bugbasesecurity/cloud-attack-range/blob/2542e81d8c0a14cea44c918ce4c28354792a4763/README.md"
+  },
+  "repository": {
+    "databaseId": 1346768255,
+    "defaultBranch": "main",
+    "commit": "2542e81d8c0a14cea44c918ce4c28354792a4763",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:01.474163+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      34
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 18,
+    "pushedAt": "2026-08-26T01:07:37Z",
+    "sampledAt": "2026-12-09T22:46:01.474163+00:00",
+    "release": null
+  }
+}

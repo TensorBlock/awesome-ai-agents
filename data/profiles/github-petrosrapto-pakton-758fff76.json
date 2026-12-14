@@ -1,0 +1,62 @@
+{
+  "id": "github-petrosrapto-pakton-758fff76",
+  "name": "petrosrapto/PAKTON",
+  "description": "Multi-agent framework using LLM agents and RAG for automated contract review and legal question answering.",
+  "category": "Legal & Compliance",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/legal--compliance.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/petrosrapto/PAKTON",
+    "repo": "https://github.com/petrosrapto/PAKTON",
+    "docs": "https://github.com/petrosrapto/PAKTON/blob/d0e4e2589effc13af15bdaa1b9a4c5ee19f5004c/README.md",
+    "homepage": "https://pakton.site/"
+  },
+  "repository": {
+    "databaseId": 993806935,
+    "defaultBranch": "develop",
+    "commit": "d0e4e2589effc13af15bdaa1b9a4c5ee19f5004c",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:00.567695+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 46,
+    "pushedAt": "2025-12-08T12:52:18Z",
+    "sampledAt": "2026-12-09T22:48:00.567695+00:00",
+    "release": null
+  }
+}

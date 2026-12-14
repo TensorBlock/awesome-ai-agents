@@ -1,0 +1,63 @@
+{
+  "id": "github-veris-ai-riley-agent-803e1f77",
+  "name": "veris-ai/riley-agent",
+  "description": "Voice Agent implementations for the VAmoS Benchmark.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 39
+  },
+  "links": {
+    "primary": "https://github.com/veris-ai/riley-agent",
+    "repo": "https://github.com/veris-ai/riley-agent",
+    "docs": "https://github.com/veris-ai/riley-agent/blob/f54b220e21cd55d812e7a4386ea865d4791b6b98/README.md",
+    "homepage": "https://veris.ai/leaderboard"
+  },
+  "repository": {
+    "databaseId": 1316380795,
+    "defaultBranch": "main",
+    "commit": "f54b220e21cd55d812e7a4386ea865d4791b6b98",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:49.288756+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      22,
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 20,
+    "pushedAt": "2026-09-04T13:44:51Z",
+    "sampledAt": "2026-12-09T22:48:49.288756+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "github-rlaope-deepseek-bot-5dd696af",
+  "name": "rlaope/deepseek-bot",
+  "description": "The agentic memory & message gateway for deepseek-harness.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 141
+  },
+  "links": {
+    "primary": "https://github.com/rlaope/deepseek-bot",
+    "repo": "https://github.com/rlaope/deepseek-bot",
+    "docs": "https://github.com/rlaope/deepseek-bot/blob/ff82d6eb68c9569ed8c8d3eb7dea7b98d13ff07f/README.md"
+  },
+  "repository": {
+    "databaseId": 1406980768,
+    "defaultBranch": "master",
+    "commit": "ff82d6eb68c9569ed8c8d3eb7dea7b98d13ff07f",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:11.699397+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      15,
+      23,
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 297,
+    "pushedAt": "2026-12-05T13:41:56Z",
+    "sampledAt": "2026-12-09T22:48:11.699397+00:00",
+    "release": null
+  }
+}

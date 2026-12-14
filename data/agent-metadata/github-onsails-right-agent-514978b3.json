@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-onsails-right-agent-514978b3",
+  "links": {
+    "docs": "https://github.com/onsails/right-agent/blob/11a3e5a16aab71f5e1a47c2a40ef7810d785fc27/README.md",
+    "homepage": "https://right-agent.ai/"
+  },
+  "repository": {
+    "databaseId": 1187961803,
+    "defaultBranch": "master",
+    "commit": "11a3e5a16aab71f5e1a47c2a40ef7810d785fc27",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:54.196357+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      11,
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 37,
+    "pushedAt": "2026-12-09T07:53:35Z",
+    "sampledAt": "2026-12-09T22:47:54.196357+00:00",
+    "release": {
+      "tagName": "v0.5.3",
+      "publishedAt": "2026-09-12T23:28:10Z"
+    }
+  }
+}

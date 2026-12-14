@@ -1,0 +1,55 @@
+{
+  "id": "github-ruc-gsai-yulan-swarmintell-b526104f",
+  "name": "RUC-GSAI/YuLan-SwarmIntell",
+  "description": "🐝 SwarmBench: Benchmarking LLMs' Swarm Intelligence.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 188
+  },
+  "links": {
+    "primary": "https://github.com/RUC-GSAI/YuLan-SwarmIntell",
+    "repo": "https://github.com/RUC-GSAI/YuLan-SwarmIntell",
+    "docs": "https://github.com/RUC-GSAI/YuLan-SwarmIntell/blob/c164678ff8511b65b452140d050829c715e1ad86/README.md"
+  },
+  "repository": {
+    "databaseId": 979488834,
+    "defaultBranch": "main",
+    "commit": "c164678ff8511b65b452140d050829c715e1ad86",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:37.980221+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L358",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 43,
+    "pushedAt": "2025-05-21T09:19:42Z",
+    "sampledAt": "2026-12-09T22:05:37.980221+00:00",
+    "release": null
+  }
+}

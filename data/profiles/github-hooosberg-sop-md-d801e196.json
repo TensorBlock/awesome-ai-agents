@@ -1,0 +1,65 @@
+{
+  "id": "github-hooosberg-sop-md-d801e196",
+  "name": "hooosberg/SOP.md",
+  "description": "A plain-text workflow contract and bounded time-decaying routing specification for multi-step AI agent operations.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/hooosberg/SOP.md",
+    "repo": "https://github.com/hooosberg/SOP.md",
+    "docs": "https://github.com/hooosberg/SOP.md/blob/e2c7ba6620cac4695fd967867abf477b637b90f1/README.md",
+    "homepage": "https://hooosberg.com/sop/"
+  },
+  "repository": {
+    "databaseId": 1484412735,
+    "defaultBranch": "main",
+    "commit": "e2c7ba6620cac4695fd967867abf477b637b90f1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.307389+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 60,
+    "pushedAt": "2026-12-09T18:54:38Z",
+    "sampledAt": "2026-12-09T22:05:03.307389+00:00",
+    "release": {
+      "tagName": "v0.3.10",
+      "publishedAt": "2026-12-09T05:41:08Z"
+    }
+  }
+}

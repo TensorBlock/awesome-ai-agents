@@ -1,0 +1,64 @@
+{
+  "id": "github-7757-fan-browser-agent-9ba341d2",
+  "name": "7757/Fan-Browser-Agent",
+  "description": "Open-source desktop AI agent with an embedded browser runtime and human-in-the-loop control.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 7
+  },
+  "links": {
+    "primary": "https://github.com/7757/Fan-Browser-Agent",
+    "repo": "https://github.com/7757/Fan-Browser-Agent",
+    "docs": "https://github.com/7757/Fan-Browser-Agent/blob/08dbbdbf920479759da656c54945148c523f1583/README.md",
+    "homepage": "https://fandcode.com"
+  },
+  "repository": {
+    "databaseId": 1333694353,
+    "defaultBranch": "main",
+    "commit": "08dbbdbf920479759da656c54945148c523f1583",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.323475+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 40,
+    "pushedAt": "2026-11-11T09:19:22Z",
+    "sampledAt": "2026-12-09T22:45:32.323475+00:00",
+    "release": {
+      "tagName": "v0.4.3",
+      "publishedAt": "2026-08-15T04:37:14Z"
+    }
+  }
+}

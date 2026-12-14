@@ -1,0 +1,60 @@
+{
+  "id": "github-3cornsoups-shannon-os-baf703c6",
+  "name": "3CornSoups/Shannon-OS",
+  "description": "Plans, runs and monitors server maintenance tasks over SSH from natural-language requests.",
+  "category": "DevOps & SRE",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/devops--sre.md",
+    "line": 7
+  },
+  "links": {
+    "primary": "https://github.com/3CornSoups/Shannon-OS",
+    "repo": "https://github.com/3CornSoups/Shannon-OS",
+    "docs": "https://github.com/3CornSoups/Shannon-OS/blob/5da6933533350135d156a4ad356a310850a01354/README.md"
+  },
+  "repository": {
+    "databaseId": 1222159746,
+    "defaultBranch": "main",
+    "commit": "5da6933533350135d156a4ad356a310850a01354",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.321655+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E8%BF%90%E7%BB%B4+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "运维 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7,
+    "pushedAt": "2026-08-24T01:28:11Z",
+    "sampledAt": "2026-12-09T22:45:32.321655+00:00",
+    "release": null
+  }
+}

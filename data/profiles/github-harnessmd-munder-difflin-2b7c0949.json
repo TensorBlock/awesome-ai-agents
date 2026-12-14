@@ -1,0 +1,77 @@
+{
+  "id": "github-harnessmd-munder-difflin-2b7c0949",
+  "name": "HarnessMD/munder-difflin",
+  "description": "Displays a team of agents as a virtual office where a coordinator assigns work by role.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 145
+  },
+  "links": {
+    "primary": "https://github.com/HarnessMD/munder-difflin",
+    "repo": "https://github.com/HarnessMD/munder-difflin",
+    "docs": "https://github.com/HarnessMD/munder-difflin/blob/2108cc7d71778a271b466b8ba57615445a145263/README.md",
+    "homepage": "https://munderdiffl.in"
+  },
+  "repository": {
+    "databaseId": 1255237198,
+    "defaultBranch": "main",
+    "commit": "2108cc7d71778a271b466b8ba57615445a145263",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:44.113762+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L130",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L131",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "agent团队桌面应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10527,
+    "pushedAt": "2026-12-09T14:09:17Z",
+    "sampledAt": "2026-12-09T22:04:44.113762+00:00",
+    "release": {
+      "tagName": "v0.5.5",
+      "publishedAt": "2026-10-01T21:00:56Z"
+    }
+  }
+}

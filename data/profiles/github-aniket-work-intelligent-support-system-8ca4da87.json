@@ -1,0 +1,60 @@
+{
+  "id": "github-aniket-work-intelligent-support-system-8ca4da87",
+  "name": "aniket-work/intelligent-support-system",
+  "description": "AI-Powered Multi-Agent System for Automated Customer Support Ticket Resolution.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 12
+  },
+  "links": {
+    "primary": "https://github.com/aniket-work/intelligent-support-system",
+    "repo": "https://github.com/aniket-work/intelligent-support-system",
+    "docs": "https://github.com/aniket-work/intelligent-support-system/blob/86a880f6356571c34cdd4196186b0b49e1872410/README.md"
+  },
+  "repository": {
+    "databaseId": 1123970954,
+    "defaultBranch": "main",
+    "commit": "86a880f6356571c34cdd4196186b0b49e1872410",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:46.296530+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2025-12-28T03:43:01Z",
+    "sampledAt": "2026-12-09T22:45:46.296530+00:00",
+    "release": null
+  }
+}

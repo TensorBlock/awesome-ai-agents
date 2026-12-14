@@ -1,0 +1,64 @@
+{
+  "id": "github-agent-field-plandb-3a75d63b",
+  "name": "Agent-Field/plandb",
+  "description": "Tracks tasks and dependencies so coding agents can identify work that can run in parallel.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/Agent-Field/plandb",
+    "repo": "https://github.com/Agent-Field/plandb",
+    "docs": "https://github.com/Agent-Field/plandb/blob/ccc37155d4a15efec8007056525a3a2275993dea/README.md",
+    "homepage": "https://agentfield.ai/"
+  },
+  "repository": {
+    "databaseId": 1172590199,
+    "defaultBranch": "main",
+    "commit": "ccc37155d4a15efec8007056525a3a2275993dea",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.048159+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 117,
+    "pushedAt": "2026-09-24T16:56:18Z",
+    "sampledAt": "2026-12-09T22:45:36.048159+00:00",
+    "release": {
+      "tagName": "v0.2.1",
+      "publishedAt": "2026-05-05T19:45:12Z"
+    }
+  }
+}

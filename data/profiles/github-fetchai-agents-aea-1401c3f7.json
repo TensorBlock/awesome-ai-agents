@@ -1,0 +1,108 @@
+{
+  "id": "github-fetchai-agents-aea-1401c3f7",
+  "name": "fetchai/agents-aea",
+  "description": "A framework for autonomous economic agent (AEA) development.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 88
+  },
+  "links": {
+    "primary": "https://github.com/fetchai/agents-aea",
+    "repo": "https://github.com/fetchai/agents-aea",
+    "docs": "https://github.com/fetchai/agents-aea/blob/09a011de8aca9c7b913e704ef48c4426a6563238/README.md",
+    "homepage": "https://docs.fetch.ai/aea/"
+  },
+  "repository": {
+    "databaseId": 203558879,
+    "defaultBranch": "main",
+    "commit": "09a011de8aca9c7b913e704ef48c4426a6563238",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:33.965522+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "Primary README defines autonomous economic agents and an aea installation entry. The agent loop consumes agent-specific message handlers and schedules agent behaviours; the runner starts the Agent runtime. This is an actual autonomous-agent framework rather than a generic background worker.",
+    "evidenceLines": [
+      6,
+      34
+    ],
+    "reviewedAt": "2026-12-10T01:16:54.118298+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          34,
+          36,
+          37,
+          38,
+          48,
+          50
+        ],
+        "url": "https://github.com/fetchai/agents-aea/blob/09a011de8aca9c7b913e704ef48c4426a6563238/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "aea/agent_loop.py",
+        "blobSha": "febf08db2ca0783c284a3f75d3c2614979ae8886",
+        "lines": [
+          392,
+          393,
+          394,
+          405,
+          410,
+          411,
+          420,
+          421
+        ],
+        "url": "https://github.com/fetchai/agents-aea/blob/09a011de8aca9c7b913e704ef48c4426a6563238/aea/agent_loop.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "aea/runner.py",
+        "blobSha": "044c5e1a3d551718aa52f820e681da59cb42a18d",
+        "lines": [
+          76,
+          81
+        ],
+        "url": "https://github.com/fetchai/agents-aea/blob/09a011de8aca9c7b913e704ef48c4426a6563238/aea/runner.py"
+      }
+    ],
+    "verificationIndex": 2103
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 242,
+    "pushedAt": "2026-12-07T09:48:11Z",
+    "sampledAt": "2026-12-09T22:46:33.965522+00:00",
+    "release": {
+      "tagName": "v1.2.5",
+      "publishedAt": "2023-01-24T17:34:21Z"
+    }
+  }
+}

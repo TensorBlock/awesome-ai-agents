@@ -1,0 +1,65 @@
+{
+  "id": "github-xa11y-xa11y-a9fa81c5",
+  "name": "xa11y/xa11y",
+  "description": "Cross platform desktop accessibility library for driving native desktop apps on macOS, Windows, and Linux for end-to-end tests, computer-use agents, and assistive tools.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 291
+  },
+  "links": {
+    "primary": "https://github.com/xa11y/xa11y",
+    "repo": "https://github.com/xa11y/xa11y",
+    "docs": "https://github.com/xa11y/xa11y/blob/ee11d8ae18c4f89f009d268dc7f7824937d3466f/README.md",
+    "homepage": "https://xa11y.dev"
+  },
+  "repository": {
+    "databaseId": 1182064522,
+    "defaultBranch": "main",
+    "commit": "ee11d8ae18c4f89f009d268dc7f7824937d3466f",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:56.624857+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      10,
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 99,
+    "pushedAt": "2026-12-09T17:47:13Z",
+    "sampledAt": "2026-12-09T22:48:56.624857+00:00",
+    "release": {
+      "tagName": "v0.16.2",
+      "publishedAt": "2026-11-27T15:29:13Z"
+    }
+  }
+}

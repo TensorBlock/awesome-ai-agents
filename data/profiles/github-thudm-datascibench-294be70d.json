@@ -1,0 +1,61 @@
+{
+  "id": "github-thudm-datascibench-294be70d",
+  "name": "THUDM/DataSciBench",
+  "description": "DataSciBench: An LLM Agent Benchmark for Data Science (Findings of ACL 2026).",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 225
+  },
+  "links": {
+    "primary": "https://github.com/THUDM/DataSciBench",
+    "repo": "https://github.com/THUDM/DataSciBench",
+    "docs": "https://github.com/THUDM/DataSciBench/blob/84ef3d4d94d7362a5149cf14a73dc168fc4f2f33/README.md"
+  },
+  "repository": {
+    "databaseId": 935545951,
+    "defaultBranch": "main",
+    "commit": "84ef3d4d94d7362a5149cf14a73dc168fc4f2f33",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.232854+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L352",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 68,
+    "pushedAt": "2026-01-21T06:17:23Z",
+    "sampledAt": "2026-12-09T22:05:51.232854+00:00",
+    "release": null
+  }
+}

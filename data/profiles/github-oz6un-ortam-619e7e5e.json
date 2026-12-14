@@ -1,0 +1,61 @@
+{
+  "id": "github-oz6un-ortam-619e7e5e",
+  "name": "oz6un/ortam",
+  "description": "Bare-metal microVM Sandboxes for coding agents and people.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 77
+  },
+  "links": {
+    "primary": "https://github.com/oz6un/ortam",
+    "repo": "https://github.com/oz6un/ortam",
+    "docs": "https://github.com/oz6un/ortam/blob/fcae2687263724dad12b76df3f48432d3f885b1b/README.md"
+  },
+  "repository": {
+    "databaseId": 1490529919,
+    "defaultBranch": "main",
+    "commit": "fcae2687263724dad12b76df3f48432d3f885b1b",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:58.673920+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A0..4&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      103
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T22:39:38Z",
+    "sampledAt": "2026-12-09T22:47:58.673920+00:00",
+    "release": null
+  }
+}

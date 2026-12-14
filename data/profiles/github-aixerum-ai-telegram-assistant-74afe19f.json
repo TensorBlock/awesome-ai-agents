@@ -1,0 +1,60 @@
+{
+  "id": "github-aixerum-ai-telegram-assistant-74afe19f",
+  "name": "AIXerum/AI-Telegram-Assistant",
+  "description": "Telegram assistant for managing email, calendar events and to-do lists.",
+  "category": "Personal Assistants",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/personal-assistants.md",
+    "line": 7
+  },
+  "links": {
+    "primary": "https://github.com/AIXerum/AI-Telegram-Assistant",
+    "repo": "https://github.com/AIXerum/AI-Telegram-Assistant",
+    "docs": "https://github.com/AIXerum/AI-Telegram-Assistant/blob/58649bdada7e79309f195b12ea3064afd008d643/README.md"
+  },
+  "repository": {
+    "databaseId": 871041623,
+    "defaultBranch": "main",
+    "commit": "58649bdada7e79309f195b12ea3064afd008d643",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:42.404191+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22personal+assistant%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"personal assistant\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 50,
+    "pushedAt": "2024-10-17T07:36:56Z",
+    "sampledAt": "2026-12-09T22:45:42.404191+00:00",
+    "release": null
+  }
+}

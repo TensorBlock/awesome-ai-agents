@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-madiyarzm-traceback-12adcd82",
+  "links": {
+    "docs": "https://github.com/madiyarzm/TraceBack/blob/a76aa3576d1b36df138c53705621eb0797be10ff/README.md",
+    "homepage": "https://marketplace.visualstudio.com/items?itemName=madiyarzhunussov.traceback-ai"
+  },
+  "repository": {
+    "databaseId": 1248856737,
+    "defaultBranch": "main",
+    "commit": "a76aa3576d1b36df138c53705621eb0797be10ff",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:29.127212+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      7,
+      31,
+      100
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-12-01T21:55:49Z",
+    "sampledAt": "2026-12-09T22:47:29.127212+00:00",
+    "release": null
+  }
+}

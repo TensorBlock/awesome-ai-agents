@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-internscience-sageagent-1c1d0ae4",
+  "links": {
+    "docs": "https://github.com/InternScience/SageAgent/blob/fa8c3eedfa9751d3752ea6eb49220b303ac2397d/README.md",
+    "homepage": "https://internscience.github.io/SageAgent/"
+  },
+  "repository": {
+    "databaseId": 984654077,
+    "defaultBranch": "main",
+    "commit": "fa8c3eedfa9751d3752ea6eb49220b303ac2397d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:00.388796+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      2
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1474,
+    "pushedAt": "2026-07-29T07:46:45Z",
+    "sampledAt": "2026-12-09T22:47:00.388796+00:00",
+    "release": null
+  }
+}

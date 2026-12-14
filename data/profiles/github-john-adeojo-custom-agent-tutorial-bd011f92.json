@@ -1,0 +1,81 @@
+{
+  "id": "github-john-adeojo-custom-agent-tutorial-bd011f92",
+  "name": "john-adeojo/custom_agent_tutorial",
+  "description": "Experimental web-research Agent that plans searches, checks results, and iterates with feedback before answering.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 50
+  },
+  "links": {
+    "primary": "https://github.com/john-adeojo/custom_agent_tutorial",
+    "repo": "https://github.com/john-adeojo/custom_agent_tutorial",
+    "docs": "https://github.com/john-adeojo/custom_agent_tutorial/blob/0c2f735b5d6580133ee1c9ad17233a34a63a22d2/README.md"
+  },
+  "repository": {
+    "databaseId": 798834193,
+    "defaultBranch": "main",
+    "commit": "0c2f735b5d6580133ee1c9ad17233a34a63a22d2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:08.428117+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "tutoring"
+        ],
+        "url": "https://github.com/search?q=%22tutor%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"tutor\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:16.449158+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.262667+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Experimental web-research Agent that plans searches, checks results, and iterates with feedback before answering.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          31,
+          47
+        ],
+        "url": "https://github.com/john-adeojo/custom_agent_tutorial/blob/0c2f735b5d6580133ee1c9ad17233a34a63a22d2/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent.py",
+        "blobSha": "c9641fa3262e922bbdb4b8da315233e9ddc19ee5",
+        "lines": [
+          121,
+          140,
+          151
+        ],
+        "url": "https://github.com/john-adeojo/custom_agent_tutorial/blob/0c2f735b5d6580133ee1c9ad17233a34a63a22d2/agent.py"
+      }
+    ],
+    "verificationIndex": 551
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

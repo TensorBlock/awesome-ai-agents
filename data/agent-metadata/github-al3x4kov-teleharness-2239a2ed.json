@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-al3x4kov-teleharness-2239a2ed",
+  "links": {
+    "docs": "https://github.com/al3x4kov/teleharness/blob/168f7a4d59fce000ab35d0122c5f63f9da4e175c/README.md",
+    "homepage": "https://al3x4kov.github.io/teleharness/"
+  },
+  "repository": {
+    "databaseId": 1453195292,
+    "defaultBranch": "main",
+    "commit": "168f7a4d59fce000ab35d0122c5f63f9da4e175c",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:33.436927+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "自托管Web UI，管理多种编码CLI"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2026-12-09T01:26:55Z",
+    "sampledAt": "2026-12-09T22:04:33.436927+00:00",
+    "release": {
+      "tagName": "v2.26.1",
+      "publishedAt": "2026-12-09T01:27:14Z"
+    }
+  }
+}

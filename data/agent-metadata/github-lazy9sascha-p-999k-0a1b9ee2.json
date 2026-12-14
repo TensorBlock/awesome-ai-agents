@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-lazy9sascha-p-999k-0a1b9ee2",
+  "links": {
+    "docs": "https://github.com/lazy9sascha/p-999k/blob/85b6bb452deac662d8f4e5f384d2cfbd7127a32d/README.md",
+    "homepage": "https://lazy9sascha.github.io/p-999k/"
+  },
+  "repository": {
+    "databaseId": 1462856636,
+    "defaultBranch": "main",
+    "commit": "85b6bb452deac662d8f4e5f384d2cfbd7127a32d",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:12.660854+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent间消息队列与MCP/A2A桥接，属互操作基础设施",
+    "evidenceLines": [
+      3,
+      5,
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T08:53:55Z",
+    "sampledAt": "2026-12-09T22:05:12.660854+00:00",
+    "release": {
+      "tagName": "v0.3.14",
+      "publishedAt": "2026-12-09T08:55:57Z"
+    }
+  }
+}

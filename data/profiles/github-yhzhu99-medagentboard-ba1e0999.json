@@ -1,0 +1,62 @@
+{
+  "id": "github-yhzhu99-medagentboard-ba1e0999",
+  "name": "yhzhu99/MedAgentBoard",
+  "description": "NeurIPS 2025 MedAgentBoard: Benchmarking Multi-Agent Collaboration with Conventional Methods for Diverse Medical Tasks.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 257
+  },
+  "links": {
+    "primary": "https://github.com/yhzhu99/MedAgentBoard",
+    "repo": "https://github.com/yhzhu99/MedAgentBoard",
+    "docs": "https://github.com/yhzhu99/MedAgentBoard/blob/b09dcbb11cb2c908e23b83b8b71c566be41326c5/README.md",
+    "homepage": "https://medagentboard.netlify.app/"
+  },
+  "repository": {
+    "databaseId": 929865375,
+    "defaultBranch": "main",
+    "commit": "b09dcbb11cb2c908e23b83b8b71c566be41326c5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:01.237570+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1194",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 66,
+    "pushedAt": "2026-09-04T09:19:03Z",
+    "sampledAt": "2026-12-09T22:06:01.237570+00:00",
+    "release": null
+  }
+}

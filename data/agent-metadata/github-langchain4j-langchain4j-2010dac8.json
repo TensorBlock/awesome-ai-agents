@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-langchain4j-langchain4j-2010dac8",
+  "links": {
+    "docs": "https://github.com/langchain4j/langchain4j/blob/004dee5df020ce9b7a111780ec26f012d1d8d6fd/README.md",
+    "homepage": "https://docs.langchain4j.dev"
+  },
+  "repository": {
+    "databaseId": 656264456,
+    "defaultBranch": "main",
+    "commit": "004dee5df020ce9b7a111780ec26f012d1d8d6fd",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:12.271440+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L255",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 13498,
+    "pushedAt": "2026-12-09T22:01:26Z",
+    "sampledAt": "2026-12-09T22:05:12.271440+00:00",
+    "release": {
+      "tagName": "1.24.1",
+      "publishedAt": "2026-11-27T08:32:30Z"
+    }
+  }
+}

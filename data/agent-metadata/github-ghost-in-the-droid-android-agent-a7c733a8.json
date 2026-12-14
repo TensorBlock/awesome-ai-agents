@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ghost-in-the-droid-android-agent-a7c733a8",
+  "links": {
+    "docs": "https://github.com/ghost-in-the-droid/android-agent/blob/8974838fd74c06944583c9dcea66570bc4c5c161/README.md",
+    "homepage": "https://ghostinthedroid.com"
+  },
+  "repository": {
+    "databaseId": 1204406252,
+    "defaultBranch": "main",
+    "commit": "8974838fd74c06944583c9dcea66570bc4c5c161",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.698504+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L300",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 441,
+    "pushedAt": "2026-11-15T00:22:49Z",
+    "sampledAt": "2026-12-09T22:04:59.698504+00:00",
+    "release": {
+      "tagName": "v1.6.0",
+      "publishedAt": "2026-11-14T19:30:09Z"
+    }
+  }
+}

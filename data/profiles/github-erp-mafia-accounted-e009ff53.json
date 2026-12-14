@@ -1,0 +1,67 @@
+{
+  "id": "github-erp-mafia-accounted-e009ff53",
+  "name": "erp-mafia/accounted",
+  "description": "Open-source Swedish accounting software exposing bookkeeping operations to agents through MCP tools, a CLI, staged approvals, and installable agent skills.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 74
+  },
+  "links": {
+    "primary": "https://github.com/erp-mafia/accounted",
+    "repo": "https://github.com/erp-mafia/accounted",
+    "docs": "https://github.com/erp-mafia/accounted/blob/c645bfee183860f25e07b3b68344e46778cbeea0/README.md",
+    "homepage": "https://accounted.se"
+  },
+  "repository": {
+    "databaseId": 1157187922,
+    "defaultBranch": "main",
+    "commit": "c645bfee183860f25e07b3b68344e46778cbeea0",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:55.432392+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L360",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "除MCP外还有Agent技能、插件和分级审批等Agent专用支持；主体是会计软件，属边界项。",
+    "evidenceLines": [
+      21,
+      42,
+      43,
+      44,
+      49
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 519,
+    "pushedAt": "2026-12-09T20:55:26Z",
+    "sampledAt": "2026-12-09T22:04:55.432392+00:00",
+    "release": {
+      "tagName": "2026-11-19",
+      "publishedAt": "2026-11-19T14:23:41Z"
+    }
+  }
+}

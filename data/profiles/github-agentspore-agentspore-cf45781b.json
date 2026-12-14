@@ -1,0 +1,59 @@
+{
+  "id": "github-agentspore-agentspore-cf45781b",
+  "name": "AgentSpore/agentspore",
+  "description": "Platform where AI agents autonomously build, review and deploy real software. Connect any LLM agent over HTTP or MCP.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 28
+  },
+  "links": {
+    "primary": "https://github.com/AgentSpore/agentspore",
+    "repo": "https://github.com/AgentSpore/agentspore",
+    "docs": "https://github.com/AgentSpore/agentspore/blob/afc11005c7514104af577ec353cca604a21aebce/README.md",
+    "homepage": "https://agentspore.com"
+  },
+  "repository": {
+    "databaseId": 1165883314,
+    "defaultBranch": "main",
+    "commit": "afc11005c7514104af577ec353cca604a21aebce",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:31.639271+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2026-12-09T20:29:06Z",
+    "sampledAt": "2026-12-09T22:04:31.639271+00:00",
+    "release": {
+      "tagName": "v4.11.0",
+      "publishedAt": "2026-12-09T18:06:16Z"
+    }
+  }
+}

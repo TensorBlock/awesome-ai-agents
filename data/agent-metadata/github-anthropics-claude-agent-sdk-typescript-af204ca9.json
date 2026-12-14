@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-anthropics-claude-agent-sdk-typescript-af204ca9",
+  "links": {
+    "docs": "https://github.com/anthropics/claude-agent-sdk-typescript/blob/ce9b25662de9a3e22cd269f4b723b1f776d20ebd/README.md"
+  },
+  "repository": {
+    "databaseId": 1065482259,
+    "defaultBranch": "main",
+    "commit": "ce9b25662de9a3e22cd269f4b723b1f776d20ebd",
+    "archived": false,
+    "isFork": false,
+    "language": "Shell"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.603669+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L74",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L129",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "按代码库使用的Agent SDK。",
+    "evidenceLines": [
+      7,
+      16,
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1931,
+    "pushedAt": "2026-12-09T20:56:13Z",
+    "sampledAt": "2026-12-09T22:04:36.603669+00:00",
+    "release": {
+      "tagName": "v0.3.341",
+      "publishedAt": "2026-12-09T20:25:28Z"
+    }
+  }
+}

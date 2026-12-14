@@ -1,0 +1,59 @@
+{
+  "id": "github-yvgude-lean-ctx-c903204a",
+  "name": "yvgude/lean-ctx",
+  "description": "Context gateway that selects task-relevant context for AI tools, applies access controls, and records delivery evidence.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 178
+  },
+  "links": {
+    "primary": "https://github.com/yvgude/lean-ctx",
+    "repo": "https://github.com/yvgude/lean-ctx",
+    "docs": "https://github.com/yvgude/lean-ctx/blob/0c60f094dc3e0d165f1b088804ab7e4e7881f792/README.md",
+    "homepage": "https://leanctx.com"
+  },
+  "repository": {
+    "databaseId": 1189918673,
+    "defaultBranch": "main",
+    "commit": "0c60f094dc3e0d165f1b088804ab7e4e7881f792",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.145149+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L237",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3982,
+    "pushedAt": "2026-12-09T13:33:25Z",
+    "sampledAt": "2026-12-09T22:06:02.145149+00:00",
+    "release": {
+      "tagName": "v3.12.16",
+      "publishedAt": "2026-12-09T00:03:05Z"
+    }
+  }
+}

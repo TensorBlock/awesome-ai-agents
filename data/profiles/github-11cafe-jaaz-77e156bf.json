@@ -1,0 +1,59 @@
+{
+  "id": "github-11cafe-jaaz-77e156bf",
+  "name": "11cafe/jaaz",
+  "description": "The open-source multimodal creative assistant This is a substitute for Canva and Manus that prioritizes privacy and is usable locally.",
+  "category": "Content & Media",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/content--media.md",
+    "line": 7
+  },
+  "links": {
+    "primary": "https://github.com/11cafe/jaaz",
+    "repo": "https://github.com/11cafe/jaaz",
+    "docs": "https://github.com/11cafe/jaaz/blob/145dd85067be77e36d400637a595e19a7b07c77a/README.md",
+    "homepage": "https://jaaz.app"
+  },
+  "repository": {
+    "databaseId": 994252890,
+    "defaultBranch": "main",
+    "commit": "145dd85067be77e36d400637a595e19a7b07c77a",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:29.228255+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L486",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6771,
+    "pushedAt": "2026-03-02T03:46:42Z",
+    "sampledAt": "2026-12-09T22:04:29.228255+00:00",
+    "release": {
+      "tagName": "v1.0.30",
+      "publishedAt": "2025-08-09T13:58:14Z"
+    }
+  }
+}

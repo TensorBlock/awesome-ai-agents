@@ -1,0 +1,64 @@
+{
+  "id": "github-netmindai-open-narranexus-d25a8e3e",
+  "name": "NetMindAI-Open/NarraNexus",
+  "description": "A framework for building nexuses of agents -- where intelligence emerges from interaction, not isolation.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 214
+  },
+  "links": {
+    "primary": "https://github.com/NetMindAI-Open/NarraNexus",
+    "repo": "https://github.com/NetMindAI-Open/NarraNexus",
+    "docs": "https://github.com/NetMindAI-Open/NarraNexus/blob/5869502c9a405b3e762206ecd21ea16540d75794/README.md"
+  },
+  "repository": {
+    "databaseId": 1155885501,
+    "defaultBranch": "main",
+    "commit": "5869502c9a405b3e762206ecd21ea16540d75794",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:23.914971+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L57",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "带GUI的长期AI团队平台"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 90,
+    "pushedAt": "2026-11-30T06:07:03Z",
+    "sampledAt": "2026-12-09T22:05:23.914971+00:00",
+    "release": {
+      "tagName": "v1.21.11",
+      "publishedAt": "2026-10-28T14:59:32Z"
+    }
+  }
+}

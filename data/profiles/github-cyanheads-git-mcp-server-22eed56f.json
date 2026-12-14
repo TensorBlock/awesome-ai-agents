@@ -1,0 +1,64 @@
+{
+  "id": "github-cyanheads-git-mcp-server-22eed56f",
+  "name": "cyanheads/git-mcp-server",
+  "description": "Clone, commit, diff, branch, merge, rebase, cherry-pick, stash, tag, and manage worktrees in local git repos via MCP. STDIO or Streamable HTTP.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 58
+  },
+  "links": {
+    "primary": "https://github.com/cyanheads/git-mcp-server",
+    "repo": "https://github.com/cyanheads/git-mcp-server",
+    "docs": "https://github.com/cyanheads/git-mcp-server/blob/117b32b471cf429d241c0d998f4db42205d01be7/README.md",
+    "homepage": "https://www.npmjs.com/package/@cyanheads/git-mcp-server"
+  },
+  "repository": {
+    "databaseId": 904190702,
+    "defaultBranch": "main",
+    "commit": "117b32b471cf429d241c0d998f4db42205d01be7",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:14.286724+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 246,
+    "pushedAt": "2026-12-06T11:46:52Z",
+    "sampledAt": "2026-12-09T22:46:14.286724+00:00",
+    "release": {
+      "tagName": "v3.0.1",
+      "publishedAt": "2026-12-06T11:50:43Z"
+    }
+  }
+}

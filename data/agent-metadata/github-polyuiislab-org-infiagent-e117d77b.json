@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-polyuiislab-org-infiagent-e117d77b",
+  "links": {
+    "docs": "https://github.com/polyuiislab-org/infiAgent/blob/09f3fdd9b373106017bf5ba0f1f555d790fba260/README.md"
+  },
+  "repository": {
+    "databaseId": 1122204033,
+    "defaultBranch": "main",
+    "commit": "09f3fdd9b373106017bf5ba0f1f555d790fba260",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:02.681205+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      21,
+      25
+    ]
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1190,
+    "pushedAt": "2026-12-06T08:30:56Z",
+    "sampledAt": "2026-12-09T22:48:02.681205+00:00",
+    "release": {
+      "tagName": "V2.0.0",
+      "publishedAt": "2026-03-30T20:34:54Z"
+    }
+  }
+}

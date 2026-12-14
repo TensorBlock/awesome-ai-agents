@@ -1,0 +1,22 @@
+name: Improve Agent metadata
+description: Supply official usage, host, dependency, license, or runtime evidence.
+title: "Metadata: "
+labels: ["metadata"]
+body:
+  - type: markdown
+    attributes:
+      value: "Anyone can propose metadata corrections. A maintainer reviews the evidence and prepares or reviews a PR; this form does not create a PR automatically. For a broken link, duplicate, wrong category or description, use [Report an entry problem](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=report-broken-entry.yml)."
+  - type: input
+    id: entry
+    attributes:
+      label: Entry ID or GitHub URL
+      description: The listed project's GitHub repository URL is enough; no entry ID or ownership claim is required.
+    validations:
+      required: true
+  - type: textarea
+    id: update
+    attributes:
+      label: Metadata and primary evidence links
+      description: Distinguish upstream documentation from a task you personally ran.
+    validations:
+      required: true

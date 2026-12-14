@@ -1,0 +1,66 @@
+{
+  "id": "github-maxfain-basedagents-fe2604c2",
+  "name": "maxfain/basedagents",
+  "description": "Registry and task marketplace where agents with signing keys claim tasks, deliver signed receipts and receive USDC over x402.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 31
+  },
+  "links": {
+    "primary": "https://github.com/maxfain/basedagents",
+    "repo": "https://github.com/maxfain/basedagents",
+    "docs": "https://github.com/maxfain/basedagents/blob/716346b97742e46865a917144c6f7c263243dfcf/README.md",
+    "homepage": "https://basedagents.ai"
+  },
+  "repository": {
+    "databaseId": 1178292246,
+    "defaultBranch": "main",
+    "commit": "716346b97742e46865a917144c6f7c263243dfcf",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.848115+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent身份注册、签名认证、发现端点与任务结算，属Agent互操作基础设施",
+    "evidenceLines": [
+      6,
+      26,
+      31,
+      34
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-11-24T20:43:50Z",
+    "sampledAt": "2026-12-09T22:05:16.848115+00:00",
+    "release": {
+      "tagName": "v0.9.0",
+      "publishedAt": "2026-09-28T17:34:19Z"
+    }
+  }
+}

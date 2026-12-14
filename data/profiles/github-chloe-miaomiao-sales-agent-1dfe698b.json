@@ -1,0 +1,60 @@
+{
+  "id": "github-chloe-miaomiao-sales-agent-1dfe698b",
+  "name": "Chloe-MIAOmiao/Sales-Agent",
+  "description": "Reviews course sales conversations for compliance risks and drafts multilingual follow-up emails.",
+  "category": "Marketing & Sales",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/marketing--sales.md",
+    "line": 10
+  },
+  "links": {
+    "primary": "https://github.com/Chloe-MIAOmiao/Sales-Agent",
+    "repo": "https://github.com/Chloe-MIAOmiao/Sales-Agent",
+    "docs": "https://github.com/Chloe-MIAOmiao/Sales-Agent/blob/e0a2c5757f3bd685e7fb23fe4870792627b53aa0/README.md"
+  },
+  "repository": {
+    "databaseId": 1331881644,
+    "defaultBranch": "master",
+    "commit": "e0a2c5757f3bd685e7fb23fe4870792627b53aa0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:07.017797+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22sales%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"sales\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      1
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 55,
+    "pushedAt": "2026-08-29T03:13:50Z",
+    "sampledAt": "2026-12-09T22:46:07.017797+00:00",
+    "release": null
+  }
+}

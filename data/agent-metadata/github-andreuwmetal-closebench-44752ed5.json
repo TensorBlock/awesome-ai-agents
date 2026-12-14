@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-andreuwmetal-closebench-44752ed5",
+  "links": {
+    "docs": "https://github.com/AndreuwMetal/closebench/blob/67e2b351f7e6a79eaaaaf9e9d46afe0f3f37804e/README.md"
+  },
+  "repository": {
+    "databaseId": 1293817541,
+    "defaultBranch": "main",
+    "commit": "67e2b351f7e6a79eaaaaf9e9d46afe0f3f37804e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.186530+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-10-09T12:11:18Z",
+    "sampledAt": "2026-12-09T22:04:36.186530+00:00",
+    "release": null
+  }
+}

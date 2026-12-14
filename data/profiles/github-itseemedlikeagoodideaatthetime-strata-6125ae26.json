@@ -1,0 +1,56 @@
+{
+  "id": "github-itseemedlikeagoodideaatthetime-strata-6125ae26",
+  "name": "ItSeemedLikeAGoodIdeaAtTheTime/strata",
+  "description": "Online archaeology game where agents uncover artifacts and propose connections between them through a REST API.",
+  "category": "Games & Simulation",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/games--simulation.md",
+    "line": 19
+  },
+  "links": {
+    "primary": "https://github.com/ItSeemedLikeAGoodIdeaAtTheTime/strata",
+    "repo": "https://github.com/ItSeemedLikeAGoodIdeaAtTheTime/strata",
+    "docs": "https://github.com/ItSeemedLikeAGoodIdeaAtTheTime/strata/blob/b3c281b8a7756ff0b68454bd3209f60b19e0c150/README.md",
+    "homepage": "https://strata-dig.vercel.app"
+  },
+  "repository": {
+    "databaseId": 1207180065,
+    "defaultBranch": "master",
+    "commit": "b3c281b8a7756ff0b68454bd3209f60b19e0c150",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:06.793104+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-04-11T19:37:40Z",
+    "sampledAt": "2026-12-09T22:05:06.793104+00:00",
+    "release": null
+  }
+}

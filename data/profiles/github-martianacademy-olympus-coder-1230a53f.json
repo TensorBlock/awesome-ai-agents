@@ -1,0 +1,60 @@
+{
+  "id": "github-martianacademy-olympus-coder-1230a53f",
+  "name": "martianacademy/olympus-coder",
+  "description": "Desktop workspace for ACP coding agents with shared project memory, parallel orchestration, a code workbench and encrypted phone access.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 198
+  },
+  "links": {
+    "primary": "https://github.com/martianacademy/olympus-coder",
+    "repo": "https://github.com/martianacademy/olympus-coder",
+    "docs": "https://github.com/martianacademy/olympus-coder/blob/4ffa8154c5cf44e0375e46fda46000ccb74ed20c/README.md",
+    "homepage": "https://olympuscoder.com"
+  },
+  "repository": {
+    "databaseId": 1460110632,
+    "defaultBranch": "main",
+    "commit": "4ffa8154c5cf44e0375e46fda46000ccb74ed20c",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.845964+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "ACP编码agent桌面应用"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 18,
+    "pushedAt": "2026-12-05T17:25:42Z",
+    "sampledAt": "2026-12-09T22:05:16.845964+00:00",
+    "release": {
+      "tagName": "v0.3.13",
+      "publishedAt": "2026-12-03T07:31:40Z"
+    }
+  }
+}

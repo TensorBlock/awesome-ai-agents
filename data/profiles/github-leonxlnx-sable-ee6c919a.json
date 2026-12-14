@@ -1,0 +1,64 @@
+{
+  "id": "github-leonxlnx-sable-ee6c919a",
+  "name": "Leonxlnx/sable",
+  "description": "A desktop agentic development environment for Claude Code and Codex.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 185
+  },
+  "links": {
+    "primary": "https://github.com/Leonxlnx/sable",
+    "repo": "https://github.com/Leonxlnx/sable",
+    "docs": "https://github.com/Leonxlnx/sable/blob/05680e22b3bc8a94bc91e92f9d8eba6c646d97c3/README.md"
+  },
+  "repository": {
+    "databaseId": 1459243667,
+    "defaultBranch": "main",
+    "commit": "05680e22b3bc8a94bc91e92f9d8eba6c646d97c3",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:22.102428+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 63,
+    "pushedAt": "2026-12-09T20:09:31Z",
+    "sampledAt": "2026-12-09T22:47:22.102428+00:00",
+    "release": {
+      "tagName": "v0.3.21",
+      "publishedAt": "2026-12-09T20:09:31Z"
+    }
+  }
+}

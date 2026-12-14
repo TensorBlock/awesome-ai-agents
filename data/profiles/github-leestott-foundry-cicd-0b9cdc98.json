@@ -1,0 +1,111 @@
+{
+  "id": "github-leestott-foundry-cicd-0b9cdc98",
+  "name": "leestott/foundry-cicd",
+  "description": "Reference GitHub Actions and Azure DevOps pipelines for Microsoft Foundry agents, with build/config validation, unit and tool tests, evaluation quality gates, staged promotion, approvals and smoke tests.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 191
+  },
+  "links": {
+    "primary": "https://github.com/leestott/foundry-cicd",
+    "repo": "https://github.com/leestott/foundry-cicd",
+    "docs": "https://github.com/leestott/foundry-cicd/blob/f81cd3374307f40602e194ad91f9849a6de7be75/README.md"
+  },
+  "repository": {
+    "databaseId": 1246482134,
+    "defaultBranch": "main",
+    "commit": "f81cd3374307f40602e194ad91f9849a6de7be75",
+    "archived": false,
+    "isFork": false,
+    "language": null
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:21.474683+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "devops"
+        ],
+        "url": "https://github.com/search?q=agent+devops+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent devops in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:21.048430+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T01:46:35.158447+00:00",
+    "notes": "The repository is explicitly a focused reference-pipeline delivery. Its pinned Azure DevOps YAML defines substantive Agent-specific evaluation thresholds and Dev→Test→Production deployment stages; README explains the lifecycle and expected secret/variable setup. This is a reusable pipeline reference, not a self-contained sample Agent application. Classify this dedicated Agent delivery integration as infrastructure, rather than an SRE Agent application.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          1,
+          5,
+          7,
+          8,
+          9,
+          19,
+          21,
+          26,
+          28,
+          30,
+          31,
+          32,
+          34,
+          36,
+          40,
+          41,
+          43,
+          45,
+          47,
+          49,
+          50,
+          51,
+          59,
+          61
+        ],
+        "url": "https://github.com/leestott/foundry-cicd/blob/f81cd3374307f40602e194ad91f9849a6de7be75/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "azure-devops-pipeline.yml",
+        "blobSha": "67d2b21807f2f121d4f04c464ccbde906e1a6197",
+        "lines": [
+          29,
+          30,
+          34,
+          87,
+          90,
+          98,
+          118,
+          134,
+          188,
+          259
+        ],
+        "url": "https://github.com/leestott/foundry-cicd/blob/f81cd3374307f40602e194ad91f9849a6de7be75/azure-devops-pipeline.yml"
+      }
+    ],
+    "verificationIndex": 730,
+    "focusPath": "azure-devops-pipeline.yml"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

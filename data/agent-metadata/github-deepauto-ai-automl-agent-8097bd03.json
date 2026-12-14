@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-deepauto-ai-automl-agent-8097bd03",
+  "links": {
+    "docs": "https://github.com/DeepAuto-AI/automl-agent/blob/9e0d842959a09d96c00768c14d73bd9df6d39023/README.md",
+    "homepage": "https://deepauto-ai.github.io/automl-agent/"
+  },
+  "repository": {
+    "databaseId": 979895947,
+    "defaultBranch": "main",
+    "commit": "9e0d842959a09d96c00768c14d73bd9df6d39023",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:19.110599+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      58
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 180,
+    "pushedAt": "2025-07-11T19:39:49Z",
+    "sampledAt": "2026-12-09T22:46:19.110599+00:00",
+    "release": null
+  }
+}

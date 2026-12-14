@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-thomasoclegg-gmail-to-agent-d5d0cc9c",
+  "links": {
+    "docs": "https://github.com/thomasoclegg/gmail-to-agent/blob/76a917327df2d061337743600ee6dadde07dc994/README.md",
+    "homepage": "https://openinaiagent.com/"
+  },
+  "repository": {
+    "databaseId": 1446908662,
+    "defaultBranch": "main",
+    "commit": "76a917327df2d061337743600ee6dadde07dc994",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.232017+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T20:28:55Z",
+    "sampledAt": "2026-12-09T22:05:51.232017+00:00",
+    "release": {
+      "tagName": "v1.7.6",
+      "publishedAt": "2026-12-09T20:02:43Z"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-thenamek-kith-bcfc0cb4",
+  "links": {
+    "docs": "https://github.com/theNamek/kith/blob/b658d22c0d749d6b016eb1bc64f605b056ddb4d7/README.md"
+  },
+  "repository": {
+    "databaseId": 1321982056,
+    "defaultBranch": "main",
+    "commit": "b658d22c0d749d6b016eb1bc64f605b056ddb4d7",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:50.571744+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-10-01T04:58:37Z",
+    "sampledAt": "2026-12-09T22:05:50.571744+00:00",
+    "release": null
+  }
+}

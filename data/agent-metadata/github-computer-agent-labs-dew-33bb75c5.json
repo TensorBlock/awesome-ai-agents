@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-computer-agent-labs-dew-33bb75c5",
+  "links": {
+    "docs": "https://github.com/computer-agent-labs/dew/blob/915a519c6e5fcc59521326e5d318c3185fdcd757/README.md",
+    "homepage": "https://dewbrowser.com"
+  },
+  "repository": {
+    "databaseId": 1487595322,
+    "defaultBranch": "main",
+    "commit": "915a519c6e5fcc59521326e5d318c3185fdcd757",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:11.394713+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      28
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MPL-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 132,
+    "pushedAt": "2026-12-09T22:32:45Z",
+    "sampledAt": "2026-12-09T22:46:11.394713+00:00",
+    "release": null
+  }
+}

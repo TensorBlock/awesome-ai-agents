@@ -1,0 +1,64 @@
+{
+  "id": "github-googlecloudplatform-knowledge-compiler-6ca65f40",
+  "name": "GoogleCloudPlatform/knowledge-compiler",
+  "description": "Compiles slide decks, PDFs, Office documents, and sessions into a local OKF Markdown library with a WebGL graph viewer.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 75
+  },
+  "links": {
+    "primary": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+    "repo": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+    "docs": "https://github.com/GoogleCloudPlatform/knowledge-compiler/blob/b29e4775760a763f821847ef0688bef97f32ab0d/README.md",
+    "homepage": "https://googlecloudplatform.github.io/knowledge-compiler/"
+  },
+  "repository": {
+    "databaseId": 1445864628,
+    "defaultBranch": "main",
+    "commit": "b29e4775760a763f821847ef0688bef97f32ab0d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:46.113677+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 239,
+    "pushedAt": "2026-12-09T18:28:38Z",
+    "sampledAt": "2026-12-09T22:46:46.113677+00:00",
+    "release": {
+      "tagName": "v1.4.2",
+      "publishedAt": "2026-12-09T18:28:39Z"
+    }
+  }
+}

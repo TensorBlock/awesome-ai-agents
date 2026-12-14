@@ -1,0 +1,56 @@
+name: Add Agent
+description: Suggest a GitHub Agent project for the TensorBlock directory.
+title: "Add Agent: "
+labels: ["agent-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: "Standalone skills, plugins, roles and starter templates are out of scope. The bot prepares a draft PR; a maintainer reviews and merges it. If validation fails, edit this issue to retry. Once a PR exists, request corrections on that PR."
+  - type: input
+    id: repository
+    attributes:
+      label: GitHub repository
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What can the Agent do?
+      description: Use one plain-text sentence in English (up to 360 characters) without links, mentions, HTML or code markup. Describe the task or agent-specific capability.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: ["Coding & Software Development", "Code Review & Testing Agents", "DevOps & SRE", "Security Agents", "Browser & Web Agents", "Desktop & Mobile Agents", "Research & Deep Research", "Data Analysis & Analytics", "Science & ML Research", "Finance & Trading", "Content & Media", "Marketing & Sales", "Customer Support", "Personal Assistants", "Workflow Automation", "Voice & Realtime Agents", "Games & Simulation", "Robotics & Embodied Agents", "Healthcare & Life Sciences", "Education & Learning", "Legal & Compliance", "General-Purpose Agents", "Frameworks & SDKs", "Multi-Agent Orchestration", "Platforms & Builders", "Memory & Context", "Sandboxes & Execution", "Agent Tools & Integrations", "Evaluation & Benchmarks", "Observability", "Guardrails & Safety", "Protocols & Interoperability"]
+    validations:
+      required: true
+  - type: input
+    id: quickstart
+    attributes:
+      label: Official quickstart or usage documentation
+      description: One HTTP or HTTPS URL, without spaces or embedded credentials. A maintainer will verify it.
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Required host, if applicable
+      description: One line, at most 160 characters, without backticks, mentions or issue references. Leave blank if not applicable or unknown.
+      placeholder: The platform or runtime the project requires
+  - type: textarea
+    id: relationship
+    attributes:
+      label: Your relationship to the project
+      description: Self-submissions are welcome; disclose any affiliation.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched the directory for this repository and its previous names.
+          required: true

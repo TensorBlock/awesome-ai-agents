@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-xfey-mcp-zero-94b24841",
+  "links": {
+    "docs": "https://github.com/xfey/MCP-Zero/blob/fd666c44c9290a671949b974444c30f4ab161622/README.md"
+  },
+  "repository": {
+    "databaseId": 994272836,
+    "defaultBranch": "master",
+    "commit": "fd666c44c9290a671949b974444c30f4ab161622",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:58.118833+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L188",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent主动发现工具的研究实现，附工具数据集",
+    "evidenceLines": [
+      1,
+      21,
+      30,
+      53
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 517,
+    "pushedAt": "2025-07-02T11:54:21Z",
+    "sampledAt": "2026-12-09T22:05:58.118833+00:00",
+    "release": null
+  }
+}

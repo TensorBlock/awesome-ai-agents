@@ -1,0 +1,66 @@
+{
+  "id": "github-aixlehq-flow-430175ad",
+  "name": "AixleHQ/flow",
+  "description": "Aixle Flow — orchestrate coding agents through durable, inspectable workflows.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 35
+  },
+  "links": {
+    "primary": "https://github.com/AixleHQ/flow",
+    "repo": "https://github.com/AixleHQ/flow",
+    "docs": "https://github.com/AixleHQ/flow/blob/b72eeffd70184eb27b39685cf74795f803059f1c/README.md",
+    "homepage": "https://flow.aixle.com"
+  },
+  "repository": {
+    "databaseId": 1324398819,
+    "defaultBranch": "develop",
+    "commit": "b72eeffd70184eb27b39685cf74795f803059f1c",
+    "archived": false,
+    "isFork": false,
+    "language": "Ruby"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:32.971391+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "团队级编码agent控制面(看板/审计/成本)"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 47,
+    "pushedAt": "2026-12-09T21:59:50Z",
+    "sampledAt": "2026-12-09T22:04:32.971391+00:00",
+    "release": {
+      "tagName": "v1.28.0",
+      "publishedAt": "2026-12-09T15:30:00Z"
+    }
+  }
+}

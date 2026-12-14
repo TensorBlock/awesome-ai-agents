@@ -1,0 +1,56 @@
+{
+  "id": "github-shyringo-revo-a4685dd6",
+  "name": "shyringo/revo",
+  "description": "Experimental terminal agent that maintains one continuous session across parallel coding tasks.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 36
+  },
+  "links": {
+    "primary": "https://github.com/shyringo/revo",
+    "repo": "https://github.com/shyringo/revo",
+    "docs": "https://github.com/shyringo/revo/blob/1961f815e72243e9b5c7ac7f0c3eedc815cd7466/README.md",
+    "homepage": "https://github.com/deepseek-ai/dsh-superagent-prototype"
+  },
+  "repository": {
+    "databaseId": 1364713728,
+    "defaultBranch": "main",
+    "commit": "1961f815e72243e9b5c7ac7f0c3eedc815cd7466",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.644473+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-11-30T06:47:55Z",
+    "sampledAt": "2026-12-09T22:05:43.644473+00:00",
+    "release": null
+  }
+}

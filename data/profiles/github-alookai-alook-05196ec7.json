@@ -1,0 +1,76 @@
+{
+  "id": "github-alookai-alook-05196ec7",
+  "name": "alookai/alook",
+  "description": "Multi-Agent Collaboration for Team and Friends.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 40
+  },
+  "links": {
+    "primary": "https://github.com/alookai/alook",
+    "repo": "https://github.com/alookai/alook",
+    "docs": "https://github.com/alookai/alook/blob/a382990e22b264d158c009791cce921d48ce8db8/README.md",
+    "homepage": "https://alook.ai"
+  },
+  "repository": {
+    "databaseId": 1200600054,
+    "defaultBranch": "main",
+    "commit": "a382990e22b264d158c009791cce921d48ce8db8",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:33.493799+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L190",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L38",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "人与agent共享房间的协作应用"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1581,
+    "pushedAt": "2026-12-09T21:01:01Z",
+    "sampledAt": "2026-12-09T22:04:33.493799+00:00",
+    "release": {
+      "tagName": "v0.1.89",
+      "publishedAt": "2026-12-09T17:00:37Z"
+    }
+  }
+}

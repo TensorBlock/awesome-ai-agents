@@ -1,0 +1,96 @@
+{
+  "id": "github-kaymen99-sales-outreach-automation-langgraph-26c77381",
+  "name": "kaymen99/sales-outreach-automation-langgraph",
+  "description": "Automate lead research, qualification, and outreach with AI agents and Langgraph, creating personalized messaging and connecting with your CRMs (HubSpot, Airtable, Google Sheets).",
+  "category": "Marketing & Sales",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/marketing--sales.md",
+    "line": 35
+  },
+  "links": {
+    "primary": "https://github.com/kaymen99/sales-outreach-automation-langgraph",
+    "repo": "https://github.com/kaymen99/sales-outreach-automation-langgraph",
+    "docs": "https://github.com/kaymen99/sales-outreach-automation-langgraph/blob/2e2761ccc16c26fe20adf101b4ec702cd0876b15/README.md"
+  },
+  "repository": {
+    "databaseId": 836899473,
+    "defaultBranch": "main",
+    "commit": "2e2761ccc16c26fe20adf101b4ec702cd0876b15",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:12.025281+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "sales"
+        ],
+        "url": "https://github.com/search?q=%22sales%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"sales\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:46.907181+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.292565+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Automate lead research, qualification, and outreach with AI agents and Langgraph, creating personalized messaging and connecting with your CRMs (HubSpot, Airtable, Google Sheets).",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          7
+        ],
+        "url": "https://github.com/kaymen99/sales-outreach-automation-langgraph/blob/2e2761ccc16c26fe20adf101b4ec702cd0876b15/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          95
+        ],
+        "url": "https://github.com/kaymen99/sales-outreach-automation-langgraph/blob/2e2761ccc16c26fe20adf101b4ec702cd0876b15/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "requirements.txt",
+        "blobSha": "40ceb2fecb836fa2dc0aad944c9bff26ae77276f",
+        "lines": [
+          1
+        ],
+        "url": "https://github.com/kaymen99/sales-outreach-automation-langgraph/blob/2e2761ccc16c26fe20adf101b4ec702cd0876b15/requirements.txt"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "main.py",
+        "blobSha": "4e04f4a9f4b0dc9ea6883904c3b1dd657d3625e6",
+        "lines": [
+          34,
+          35
+        ],
+        "url": "https://github.com/kaymen99/sales-outreach-automation-langgraph/blob/2e2761ccc16c26fe20adf101b4ec702cd0876b15/main.py"
+      }
+    ],
+    "verificationIndex": 618
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

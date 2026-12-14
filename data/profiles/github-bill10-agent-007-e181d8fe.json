@@ -1,0 +1,59 @@
+{
+  "id": "github-bill10-agent-007-e181d8fe",
+  "name": "bill10/agent-007",
+  "description": "Operations layer where Claude Code and Codex workers take board jobs and a manager agent reviews and merges.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 66
+  },
+  "links": {
+    "primary": "https://github.com/bill10/agent-007",
+    "repo": "https://github.com/bill10/agent-007",
+    "docs": "https://github.com/bill10/agent-007/blob/6c82a9b6118064e5fcf6d6ab24c8f011048c6b12/README.md"
+  },
+  "repository": {
+    "databaseId": 1196864144,
+    "defaultBranch": "main",
+    "commit": "6c82a9b6118064e5fcf6d6ab24c8f011048c6b12",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:40.729417+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent运营层(看板+管理agent)"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-12-09T19:35:48Z",
+    "sampledAt": "2026-12-09T22:04:40.729417+00:00",
+    "release": {
+      "tagName": "v0.93.5.0",
+      "publishedAt": "2026-12-09T19:35:49Z"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-musistudio-claude-code-router-6a0cb73a",
+  "links": {
+    "docs": "https://github.com/musistudio/claude-code-router/blob/6b6ca0cbc47398fb95d55cf01cc5734d45da1130/README.md",
+    "homepage": "https://ccrdesk.top/"
+  },
+  "repository": {
+    "databaseId": 938468965,
+    "defaultBranch": "main",
+    "commit": "6b6ca0cbc47398fb95d55cf01cc5734d45da1130",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:23.020170+00:00",
+    "sources": [
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L144",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 38552,
+    "pushedAt": "2026-11-21T10:16:35Z",
+    "sampledAt": "2026-12-09T22:05:23.020170+00:00",
+    "release": {
+      "tagName": "v3.1.6",
+      "publishedAt": "2026-11-21T10:04:59Z"
+    }
+  }
+}

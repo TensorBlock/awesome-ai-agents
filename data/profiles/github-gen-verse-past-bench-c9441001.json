@@ -1,0 +1,61 @@
+{
+  "id": "github-gen-verse-past-bench-c9441001",
+  "name": "Gen-Verse/PAST-Bench",
+  "description": "PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 77
+  },
+  "links": {
+    "primary": "https://github.com/Gen-Verse/PAST-Bench",
+    "repo": "https://github.com/Gen-Verse/PAST-Bench",
+    "docs": "https://github.com/Gen-Verse/PAST-Bench/blob/f8223517ae7491e776b69793d9f11e9d074ab42e/README.md",
+    "homepage": "https://arxiv.org/abs/2608.04003"
+  },
+  "repository": {
+    "databaseId": 1319797823,
+    "defaultBranch": "main",
+    "commit": "f8223517ae7491e776b69793d9f11e9d074ab42e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.385918+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 40,
+    "pushedAt": "2026-08-05T01:16:45Z",
+    "sampledAt": "2026-12-09T22:46:41.385918+00:00",
+    "release": null
+  }
+}

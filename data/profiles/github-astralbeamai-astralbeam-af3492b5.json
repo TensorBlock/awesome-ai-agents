@@ -1,0 +1,59 @@
+{
+  "id": "github-astralbeamai-astralbeam-af3492b5",
+  "name": "AstralBeamAI/astralbeam",
+  "description": "Add an agent to your app in minutes.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 36
+  },
+  "links": {
+    "primary": "https://github.com/AstralBeamAI/astralbeam",
+    "repo": "https://github.com/AstralBeamAI/astralbeam",
+    "docs": "https://github.com/AstralBeamAI/astralbeam/blob/849c2854bf8b1903ae537c190e13bfbbf5c08f72/README.md",
+    "homepage": "https://astralbeam.ai"
+  },
+  "repository": {
+    "databaseId": 1297622897,
+    "defaultBranch": "main",
+    "commit": "849c2854bf8b1903ae537c190e13bfbbf5c08f72",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.752042+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 33,
+    "pushedAt": "2026-12-04T13:43:49Z",
+    "sampledAt": "2026-12-09T22:04:36.752042+00:00",
+    "release": {
+      "tagName": "v0.31.0",
+      "publishedAt": "2026-12-04T04:47:28Z"
+    }
+  }
+}

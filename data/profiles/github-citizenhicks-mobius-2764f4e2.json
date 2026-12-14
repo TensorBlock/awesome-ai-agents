@@ -1,0 +1,64 @@
+{
+  "id": "github-citizenhicks-mobius-2764f4e2",
+  "name": "citizenhicks/mobius",
+  "description": "möbius is a small, frontend-neutral Rust framework for embedded agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 58
+  },
+  "links": {
+    "primary": "https://github.com/citizenhicks/mobius",
+    "repo": "https://github.com/citizenhicks/mobius",
+    "docs": "https://github.com/citizenhicks/mobius/blob/2b734944801a179644fcbde340326eb77168fa21/README.md",
+    "homepage": "https://mobius.thinkingsand.dev"
+  },
+  "repository": {
+    "databaseId": 1310992934,
+    "defaultBranch": "main",
+    "commit": "2b734944801a179644fcbde340326eb77168fa21",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:09.114181+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 704,
+    "pushedAt": "2026-12-07T23:23:29Z",
+    "sampledAt": "2026-12-09T22:46:09.114181+00:00",
+    "release": {
+      "tagName": "mobius-cli-v0.17.24",
+      "publishedAt": "2026-12-03T00:33:28Z"
+    }
+  }
+}

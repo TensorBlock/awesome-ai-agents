@@ -1,0 +1,90 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-josephsenior-multi-agent-customer-support-f88d1c03",
+  "links": {
+    "docs": "https://github.com/josephsenior/multi-agent-customer-support/blob/dc647f2b7e617dabf7ad15b14fb30fb08d621585/README.md"
+  },
+  "repository": {
+    "databaseId": 1110108337,
+    "defaultBranch": "main",
+    "commit": "dc647f2b7e617dabf7ad15b14fb30fb08d621585",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:08.258168+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "customer-support"
+        ],
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:50.680179+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.293436+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Customer-support reference application using CrewAI specialists for inquiries and escalations.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          8
+        ],
+        "url": "https://github.com/josephsenior/multi-agent-customer-support/blob/dc647f2b7e617dabf7ad15b14fb30fb08d621585/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "pyproject.toml",
+        "blobSha": "da9f80676af0d5122a3bbc76a0b153144b974caf",
+        "lines": [
+          4,
+          9
+        ],
+        "url": "https://github.com/josephsenior/multi-agent-customer-support/blob/dc647f2b7e617dabf7ad15b14fb30fb08d621585/pyproject.toml"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/agents/crew_manager.py",
+        "blobSha": "024a3a87249f4094b11e831dc3ef94d1a7c0152e",
+        "lines": [
+          53,
+          63
+        ],
+        "url": "https://github.com/josephsenior/multi-agent-customer-support/blob/dc647f2b7e617dabf7ad15b14fb30fb08d621585/backend/agents/crew_manager.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/agents/escalation_agent.py",
+        "blobSha": "df1b0a5f22019d5a5db9087b1c0cc7453d0f5819",
+        "lines": [
+          32,
+          5
+        ],
+        "url": "https://github.com/josephsenior/multi-agent-customer-support/blob/dc647f2b7e617dabf7ad15b14fb30fb08d621585/backend/agents/escalation_agent.py"
+      }
+    ],
+    "verificationIndex": 567
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

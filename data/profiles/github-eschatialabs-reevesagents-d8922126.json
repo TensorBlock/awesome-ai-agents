@@ -1,0 +1,65 @@
+{
+  "id": "github-eschatialabs-reevesagents-d8922126",
+  "name": "EschatiaLabs/reevesagents",
+  "description": "Run Claude Code, Codex, Kimi, OpenCode, Hermes and 20 other coding agents side by side, from the CLI, TUI, Web UI or MCP.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 119
+  },
+  "links": {
+    "primary": "https://github.com/EschatiaLabs/reevesagents",
+    "repo": "https://github.com/EschatiaLabs/reevesagents",
+    "docs": "https://github.com/EschatiaLabs/reevesagents/blob/4b8ff09afd354d120696845d6fc03b76743ca901/README.md",
+    "homepage": "https://reevesagents.mertkayacs.com"
+  },
+  "repository": {
+    "databaseId": 1228762075,
+    "defaultBranch": "master",
+    "commit": "4b8ff09afd354d120696845d6fc03b76743ca901",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:17.435747+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L165",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "多编码CLI的tmux工作区(TUI/Web/CLI)"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 117,
+    "pushedAt": "2026-12-09T21:17:41Z",
+    "sampledAt": "2026-12-09T22:05:17.435747+00:00",
+    "release": {
+      "tagName": "v2.8.0",
+      "publishedAt": "2026-12-07T08:42:29Z"
+    }
+  }
+}

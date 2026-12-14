@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ethanhq-cc-fleet-d4c1cd60",
+  "links": {
+    "docs": "https://github.com/ethanhq/cc-fleet/blob/29262a67d0537416e9395500dc302c094540af60/README.md"
+  },
+  "repository": {
+    "databaseId": 1254133915,
+    "defaultBranch": "main",
+    "commit": "29262a67d0537416e9395500dc302c094540af60",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:32.186541+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22subagents%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"subagents\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      17
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 204,
+    "pushedAt": "2026-10-24T04:27:16Z",
+    "sampledAt": "2026-12-09T22:46:32.186541+00:00",
+    "release": {
+      "tagName": "v0.4.5",
+      "publishedAt": "2026-10-23T11:45:44Z"
+    }
+  }
+}

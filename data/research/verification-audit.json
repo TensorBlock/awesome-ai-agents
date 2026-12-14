@@ -1,0 +1,47 @@
+{
+  "baselineListed": 3778,
+  "baselineSha256": "ed11a3e2c29d285eb85ac684234126f7a8a266f41cfac6a2bbaefc75235760c1",
+  "target": 3345,
+  "reviewed": 241,
+  "unreviewed": 3104,
+  "complete": false,
+  "catalogCount": 3880,
+  "added": 103,
+  "removed": 1,
+  "retained": 62,
+  "held": 3,
+  "excluded": 73,
+  "categoryChanges": 5,
+  "descriptionChanges": 25,
+  "transitions": [
+    {
+      "from": "held",
+      "to": "exclude",
+      "count": 72
+    },
+    {
+      "from": "held",
+      "to": "hold",
+      "count": 3
+    },
+    {
+      "from": "held",
+      "to": "include",
+      "count": 103
+    },
+    {
+      "from": "included",
+      "to": "exclude",
+      "count": 1
+    },
+    {
+      "from": "included",
+      "to": "include",
+      "count": 62
+    }
+  ],
+  "nonTargetBaselinePreserved": 2520,
+  "idempotent": true,
+  "runtimeTests": 0,
+  "evidenceScope": "Pinned primary documents and implementation/definition excerpts; packaged redactions disclosed; no execution or full safety audit"
+}

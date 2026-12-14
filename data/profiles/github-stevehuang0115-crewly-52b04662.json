@@ -1,0 +1,61 @@
+{
+  "id": "github-stevehuang0115-crewly-52b04662",
+  "name": "stevehuang0115/crewly",
+  "description": "Build a team of Claude Code / Codex-CLI / Gemini-CLI for your work.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 274
+  },
+  "links": {
+    "primary": "https://github.com/stevehuang0115/crewly",
+    "repo": "https://github.com/stevehuang0115/crewly",
+    "docs": "https://github.com/stevehuang0115/crewly/blob/57a2b8c20e1f5e8398d615e71e40b5f89f2a4113/README.md"
+  },
+  "repository": {
+    "databaseId": 1051934392,
+    "defaultBranch": "main",
+    "commit": "57a2b8c20e1f5e8398d615e71e40b5f89f2a4113",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.496571+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L167",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "带Web仪表盘的编码agent团队平台"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 95,
+    "pushedAt": "2026-12-09T17:30:17Z",
+    "sampledAt": "2026-12-09T22:05:47.496571+00:00",
+    "release": null
+  }
+}

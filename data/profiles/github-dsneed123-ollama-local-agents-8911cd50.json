@@ -1,0 +1,60 @@
+{
+  "id": "github-dsneed123-ollama-local-agents-8911cd50",
+  "name": "dsneed123/ollama-local-agents",
+  "description": "Terminal toolkit running research, web, planning, coding and review agents locally through Ollama without API keys.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/dsneed123/ollama-local-agents",
+    "repo": "https://github.com/dsneed123/ollama-local-agents",
+    "docs": "https://github.com/dsneed123/ollama-local-agents/blob/2a77d48efeeb0542910e7560fb2cfddcd0c4ce8b/README.md"
+  },
+  "repository": {
+    "databaseId": 1358486860,
+    "defaultBranch": "main",
+    "commit": "2a77d48efeeb0542910e7560fb2cfddcd0c4ce8b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:25.855735+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 42,
+    "pushedAt": "2026-09-05T20:35:10Z",
+    "sampledAt": "2026-12-09T22:46:25.855735+00:00",
+    "release": null
+  }
+}

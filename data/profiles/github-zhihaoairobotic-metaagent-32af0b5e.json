@@ -1,0 +1,61 @@
+{
+  "id": "github-zhihaoairobotic-metaagent-32af0b5e",
+  "name": "ZhihaoAIRobotic/MetaAgent",
+  "description": ":robot: The next generation of Multi-Modal Multi-Agent platform. :space_invader: :unicorn: :crystal_ball:.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 312
+  },
+  "links": {
+    "primary": "https://github.com/ZhihaoAIRobotic/MetaAgent",
+    "repo": "https://github.com/ZhihaoAIRobotic/MetaAgent",
+    "docs": "https://github.com/ZhihaoAIRobotic/MetaAgent/blob/483865368f28e10032f8d8c55b3540638db73239/README.md"
+  },
+  "repository": {
+    "databaseId": 657912595,
+    "defaultBranch": "main",
+    "commit": "483865368f28e10032f8d8c55b3540638db73239",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:49:04.197698+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      11,
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 112,
+    "pushedAt": "2026-06-17T07:49:39Z",
+    "sampledAt": "2026-12-09T22:49:04.197698+00:00",
+    "release": null
+  }
+}

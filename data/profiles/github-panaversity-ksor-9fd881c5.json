@@ -1,0 +1,65 @@
+{
+  "id": "github-panaversity-ksor-9fd881c5",
+  "name": "panaversity/ksor",
+  "description": "Shared knowledge store for people and agents with controls over how records are maintained.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 203
+  },
+  "links": {
+    "primary": "https://github.com/panaversity/ksor",
+    "repo": "https://github.com/panaversity/ksor",
+    "docs": "https://github.com/panaversity/ksor/blob/b50f28926fae942d891f77c59fff42086312191e/README.md",
+    "homepage": "https://ksor.panaversity.org/"
+  },
+  "repository": {
+    "databaseId": 1336774403,
+    "defaultBranch": "main",
+    "commit": "b50f28926fae942d891f77c59fff42086312191e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:58.676383+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      9,
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 236,
+    "pushedAt": "2026-10-01T13:18:53Z",
+    "sampledAt": "2026-12-09T22:47:58.676383+00:00",
+    "release": {
+      "tagName": "@panaversity/ksor@0.0.61",
+      "publishedAt": "2026-10-01T13:18:54Z"
+    }
+  }
+}

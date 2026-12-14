@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-rlinf-rlinf-8572e7b8",
+  "links": {
+    "docs": "https://github.com/RLinf/RLinf/blob/e33a868ebc811bc36a9505f7ef1f03d1ec3c2ff3/README.md"
+  },
+  "repository": {
+    "databaseId": 1037741738,
+    "defaultBranch": "main",
+    "commit": "e33a868ebc811bc36a9505f7ef1f03d1ec3c2ff3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:11.699993+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      26,
+      29,
+      169
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5809,
+    "pushedAt": "2026-12-09T13:33:54Z",
+    "sampledAt": "2026-12-09T22:48:11.699993+00:00",
+    "release": {
+      "tagName": "v0.4",
+      "publishedAt": "2026-10-20T10:46:17Z"
+    }
+  }
+}

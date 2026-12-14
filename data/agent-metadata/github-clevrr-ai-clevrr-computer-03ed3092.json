@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-clevrr-ai-clevrr-computer-03ed3092",
+  "links": {
+    "docs": "https://github.com/Clevrr-AI/Clevrr-Computer/blob/62925bc377e5b6c016c69a76dffc39de903e38a2/README.md"
+  },
+  "repository": {
+    "databaseId": 877763090,
+    "defaultBranch": "main",
+    "commit": "62925bc377e5b6c016c69a76dffc39de903e38a2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:08.184672+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 318,
+    "pushedAt": "2024-10-30T11:43:18Z",
+    "sampledAt": "2026-12-09T22:46:08.184672+00:00",
+    "release": null
+  }
+}

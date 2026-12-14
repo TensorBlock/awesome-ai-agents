@@ -1,0 +1,107 @@
+{
+  "id": "github-fireredteam-firered-openstoryline-80cc97ee",
+  "name": "FireRedTeam/FireRed-OpenStoryline",
+  "description": "Video-editing Agent with artifact memory, tool-call handling, and skills for installing and operating the application.",
+  "category": "Content & Media",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/content--media.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
+    "repo": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
+    "docs": "https://github.com/FireRedTeam/FireRed-OpenStoryline/blob/c9e945215586f45c12a61c1951ee9a8e9c43a027/README.md"
+  },
+  "repository": {
+    "databaseId": 1152159038,
+    "defaultBranch": "main",
+    "commit": "c9e945215586f45c12a61c1951ee9a8e9c43a027",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:35.503022+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "media"
+        ],
+        "url": "https://github.com/search?q=%22video%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"video\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:42.923842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T00:31:09.328082+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Video-editing Agent with artifact memory, tool-call handling, and skills for installing and operating the application.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          43
+        ],
+        "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline/blob/c9e945215586f45c12a61c1951ee9a8e9c43a027/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          127
+        ],
+        "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline/blob/c9e945215586f45c12a61c1951ee9a8e9c43a027/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": ".claude/skills/openstoryline-install/SKILL.md",
+        "blobSha": "c88bc770a1035aeb969db60752a4d2740a48faf8",
+        "lines": [
+          2,
+          8
+        ],
+        "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline/blob/c9e945215586f45c12a61c1951ee9a8e9c43a027/.claude/skills/openstoryline-install/SKILL.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": ".claude/skills/openstoryline-use/SKILL.md",
+        "blobSha": "2bbe9e0f753439805920ad26c6d1d3b431cc0ee7",
+        "lines": [
+          2,
+          9
+        ],
+        "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline/blob/c9e945215586f45c12a61c1951ee9a8e9c43a027/.claude/skills/openstoryline-use/SKILL.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent_fastapi.py",
+        "blobSha": "ae9ebab104ec4f87279c0cd782851426c174524f",
+        "lines": [
+          57,
+          395
+        ],
+        "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline/blob/c9e945215586f45c12a61c1951ee9a8e9c43a027/agent_fastapi.py"
+      }
+    ],
+    "verificationIndex": 264
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

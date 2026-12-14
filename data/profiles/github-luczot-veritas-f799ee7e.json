@@ -1,0 +1,60 @@
+{
+  "id": "github-luczot-veritas-f799ee7e",
+  "name": "LucZot/veritas",
+  "description": "VERITAS: A Multi-Agent Co-Scientist for Verifiable Image-Derived Hypothesis Testing.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 46
+  },
+  "links": {
+    "primary": "https://github.com/LucZot/veritas",
+    "repo": "https://github.com/LucZot/veritas",
+    "docs": "https://github.com/LucZot/veritas/blob/05a2c1e49e953f2e357567c2c4ea3f98ffa66ecc/README.md"
+  },
+  "repository": {
+    "databaseId": 1213889422,
+    "defaultBranch": "main",
+    "commit": "05a2c1e49e953f2e357567c2c4ea3f98ffa66ecc",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:13.570700+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L229",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L685",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7,
+    "pushedAt": "2026-09-04T22:45:07Z",
+    "sampledAt": "2026-12-09T22:05:13.570700+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-yuki4266-ruin-everything-56f30afc",
+  "links": {
+    "docs": "https://github.com/yuki4266/ruin-everything/blob/a512d2a5f5638c332765ff1e311bb122ee6499dd/README.md",
+    "homepage": "https://pypi.org/project/ruin-everything/"
+  },
+  "repository": {
+    "databaseId": 1448958233,
+    "defaultBranch": "main",
+    "commit": "a512d2a5f5638c332765ff1e311bb122ee6499dd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:49:01.664748+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      7,
+      166
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 45,
+    "pushedAt": "2026-11-16T01:45:24Z",
+    "sampledAt": "2026-12-09T22:49:01.664748+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-11-08T00:25:20Z"
+    }
+  }
+}

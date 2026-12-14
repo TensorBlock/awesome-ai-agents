@@ -1,0 +1,59 @@
+{
+  "id": "github-arc53-docsgpt-82ade498",
+  "name": "arc53/DocsGPT",
+  "description": "Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model support, and API connectivity for agents.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 50
+  },
+  "links": {
+    "primary": "https://github.com/arc53/DocsGPT",
+    "repo": "https://github.com/arc53/DocsGPT",
+    "docs": "https://github.com/arc53/DocsGPT/blob/af1d2c7bbff842cdff3f03d23a3a18070690cf63/README.md",
+    "homepage": "https://www.docsgpt.cloud/"
+  },
+  "repository": {
+    "databaseId": 596516907,
+    "defaultBranch": "main",
+    "commit": "af1d2c7bbff842cdff3f03d23a3a18070690cf63",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.825148+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L188",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 18412,
+    "pushedAt": "2026-12-09T19:43:33Z",
+    "sampledAt": "2026-12-09T22:04:36.825148+00:00",
+    "release": {
+      "tagName": "1.2.0",
+      "publishedAt": "2026-11-24T14:45:11Z"
+    }
+  }
+}

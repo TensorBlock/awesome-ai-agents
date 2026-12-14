@@ -1,0 +1,60 @@
+{
+  "id": "github-deacs11-crewai-contract-clause-risk-assessment-5e0b4fad",
+  "name": "deacs11/CrewAI_Contract_Clause_Risk_Assessment",
+  "description": "This CrewAI project uses AI agents to review contracts, flag risks, classify clauses, and create a “Review Brief” for legal professionals.",
+  "category": "Legal & Compliance",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/legal--compliance.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/deacs11/CrewAI_Contract_Clause_Risk_Assessment",
+    "repo": "https://github.com/deacs11/CrewAI_Contract_Clause_Risk_Assessment",
+    "docs": "https://github.com/deacs11/CrewAI_Contract_Clause_Risk_Assessment/blob/d4743ac213588b9ec939319a9467d501fb9f843d/README.md"
+  },
+  "repository": {
+    "databaseId": 961428205,
+    "defaultBranch": "main",
+    "commit": "d4743ac213588b9ec939319a9467d501fb9f843d",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.190473+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2025-04-06T14:37:55Z",
+    "sampledAt": "2026-12-09T22:46:18.190473+00:00",
+    "release": null
+  }
+}

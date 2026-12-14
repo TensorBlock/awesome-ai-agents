@@ -1,0 +1,87 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-nofxaios-nofx-e9b686c8",
+  "links": {
+    "docs": "https://github.com/NoFxAiOS/nofx/blob/65e9037b452707c216d9746ea2c942fd1843badc/README.md"
+  },
+  "repository": {
+    "databaseId": 1084802670,
+    "defaultBranch": "dev",
+    "commit": "65e9037b452707c216d9746ea2c942fd1843badc",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:25.282373+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "path": "README.md",
+        "blob_sha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2",
+        "line": 269,
+        "labels": [
+          "Awesome Finance Agents ![Awesome](https://awesome.re)",
+          "4. Trading Execution and Portfolio Management",
+          "LLM trading agents"
+        ],
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T02:56:48.872691+00:00",
+    "notes": "The README documents Docker installation and distinguishes per-trade approval in Frontier from continuously running Autopilot. The pinned Autopilot loop calls GetFullDecisionWithStrategy, sorts and filters the returned decisions, checks running/safe/throttle conditions, invokes executeDecisionWithRecord and records outcomes. This establishes an implemented model-driven trading loop. The listing describes software functionality and does not claim profitability, effective safeguards or a successful runtime test.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          34,
+          36,
+          39,
+          44,
+          48,
+          52,
+          68,
+          70
+        ],
+        "url": "https://github.com/NoFxAiOS/nofx/blob/65e9037b452707c216d9746ea2c942fd1843badc/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "trader/auto_trader_loop.go",
+        "blobSha": "6cf2e0008834ad7ff327379898a9d3223123e22a",
+        "lines": [
+          124,
+          265,
+          266,
+          267,
+          285,
+          288,
+          289,
+          303,
+          327,
+          334,
+          339,
+          345
+        ],
+        "url": "https://github.com/NoFxAiOS/nofx/blob/65e9037b452707c216d9746ea2c942fd1843badc/trader/auto_trader_loop.go"
+      }
+    ],
+    "verificationIndex": 1111,
+    "focusPath": "trader/auto_trader_loop.go"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

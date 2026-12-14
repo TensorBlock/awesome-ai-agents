@@ -1,0 +1,62 @@
+{
+  "id": "github-hkuds-autoagent-eea9a6e3",
+  "name": "HKUDS/AutoAgent",
+  "description": "\"AutoAgent: Fully-Automated and Zero-Code LLM Agent Framework\".",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 113
+  },
+  "links": {
+    "primary": "https://github.com/HKUDS/AutoAgent",
+    "repo": "https://github.com/HKUDS/AutoAgent",
+    "docs": "https://github.com/HKUDS/AutoAgent/blob/16c12b052ef2330a198063c62a07a7f9723031e3/README.md",
+    "homepage": "https://arxiv.org/abs/2502.05957"
+  },
+  "repository": {
+    "databaseId": 928318862,
+    "defaultBranch": "main",
+    "commit": "16c12b052ef2330a198063c62a07a7f9723031e3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.255788+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L441",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9846,
+    "pushedAt": "2025-10-16T06:35:28Z",
+    "sampledAt": "2026-12-09T22:05:03.255788+00:00",
+    "release": null
+  }
+}

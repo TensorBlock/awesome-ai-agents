@@ -1,0 +1,82 @@
+{
+  "id": "github-5afe-safe-ai-agent-tutorial-aae9e470",
+  "name": "5afe/safe-ai-agent-tutorial",
+  "description": "Reference Agent application that uses LangGraph tools to interact with Safe wallets on an Ethereum test network.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 62
+  },
+  "links": {
+    "primary": "https://github.com/5afe/safe-ai-agent-tutorial",
+    "repo": "https://github.com/5afe/safe-ai-agent-tutorial",
+    "docs": "https://github.com/5afe/safe-ai-agent-tutorial/blob/87fb641f13c50d3d3a8614e4377fa1f3d90af190/README.md"
+  },
+  "repository": {
+    "databaseId": 927696304,
+    "defaultBranch": "main",
+    "commit": "87fb641f13c50d3d3a8614e4377fa1f3d90af190",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.322670+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "tutoring"
+        ],
+        "url": "https://github.com/search?q=%22tutor%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"tutor\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:16.449158+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.261640+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Reference Agent application that uses LangGraph tools to interact with Safe wallets on an Ethereum test network.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3,
+          23,
+          35
+        ],
+        "url": "https://github.com/5afe/safe-ai-agent-tutorial/blob/87fb641f13c50d3d3a8614e4377fa1f3d90af190/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent.ts",
+        "blobSha": "d9093d5b015f846f17768f98811c3fda22209414",
+        "lines": [
+          19,
+          36,
+          41
+        ],
+        "url": "https://github.com/5afe/safe-ai-agent-tutorial/blob/87fb641f13c50d3d3a8614e4377fa1f3d90af190/agent.ts"
+      }
+    ],
+    "verificationIndex": 2
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

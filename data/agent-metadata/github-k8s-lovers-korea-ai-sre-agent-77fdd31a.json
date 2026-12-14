@@ -1,0 +1,89 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-k8s-lovers-korea-ai-sre-agent-77fdd31a",
+  "links": {
+    "docs": "https://github.com/k8s-lovers-korea/ai-sre-agent/blob/f1dddab465e015c1a6d9bb75de61e7815b863188/README.md"
+  },
+  "repository": {
+    "databaseId": 1051514956,
+    "defaultBranch": "main",
+    "commit": "f1dddab465e015c1a6d9bb75de61e7815b863188",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:11.557130+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "sre"
+        ],
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:24.384982+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.277774+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: AI 에이전트 애플리케이션, 샘플 앱, 테스트.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          5
+        ],
+        "url": "https://github.com/k8s-lovers-korea/ai-sre-agent/blob/f1dddab465e015c1a6d9bb75de61e7815b863188/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent/pyproject.toml",
+        "blobSha": "b6c8bc17ef606a30ad98e59db11c158a376d5a34",
+        "lines": [
+          8,
+          16
+        ],
+        "url": "https://github.com/k8s-lovers-korea/ai-sre-agent/blob/f1dddab465e015c1a6d9bb75de61e7815b863188/agent/pyproject.toml"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent/dev.py",
+        "blobSha": "cf8d61178e41fd659ef78ec5f927c41193d5427a",
+        "lines": [
+          87
+        ],
+        "url": "https://github.com/k8s-lovers-korea/ai-sre-agent/blob/f1dddab465e015c1a6d9bb75de61e7815b863188/agent/dev.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent/src/agents/base.py",
+        "blobSha": "211ec0f0a0edcc6e85bcfcf7aa6186cf051931f0",
+        "lines": [
+          21,
+          63
+        ],
+        "url": "https://github.com/k8s-lovers-korea/ai-sre-agent/blob/f1dddab465e015c1a6d9bb75de61e7815b863188/agent/src/agents/base.py"
+      }
+    ],
+    "verificationIndex": 593
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "github-eigenwise-atomic-agents-4efa40bb",
+  "name": "Eigenwise/atomic-agents",
+  "description": "Building AI agents, atomically.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 78
+  },
+  "links": {
+    "primary": "https://github.com/Eigenwise/atomic-agents",
+    "repo": "https://github.com/Eigenwise/atomic-agents",
+    "docs": "https://github.com/Eigenwise/atomic-agents/blob/03824346a82d3155df4779ee416f5c32b0b20914/README.md",
+    "homepage": "https://eigenwise.github.io/atomic-agents/"
+  },
+  "repository": {
+    "databaseId": 809673506,
+    "defaultBranch": "main",
+    "commit": "03824346a82d3155df4779ee416f5c32b0b20914",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.742506+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L85",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L40",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6356,
+    "pushedAt": "2026-11-22T09:45:24Z",
+    "sampledAt": "2026-12-09T22:04:52.742506+00:00",
+    "release": {
+      "tagName": "v2.16.2",
+      "publishedAt": "2026-11-17T12:54:47Z"
+    }
+  }
+}

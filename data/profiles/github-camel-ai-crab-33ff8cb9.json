@@ -1,0 +1,69 @@
+{
+  "id": "github-camel-ai-crab-33ff8cb9",
+  "name": "camel-ai/crab",
+  "description": "🦀️ CRAB: Cross-environment Agent Benchmark for Multimodal Language Model Agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 38
+  },
+  "links": {
+    "primary": "https://github.com/camel-ai/crab",
+    "repo": "https://github.com/camel-ai/crab",
+    "docs": "https://github.com/camel-ai/crab/blob/14d8a5238e8bffd872088f33989d35b86af586a6/README.md",
+    "homepage": "https://crab.camel-ai.org/"
+  },
+  "repository": {
+    "databaseId": 799215963,
+    "defaultBranch": "main",
+    "commit": "14d8a5238e8bffd872088f33989d35b86af586a6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:03.582469+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://www.camel-ai.org/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 435,
+    "pushedAt": "2026-12-07T12:46:13Z",
+    "sampledAt": "2026-12-09T22:46:03.582469+00:00",
+    "release": {
+      "tagName": "v0.1.2",
+      "publishedAt": "2024-07-31T11:29:35Z"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "github-jackwener-opencli-3113b966",
+  "name": "jackwener/OpenCLI",
+  "description": "Browser automation CLI that turns websites into commands via site adapters and drives a logged-in Chrome for AI agents.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 96
+  },
+  "links": {
+    "primary": "https://github.com/jackwener/OpenCLI",
+    "repo": "https://github.com/jackwener/OpenCLI",
+    "docs": "https://github.com/jackwener/OpenCLI/blob/249b403e4ba5f3fd899fa94f8571237e4b9afcbf/README.md",
+    "homepage": "https://opencli.info/"
+  },
+  "repository": {
+    "databaseId": 1181982220,
+    "defaultBranch": "main",
+    "commit": "249b403e4ba5f3fd899fa94f8571237e4b9afcbf",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.037007+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L613",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 33021,
+    "pushedAt": "2026-12-09T19:56:48Z",
+    "sampledAt": "2026-12-09T22:05:07.037007+00:00",
+    "release": {
+      "tagName": "v2.1.0",
+      "publishedAt": "2026-12-09T18:09:34Z"
+    }
+  }
+}

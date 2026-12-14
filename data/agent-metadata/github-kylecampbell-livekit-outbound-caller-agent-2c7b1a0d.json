@@ -1,0 +1,70 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kylecampbell-livekit-outbound-caller-agent-2c7b1a0d",
+  "links": {
+    "docs": "https://github.com/kylecampbell/livekit-outbound-caller-agent/blob/6c139593f81c70f62db9560eb34c912fba6c41b6/README.md"
+  },
+  "repository": {
+    "databaseId": 938988306,
+    "defaultBranch": "main",
+    "commit": "6c139593f81c70f62db9560eb34c912fba6c41b6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.822186+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "voice"
+        ],
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:03.449842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.284298+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: LiveKit + Twilio Outbound Caller Voice Agent.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/kylecampbell/livekit-outbound-caller-agent/blob/6c139593f81c70f62db9560eb34c912fba6c41b6/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent.py",
+        "blobSha": "16f34691b4e35d101bb19421a2e1397f487176bb",
+        "lines": [
+          67,
+          112
+        ],
+        "url": "https://github.com/kylecampbell/livekit-outbound-caller-agent/blob/6c139593f81c70f62db9560eb34c912fba6c41b6/agent.py"
+      }
+    ],
+    "verificationIndex": 695
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

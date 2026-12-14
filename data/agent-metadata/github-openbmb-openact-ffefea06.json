@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-openbmb-openact-ffefea06",
+  "links": {
+    "docs": "https://github.com/OpenBMB/OpenAct/blob/a6ca7fd5ab2316c24cbee781fb3e15f77e11317b/README.md"
+  },
+  "repository": {
+    "databaseId": 755414122,
+    "defaultBranch": "main",
+    "commit": "a6ca7fd5ab2316c24cbee781fb3e15f77e11317b",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:29.039697+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L339",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "研究实现，Agent自主从GitHub集成工具",
+    "evidenceLines": [
+      1,
+      9,
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2025-10-09T05:36:43Z",
+    "sampledAt": "2026-12-09T22:05:29.039697+00:00",
+    "release": null
+  }
+}

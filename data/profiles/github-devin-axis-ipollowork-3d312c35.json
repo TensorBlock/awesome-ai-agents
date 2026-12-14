@@ -1,0 +1,64 @@
+{
+  "id": "github-devin-axis-ipollowork-3d312c35",
+  "name": "Devin-AXIS/iPolloWork",
+  "description": "Collaboration workspace on DeepSeek Harness where a main assistant coordinates specialist agents across shared projects, plugins and Skills.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 103
+  },
+  "links": {
+    "primary": "https://github.com/Devin-AXIS/iPolloWork",
+    "repo": "https://github.com/Devin-AXIS/iPolloWork",
+    "docs": "https://github.com/Devin-AXIS/iPolloWork/blob/ced505f6c8c428bd0a6cc772ee6bcc60bcfbd894/README.md",
+    "homepage": "https://www.ipollo.ai/"
+  },
+  "repository": {
+    "databaseId": 1044010907,
+    "defaultBranch": "main",
+    "commit": "ced505f6c8c428bd0a6cc772ee6bcc60bcfbd894",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.560345+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22video%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"video\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      22
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7600,
+    "pushedAt": "2026-12-04T08:45:52Z",
+    "sampledAt": "2026-12-09T22:46:18.560345+00:00",
+    "release": {
+      "tagName": "v1.0.23",
+      "publishedAt": "2026-11-27T07:16:00Z"
+    }
+  }
+}

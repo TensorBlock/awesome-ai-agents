@@ -1,0 +1,61 @@
+{
+  "id": "github-wujiangxu-a-mem-a69b8647",
+  "name": "WujiangXu/A-mem",
+  "description": "The code for NeurIPS 2025 paper \"A-Mem: Agentic Memory for LLM Agents\".",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 173
+  },
+  "links": {
+    "primary": "https://github.com/WujiangXu/A-mem",
+    "repo": "https://github.com/WujiangXu/A-mem",
+    "docs": "https://github.com/WujiangXu/A-mem/blob/f9a173dec325d84fcc97e7828775c7b241c33466/README.md"
+  },
+  "repository": {
+    "databaseId": 924725391,
+    "defaultBranch": "main",
+    "commit": "f9a173dec325d84fcc97e7828775c7b241c33466",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:55.924315+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1022,
+    "pushedAt": "2026-10-28T19:42:11Z",
+    "sampledAt": "2026-12-09T22:48:55.924315+00:00",
+    "release": null
+  }
+}

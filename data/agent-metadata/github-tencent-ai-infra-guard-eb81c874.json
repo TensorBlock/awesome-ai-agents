@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tencent-ai-infra-guard-eb81c874",
+  "links": {
+    "docs": "https://github.com/Tencent/AI-Infra-Guard/blob/af688257132e2dde36cfb7ddee583944f26d4257/README.md",
+    "homepage": "https://tencent.github.io/AI-Infra-Guard/"
+  },
+  "repository": {
+    "databaseId": 908108028,
+    "defaultBranch": "main",
+    "commit": "af688257132e2dde36cfb7ddee583944f26d4257",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:49.981915+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L810",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7919,
+    "pushedAt": "2026-12-09T02:11:52Z",
+    "sampledAt": "2026-12-09T22:05:49.981915+00:00",
+    "release": {
+      "tagName": "v4.6.13",
+      "publishedAt": "2026-12-03T04:04:54Z"
+    }
+  }
+}

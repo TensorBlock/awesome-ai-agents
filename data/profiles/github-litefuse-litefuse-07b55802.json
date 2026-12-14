@@ -1,0 +1,66 @@
+{
+  "id": "github-litefuse-litefuse-07b55802",
+  "name": "litefuse/litefuse",
+  "description": "Litefuse - Agent Observability and Evaluation Platform.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 61
+  },
+  "links": {
+    "primary": "https://github.com/litefuse/litefuse",
+    "repo": "https://github.com/litefuse/litefuse",
+    "docs": "https://github.com/litefuse/litefuse/blob/6546e49c5b011f05996f06230df0068d9693cfb4/README.md",
+    "homepage": "https://litefuse.ai"
+  },
+  "repository": {
+    "databaseId": 1215848597,
+    "defaultBranch": "main",
+    "commit": "6546e49c5b011f05996f06230df0068d9693cfb4",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:24.914431+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      64,
+      126,
+      150
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 120,
+    "pushedAt": "2026-11-30T12:29:24Z",
+    "sampledAt": "2026-12-09T22:47:24.914431+00:00",
+    "release": {
+      "tagName": "26.3.0",
+      "publishedAt": "2026-10-08T08:13:19Z"
+    }
+  }
+}

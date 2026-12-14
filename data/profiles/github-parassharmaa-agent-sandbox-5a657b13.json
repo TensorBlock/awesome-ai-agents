@@ -1,0 +1,63 @@
+{
+  "id": "github-parassharmaa-agent-sandbox-5a657b13",
+  "name": "Parassharmaa/agent-sandbox",
+  "description": "A sandboxed execution environment for AI agents via WASM.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 79
+  },
+  "links": {
+    "primary": "https://github.com/Parassharmaa/agent-sandbox",
+    "repo": "https://github.com/Parassharmaa/agent-sandbox",
+    "docs": "https://github.com/Parassharmaa/agent-sandbox/blob/50115d9e26d7479702a996fe38703a62f88bb32e/README.md"
+  },
+  "repository": {
+    "databaseId": 1152631697,
+    "defaultBranch": "main",
+    "commit": "50115d9e26d7479702a996fe38703a62f88bb32e",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:59.883291+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      40,
+      66
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 36,
+    "pushedAt": "2026-12-07T10:38:53Z",
+    "sampledAt": "2026-12-09T22:47:59.883291+00:00",
+    "release": null
+  }
+}

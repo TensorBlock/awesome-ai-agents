@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-amd-agi-apex-7bae7fb1",
+  "links": {
+    "docs": "https://github.com/AMD-AGI/Apex/blob/ecfad4d74812b5825a8bb5adf4da5e8a01abf188/README.md"
+  },
+  "repository": {
+    "databaseId": 1167825815,
+    "defaultBranch": "main",
+    "commit": "ecfad4d74812b5825a8bb5adf4da5e8a01abf188",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:45.087665+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 80,
+    "pushedAt": "2026-09-25T07:27:12Z",
+    "sampledAt": "2026-12-09T22:45:45.087665+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-08-07T02:53:20Z"
+    }
+  }
+}

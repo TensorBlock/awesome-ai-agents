@@ -1,0 +1,63 @@
+{
+  "id": "github-fermiq-drugagent-8fd9b28f",
+  "name": "FermiQ/drugagent",
+  "description": "Multi-agent LLM system with a Planner and Instructor that automates ML programming for drug discovery tasks, built on MLAgentBench.",
+  "category": "Science & ML Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/science--ml-research.md",
+    "line": 23
+  },
+  "links": {
+    "primary": "https://github.com/FermiQ/drugagent",
+    "repo": "https://github.com/FermiQ/drugagent",
+    "docs": "https://github.com/FermiQ/drugagent/blob/04df0cf092f2460c72d2f44c926e4291b14be6f1/README.md"
+  },
+  "repository": {
+    "databaseId": 985229697,
+    "defaultBranch": "main",
+    "commit": "04df0cf092f2460c72d2f44c926e4291b14be6f1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:57.034884+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1083",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "有规划与执行Agent和明确的任务运行入口。",
+    "evidenceLines": [
+      9,
+      13,
+      36,
+      47,
+      48
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2025-05-17T10:34:08Z",
+    "sampledAt": "2026-12-09T22:04:57.034884+00:00",
+    "release": null
+  }
+}

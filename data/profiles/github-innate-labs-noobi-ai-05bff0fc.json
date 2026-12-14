@@ -1,0 +1,62 @@
+{
+  "id": "github-innate-labs-noobi-ai-05bff0fc",
+  "name": "Innate-Labs/Noobi.ai",
+  "description": "Local-first desktop agent that turns a prompt into a reviewed, playable browser game with Codex App Server.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 19
+  },
+  "links": {
+    "primary": "https://github.com/Innate-Labs/Noobi.ai",
+    "repo": "https://github.com/Innate-Labs/Noobi.ai",
+    "docs": "https://github.com/Innate-Labs/Noobi.ai/blob/ccc273e0cec0844581ec511301abf40a1ea989b8/README.md"
+  },
+  "repository": {
+    "databaseId": 1329096836,
+    "defaultBranch": "main",
+    "commit": "ccc273e0cec0844581ec511301abf40a1ea989b8",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:57.887688+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      9,
+      29,
+      125
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 256,
+    "pushedAt": "2026-09-26T04:08:19Z",
+    "sampledAt": "2026-12-09T22:46:57.887688+00:00",
+    "release": null
+  }
+}

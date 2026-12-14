@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-viniciushammett-sre-agent-k8s-ca1eda87",
+  "links": {
+    "docs": "https://github.com/viniciushammett/sre-agent-k8s/blob/4971f358d91152deded56fb5d05459e31a40f543/README.md"
+  },
+  "repository": {
+    "databaseId": 1188110387,
+    "defaultBranch": "main",
+    "commit": "4971f358d91152deded56fb5d05459e31a40f543",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:49.570845+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      9,
+      88
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-05-17T01:17:44Z",
+    "sampledAt": "2026-12-09T22:48:49.570845+00:00",
+    "release": {
+      "tagName": "v1.2.0",
+      "publishedAt": "2026-05-16T04:05:26Z"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-e2b-dev-runtime-42b17ed4",
+  "links": {
+    "docs": "https://github.com/e2b-dev/runtime/blob/df1dc61a34ef99a4f65f4e3dbb319dba0860388b/README.md",
+    "homepage": "https://e2b.dev/"
+  },
+  "repository": {
+    "databaseId": 677083126,
+    "defaultBranch": "main",
+    "commit": "df1dc61a34ef99a4f65f4e3dbb319dba0860388b",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.197336+00:00",
+    "sources": [
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://e2b.dev/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1924,
+    "pushedAt": "2026-12-08T15:16:46Z",
+    "sampledAt": "2026-12-09T22:46:26.197336+00:00",
+    "release": {
+      "tagName": "2026.30",
+      "publishedAt": "2026-09-10T09:26:46Z"
+    }
+  }
+}

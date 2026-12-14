@@ -1,0 +1,66 @@
+{
+  "id": "github-seira-bot-seira-a4a43422",
+  "name": "seira-bot/seira",
+  "description": "Desktop app for Windows and Linux that runs locally installed coding agents as a team of bots in one chat.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 262
+  },
+  "links": {
+    "primary": "https://github.com/seira-bot/seira",
+    "repo": "https://github.com/seira-bot/seira",
+    "docs": "https://github.com/seira-bot/seira/blob/df9335cd07e36aa147b4978b8a6a35702ee1135a/README.md",
+    "homepage": "https://seira.bot"
+  },
+  "repository": {
+    "databaseId": 1462282084,
+    "defaultBranch": "main",
+    "commit": "df9335cd07e36aa147b4978b8a6a35702ee1135a",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.417179+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L66",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "把多种agent引擎作为bot运行的桌面聊天应用"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 108,
+    "pushedAt": "2026-12-09T21:14:17Z",
+    "sampledAt": "2026-12-09T22:05:43.417179+00:00",
+    "release": {
+      "tagName": "v0.1.206",
+      "publishedAt": "2026-12-08T09:05:46Z"
+    }
+  }
+}

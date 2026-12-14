@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-nia-teams-bot-270c38e3",
+  "links": {
+    "docs": "https://github.com/nia-teams/bot/blob/d36a1d4241ffd1fbfdb98a5468539074a0826435/README.md",
+    "homepage": "https://github.com/nia-teams/bot#readme"
+  },
+  "repository": {
+    "databaseId": 1473016064,
+    "defaultBranch": "main",
+    "commit": "d36a1d4241ffd1fbfdb98a5468539074a0826435",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:23.917109+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-01T22:46:52Z",
+    "sampledAt": "2026-12-09T22:05:23.917109+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-11-26T10:37:58Z"
+    }
+  }
+}

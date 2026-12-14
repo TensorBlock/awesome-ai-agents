@@ -1,0 +1,56 @@
+{
+  "id": "github-mikechongcan-cfo-stack-9f86c8b6",
+  "name": "MikeChongCan/cfo-stack",
+  "description": "Your open source AI CFO and Tax Accountant for individuals and businesses, inspired by Garry Tan's `gstack`.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 38
+  },
+  "links": {
+    "primary": "https://github.com/MikeChongCan/cfo-stack",
+    "repo": "https://github.com/MikeChongCan/cfo-stack",
+    "docs": "https://github.com/MikeChongCan/cfo-stack/blob/237e79bef6148398836c2311c1fe9f0b388f35c9/README.md",
+    "homepage": "https://cfo-stack.realmikechong.com/"
+  },
+  "repository": {
+    "databaseId": 1188105672,
+    "defaultBranch": "main",
+    "commit": "237e79bef6148398836c2311c1fe9f0b388f35c9",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:19.017340+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L361",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 78,
+    "pushedAt": "2026-04-03T20:51:28Z",
+    "sampledAt": "2026-12-09T22:05:19.017340+00:00",
+    "release": null
+  }
+}

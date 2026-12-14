@@ -1,0 +1,66 @@
+{
+  "id": "github-sma1lboy-rove-b29ed631",
+  "name": "Sma1lboy/rove",
+  "description": "All your coding agents, in one place. Claude Code, Codex, Copilot and more, side by side in your terminal.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 268
+  },
+  "links": {
+    "primary": "https://github.com/Sma1lboy/rove",
+    "repo": "https://github.com/Sma1lboy/rove",
+    "docs": "https://github.com/Sma1lboy/rove/blob/f763cfa2c2ae4b9f3f1697580a8d4be026f813c6/README.md",
+    "homepage": "https://rove.run"
+  },
+  "repository": {
+    "databaseId": 1233749549,
+    "defaultBranch": "main",
+    "commit": "f763cfa2c2ae4b9f3f1697580a8d4be026f813c6",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:25.601224+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      7,
+      53
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 196,
+    "pushedAt": "2026-12-09T22:42:13Z",
+    "sampledAt": "2026-12-09T22:48:25.601224+00:00",
+    "release": {
+      "tagName": "v0.9.331",
+      "publishedAt": "2026-12-09T07:50:53Z"
+    }
+  }
+}

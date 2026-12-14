@@ -1,0 +1,64 @@
+{
+  "id": "github-cskwork-oh-my-symphony-7001442a",
+  "name": "cskwork/oh-my-symphony",
+  "description": "Multi-agent fork of OpenAI Symphony — drives Codex, Claude Code, Gemini, and Pi CLIs from one orchestrator with a Jira-style CLI Kanban TUI.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 89
+  },
+  "links": {
+    "primary": "https://github.com/cskwork/oh-my-symphony",
+    "repo": "https://github.com/cskwork/oh-my-symphony",
+    "docs": "https://github.com/cskwork/oh-my-symphony/blob/10b4ecc9d2da6517766f908571de665797616c42/README.md",
+    "homepage": "https://cskwork.github.io/oh-my-symphony/"
+  },
+  "repository": {
+    "databaseId": 1233519809,
+    "defaultBranch": "main",
+    "commit": "10b4ecc9d2da6517766f908571de665797616c42",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:12.406934+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-11-30T12:32:07Z",
+    "sampledAt": "2026-12-09T22:46:12.406934+00:00",
+    "release": {
+      "tagName": "v0.30.3",
+      "publishedAt": "2026-11-24T21:56:58Z"
+    }
+  }
+}

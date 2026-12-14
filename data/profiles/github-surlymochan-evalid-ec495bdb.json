@@ -1,0 +1,59 @@
+{
+  "id": "github-surlymochan-evalid-ec495bdb",
+  "name": "surlymochan/evalid",
+  "description": "Runtime verification layer for coding agents that seals test runs and replays them from a clean snapshot to compare claims.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 216
+  },
+  "links": {
+    "primary": "https://github.com/surlymochan/evalid",
+    "repo": "https://github.com/surlymochan/evalid",
+    "docs": "https://github.com/surlymochan/evalid/blob/c8fe29e29f34868de99aa319145354ee15a16c49/README.md",
+    "homepage": "https://www.npmjs.com/package/@surlymochan/openflow"
+  },
+  "repository": {
+    "databaseId": 1249116863,
+    "defaultBranch": "main",
+    "commit": "c8fe29e29f34868de99aa319145354ee15a16c49",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.527527+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-11-26T20:00:57Z",
+    "sampledAt": "2026-12-09T22:05:47.527527+00:00",
+    "release": {
+      "tagName": "v0.5.39",
+      "publishedAt": "2026-11-22T18:33:16Z"
+    }
+  }
+}

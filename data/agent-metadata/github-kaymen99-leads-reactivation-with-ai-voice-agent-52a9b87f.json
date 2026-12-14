@@ -1,0 +1,78 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kaymen99-leads-reactivation-with-ai-voice-agent-52a9b87f",
+  "links": {
+    "docs": "https://github.com/kaymen99/leads-reactivation-with-AI-Voice-Agent/blob/0bcd41d376ca1cf4d7a0f2d5e249c1147ce6b85f/README.md"
+  },
+  "repository": {
+    "databaseId": 904701155,
+    "defaultBranch": "main",
+    "commit": "0bcd41d376ca1cf4d7a0f2d5e249c1147ce6b85f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:12.025022+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "voice"
+        ],
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:03.449842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.291909+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Voice AI agent for reactivating cold leads through personalized calls, assessing their interest with AI agents, and syncing insights directly to your CRMs.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          2
+        ],
+        "url": "https://github.com/kaymen99/leads-reactivation-with-AI-Voice-Agent/blob/0bcd41d376ca1cf4d7a0f2d5e249c1147ce6b85f/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          140
+        ],
+        "url": "https://github.com/kaymen99/leads-reactivation-with-AI-Voice-Agent/blob/0bcd41d376ca1cf4d7a0f2d5e249c1147ce6b85f/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "app.py",
+        "blobSha": "d74853252c236c0e9bade155cb3282e206d0e898",
+        "lines": [
+          76,
+          92
+        ],
+        "url": "https://github.com/kaymen99/leads-reactivation-with-AI-Voice-Agent/blob/0bcd41d376ca1cf4d7a0f2d5e249c1147ce6b85f/app.py"
+      }
+    ],
+    "verificationIndex": 616
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-islomkhon-cerebrumkit-e25856f0",
+  "links": {
+    "docs": "https://github.com/islomkhon/CerebrumKit/blob/9e6bd5baaac52879debc215717e40671efa110f7/README.md",
+    "homepage": "https://islomkhon.github.io/CerebrumKit/"
+  },
+  "repository": {
+    "databaseId": 1376867876,
+    "defaultBranch": "main",
+    "commit": "9e6bd5baaac52879debc215717e40671efa110f7",
+    "archived": false,
+    "isFork": false,
+    "language": "Vue"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:06.792903+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "通过管理面板配置并运行自有Agent，属平台",
+    "evidenceLines": [
+      11,
+      16,
+      17,
+      41
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-10-13T00:40:43Z",
+    "sampledAt": "2026-12-09T22:05:06.792903+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-09-20T16:57:37Z"
+    }
+  }
+}

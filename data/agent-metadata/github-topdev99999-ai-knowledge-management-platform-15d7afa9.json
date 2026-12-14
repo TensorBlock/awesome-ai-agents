@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-topdev99999-ai-knowledge-management-platform-15d7afa9",
+  "links": {
+    "docs": "https://github.com/TOPDEV99999/AI-Knowledge-Management-Platform/blob/dc2a329ececc48f014fb059ad508d8922bb96211/README.md",
+    "homepage": "https://tkaxis.com/"
+  },
+  "repository": {
+    "databaseId": 1321397116,
+    "defaultBranch": "main",
+    "commit": "dc2a329ececc48f014fb059ad508d8922bb96211",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:42.624638+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT-0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-08-03T07:42:30Z",
+    "sampledAt": "2026-12-09T22:48:42.624638+00:00",
+    "release": null
+  }
+}

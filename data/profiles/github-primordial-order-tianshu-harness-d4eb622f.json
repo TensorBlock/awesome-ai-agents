@@ -1,0 +1,66 @@
+{
+  "id": "github-primordial-order-tianshu-harness-d4eb622f",
+  "name": "Primordial-Order/Tianshu-harness",
+  "description": "TypeScript coding agent runtime that manages goals, state, evidence, permissions, and stop conditions outside chat history.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 46
+  },
+  "links": {
+    "primary": "https://github.com/Primordial-Order/Tianshu-harness",
+    "repo": "https://github.com/Primordial-Order/Tianshu-harness",
+    "docs": "https://github.com/Primordial-Order/Tianshu-harness/blob/2d0b22e0b3554686e1e4131f8bdc568ef768e060/README.md",
+    "homepage": "https://tianshuharness.com/"
+  },
+  "repository": {
+    "databaseId": 1264023481,
+    "defaultBranch": "main",
+    "commit": "2d0b22e0b3554686e1e4131f8bdc568ef768e060",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:03.821981+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      52,
+      50
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1389,
+    "pushedAt": "2026-11-26T17:30:26Z",
+    "sampledAt": "2026-12-09T22:48:03.821981+00:00",
+    "release": {
+      "tagName": "v4.1.54",
+      "publishedAt": "2026-11-22T04:04:00Z"
+    }
+  }
+}

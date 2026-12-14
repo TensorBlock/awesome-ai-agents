@@ -1,0 +1,62 @@
+{
+  "id": "github-opsworker-ai-agentic-sre-investigations-poc-b5473f5f",
+  "name": "opsworker-ai/agentic-sre-investigations-poc",
+  "description": "Agent-Driven SRE Investigations: A Practical Deep Dive into Multi-Agent Incident Response.",
+  "category": "DevOps & SRE",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/devops--sre.md",
+    "line": 30
+  },
+  "links": {
+    "primary": "https://github.com/opsworker-ai/agentic-sre-investigations-poc",
+    "repo": "https://github.com/opsworker-ai/agentic-sre-investigations-poc",
+    "docs": "https://github.com/opsworker-ai/agentic-sre-investigations-poc/blob/67fbbf20d309222f83886084ed2e2935da943e21/README.md"
+  },
+  "repository": {
+    "databaseId": 1113914241,
+    "defaultBranch": "main",
+    "commit": "67fbbf20d309222f83886084ed2e2935da943e21",
+    "archived": false,
+    "isFork": false,
+    "language": "Dockerfile"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:56.933327+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      5,
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2025-12-11T12:50:28Z",
+    "sampledAt": "2026-12-09T22:47:56.933327+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-icons8-hub-0b7e6586",
+  "name": "icons8/hub",
+  "description": "Hub: run 100 Claude Code or Codex sessions like 5.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 158
+  },
+  "links": {
+    "primary": "https://github.com/icons8/hub",
+    "repo": "https://github.com/icons8/hub",
+    "docs": "https://github.com/icons8/hub/blob/28252c28c0fc3f9e31b5350a3bea91970431d33d/README.md",
+    "homepage": "https://usehub.dev"
+  },
+  "repository": {
+    "databaseId": 1463531272,
+    "defaultBranch": "main",
+    "commit": "28252c28c0fc3f9e31b5350a3bea91970431d33d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:05.976233+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "管理大量Claude Code/Codex会话的hub应用"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 120,
+    "pushedAt": "2026-12-09T22:01:25Z",
+    "sampledAt": "2026-12-09T22:05:05.976233+00:00",
+    "release": {
+      "tagName": "v1.15.0",
+      "publishedAt": "2026-12-09T13:42:24Z"
+    }
+  }
+}

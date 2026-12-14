@@ -1,0 +1,64 @@
+{
+  "id": "github-omega-memory-omega-memory-6352dbf8",
+  "name": "omega-memory/omega-memory",
+  "description": "Persistent memory for AI coding agents.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 126
+  },
+  "links": {
+    "primary": "https://github.com/omega-memory/omega-memory",
+    "repo": "https://github.com/omega-memory/omega-memory",
+    "docs": "https://github.com/omega-memory/omega-memory/blob/5d5337e6d368412daa82db45dbebc13f839fb0bd/README.md",
+    "homepage": "https://omegamax.co"
+  },
+  "repository": {
+    "databaseId": 1156780833,
+    "defaultBranch": "main",
+    "commit": "5d5337e6d368412daa82db45dbebc13f839fb0bd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:26.307921+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L126",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 229,
+    "pushedAt": "2026-10-09T16:23:33Z",
+    "sampledAt": "2026-12-09T22:05:26.307921+00:00",
+    "release": {
+      "tagName": "v1.5.20",
+      "publishedAt": "2026-10-08T13:42:10Z"
+    }
+  }
+}

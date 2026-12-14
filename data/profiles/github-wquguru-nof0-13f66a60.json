@@ -1,0 +1,56 @@
+{
+  "id": "github-wquguru-nof0-13f66a60",
+  "name": "wquguru/nof0",
+  "description": "Open-source AI trading arena. A full reproduction of NOF1 Alpha Arena for running and comparing LLM agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 247
+  },
+  "links": {
+    "primary": "https://github.com/wquguru/nof0",
+    "repo": "https://github.com/wquguru/nof0",
+    "docs": "https://github.com/wquguru/nof0/blob/fe40d850bc47b0941ca215deac65e0c97d8ecd90/README.md",
+    "homepage": "https://nof0.wqu.guru"
+  },
+  "repository": {
+    "databaseId": 1081336463,
+    "defaultBranch": "main",
+    "commit": "fe40d850bc47b0941ca215deac65e0c97d8ecd90",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:57.866531+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L486",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2760,
+    "pushedAt": "2025-12-07T08:58:49Z",
+    "sampledAt": "2026-12-09T22:05:57.866531+00:00",
+    "release": null
+  }
+}

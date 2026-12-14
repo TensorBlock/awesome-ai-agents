@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ai45lab-agentdog-9b458bf4",
+  "links": {
+    "docs": "https://github.com/AI45Lab/AgentDoG/blob/5eb93028fb619e9bb7f9cb55b144a97e710049c6/README.md"
+  },
+  "repository": {
+    "databaseId": 1130207504,
+    "defaultBranch": "main",
+    "commit": "5eb93028fb619e9bb7f9cb55b144a97e710049c6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.030400+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 968,
+    "pushedAt": "2026-12-02T07:20:03Z",
+    "sampledAt": "2026-12-09T22:45:40.030400+00:00",
+    "release": null
+  }
+}

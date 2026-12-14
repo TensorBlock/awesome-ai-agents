@@ -1,0 +1,64 @@
+{
+  "id": "github-yhzhu99-healthflow-e6249ffb",
+  "name": "yhzhu99/HealthFlow",
+  "description": "npj Digital Medicine 2026 HealthFlow: Automating electronic health record analysis via a strategically self-evolving multi-agent framework.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 80
+  },
+  "links": {
+    "primary": "https://github.com/yhzhu99/HealthFlow",
+    "repo": "https://github.com/yhzhu99/HealthFlow",
+    "docs": "https://github.com/yhzhu99/HealthFlow/blob/43d3adb476adf7c3a65027321e8be1ed96958682/README.md",
+    "homepage": "https://healthflow.medx-pku.com/"
+  },
+  "repository": {
+    "databaseId": 992247124,
+    "defaultBranch": "main",
+    "commit": "43d3adb476adf7c3a65027321e8be1ed96958682",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:01.237339+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L429",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L248",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 60,
+    "pushedAt": "2026-09-23T06:19:06Z",
+    "sampledAt": "2026-12-09T22:06:01.237339+00:00",
+    "release": {
+      "tagName": "datasets",
+      "publishedAt": "2025-08-04T15:03:21Z"
+    }
+  }
+}

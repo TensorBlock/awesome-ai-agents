@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-enricollen-fastrtc-voice-agent-9f85f93d",
+  "links": {
+    "docs": "https://github.com/enricollen/fastRTC-voice-agent/blob/81428ce81050a21568f831d9bb6250ec95ba3d2d/README.md",
+    "homepage": "https://medium.com/@nello.enrico/fastrtc-voice-ai-agent-534aa8dec899"
+  },
+  "repository": {
+    "databaseId": 989988544,
+    "defaultBranch": "main",
+    "commit": "81428ce81050a21568f831d9bb6250ec95ba3d2d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.658759+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      49
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 32,
+    "pushedAt": "2025-11-23T17:38:45Z",
+    "sampledAt": "2026-12-09T22:46:29.658759+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "github-evermind-ai-everos-c1958731",
+  "name": "EverMind-AI/EverOS",
+  "description": "One portable memory layer for every AI agent: local-first, Markdown-native, user-owned, and self-evolving across apps, tools, and workflows.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 59
+  },
+  "links": {
+    "primary": "https://github.com/EverMind-AI/EverOS",
+    "repo": "https://github.com/EverMind-AI/EverOS",
+    "docs": "https://github.com/EverMind-AI/EverOS/blob/fd5f13582587d1a7816d69f9edca7e609286d955/README.md",
+    "homepage": "https://evermind.ai/everos"
+  },
+  "repository": {
+    "databaseId": 1085086903,
+    "defaultBranch": "main",
+    "commit": "fd5f13582587d1a7816d69f9edca7e609286d955",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:32.188889+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      40
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 14080,
+    "pushedAt": "2026-12-08T22:23:04Z",
+    "sampledAt": "2026-12-09T22:46:32.188889+00:00",
+    "release": {
+      "tagName": "v1.8.0",
+      "publishedAt": "2026-11-25T12:43:25Z"
+    }
+  }
+}

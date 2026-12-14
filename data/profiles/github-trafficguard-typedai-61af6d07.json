@@ -1,0 +1,59 @@
+{
+  "id": "github-trafficguard-typedai-61af6d07",
+  "name": "TrafficGuard/typedai",
+  "description": "TypeScript AI platform with AI chat, Autonomous agents, Software developer agents, chatbots and more.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 58
+  },
+  "links": {
+    "primary": "https://github.com/TrafficGuard/typedai",
+    "repo": "https://github.com/TrafficGuard/typedai",
+    "docs": "https://github.com/TrafficGuard/typedai/blob/34139aec65bb70f7062cf7f92667c11ffde4fcb1/README.md",
+    "homepage": "https://typedai.dev"
+  },
+  "repository": {
+    "databaseId": 784586462,
+    "defaultBranch": "main",
+    "commit": "34139aec65bb70f7062cf7f92667c11ffde4fcb1",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.107245+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L129",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1197,
+    "pushedAt": "2025-12-22T08:48:06Z",
+    "sampledAt": "2026-12-09T22:05:51.107245+00:00",
+    "release": {
+      "tagName": "V0.9.0",
+      "publishedAt": "2025-06-09T04:11:13Z"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-am423-hermes-bench-tool-call-6105af7c",
+  "name": "am423/hermes-bench-tool-call",
+  "description": "Hermes Agent benchmark v0.1 — evaluate local models on the actual tool-calling patterns Hermes users hit. Reproducible, trace-capturing, training-data ready.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 20
+  },
+  "links": {
+    "primary": "https://github.com/am423/hermes-bench-tool-call",
+    "repo": "https://github.com/am423/hermes-bench-tool-call",
+    "docs": "https://github.com/am423/hermes-bench-tool-call/blob/10bf4c61aac65d27808d5d233192caebb1e86681/README.md"
+  },
+  "repository": {
+    "databaseId": 1257488099,
+    "defaultBranch": "main",
+    "commit": "10bf4c61aac65d27808d5d233192caebb1e86681",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:43.149741+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17,
+    "pushedAt": "2026-06-24T00:01:50Z",
+    "sampledAt": "2026-12-09T22:45:43.149741+00:00",
+    "release": null
+  }
+}

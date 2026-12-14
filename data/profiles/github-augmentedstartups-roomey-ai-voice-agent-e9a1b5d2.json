@@ -1,0 +1,60 @@
+{
+  "id": "github-augmentedstartups-roomey-ai-voice-agent-e9a1b5d2",
+  "name": "augmentedstartups/Roomey_AI_Voice_Agent",
+  "description": "Roomey is a multi-purpose Voice Agent designed to run your personal and business life.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 10
+  },
+  "links": {
+    "primary": "https://github.com/augmentedstartups/Roomey_AI_Voice_Agent",
+    "repo": "https://github.com/augmentedstartups/Roomey_AI_Voice_Agent",
+    "docs": "https://github.com/augmentedstartups/Roomey_AI_Voice_Agent/blob/415b6ddb5e9c02456a3d16428abdd8641f299462/README.md"
+  },
+  "repository": {
+    "databaseId": 993257244,
+    "defaultBranch": "main",
+    "commit": "415b6ddb5e9c02456a3d16428abdd8641f299462",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.838725+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 66,
+    "pushedAt": "2025-06-15T04:14:38Z",
+    "sampledAt": "2026-12-09T22:45:52.838725+00:00",
+    "release": null
+  }
+}

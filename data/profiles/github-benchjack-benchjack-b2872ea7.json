@@ -1,0 +1,61 @@
+{
+  "id": "github-benchjack-benchjack-b2872ea7",
+  "name": "benchjack/benchjack",
+  "description": "AI agent benchmark hackability scanner — find evaluation vulnerabilities before they undermine your results.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 32
+  },
+  "links": {
+    "primary": "https://github.com/benchjack/benchjack",
+    "repo": "https://github.com/benchjack/benchjack",
+    "docs": "https://github.com/benchjack/benchjack/blob/22c554f217357da5b3107c6e3fd7a128cef42d3b/README.md",
+    "homepage": "https://github.com/benchjack/benchjack"
+  },
+  "repository": {
+    "databaseId": 1211091844,
+    "defaultBranch": "main",
+    "commit": "22c554f217357da5b3107c6e3fd7a128cef42d3b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:57.152262+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 55,
+    "pushedAt": "2026-05-25T17:47:53Z",
+    "sampledAt": "2026-12-09T22:45:57.152262+00:00",
+    "release": null
+  }
+}

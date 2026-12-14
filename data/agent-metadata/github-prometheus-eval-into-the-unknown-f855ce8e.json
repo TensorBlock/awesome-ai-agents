@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-prometheus-eval-into-the-unknown-f855ce8e",
+  "links": {
+    "docs": "https://github.com/prometheus-eval/into-the-unknown/blob/3c401e159f5151d2fe651b5bcdc4efe203c1f6b4/README.md",
+    "homepage": "https://prometheus-eval.github.io/into-the-unknown/"
+  },
+  "repository": {
+    "databaseId": 1384444384,
+    "defaultBranch": "main",
+    "commit": "3c401e159f5151d2fe651b5bcdc4efe203c1f6b4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:04.058681+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      9,
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 33,
+    "pushedAt": "2026-10-20T21:20:22Z",
+    "sampledAt": "2026-12-09T22:48:04.058681+00:00",
+    "release": null
+  }
+}

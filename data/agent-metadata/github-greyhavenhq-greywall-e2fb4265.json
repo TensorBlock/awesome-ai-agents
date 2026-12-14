@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-greyhavenhq-greywall-e2fb4265",
+  "links": {
+    "docs": "https://github.com/GreyhavenHQ/greywall/blob/60ab1b5bfd41c1683220435a85fc116dc29fd04f/README.md",
+    "homepage": "https://greywall.io"
+  },
+  "repository": {
+    "databaseId": 1172933443,
+    "defaultBranch": "main",
+    "commit": "60ab1b5bfd41c1683220435a85fc116dc29fd04f",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:01.335717+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L135",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L145",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 320,
+    "pushedAt": "2026-10-17T01:18:15Z",
+    "sampledAt": "2026-12-09T22:05:01.335717+00:00",
+    "release": {
+      "tagName": "v0.3.7",
+      "publishedAt": "2026-06-01T15:05:14Z"
+    }
+  }
+}

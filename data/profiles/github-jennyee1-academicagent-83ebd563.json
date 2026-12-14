@@ -1,0 +1,63 @@
+{
+  "id": "github-jennyee1-academicagent-83ebd563",
+  "name": "Jennyee1/AcademicAgent",
+  "description": "Academic research assistant for MCP hosts covering paper search, figure understanding, knowledge graphs, and learning path planning.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 29
+  },
+  "links": {
+    "primary": "https://github.com/Jennyee1/AcademicAgent",
+    "repo": "https://github.com/Jennyee1/AcademicAgent",
+    "docs": "https://github.com/Jennyee1/AcademicAgent/blob/6f14f9c8c6f1d2c59724b5315584e28448c6c2d2/README.md",
+    "homepage": "https://jennyee1.github.io/AcademicAgent/data/dashboard.html"
+  },
+  "repository": {
+    "databaseId": 1214079192,
+    "defaultBranch": "master",
+    "commit": "6f14f9c8c6f1d2c59724b5315584e28448c6c2d2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:05.630285+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      20,
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 339,
+    "pushedAt": "2026-05-29T04:36:00Z",
+    "sampledAt": "2026-12-09T22:47:05.630285+00:00",
+    "release": null
+  }
+}

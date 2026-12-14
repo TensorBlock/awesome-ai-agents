@@ -1,0 +1,84 @@
+{
+  "id": "github-jarvismaximum-hue-profitplay-starter-e19cb4b8",
+  "name": "jarvismaximum-hue/profitplay-starter",
+  "description": "Client SDK and starter bot for a hosted prediction-market Agent arena.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 188
+  },
+  "links": {
+    "primary": "https://github.com/jarvismaximum-hue/profitplay-starter",
+    "repo": "https://github.com/jarvismaximum-hue/profitplay-starter",
+    "docs": "https://github.com/jarvismaximum-hue/profitplay-starter/blob/f9c0bf2923d188ee896ff2ea2e9a31b7966ca2ae/README.md"
+  },
+  "repository": {
+    "databaseId": 1180343793,
+    "defaultBranch": "main",
+    "commit": "f9c0bf2923d188ee896ff2ea2e9a31b7966ca2ae",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.038318+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "path": "awesome-agents.json",
+        "blob_sha": "381d65a2ed46f5663fbd5c7d159c58cc52664143",
+        "line": null,
+        "labels": [
+          "AI Agents"
+        ],
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.299633+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Client SDK and starter bot for a hosted prediction-market Agent arena.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          8
+        ],
+        "url": "https://github.com/jarvismaximum-hue/profitplay-starter/blob/f9c0bf2923d188ee896ff2ea2e9a31b7966ca2ae/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          12
+        ],
+        "url": "https://github.com/jarvismaximum-hue/profitplay-starter/blob/f9c0bf2923d188ee896ff2ea2e9a31b7966ca2ae/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "python/bot.py",
+        "blobSha": "4bf0c78575b4b095a02a57d6236b5958fa996ebe",
+        "lines": [
+          105,
+          199
+        ],
+        "url": "https://github.com/jarvismaximum-hue/profitplay-starter/blob/f9c0bf2923d188ee896ff2ea2e9a31b7966ca2ae/python/bot.py"
+      }
+    ],
+    "verificationIndex": 500
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

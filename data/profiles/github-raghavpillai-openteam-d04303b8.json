@@ -1,0 +1,64 @@
+{
+  "id": "github-raghavpillai-openteam-d04303b8",
+  "name": "raghavpillai/openteam",
+  "description": "Self-hosted AI agents with persistent memory, browser and computer access, and scheduled workflows.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 250
+  },
+  "links": {
+    "primary": "https://github.com/raghavpillai/openteam",
+    "repo": "https://github.com/raghavpillai/openteam",
+    "docs": "https://github.com/raghavpillai/openteam/blob/3318520cfe6559d9f50a25ba9841115cd6f26648/README.md",
+    "homepage": "https://openteam.so"
+  },
+  "repository": {
+    "databaseId": 1347760299,
+    "defaultBranch": "main",
+    "commit": "3318520cfe6559d9f50a25ba9841115cd6f26648",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:07.802287+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 39,
+    "pushedAt": "2026-12-09T08:52:20Z",
+    "sampledAt": "2026-12-09T22:48:07.802287+00:00",
+    "release": {
+      "tagName": "v0.0.21",
+      "publishedAt": "2026-12-09T08:52:21Z"
+    }
+  }
+}

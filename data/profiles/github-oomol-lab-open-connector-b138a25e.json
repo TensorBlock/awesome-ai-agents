@@ -1,0 +1,69 @@
+{
+  "id": "github-oomol-lab-open-connector-b138a25e",
+  "name": "oomol-lab/open-connector",
+  "description": "Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 138
+  },
+  "links": {
+    "primary": "https://github.com/oomol-lab/open-connector",
+    "repo": "https://github.com/oomol-lab/open-connector",
+    "docs": "https://github.com/oomol-lab/open-connector/blob/906c5c42a8602375e4f5fa0585e224ff192e23ab/README.md",
+    "homepage": "https://oomol.com"
+  },
+  "repository": {
+    "databaseId": 1283907968,
+    "defaultBranch": "main",
+    "commit": "906c5c42a8602375e4f5fa0585e224ff192e23ab",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:27.613249+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L295",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L177",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6370,
+    "pushedAt": "2026-12-09T10:28:25Z",
+    "sampledAt": "2026-12-09T22:05:27.613249+00:00",
+    "release": {
+      "tagName": "v1.11.0",
+      "publishedAt": "2026-11-27T05:25:23Z"
+    }
+  }
+}

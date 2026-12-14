@@ -1,0 +1,61 @@
+{
+  "id": "github-devroopsaha744-navilaw-ai-2b7e3abb",
+  "name": "devroopsaha744/navilaw-ai",
+  "description": "AI powered legal research engine. The system is based on multi AI agentic RAG systems leveraging the power of Llama3 LLM.",
+  "category": "Legal & Compliance",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/legal--compliance.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/devroopsaha744/navilaw-ai",
+    "repo": "https://github.com/devroopsaha744/navilaw-ai",
+    "docs": "https://github.com/devroopsaha744/navilaw-ai/blob/72437fd3086472bc856de3b9521f0a4c621355b5/README.md",
+    "homepage": "https://navilaw-ai.streamlit.app/"
+  },
+  "repository": {
+    "databaseId": 862393267,
+    "defaultBranch": "main",
+    "commit": "72437fd3086472bc856de3b9521f0a4c621355b5",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.561705+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      4
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 13,
+    "pushedAt": "2025-08-12T13:18:30Z",
+    "sampledAt": "2026-12-09T22:46:18.561705+00:00",
+    "release": null
+  }
+}

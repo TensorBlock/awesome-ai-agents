@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-sci-m-wang-annaagent-cabb7ff6",
+  "links": {
+    "docs": "https://github.com/sci-m-wang/AnnaAgent/blob/e5db8f7eacc34f569777e82022166b7e0bf51a4d/README.md",
+    "homepage": "https://sci-m-wang.github.io/AnnaAgent/"
+  },
+  "repository": {
+    "databaseId": 933514129,
+    "defaultBranch": "main",
+    "commit": "e5db8f7eacc34f569777e82022166b7e0bf51a4d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:40.325787+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L464",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1002",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 101,
+    "pushedAt": "2026-06-20T17:50:46Z",
+    "sampledAt": "2026-12-09T22:05:40.325787+00:00",
+    "release": {
+      "tagName": "v0.3.1",
+      "publishedAt": "2026-06-20T17:50:47Z"
+    }
+  }
+}

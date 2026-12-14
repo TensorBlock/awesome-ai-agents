@@ -1,0 +1,63 @@
+{
+  "id": "github-esterhuizen-opensidekick-f1b72c73",
+  "name": "esterhuizen/opensidekick",
+  "description": "Open-source, provider-agnostic AI browser agent (MV3 Chrome extension). Bring your own LLM: OpenRouter, OpenAI, Claude, Gemini, Groq, or a local model.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 12
+  },
+  "links": {
+    "primary": "https://github.com/esterhuizen/opensidekick",
+    "repo": "https://github.com/esterhuizen/opensidekick",
+    "docs": "https://github.com/esterhuizen/opensidekick/blob/6f11eeea677864a0ef6c0852de77c26a3ad337e9/README.md"
+  },
+  "repository": {
+    "databaseId": 1287739722,
+    "defaultBranch": "main",
+    "commit": "6f11eeea677864a0ef6c0852de77c26a3ad337e9",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:30.640303+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      61
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 21,
+    "pushedAt": "2026-11-07T06:53:14Z",
+    "sampledAt": "2026-12-09T22:46:30.640303+00:00",
+    "release": {
+      "tagName": "v0.6.2",
+      "publishedAt": "2026-11-07T06:53:22Z"
+    }
+  }
+}

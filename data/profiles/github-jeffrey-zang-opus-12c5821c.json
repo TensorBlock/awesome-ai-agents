@@ -1,0 +1,98 @@
+{
+  "id": "github-jeffrey-zang-opus-12c5821c",
+  "name": "jeffrey-zang/opus",
+  "description": "On-device computer use agent that runs fully in the background 🪄.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 33
+  },
+  "links": {
+    "primary": "https://github.com/jeffrey-zang/opus",
+    "repo": "https://github.com/jeffrey-zang/opus",
+    "docs": "https://github.com/jeffrey-zang/opus/blob/d3f4b7b3e54bab6cbb7bf4fa8b257f47500c6890/README.md"
+  },
+  "repository": {
+    "databaseId": 1005878775,
+    "defaultBranch": "master",
+    "commit": "d3f4b7b3e54bab6cbb7bf4fa8b257f47500c6890",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:05.628423+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "computer-use"
+        ],
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:32.041607+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.282141+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: On-device computer use agent that runs fully in the background 🪄.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          7
+        ],
+        "url": "https://github.com/jeffrey-zang/opus/blob/d3f4b7b3e54bab6cbb7bf4fa8b257f47500c6890/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "app/package.json",
+        "blobSha": "65ed5b143bacbb657f6124ed1f9637dfb2058518",
+        "lines": [
+          18
+        ],
+        "url": "https://github.com/jeffrey-zang/opus/blob/d3f4b7b3e54bab6cbb7bf4fa8b257f47500c6890/app/package.json"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "app/electron/ai/initAgents.ts",
+        "blobSha": "5b5470e5de4dd9a76d138e75c0b33693116f6caa",
+        "lines": [
+          3,
+          10
+        ],
+        "url": "https://github.com/jeffrey-zang/opus/blob/d3f4b7b3e54bab6cbb7bf4fa8b257f47500c6890/app/electron/ai/initAgents.ts"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "app/electron/ai/runAgents.ts",
+        "blobSha": "3bc54f8afbf32db0e7e43dcc6363b9e63fdfbc15",
+        "lines": [
+          1,
+          248
+        ],
+        "url": "https://github.com/jeffrey-zang/opus/blob/d3f4b7b3e54bab6cbb7bf4fa8b257f47500c6890/app/electron/ai/runAgents.ts"
+      }
+    ],
+    "verificationIndex": 513
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

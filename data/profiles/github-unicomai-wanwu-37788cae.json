@@ -1,0 +1,66 @@
+{
+  "id": "github-unicomai-wanwu-37788cae",
+  "name": "UnicomAI/wanwu",
+  "description": "Development platform for building agents that use document retrieval, visual interfaces and workflows.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 296
+  },
+  "links": {
+    "primary": "https://github.com/UnicomAI/wanwu",
+    "repo": "https://github.com/UnicomAI/wanwu",
+    "docs": "https://github.com/UnicomAI/wanwu/blob/c36dfcf14d4177a53297211e642279b5f42d0a5b/README.md"
+  },
+  "repository": {
+    "databaseId": 997136302,
+    "defaultBranch": "main",
+    "commit": "c36dfcf14d4177a53297211e642279b5f42d0a5b",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:46.155032+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      27,
+      44,
+      64,
+      76
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2392,
+    "pushedAt": "2026-11-25T06:15:00Z",
+    "sampledAt": "2026-12-09T22:48:46.155032+00:00",
+    "release": {
+      "tagName": "v0.6.5",
+      "publishedAt": "2026-09-18T10:15:03Z"
+    }
+  }
+}

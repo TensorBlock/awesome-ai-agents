@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-mrgig7-multi-agent-enterprise-crm-4818b042",
+  "links": {
+    "docs": "https://github.com/Mrgig7/Multi-Agent-Enterprise-CRM/blob/0dd7c795ac0bb57698241c9481741637751768e8/README.md"
+  },
+  "repository": {
+    "databaseId": 1064632629,
+    "defaultBranch": "main",
+    "commit": "0dd7c795ac0bb57698241c9481741637751768e8",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:43.128636+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22sales%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"sales\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      22,
+      43,
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 28,
+    "pushedAt": "2026-02-04T12:34:43Z",
+    "sampledAt": "2026-12-09T22:47:43.128636+00:00",
+    "release": null
+  }
+}

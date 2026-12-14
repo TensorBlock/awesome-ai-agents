@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-xinhenglyu-wsi-agents-16f1f675",
+  "links": {
+    "docs": "https://github.com/XinhengLyu/WSI-Agents/blob/d3f9d74928980b11c3f821c5b307645bc0609be2/README.md"
+  },
+  "repository": {
+    "databaseId": 984283163,
+    "defaultBranch": "main",
+    "commit": "d3f9d74928980b11c3f821c5b307645bc0609be2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:58.119975+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L551",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L766",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "论文实现，有任务分配、专家Agent和校验机制",
+    "evidenceLines": [
+      7,
+      15,
+      34,
+      42
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 57,
+    "pushedAt": "2026-04-28T12:33:11Z",
+    "sampledAt": "2026-12-09T22:05:58.119975+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-katonic-dev-katonic-simulated-companies-c0eba8b7",
+  "links": {
+    "docs": "https://github.com/katonic-dev/katonic-simulated-companies/blob/7328930b20e63d4c59b9c3138b9f313291afcbdf/README.md"
+  },
+  "repository": {
+    "databaseId": 1483650409,
+    "defaultBranch": "main",
+    "commit": "7328930b20e63d4c59b9c3138b9f313291afcbdf",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:08.820627+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-07T09:33:48Z",
+    "sampledAt": "2026-12-09T22:05:08.820627+00:00",
+    "release": {
+      "tagName": "v0.1.1",
+      "publishedAt": "2026-12-06T16:04:34Z"
+    }
+  }
+}

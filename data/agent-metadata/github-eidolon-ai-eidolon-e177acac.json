@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-eidolon-ai-eidolon-e177acac",
+  "links": {
+    "docs": "https://github.com/eidolon-ai/eidolon/blob/9c32262ddddeb5e21cd3b48ec2004109fc0fac94/README.md",
+    "homepage": "https://www.eidolonai.com/"
+  },
+  "repository": {
+    "databaseId": 717216771,
+    "defaultBranch": "main",
+    "commit": "9c32262ddddeb5e21cd3b48ec2004109fc0fac94",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.742352+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1294",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 491,
+    "pushedAt": "2026-05-20T02:52:18Z",
+    "sampledAt": "2026-12-09T22:04:52.742352+00:00",
+    "release": null
+  }
+}

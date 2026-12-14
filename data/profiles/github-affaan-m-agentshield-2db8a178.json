@@ -1,0 +1,64 @@
+{
+  "id": "github-affaan-m-agentshield-2db8a178",
+  "name": "affaan-m/agentshield",
+  "description": "Audits Claude Code configurations for exposed secrets, permission issues and risky integrations.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/affaan-m/agentshield",
+    "repo": "https://github.com/affaan-m/agentshield",
+    "docs": "https://github.com/affaan-m/agentshield/blob/b0891303bdcd6037376a94263d45cfd2ff3dfb98/README.md",
+    "homepage": "https://cerebralvalley.ai/e/claude-code-hackathon"
+  },
+  "repository": {
+    "databaseId": 1155123554,
+    "defaultBranch": "main",
+    "commit": "b0891303bdcd6037376a94263d45cfd2ff3dfb98",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.046331+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1511,
+    "pushedAt": "2026-10-18T02:39:18Z",
+    "sampledAt": "2026-12-09T22:45:36.046331+00:00",
+    "release": {
+      "tagName": "v1.6.0",
+      "publishedAt": "2026-09-10T12:51:46Z"
+    }
+  }
+}

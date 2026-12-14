@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-astrid-runtime-astrid-faecc010",
+  "links": {
+    "docs": "https://github.com/astrid-runtime/astrid/blob/4add2a14de91fd8890251d489e17bdd0eb16f5eb/README.md"
+  },
+  "repository": {
+    "databaseId": 1158799392,
+    "defaultBranch": "main",
+    "commit": "4add2a14de91fd8890251d489e17bdd0eb16f5eb",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.752174+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L440",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10300,
+    "pushedAt": "2026-12-09T17:09:55Z",
+    "sampledAt": "2026-12-09T22:04:36.752174+00:00",
+    "release": {
+      "tagName": "v2026.10.1",
+      "publishedAt": "2026-10-15T11:01:24Z"
+    }
+  }
+}

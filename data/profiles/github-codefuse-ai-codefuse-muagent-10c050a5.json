@@ -1,0 +1,63 @@
+{
+  "id": "github-codefuse-ai-codefuse-muagent-10c050a5",
+  "name": "codefuse-ai/CodeFuse-muAgent",
+  "description": "An Innovative Agent Framework Driven by KG Engine.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 60
+  },
+  "links": {
+    "primary": "https://github.com/codefuse-ai/CodeFuse-muAgent",
+    "repo": "https://github.com/codefuse-ai/CodeFuse-muAgent",
+    "docs": "https://github.com/codefuse-ai/CodeFuse-muAgent/blob/ebc8c3fbc886969befb6be18d4f85787de29b086/README.md"
+  },
+  "repository": {
+    "databaseId": 789601531,
+    "defaultBranch": "main",
+    "commit": "ebc8c3fbc886969befb6be18d4f85787de29b086",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:10.649797+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      40
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 776,
+    "pushedAt": "2025-01-15T06:12:34Z",
+    "sampledAt": "2026-12-09T22:46:10.649797+00:00",
+    "release": {
+      "tagName": "v0.1.1",
+      "publishedAt": "2025-01-15T06:12:34Z"
+    }
+  }
+}

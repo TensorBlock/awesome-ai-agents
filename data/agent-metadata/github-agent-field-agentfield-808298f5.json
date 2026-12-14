@@ -1,0 +1,65 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agent-field-agentfield-808298f5",
+  "links": {
+    "docs": "https://github.com/Agent-Field/agentfield/blob/43ee81c5fa257f8c7cae6395245fd94f16e7ac94/README.md",
+    "homepage": "http://www.agentfield.ai"
+  },
+  "repository": {
+    "databaseId": 1089925776,
+    "defaultBranch": "main",
+    "commit": "43ee81c5fa257f8c7cae6395245fd94f16e7ac94",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:28.856834+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L56",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L35",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L135",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2702,
+    "pushedAt": "2026-12-07T21:11:20Z",
+    "sampledAt": "2026-12-09T22:04:28.856834+00:00",
+    "release": {
+      "tagName": "v0.1.147",
+      "publishedAt": "2026-11-27T19:00:52Z"
+    }
+  }
+}

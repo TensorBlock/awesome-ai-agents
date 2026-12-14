@@ -1,0 +1,65 @@
+{
+  "id": "github-hoangperry-herminal-4990af78",
+  "name": "hoangperry/herminal",
+  "description": "Local-first native macOS terminal with Vietnamese IME support and coding-agent observability.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 44
+  },
+  "links": {
+    "primary": "https://github.com/hoangperry/herminal",
+    "repo": "https://github.com/hoangperry/herminal",
+    "docs": "https://github.com/hoangperry/herminal/blob/2cdf56c483b45a20eda05800744d3a221b7a27d8/README.md",
+    "homepage": "https://hoang.tech/herminal/"
+  },
+  "repository": {
+    "databaseId": 1244491708,
+    "defaultBranch": "main",
+    "commit": "2cdf56c483b45a20eda05800744d3a221b7a27d8",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:53.897326+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      28
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 139,
+    "pushedAt": "2026-10-13T15:28:40Z",
+    "sampledAt": "2026-12-09T22:46:53.897326+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-08-17T10:03:51Z"
+    }
+  }
+}

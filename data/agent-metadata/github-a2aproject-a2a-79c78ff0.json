@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-a2aproject-a2a-79c78ff0",
+  "links": {
+    "docs": "https://github.com/a2aproject/A2A/blob/bf2568816656c17ae37eea51fc58699f6c02072b/README.md",
+    "homepage": "https://a2a-protocol.org/"
+  },
+  "repository": {
+    "databaseId": 954873280,
+    "defaultBranch": "main",
+    "commit": "bf2568816656c17ae37eea51fc58699f6c02072b",
+    "archived": false,
+    "isFork": false,
+    "language": "Shell"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:30.451297+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L185",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L674",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L451",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 26905,
+    "pushedAt": "2026-12-09T01:40:12Z",
+    "sampledAt": "2026-12-09T22:04:30.451297+00:00",
+    "release": {
+      "tagName": "v1.0.1",
+      "publishedAt": "2026-05-28T11:34:36Z"
+    }
+  }
+}

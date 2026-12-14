@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-withabdul-eling-a03d92f1",
+  "links": {
+    "docs": "https://github.com/withabdul/eling/blob/4b90bc5bf9e94c8333bfdcf8094642738b8c520b/README.md"
+  },
+  "repository": {
+    "databaseId": 1485550343,
+    "defaultBranch": "main",
+    "commit": "4b90bc5bf9e94c8333bfdcf8094642738b8c520b",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:54.560492+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      14,
+      16,
+      412
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 67,
+    "pushedAt": "2026-12-09T16:30:13Z",
+    "sampledAt": "2026-12-09T22:48:54.560492+00:00",
+    "release": {
+      "tagName": "v0.5.4",
+      "publishedAt": "2026-12-09T10:00:04Z"
+    }
+  }
+}

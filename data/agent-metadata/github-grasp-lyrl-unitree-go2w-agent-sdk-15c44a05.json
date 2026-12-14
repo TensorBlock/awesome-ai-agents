@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-grasp-lyrl-unitree-go2w-agent-sdk-15c44a05",
+  "links": {
+    "docs": "https://github.com/grasp-lyrl/unitree_go2w_agent_sdk/blob/2f2825122ff2214945d39194ee640f204f182dab/README.md"
+  },
+  "repository": {
+    "databaseId": 1071997721,
+    "defaultBranch": "main",
+    "commit": "2f2825122ff2214945d39194ee640f204f182dab",
+    "archived": false,
+    "isFork": false,
+    "language": "C"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:45.700633+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 68,
+    "pushedAt": "2025-10-15T09:29:12Z",
+    "sampledAt": "2026-12-09T22:46:45.700633+00:00",
+    "release": null
+  }
+}

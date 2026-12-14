@@ -1,0 +1,57 @@
+{
+  "id": "github-zooid-ai-zooid-ea74a025",
+  "name": "zooid-ai/zooid",
+  "description": "Zooid is an open-source, self-hostable chat app for collaborating with AI agents alongside your team.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 313
+  },
+  "links": {
+    "primary": "https://github.com/zooid-ai/zooid",
+    "repo": "https://github.com/zooid-ai/zooid",
+    "docs": "https://github.com/zooid-ai/zooid/blob/0b2637cf11a175d364033a8971fbdf85d276fab0/README.md",
+    "homepage": "https://zooid.dev"
+  },
+  "repository": {
+    "databaseId": 1160171263,
+    "defaultBranch": "main",
+    "commit": "0b2637cf11a175d364033a8971fbdf85d276fab0",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:00.951267+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "与agent协作的自托管聊天应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 73,
+    "pushedAt": "2026-12-07T06:00:21Z",
+    "sampledAt": "2026-12-09T22:06:00.951267+00:00",
+    "release": null
+  }
+}

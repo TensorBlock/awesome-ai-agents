@@ -1,0 +1,59 @@
+{
+  "id": "github-octagonai-kalshi-trading-bot-cli-a5ff5316",
+  "name": "OctagonAI/kalshi-trading-bot-cli",
+  "description": "CLI that researches Kalshi prediction markets, computes edge against the live order book, and executes risk-filtered trades.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 41
+  },
+  "links": {
+    "primary": "https://github.com/OctagonAI/kalshi-trading-bot-cli",
+    "repo": "https://github.com/OctagonAI/kalshi-trading-bot-cli",
+    "docs": "https://github.com/OctagonAI/kalshi-trading-bot-cli/blob/fcba2ff115de7cf736b51a0b5611ee7ef709142e/README.md",
+    "homepage": "https://octagonai.co/markets/"
+  },
+  "repository": {
+    "databaseId": 1019798802,
+    "defaultBranch": "main",
+    "commit": "fcba2ff115de7cf736b51a0b5611ee7ef709142e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:26.306015+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L293",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 422,
+    "pushedAt": "2026-10-01T23:54:37Z",
+    "sampledAt": "2026-12-09T22:05:26.306015+00:00",
+    "release": {
+      "tagName": "v2.3.3",
+      "publishedAt": "2026-10-01T23:54:01Z"
+    }
+  }
+}

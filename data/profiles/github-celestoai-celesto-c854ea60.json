@@ -1,0 +1,59 @@
+{
+  "id": "github-celestoai-celesto-c854ea60",
+  "name": "CelestoAI/celesto",
+  "description": "Sandboxes for coding agents, CI runners and RL training.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 29
+  },
+  "links": {
+    "primary": "https://github.com/CelestoAI/celesto",
+    "repo": "https://github.com/CelestoAI/celesto",
+    "docs": "https://github.com/CelestoAI/celesto/blob/b93cc2e1a55722c6cb404fd0f3119c409336c6a5/README.md",
+    "homepage": "https://celesto.ai/docs"
+  },
+  "repository": {
+    "databaseId": 1158200188,
+    "defaultBranch": "main",
+    "commit": "b93cc2e1a55722c6cb404fd0f3119c409336c6a5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:44.113055+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L285",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2281,
+    "pushedAt": "2026-12-09T12:13:39Z",
+    "sampledAt": "2026-12-09T22:04:44.113055+00:00",
+    "release": {
+      "tagName": "v0.1.15",
+      "publishedAt": "2026-11-25T09:48:12Z"
+    }
+  }
+}

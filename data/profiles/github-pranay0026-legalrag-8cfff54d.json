@@ -1,0 +1,62 @@
+{
+  "id": "github-pranay0026-legalrag-8cfff54d",
+  "name": "pranay0026/LegalRag",
+  "description": "Agentic RAG system for constitutional and legal document reasoning with ReAct orchestration and dual retrieval pipelines.",
+  "category": "Legal & Compliance",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/legal--compliance.md",
+    "line": 28
+  },
+  "links": {
+    "primary": "https://github.com/pranay0026/LegalRag",
+    "repo": "https://github.com/pranay0026/LegalRag",
+    "docs": "https://github.com/pranay0026/LegalRag/blob/716f81b16ddc5ecd5c8eefd1f861be9f4ec28b8b/README.md"
+  },
+  "repository": {
+    "databaseId": 1245792676,
+    "defaultBranch": "main",
+    "commit": "716f81b16ddc5ecd5c8eefd1f861be9f4ec28b8b",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:03.819156+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      3,
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-08-16T10:22:24Z",
+    "sampledAt": "2026-12-09T22:48:03.819156+00:00",
+    "release": null
+  }
+}

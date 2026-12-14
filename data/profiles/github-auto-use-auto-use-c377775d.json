@@ -1,0 +1,70 @@
+{
+  "id": "github-auto-use-auto-use-c377775d",
+  "name": "auto-use/Auto-Use",
+  "description": "Auto-Use Computer Use — drives your OS, browser, scours the web, writes your code. One agent, end to end.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 10
+  },
+  "links": {
+    "primary": "https://github.com/auto-use/Auto-Use",
+    "repo": "https://github.com/auto-use/Auto-Use",
+    "docs": "https://github.com/auto-use/Auto-Use/blob/f5cfedfa3cbfa8d8de5cd6e3c9ac22b1e52ebe5b/README.md",
+    "homepage": "https://autouse.netlify.app/"
+  },
+  "repository": {
+    "databaseId": 1137118129,
+    "defaultBranch": "main",
+    "commit": "f5cfedfa3cbfa8d8de5cd6e3c9ac22b1e52ebe5b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.839745+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 115,
+    "pushedAt": "2026-07-26T13:07:19Z",
+    "sampledAt": "2026-12-09T22:45:52.839745+00:00",
+    "release": {
+      "tagName": "V1.4",
+      "publishedAt": "2026-06-19T13:46:53Z"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-google-research-android-world-5ce6f074",
+  "name": "google-research/android_world",
+  "description": "AndroidWorld is an environment and benchmark for autonomous agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 81
+  },
+  "links": {
+    "primary": "https://github.com/google-research/android_world",
+    "repo": "https://github.com/google-research/android_world",
+    "docs": "https://github.com/google-research/android_world/blob/55ddaf5edc6f6c25673aed343907d5b9dca66f84/README.md"
+  },
+  "repository": {
+    "databaseId": 800171422,
+    "defaultBranch": "main",
+    "commit": "55ddaf5edc6f6c25673aed343907d5b9dca66f84",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.976680+00:00",
+    "sources": [
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L124",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      },
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L363",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1042,
+    "pushedAt": "2026-11-10T22:25:42Z",
+    "sampledAt": "2026-12-09T22:04:59.976680+00:00",
+    "release": null
+  }
+}

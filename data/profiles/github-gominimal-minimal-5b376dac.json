@@ -1,0 +1,64 @@
+{
+  "id": "github-gominimal-minimal-5b376dac",
+  "name": "gominimal/minimal",
+  "description": "Run your agent in a Minimal box. Ship and run software with isolation on your own computer.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 47
+  },
+  "links": {
+    "primary": "https://github.com/gominimal/minimal",
+    "repo": "https://github.com/gominimal/minimal",
+    "docs": "https://github.com/gominimal/minimal/blob/756e280f01e09313fcf921c740fd5bcfef095c9d/README.md",
+    "homepage": "https://minimal.dev"
+  },
+  "repository": {
+    "databaseId": 1037556932,
+    "defaultBranch": "main",
+    "commit": "756e280f01e09313fcf921c740fd5bcfef095c9d",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:43.834939+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      32
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 248,
+    "pushedAt": "2026-12-09T22:33:50Z",
+    "sampledAt": "2026-12-09T22:46:43.834939+00:00",
+    "release": {
+      "tagName": "release-84988ac8",
+      "publishedAt": "2026-12-09T10:46:24Z"
+    }
+  }
+}

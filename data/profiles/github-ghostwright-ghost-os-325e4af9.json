@@ -1,0 +1,64 @@
+{
+  "id": "github-ghostwright-ghost-os-325e4af9",
+  "name": "ghostwright/ghost-os",
+  "description": "Full computer-use for AI agents. Self-learning workflows. Native macOS. No screenshots required.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 83
+  },
+  "links": {
+    "primary": "https://github.com/ghostwright/ghost-os",
+    "repo": "https://github.com/ghostwright/ghost-os",
+    "docs": "https://github.com/ghostwright/ghost-os/blob/991aa4831295aaff6beef04cc809d0f0b53dc024/README.md",
+    "homepage": "https://ghostwright.dev/ghost-os"
+  },
+  "repository": {
+    "databaseId": 1161394125,
+    "defaultBranch": "main",
+    "commit": "991aa4831295aaff6beef04cc809d0f0b53dc024",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:40.195390+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1687,
+    "pushedAt": "2026-03-23T22:41:44Z",
+    "sampledAt": "2026-12-09T22:46:40.195390+00:00",
+    "release": {
+      "tagName": "v2.2.1",
+      "publishedAt": "2026-03-12T05:27:27Z"
+    }
+  }
+}

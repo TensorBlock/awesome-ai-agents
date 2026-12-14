@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-andrewzhuang16-everything-agent-6e4aa0b3",
+  "links": {
+    "docs": "https://github.com/AndrewZhuang16/everything-agent/blob/d42e47e3581a945a7a17f50628d2b0b60a87f36e/README.md"
+  },
+  "repository": {
+    "databaseId": 1126537417,
+    "defaultBranch": "master",
+    "commit": "d42e47e3581a945a7a17f50628d2b0b60a87f36e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:46.026436+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22personal+assistant%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"personal assistant\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 28,
+    "pushedAt": "2026-10-09T12:02:17Z",
+    "sampledAt": "2026-12-09T22:45:46.026436+00:00",
+    "release": null
+  }
+}

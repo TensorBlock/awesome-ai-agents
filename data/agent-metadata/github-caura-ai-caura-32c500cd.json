@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-caura-ai-caura-32c500cd",
+  "links": {
+    "docs": "https://github.com/caura-ai/caura/blob/3552659b10689c328134e9ccc4f8f2bb72bc8487/README.md",
+    "homepage": "https://caura.ai"
+  },
+  "repository": {
+    "databaseId": 1222639711,
+    "defaultBranch": "main",
+    "commit": "3552659b10689c328134e9ccc4f8f2bb72bc8487",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:43.979574+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L264",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L124",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 579,
+    "pushedAt": "2026-12-09T21:20:23Z",
+    "sampledAt": "2026-12-09T22:04:43.979574+00:00",
+    "release": {
+      "tagName": "backend-v3.56.13",
+      "publishedAt": "2026-12-08T15:38:49Z"
+    }
+  }
+}

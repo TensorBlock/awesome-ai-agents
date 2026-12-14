@@ -1,0 +1,66 @@
+{
+  "id": "github-railtownai-railtracks-bdcc9648",
+  "name": "RailtownAI/railtracks",
+  "description": "An agentic framework that helps developers build resilient agentic systems.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 216
+  },
+  "links": {
+    "primary": "https://github.com/RailtownAI/railtracks",
+    "repo": "https://github.com/RailtownAI/railtracks",
+    "docs": "https://github.com/RailtownAI/railtracks/blob/1170b6dfb669fe1aafe4311c40a9c8f5ace8b4c3/README.md",
+    "homepage": "https://docs.railtracks.org/"
+  },
+  "repository": {
+    "databaseId": 917852255,
+    "defaultBranch": "main",
+    "commit": "1170b6dfb669fe1aafe4311c40a9c8f5ace8b4c3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:07.565075+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      28,
+      33,
+      63
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 237,
+    "pushedAt": "2026-12-09T21:48:22Z",
+    "sampledAt": "2026-12-09T22:48:07.565075+00:00",
+    "release": {
+      "tagName": "v1.8.4",
+      "publishedAt": "2026-12-08T21:52:19Z"
+    }
+  }
+}

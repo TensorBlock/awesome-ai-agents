@@ -1,0 +1,61 @@
+{
+  "id": "github-weirayao-retroformer-69797068",
+  "name": "weirayao/Retroformer",
+  "description": "Research code that tunes language-agent prompts with a retrospective model trained by policy gradient, evaluated on HotPotQA, WebShop and ALFWorld.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 41
+  },
+  "links": {
+    "primary": "https://github.com/weirayao/Retroformer",
+    "repo": "https://github.com/weirayao/Retroformer",
+    "docs": "https://github.com/weirayao/Retroformer/blob/9e4f1b1a38ff399e2858eb80a85dcc3a980db673/README.md"
+  },
+  "repository": {
+    "databaseId": 795189979,
+    "defaultBranch": "main",
+    "commit": "9e4f1b1a38ff399e2858eb80a85dcc3a980db673",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:56.990917+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L118",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "论文实现，含在环境中运行并自我反思的Agent架构",
+    "evidenceLines": [
+      25,
+      56,
+      81
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 40,
+    "pushedAt": "2024-05-02T21:12:00Z",
+    "sampledAt": "2026-12-09T22:05:56.990917+00:00",
+    "release": null
+  }
+}

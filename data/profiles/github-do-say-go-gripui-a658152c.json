@@ -1,0 +1,59 @@
+{
+  "id": "github-do-say-go-gripui-a658152c",
+  "name": "DO-SAY-GO/gripui",
+  "description": "Local CLI and MCP server for coding-agent browser automation over Chrome and Firefox (CDP/BiDi), with human handoff and remote BrowserBox support.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 69
+  },
+  "links": {
+    "primary": "https://github.com/DO-SAY-GO/gripui",
+    "repo": "https://github.com/DO-SAY-GO/gripui",
+    "docs": "https://github.com/DO-SAY-GO/gripui/blob/519d0957983883653dc0dceb9c671b902b25e72b/README.md",
+    "homepage": "https://gripui.com/go/gh-gripui-about?to=handoff"
+  },
+  "repository": {
+    "databaseId": 1288014470,
+    "defaultBranch": "main",
+    "commit": "519d0957983883653dc0dceb9c671b902b25e72b",
+    "archived": false,
+    "isFork": false,
+    "language": "Nix"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:51.465729+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T16:28:09Z",
+    "sampledAt": "2026-12-09T22:04:51.465729+00:00",
+    "release": {
+      "tagName": "v6.5.3",
+      "publishedAt": "2026-12-09T15:36:25Z"
+    }
+  }
+}

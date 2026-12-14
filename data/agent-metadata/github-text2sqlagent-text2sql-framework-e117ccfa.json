@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-text2sqlagent-text2sql-framework-e117ccfa",
+  "links": {
+    "docs": "https://github.com/Text2SqlAgent/text2sql-framework/blob/aaaea46249b214726b36cd165e148c4f5c66af2a/README.md"
+  },
+  "repository": {
+    "databaseId": 1189957147,
+    "defaultBranch": "main",
+    "commit": "aaaea46249b214726b36cd165e148c4f5c66af2a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:49.985175+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L158",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 164,
+    "pushedAt": "2026-08-18T14:13:26Z",
+    "sampledAt": "2026-12-09T22:05:49.985175+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-07-17T17:29:12Z"
+    }
+  }
+}

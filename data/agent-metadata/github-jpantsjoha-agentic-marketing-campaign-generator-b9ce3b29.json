@@ -1,0 +1,88 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-jpantsjoha-agentic-marketing-campaign-generator-b9ce3b29",
+  "links": {
+    "docs": "https://github.com/jpantsjoha/Agentic-Marketing-Campaign-Generator/blob/7e06c42c1b6202f283670b63aa7d40b2757f6e02/README.md"
+  },
+  "repository": {
+    "databaseId": 988420576,
+    "defaultBranch": "main",
+    "commit": "7e06c42c1b6202f283670b63aa7d40b2757f6e02",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:09.378188+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "marketing"
+        ],
+        "url": "https://github.com/search?q=%22marketing%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"marketing\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:45.190864+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.290581+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: AI Marketing Campaign Post Generator is an **AI-powered marketing campaign generator** that transforms business ideas into professional marketing campaigns using Google's Advanced Development Kit…",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          7
+        ],
+        "url": "https://github.com/jpantsjoha/Agentic-Marketing-Campaign-Generator/blob/7e06c42c1b6202f283670b63aa7d40b2757f6e02/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          270
+        ],
+        "url": "https://github.com/jpantsjoha/Agentic-Marketing-Campaign-Generator/blob/7e06c42c1b6202f283670b63aa7d40b2757f6e02/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/agents/marketing_orchestrator.py",
+        "blobSha": "8bcdc68585458503eab36a5a4a80f2e2b2dae518",
+        "lines": [
+          18,
+          19
+        ],
+        "url": "https://github.com/jpantsjoha/Agentic-Marketing-Campaign-Generator/blob/7e06c42c1b6202f283670b63aa7d40b2757f6e02/backend/agents/marketing_orchestrator.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "backend/api/main.py",
+        "blobSha": "7ab8b835b041332a3c532de2dc0e93b410627611",
+        "lines": [
+          24,
+          25
+        ],
+        "url": "https://github.com/jpantsjoha/Agentic-Marketing-Campaign-Generator/blob/7e06c42c1b6202f283670b63aa7d40b2757f6e02/backend/api/main.py"
+      }
+    ],
+    "verificationIndex": 571
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

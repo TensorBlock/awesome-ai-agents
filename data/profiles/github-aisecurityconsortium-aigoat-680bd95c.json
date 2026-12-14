@@ -1,0 +1,64 @@
+{
+  "id": "github-aisecurityconsortium-aigoat-680bd95c",
+  "name": "AISecurityConsortium/AIGoat",
+  "description": "Local training application for exploring AI security concepts in a simulated online store.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/AISecurityConsortium/AIGoat",
+    "repo": "https://github.com/AISecurityConsortium/AIGoat",
+    "docs": "https://github.com/AISecurityConsortium/AIGoat/blob/bb3cd1bbd1e051d16b8cceaa9467676d5e47d7ac/README.md",
+    "homepage": "https://aigoat.co.in"
+  },
+  "repository": {
+    "databaseId": 1046712274,
+    "defaultBranch": "main",
+    "commit": "bb3cd1bbd1e051d16b8cceaa9467676d5e47d7ac",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:42.402134+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      50
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 582,
+    "pushedAt": "2026-10-18T20:49:39Z",
+    "sampledAt": "2026-12-09T22:45:42.402134+00:00",
+    "release": {
+      "tagName": "v2.0",
+      "publishedAt": "2026-10-10T05:38:09Z"
+    }
+  }
+}

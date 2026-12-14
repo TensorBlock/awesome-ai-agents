@@ -1,0 +1,60 @@
+{
+  "id": "github-albertyuee-deep-research-agent-8de6f567",
+  "name": "albertyuee/deep-research-agent",
+  "description": "Breaks a question into searches across a document collection, checks the evidence and cites sources in a report.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/albertyuee/deep-research-agent",
+    "repo": "https://github.com/albertyuee/deep-research-agent",
+    "docs": "https://github.com/albertyuee/deep-research-agent/blob/89aae83a6cfd8edb19e1569fa20def355b3ba343/README.md"
+  },
+  "repository": {
+    "databaseId": 1243179697,
+    "defaultBranch": "main",
+    "commit": "89aae83a6cfd8edb19e1569fa20def355b3ba343",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:42.907568+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 85,
+    "pushedAt": "2026-10-09T10:00:25Z",
+    "sampledAt": "2026-12-09T22:45:42.907568+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-attentiontech-gtm-superintelligence-101c9113",
+  "links": {
+    "docs": "https://github.com/attentiontech/gtm-superintelligence/blob/15d60c01293721c39e0b8937fe9cbf09fcb21cc4/README.md"
+  },
+  "repository": {
+    "databaseId": 1255466067,
+    "defaultBranch": "main",
+    "commit": "15d60c01293721c39e0b8937fe9cbf09fcb21cc4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.838062+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22sales%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"sales\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      6
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 105,
+    "pushedAt": "2026-06-19T23:06:14Z",
+    "sampledAt": "2026-12-09T22:45:52.838062+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-matt1398-claude-devtools-85f5c040",
+  "links": {
+    "docs": "https://github.com/matt1398/claude-devtools/blob/8d55becda695a9ebe41d17a7c334ff115de38907/README.md",
+    "homepage": "https://claude-dev.tools"
+  },
+  "repository": {
+    "databaseId": 1152166697,
+    "defaultBranch": "main",
+    "commit": "8d55becda695a9ebe41d17a7c334ff115de38907",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:32.254129+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22subagents%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"subagents\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      12,
+      57,
+      64
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4061,
+    "pushedAt": "2026-11-28T08:40:34Z",
+    "sampledAt": "2026-12-09T22:47:32.254129+00:00",
+    "release": {
+      "tagName": "v0.5.0",
+      "publishedAt": "2026-05-13T09:10:52Z"
+    }
+  }
+}

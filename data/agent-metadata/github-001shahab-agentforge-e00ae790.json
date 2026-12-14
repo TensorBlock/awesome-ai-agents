@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-001shahab-agentforge-e00ae790",
+  "links": {
+    "docs": "https://github.com/001shahab/AgentForge/blob/206f74a64d09438de6120fc57c9d544d3fcb225f/README.md"
+  },
+  "repository": {
+    "databaseId": 1136381812,
+    "defaultBranch": "main",
+    "commit": "206f74a64d09438de6120fc57c9d544d3fcb225f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.539001+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      8
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-08-16T08:51:30Z",
+    "sampledAt": "2026-12-09T22:45:32.539001+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-08-08T08:55:42Z"
+    }
+  }
+}

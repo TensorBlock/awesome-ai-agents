@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aakashadesara-ctop-faa70de4",
+  "links": {
+    "docs": "https://github.com/aakashadesara/ctop/blob/6e2265182f9ec06ae35c73d4c10dfb773b21da39/README.md",
+    "homepage": "https://ctop.dev/"
+  },
+  "repository": {
+    "databaseId": 1174870733,
+    "defaultBranch": "main",
+    "commit": "6e2265182f9ec06ae35c73d4c10dfb773b21da39",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:30.451881+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L141",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 96,
+    "pushedAt": "2026-09-26T22:55:08Z",
+    "sampledAt": "2026-12-09T22:04:30.451881+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": "github-altrace-dev-role-rashomon-bce120e0",
+  "name": "altrace-dev-role/rashomon",
+  "description": "Briefs coding agents on relevant files and records whether tests or builds passed after the last edit.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/altrace-dev-role/rashomon",
+    "repo": "https://github.com/altrace-dev-role/rashomon",
+    "docs": "https://github.com/altrace-dev-role/rashomon/blob/262b32df262cf7794b5c9342193c2627d344d03c/README.md"
+  },
+  "repository": {
+    "databaseId": 1376511127,
+    "defaultBranch": "main",
+    "commit": "262b32df262cf7794b5c9342193c2627d344d03c",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:43.148650+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22subagents%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"subagents\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      33
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 258,
+    "pushedAt": "2026-12-09T04:42:02Z",
+    "sampledAt": "2026-12-09T22:45:43.148650+00:00",
+    "release": {
+      "tagName": "v1.0-AutoSteer",
+      "publishedAt": "2026-11-21T19:11:34Z"
+    }
+  }
+}

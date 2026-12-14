@@ -1,0 +1,63 @@
+{
+  "id": "github-sunir-bashguard-3772b3cf",
+  "name": "sunir/bashguard",
+  "description": "Bash command security interceptor for LLM agent sandboxing. AST-based detection via tree-sitter, pluggable rules, structured verdicts.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 108
+  },
+  "links": {
+    "primary": "https://github.com/sunir/bashguard",
+    "repo": "https://github.com/sunir/bashguard",
+    "docs": "https://github.com/sunir/bashguard/blob/7f4abf03082726720515fc8baed337f5f5e4d905/README.md"
+  },
+  "repository": {
+    "databaseId": 1188106084,
+    "defaultBranch": "main",
+    "commit": "7f4abf03082726720515fc8baed337f5f5e4d905",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:33.714020+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      18,
+      35
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-12-09T22:34:10Z",
+    "sampledAt": "2026-12-09T22:48:33.714020+00:00",
+    "release": null
+  }
+}

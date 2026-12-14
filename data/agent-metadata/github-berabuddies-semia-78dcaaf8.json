@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-berabuddies-semia-78dcaaf8",
+  "links": {
+    "docs": "https://github.com/berabuddies/Semia/blob/379bc25fe99833eb185efe56a38fe15f0235799c/README.md"
+  },
+  "repository": {
+    "databaseId": 1229574762,
+    "defaultBranch": "main",
+    "commit": "379bc25fe99833eb185efe56a38fe15f0235799c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:58.243624+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 617,
+    "pushedAt": "2026-09-01T14:59:15Z",
+    "sampledAt": "2026-12-09T22:45:58.243624+00:00",
+    "release": {
+      "tagName": "v0.1.3",
+      "publishedAt": "2026-06-05T08:50:25Z"
+    }
+  }
+}

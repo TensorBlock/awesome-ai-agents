@@ -1,0 +1,59 @@
+{
+  "id": "github-pixiebrix-agent-browser-shield-53b074bd",
+  "name": "pixiebrix/agent-browser-shield",
+  "description": "Browser extension with 35+ rules for keeping your AI agent safe while browsing.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 85
+  },
+  "links": {
+    "primary": "https://github.com/pixiebrix/agent-browser-shield",
+    "repo": "https://github.com/pixiebrix/agent-browser-shield",
+    "docs": "https://github.com/pixiebrix/agent-browser-shield/blob/17379bf8cc8c233d275ab9f1062f30b7cac2845b/README.md",
+    "homepage": "https://pixiebrix.github.io/agent-browser-shield/"
+  },
+  "repository": {
+    "databaseId": 1253999202,
+    "defaultBranch": "main",
+    "commit": "17379bf8cc8c233d275ab9f1062f30b7cac2845b",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:32.709141+00:00",
+    "sources": [
+      {
+        "repository": "steel-dev/awesome-web-agents",
+        "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md#L156",
+        "sourceBlobSha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 37,
+    "pushedAt": "2026-12-05T06:32:56Z",
+    "sampledAt": "2026-12-09T22:05:32.709141+00:00",
+    "release": {
+      "tagName": "v2026.9.3.29",
+      "publishedAt": "2026-09-03T22:52:01Z"
+    }
+  }
+}

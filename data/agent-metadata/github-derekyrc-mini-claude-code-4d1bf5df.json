@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-derekyrc-mini-claude-code-4d1bf5df",
+  "links": {
+    "docs": "https://github.com/DerekYRC/mini-claude-code/blob/506a1c071b23612765101cc7d3da583706c69b91/README.md"
+  },
+  "repository": {
+    "databaseId": 1268090860,
+    "defaultBranch": "main",
+    "commit": "506a1c071b23612765101cc7d3da583706c69b91",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.579883+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22subagents%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"subagents\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      17
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 178,
+    "pushedAt": "2026-07-07T01:21:35Z",
+    "sampledAt": "2026-12-09T22:46:18.579883+00:00",
+    "release": null
+  }
+}

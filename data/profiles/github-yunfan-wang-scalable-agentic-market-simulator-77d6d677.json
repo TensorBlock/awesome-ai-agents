@@ -1,0 +1,64 @@
+{
+  "id": "github-yunfan-wang-scalable-agentic-market-simulator-77d6d677",
+  "name": "Yunfan-Wang/Scalable-Agentic-Market-Simulator",
+  "description": "Research PyTorch market simulator where a shared causal encoder feeds a population of recurrent agents predicting market changes.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 60
+  },
+  "links": {
+    "primary": "https://github.com/Yunfan-Wang/Scalable-Agentic-Market-Simulator",
+    "repo": "https://github.com/Yunfan-Wang/Scalable-Agentic-Market-Simulator",
+    "docs": "https://github.com/Yunfan-Wang/Scalable-Agentic-Market-Simulator/blob/ee9ca2184a2851d28ad764a9b2efd6571abc0dff/README.md",
+    "homepage": "https://www.pittsai.com/sams"
+  },
+  "repository": {
+    "databaseId": 1337481553,
+    "defaultBranch": "main",
+    "commit": "ee9ca2184a2851d28ad764a9b2efd6571abc0dff",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:49:02.640896+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      14,
+      20,
+      196
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 83,
+    "pushedAt": "2026-09-25T22:48:58Z",
+    "sampledAt": "2026-12-09T22:49:02.640896+00:00",
+    "release": null
+  }
+}

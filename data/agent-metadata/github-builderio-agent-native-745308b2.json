@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-builderio-agent-native-745308b2",
+  "links": {
+    "docs": "https://github.com/BuilderIO/agent-native/blob/511c0ce50961c6b34a5d1be98901a2d9dd51311a/README.md",
+    "homepage": "https://www.agent-native.com"
+  },
+  "repository": {
+    "databaseId": 1179959183,
+    "defaultBranch": "main",
+    "commit": "511c0ce50961c6b34a5d1be98901a2d9dd51311a",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:02.340950+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      18
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7862,
+    "pushedAt": "2026-12-09T22:34:51Z",
+    "sampledAt": "2026-12-09T22:46:02.340950+00:00",
+    "release": {
+      "tagName": "@agent-native/design-system@0.240.1",
+      "publishedAt": "2026-12-09T20:59:01Z"
+    }
+  }
+}

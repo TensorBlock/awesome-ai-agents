@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agentrhq-webcmd-51b3a8a7",
+  "links": {
+    "docs": "https://github.com/agentrhq/webcmd/blob/0493346cf3ca98d850479de92de0a90d6dc9bb25/README.md",
+    "homepage": "https://webcmd.dev"
+  },
+  "repository": {
+    "databaseId": 1287114669,
+    "defaultBranch": "main",
+    "commit": "0493346cf3ca98d850479de92de0a90d6dc9bb25",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:28.860231+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L310",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "steel-dev/awesome-web-agents",
+        "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md#L159",
+        "sourceBlobSha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2807,
+    "pushedAt": "2026-10-20T14:17:58Z",
+    "sampledAt": "2026-12-09T22:04:28.860231+00:00",
+    "release": {
+      "tagName": "webcmd-v0.8.4",
+      "publishedAt": "2026-09-09T04:36:29Z"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-worktable-worktable-dev-6f75b35a",
+  "links": {
+    "docs": "https://github.com/worktable/worktable-dev/blob/13ad094b393b13f6d05bfff23ba57a71baf99a7f/README.md",
+    "homepage": "https://worktable.dev"
+  },
+  "repository": {
+    "databaseId": 1269004250,
+    "defaultBranch": "main",
+    "commit": "13ad094b393b13f6d05bfff23ba57a71baf99a7f",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:57.865848+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "专为Agent协作设计的工作区，Agent通过MCP写入文档、记录并构建工具",
+    "evidenceLines": [
+      3,
+      5,
+      34,
+      35,
+      52
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-12-09T22:03:38Z",
+    "sampledAt": "2026-12-09T22:05:57.865848+00:00",
+    "release": {
+      "tagName": "v0.1.56",
+      "publishedAt": "2026-12-09T17:36:17Z"
+    }
+  }
+}

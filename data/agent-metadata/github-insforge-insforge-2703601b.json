@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-insforge-insforge-2703601b",
+  "links": {
+    "docs": "https://github.com/InsForge/InsForge/blob/6c65fbe500e16e81b8bb06ae13da4f66bf38911b/README.md",
+    "homepage": "https://insforge.dev"
+  },
+  "repository": {
+    "databaseId": 1028159967,
+    "defaultBranch": "main",
+    "commit": "6c65fbe500e16e81b8bb06ae13da4f66bf38911b",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:06.400830+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L167",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 13380,
+    "pushedAt": "2026-12-09T21:52:39Z",
+    "sampledAt": "2026-12-09T22:05:06.400830+00:00",
+    "release": {
+      "tagName": "v2.3.5",
+      "publishedAt": "2026-10-23T01:02:21Z"
+    }
+  }
+}

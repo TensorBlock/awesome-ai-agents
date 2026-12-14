@@ -1,0 +1,63 @@
+{
+  "id": "github-emkontonesx-dotagent-702ad374",
+  "name": "emkontonesx/dotagent",
+  "description": "Compiles agent rules and MCP configs from a single .agents directory into files for Claude Code, Cursor, Windsurf, Copilot and Gemini CLI.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 72
+  },
+  "links": {
+    "primary": "https://github.com/emkontonesx/dotagent",
+    "repo": "https://github.com/emkontonesx/dotagent",
+    "docs": "https://github.com/emkontonesx/dotagent/blob/42a2392de611694c6f3bcd6b93cc8b7ed1790bad/README.md"
+  },
+  "repository": {
+    "databaseId": 1490530864,
+    "defaultBranch": "main",
+    "commit": "42a2392de611694c6f3bcd6b93cc8b7ed1790bad",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.657655+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A0..4&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      29
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T22:42:03Z",
+    "sampledAt": "2026-12-09T22:46:29.657655+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-12-09T22:42:04Z"
+    }
+  }
+}

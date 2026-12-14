@@ -1,0 +1,62 @@
+{
+  "id": "github-trailhq-trail-code-4381e17c",
+  "name": "trailhq/Trail-Code",
+  "description": "Maps functions and callers for coding agents and records decisions from team conversations.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 165
+  },
+  "links": {
+    "primary": "https://github.com/trailhq/Trail-Code",
+    "repo": "https://github.com/trailhq/Trail-Code",
+    "docs": "https://github.com/trailhq/Trail-Code/blob/d8a59c17cf58abdbbaa2ba310c103b2fb38ca802/README.md",
+    "homepage": "https://trailhq.com/trail-code"
+  },
+  "repository": {
+    "databaseId": 1288325627,
+    "defaultBranch": "main",
+    "commit": "d8a59c17cf58abdbbaa2ba310c103b2fb38ca802",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.107430+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L207",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11740,
+    "pushedAt": "2026-12-09T06:05:04Z",
+    "sampledAt": "2026-12-09T22:05:51.107430+00:00",
+    "release": null
+  }
+}

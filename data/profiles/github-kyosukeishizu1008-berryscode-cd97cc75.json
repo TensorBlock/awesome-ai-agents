@@ -1,0 +1,66 @@
+{
+  "id": "github-kyosukeishizu1008-berryscode-cd97cc75",
+  "name": "KyosukeIshizu1008/berryscode",
+  "description": "Native IDE for the Bevy game engine, built in Bevy + Rust. Scene editor, ECS inspector, AI agent, mobile build, Godot project read-only viewer.",
+  "category": "Games & Simulation",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/games--simulation.md",
+    "line": 22
+  },
+  "links": {
+    "primary": "https://github.com/KyosukeIshizu1008/berryscode",
+    "repo": "https://github.com/KyosukeIshizu1008/berryscode",
+    "docs": "https://github.com/KyosukeIshizu1008/berryscode/blob/91ec5c98772bc50d291e820ea92caa86dc2db183/README.md"
+  },
+  "repository": {
+    "databaseId": 1215895678,
+    "defaultBranch": "main",
+    "commit": "91ec5c98772bc50d291e820ea92caa86dc2db183",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.822582+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      154,
+      201,
+      85,
+      134
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 154,
+    "pushedAt": "2026-05-20T15:46:09Z",
+    "sampledAt": "2026-12-09T22:47:18.822582+00:00",
+    "release": {
+      "tagName": "v0.8.3",
+      "publishedAt": "2026-05-17T11:40:13Z"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "github-juspay-neurolink-dbcf20af",
+  "name": "juspay/neurolink",
+  "description": "TypeScript AI SDK unifying providers with generate, stream and decide calls, MCP tool routing, multi-step tool calling and an AutoResearch engine.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 131
+  },
+  "links": {
+    "primary": "https://github.com/juspay/neurolink",
+    "repo": "https://github.com/juspay/neurolink",
+    "docs": "https://github.com/juspay/neurolink/blob/da3f1ffcf22536151bdc2744f8fadc402b879165/README.md",
+    "homepage": "https://neurolink.ink"
+  },
+  "repository": {
+    "databaseId": 993805781,
+    "defaultBranch": "release",
+    "commit": "da3f1ffcf22536151bdc2744f8fadc402b879165",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:08.818986+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L55",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "按代码库使用的SDK，含多步工具调用、MCP工具管理与自主实验引擎",
+    "evidenceLines": [
+      11,
+      85,
+      86,
+      87
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 170,
+    "pushedAt": "2026-12-09T07:07:16Z",
+    "sampledAt": "2026-12-09T22:05:08.818986+00:00",
+    "release": {
+      "tagName": "v13.22.1",
+      "publishedAt": "2026-12-09T07:04:14Z"
+    }
+  }
+}

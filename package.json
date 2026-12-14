@@ -1,0 +1,15 @@
+{
+  "name": "awesome-agents",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "catalog:build": "node packages/catalog-builder/src/cli.mjs",
+    "profiles:build": "node packages/profile-renderer/src/cli.mjs",
+    "test": "node --test packages/catalog-builder/test/*.test.mjs .github/scripts/test/*.test.mjs",
+    "check": "npm run catalog:build && npm run profiles:build && npm test"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1"
+  }
+}

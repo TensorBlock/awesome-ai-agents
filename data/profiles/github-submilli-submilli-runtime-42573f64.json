@@ -1,0 +1,59 @@
+{
+  "id": "github-submilli-submilli-runtime-42573f64",
+  "name": "submilli/submilli-runtime",
+  "description": "Secure runtime for code-mode agents. Open source, Apache-2.0.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 91
+  },
+  "links": {
+    "primary": "https://github.com/submilli/submilli-runtime",
+    "repo": "https://github.com/submilli/submilli-runtime",
+    "docs": "https://github.com/submilli/submilli-runtime/blob/36b784a1d485948e6118873374c8f55d362fb778/readme.md",
+    "homepage": "https://submilli.ai/docs"
+  },
+  "repository": {
+    "databaseId": 1371145354,
+    "defaultBranch": "main",
+    "commit": "36b784a1d485948e6118873374c8f55d362fb778",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.932904+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35,
+    "pushedAt": "2026-12-09T21:17:26Z",
+    "sampledAt": "2026-12-09T22:05:47.932904+00:00",
+    "release": {
+      "tagName": "v0.6.5",
+      "publishedAt": "2026-12-02T18:40:37Z"
+    }
+  }
+}

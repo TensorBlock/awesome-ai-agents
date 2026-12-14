@@ -1,0 +1,62 @@
+{
+  "id": "github-felis33-investor-bench-3a3f1e2d",
+  "name": "felis33/INVESTOR-BENCH",
+  "description": "Benchmark framework evaluating LLM-based agents on financial trading decisions, run with a vLLM server and Qdrant vector database.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 66
+  },
+  "links": {
+    "primary": "https://github.com/felis33/INVESTOR-BENCH",
+    "repo": "https://github.com/felis33/INVESTOR-BENCH",
+    "docs": "https://github.com/felis33/INVESTOR-BENCH/blob/87e0f7bc83baf7d89fbdc1a51f92458f8d4ee11a/README.md"
+  },
+  "repository": {
+    "databaseId": 993334814,
+    "defaultBranch": "main",
+    "commit": "87e0f7bc83baf7d89fbdc1a51f92458f8d4ee11a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:56.183254+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L473",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "评测对象为LLM交易Agent，属Agent评测并有运行流程。",
+    "evidenceLines": [
+      8,
+      24,
+      30,
+      96
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 36,
+    "pushedAt": "2025-09-13T03:49:38Z",
+    "sampledAt": "2026-12-09T22:04:56.183254+00:00",
+    "release": null
+  }
+}

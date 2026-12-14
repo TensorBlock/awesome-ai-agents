@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-s1mpler-lockgate-490030ae",
+  "links": {
+    "docs": "https://github.com/S1mpler/lockgate/blob/15e5388fc0ccd38ad74b298e28b4404243afe818/README.md",
+    "homepage": "https://s1mpler.github.io/lockgate/"
+  },
+  "repository": {
+    "databaseId": 1489542069,
+    "defaultBranch": "main",
+    "commit": "15e5388fc0ccd38ad74b298e28b4404243afe818",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:15.437139+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A0..4&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      35,
+      30,
+      32
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T22:42:48Z",
+    "sampledAt": "2026-12-09T22:48:15.437139+00:00",
+    "release": {
+      "tagName": "@forceps/lockgate@0.4.0",
+      "publishedAt": "2026-12-09T22:43:31Z"
+    }
+  }
+}

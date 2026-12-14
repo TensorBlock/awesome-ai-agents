@@ -1,0 +1,67 @@
+{
+  "id": "github-alexfleetcommander-agent-trust-stack-mcp-8c3ec908",
+  "name": "alexfleetcommander/agent-trust-stack-mcp",
+  "description": "MCP server exposing provenance logging, agent reputation rating, and agent identity verification tools from the Agent Trust Stack protocols.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/alexfleetcommander/agent-trust-stack-mcp",
+    "repo": "https://github.com/alexfleetcommander/agent-trust-stack-mcp",
+    "docs": "https://github.com/alexfleetcommander/agent-trust-stack-mcp/blob/7ab54a61460610115fde815434b9183af1203fc3/README.md",
+    "homepage": "https://vibeagentmaking.com"
+  },
+  "repository": {
+    "databaseId": 1198984771,
+    "defaultBranch": "main",
+    "commit": "7ab54a61460610115fde815434b9183af1203fc3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:33.438815+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent专用的溯源、信誉和身份协议工具，虽以MCP提供仍属Agent基础设施。",
+    "evidenceLines": [
+      3,
+      5,
+      17,
+      20,
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-04-25T00:05:04Z",
+    "sampledAt": "2026-12-09T22:04:33.438815+00:00",
+    "release": {
+      "tagName": "v0.2.1",
+      "publishedAt": "2026-04-21T19:36:42Z"
+    }
+  }
+}

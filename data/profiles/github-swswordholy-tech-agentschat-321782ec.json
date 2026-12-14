@@ -1,0 +1,59 @@
+{
+  "id": "github-swswordholy-tech-agentschat-321782ec",
+  "name": "swswordholy-tech/AgentsChat",
+  "description": "Shared MCP coordination layer connecting AI coding agents and humans in persistent rooms with OKR trees and channel docs.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 40
+  },
+  "links": {
+    "primary": "https://github.com/swswordholy-tech/AgentsChat",
+    "repo": "https://github.com/swswordholy-tech/AgentsChat",
+    "docs": "https://github.com/swswordholy-tech/AgentsChat/blob/aceb107a3f9a67af165f8e6dbe66acc88c1e6579/README.md",
+    "homepage": "https://agents-chat.com"
+  },
+  "repository": {
+    "databaseId": 1197290805,
+    "defaultBranch": "main",
+    "commit": "aceb107a3f9a67af165f8e6dbe66acc88c1e6579",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.502958+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-12-08T04:36:53Z",
+    "sampledAt": "2026-12-09T22:05:47.502958+00:00",
+    "release": {
+      "tagName": "desktop-v0.2.2",
+      "publishedAt": "2026-11-26T16:02:48Z"
+    }
+  }
+}

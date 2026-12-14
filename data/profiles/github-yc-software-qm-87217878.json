@@ -1,0 +1,60 @@
+{
+  "id": "github-yc-software-qm-87217878",
+  "name": "yc-software/qm",
+  "description": "Multiplayer agent harness for teams.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 309
+  },
+  "links": {
+    "primary": "https://github.com/yc-software/qm",
+    "repo": "https://github.com/yc-software/qm",
+    "docs": "https://github.com/yc-software/qm/blob/c20fea6dad8f29e915c8c0c178d09abe37e40450/README.md",
+    "homepage": "https://labs.ycombinator.com/qm"
+  },
+  "repository": {
+    "databaseId": 1316527318,
+    "defaultBranch": "main",
+    "commit": "c20fea6dad8f29e915c8c0c178d09abe37e40450",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:59.989332+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L63",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "面向团队的多人agent服务(Slack/Web)"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 16563,
+    "pushedAt": "2026-12-09T22:03:24Z",
+    "sampledAt": "2026-12-09T22:05:59.989332+00:00",
+    "release": {
+      "tagName": "desktop-v0.1.13",
+      "publishedAt": "2026-12-05T22:45:42Z"
+    }
+  }
+}

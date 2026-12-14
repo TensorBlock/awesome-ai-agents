@@ -1,0 +1,63 @@
+{
+  "id": "github-kaellee335-agent-evaluation-platform-f5fb968b",
+  "name": "KaelLee335/agent-evaluation-platform",
+  "description": "A black-box evaluation platform for tool-calling agents: benchmark cases, deterministic evaluators, replayable traces, regression gates and optional LLM-judge second opinions.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 108
+  },
+  "links": {
+    "primary": "https://github.com/KaelLee335/agent-evaluation-platform",
+    "repo": "https://github.com/KaelLee335/agent-evaluation-platform",
+    "docs": "https://github.com/KaelLee335/agent-evaluation-platform/blob/d3352d070ba5cde01324ea7c402b9827c954aa2f/README.md"
+  },
+  "repository": {
+    "databaseId": 1484362459,
+    "defaultBranch": "main",
+    "commit": "d3352d070ba5cde01324ea7c402b9827c954aa2f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:12.113006+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      7,
+      75,
+      77
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 68,
+    "pushedAt": "2026-12-09T04:38:18Z",
+    "sampledAt": "2026-12-09T22:47:12.113006+00:00",
+    "release": null
+  }
+}

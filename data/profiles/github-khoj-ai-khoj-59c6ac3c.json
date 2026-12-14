@@ -1,0 +1,59 @@
+{
+  "id": "github-khoj-ai-khoj-59c6ac3c",
+  "name": "khoj-ai/khoj",
+  "description": "Personal AI app that answers from the web and your documents, with custom agents, semantic search, and automations.",
+  "category": "Personal Assistants",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/personal-assistants.md",
+    "line": 21
+  },
+  "links": {
+    "primary": "https://github.com/khoj-ai/khoj",
+    "repo": "https://github.com/khoj-ai/khoj",
+    "docs": "https://github.com/khoj-ai/khoj/blob/ae229ca894c0b80ad84664afcfdde523b5e87057/README.md",
+    "homepage": "https://khoj.dev"
+  },
+  "repository": {
+    "databaseId": 396569538,
+    "defaultBranch": "master",
+    "commit": "ae229ca894c0b80ad84664afcfdde523b5e87057",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:09.727273+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L773",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 38405,
+    "pushedAt": "2026-08-02T01:55:40Z",
+    "sampledAt": "2026-12-09T22:05:09.727273+00:00",
+    "release": {
+      "tagName": "2.0.0-beta.28",
+      "publishedAt": "2026-03-26T03:36:04Z"
+    }
+  }
+}

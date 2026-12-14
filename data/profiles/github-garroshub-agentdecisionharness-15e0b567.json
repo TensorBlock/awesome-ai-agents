@@ -1,0 +1,56 @@
+{
+  "id": "github-garroshub-agentdecisionharness-15e0b567",
+  "name": "garroshub/AgentDecisionHarness",
+  "description": "Evaluation harness for AI agents in financial forecasting, with conditional routing and auditable decision records. Includes a technical report and interactive demo.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 76
+  },
+  "links": {
+    "primary": "https://github.com/garroshub/AgentDecisionHarness",
+    "repo": "https://github.com/garroshub/AgentDecisionHarness",
+    "docs": "https://github.com/garroshub/AgentDecisionHarness/blob/c7063ab2b402618e3c3c3c09192608ea7efb61fb/README.md",
+    "homepage": "https://garroshub.github.io/AgentDecisionHarness/page-demo/"
+  },
+  "repository": {
+    "databaseId": 1409447845,
+    "defaultBranch": "main",
+    "commit": "c7063ab2b402618e3c3c3c09192608ea7efb61fb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:58.078981+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-10-08T01:39:08Z",
+    "sampledAt": "2026-12-09T22:04:58.078981+00:00",
+    "release": null
+  }
+}

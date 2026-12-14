@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-genesis-embodied-ai-robogen-f7e5b246",
+  "links": {
+    "docs": "https://github.com/Genesis-Embodied-AI/RoboGen/blob/486612cd0baa40857b561419c5a42fbb7e67724f/readme.md"
+  },
+  "repository": {
+    "databaseId": 712599607,
+    "defaultBranch": "main",
+    "commit": "486612cd0baa40857b561419c5a42fbb7e67724f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.774906+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      29
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1235,
+    "pushedAt": "2024-05-31T01:32:29Z",
+    "sampledAt": "2026-12-09T22:46:41.774906+00:00",
+    "release": null
+  }
+}

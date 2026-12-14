@@ -1,0 +1,55 @@
+{
+  "id": "github-prismfy-prismfy-wizard-13658d86",
+  "name": "Prismfy/prismfy-wizard",
+  "description": "CLI that installs a local prismfy-search command and injects managed web search rules into agent instruction files.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 143
+  },
+  "links": {
+    "primary": "https://github.com/Prismfy/prismfy-wizard",
+    "repo": "https://github.com/Prismfy/prismfy-wizard",
+    "docs": "https://github.com/Prismfy/prismfy-wizard/blob/4b000be61e0956d4052aac113c7cde4ac54b18ff/README.md"
+  },
+  "repository": {
+    "databaseId": 1233364057,
+    "defaultBranch": "main",
+    "commit": "4b000be61e0956d4052aac113c7cde4ac54b18ff",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:34.263604+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-05-10T11:10:16Z",
+    "sampledAt": "2026-12-09T22:05:34.263604+00:00",
+    "release": null
+  }
+}

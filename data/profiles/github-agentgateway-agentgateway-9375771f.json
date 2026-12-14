@@ -1,0 +1,64 @@
+{
+  "id": "github-agentgateway-agentgateway-9375771f",
+  "name": "agentgateway/agentgateway",
+  "description": "Proxy for managing communication between agents, language models and tools over MCP and A2A.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/agentgateway/agentgateway",
+    "repo": "https://github.com/agentgateway/agentgateway",
+    "docs": "https://github.com/agentgateway/agentgateway/blob/9749b65e188281ee2c8d5507a2081e190569cce3/README.md",
+    "homepage": "https://agentgateway.dev"
+  },
+  "repository": {
+    "databaseId": 950891299,
+    "defaultBranch": "main",
+    "commit": "9749b65e188281ee2c8d5507a2081e190569cce3",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:28.858034+00:00",
+    "sources": [
+      {
+        "repository": "T-AI-Labs/awesome-agents",
+        "url": "https://github.com/T-AI-Labs/awesome-agents/blob/main/README.md#L155",
+        "sourceBlobSha": "be471e7dc794c16580a686e1165785030c738868"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L438",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6753,
+    "pushedAt": "2026-12-09T21:51:40Z",
+    "sampledAt": "2026-12-09T22:04:28.858034+00:00",
+    "release": {
+      "tagName": "v1.8.1",
+      "publishedAt": "2026-12-01T16:30:21Z"
+    }
+  }
+}

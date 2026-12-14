@@ -1,0 +1,65 @@
+## 💹 Finance & Trading
+
+Research markets, track portfolios and test trading strategies. [All categories](../README.md#browse-by-category) · [Submit a project](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml)
+
+Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
+
+- [195440/nof1.ai](https://github.com/195440/nof1.ai): LLM-driven cryptocurrency trading system where an agent analyzes market data and makes trade decisions via Gate.io.
+- [51bitquant/ai-hedge-fund-crypto](https://github.com/51bitquant/ai-hedge-fund-crypto): AI-Hedge-Fund for Crypto 🚀 AI-powered hedge fund for cryptocurrency trading, leveraging LLM agents for intelligent decision-making.
+- [ahacker-1/cre-acquisition-orchestrator](https://github.com/ahacker-1/cre-acquisition-orchestrator): The first comprehensive open-source AI-native framework for CRE acquisitions, turning diligence, underwriting, financing, legal, and closing into executable agent workflows.
+- [AI4Finance-Foundation/Liquidation-Analysis-using-Multi-Agent-Reinforcement-Learning-ICML-2019](https://github.com/AI4Finance-Foundation/Liquidation-Analysis-using-Multi-Agent-Reinforcement-Learning-ICML-2019): Multi-agent Reinforcement Learning for Liquidation Strategy Analysis. ICML 2019 AI in Finance.
+- [arteemg/AutoHypothesis](https://github.com/arteemg/AutoHypothesis): Open-source framework for agentic quantitative finance research.
+- [AutoResearch-Factory/AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha): Agentic framework for quantitative alpha discovery using proposer and reviewer roles scheduled by Monte Carlo tree search.
+- [BlackmodeN/trading-agents-java](https://github.com/BlackmodeN/trading-agents-java): Spring AI multi-agent financial analysis system with bull-bear debate, daily position review, vector memory, and simulated trading.
+- [CamusGIT/EvoQuant](https://github.com/CamusGIT/EvoQuant): EvoQuant is a self-evolving AI research agent specialized in quantitative investment research. It runs the full research loop autonomously.
+- [ChanithaAbey/AI-Agent-for-Stock-Prediction](https://github.com/ChanithaAbey/AI-Agent-for-Stock-Prediction): An AI Agent for stock data analysis, news rerieval, and prediction; powered by yfinance, GroqCloud, Llama and TheNewsAPI.
+- [chrisworsey55/atlas-gic](https://github.com/chrisworsey55/atlas-gic): ATLAS by General Intelligence Capital — Self-improving AI trading agents using Karpathy-style autoresearch.
+- [cooragent/ClarityFinance](https://github.com/cooragent/ClarityFinance): Financial analysis agent on Claude-skill architecture for stock analysis, holdings tracking, screening, and decision dashboards.
+- [Drakkar-Software/OctoBot-AI](https://github.com/Drakkar-Software/OctoBot-AI): A complete Crypto AI Hedge Fund Team framework. A multi-agent system covering all from data analysis and investment strategies to backtesting and live trading.
+- [edinetdb/dexter-jp](https://github.com/edinetdb/dexter-jp): Autonomous research agent for Japanese stocks that plans, cross-checks EDINET DB and J-Quants data, and writes reports.
+- [El-Bach/claude-trader](https://github.com/El-Bach/claude-trader): 14 Claude AI agents trading EURUSD, XAUUSD, GBPUSD, USDJPY autonomously via MetaTrader 5 — daily strategist, entry specialists, real-time spike management, Telegram alerts.
+- [fuweiwe1/Finance_Agents](https://github.com/fuweiwe1/Finance_Agents): Electron desktop workbench for A-share analysis with real-time quotes, candlestick charts, agent chat, and conversation tracing.
+- [Ganador1/FenixAI_tradingBot](https://github.com/Ganador1/FenixAI_tradingBot): Fenix Ai Trading Bot with LangGraph and ollama and multipe providers.
+- [HammerGPT/Hyper-Alpha-Arena](https://github.com/HammerGPT/Hyper-Alpha-Arena): AI trading platform for Hyperliquid and Binance Futures that mines quantitative factors and trades on market flow signals.
+- [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader): "AI-Trader: 100% Fully-Automated Agent-Native Trading".
+- [HKUSTDial/DeepEar](https://github.com/HKUSTDial/DeepEar): Deep research framework that turns public opinion and news into investment logic chains, sentiment signals and reports.
+- [hoangsonww/WealthWise-Finance-Tracker](https://github.com/hoangsonww/WealthWise-Finance-Tracker): Personal finance manager tracking accounts, transactions, budgets, goals and recurring bills, with an MCP server and AI advisors.
+- [horizon-llm/AlphaQuanter](https://github.com/horizon-llm/AlphaQuanter): ACL2026 AlphaQuanter: An End-to-End Tool-Orchestrated Agentic Reinforcement Learning Framework for Stock Trading.
+- [IAI-solution/TheNZT_Open_Source](https://github.com/IAI-solution/TheNZT_Open_Source): Multi-agent system answering finance, company and market queries with a FastAPI backend and Next.js frontend.
+- [iFurySt/aifi](https://github.com/iFurySt/aifi): 💰 AIFi (AI Finance) is an agent-first workspace for compounding investment research and insight.
+- [jeokeo011222/quantbot](https://github.com/jeokeo011222/quantbot): Windows desktop quant investing application combining multi-factor stock selection, backtesting, risk controls and collaborating AI agents.
+- [kamathhrishi/finance-agent](https://github.com/kamathhrishi/finance-agent): Ask questions and get answers from earnings calls, SEC filings and news.
+- [kyky2347/ALTA](https://github.com/kyky2347/ALTA): Autonomous LLM Trading Asterism — a research-only multi-agent trading platform with evidence-first research, an auditable console, Shadow simulation and explicitly authorized broker execution.
+- [liangdabiao/easy_investment_Agent_crewai](https://github.com/liangdabiao/easy_investment_Agent_crewai): A-share analysis platform built on AKShare and CrewAI, with collaborating agents covering market, financials, sentiment and strategy.
+- [Lilly-Protocol/agentlily-runtime](https://github.com/Lilly-Protocol/agentlily-runtime): Stellar-aware execution runtime for AgentLily autonomous finance agents — TypeScript task runner, typed tools, and Stellar payment preparation for Lily Protocol.
+- [LLMQuant/quant-mind](https://github.com/LLMQuant/quant-mind): QuantMind is an open source agent-native knowledge extraction and retrieval framework for quantitative finance.
+- [machulav/accountant24](https://github.com/machulav/accountant24): Open source AI agent for personal finance.
+- [malda231125/TradingAgents-KR](https://github.com/malda231125/TradingAgents-KR): Korea-market multi-agent equity research framework (KOSPI/KOSDAQ) — CLI-first LLM execution over KIS/DART/ECOS/Naver News with a self-improving analyze→verify→reflect loop. Research/education only.
+- [MikeChongCan/cfo-stack](https://github.com/MikeChongCan/cfo-stack): Your open source AI CFO and Tax Accountant for individuals and businesses, inspired by Garry Tan's `gstack`.
+- [noho/dayu-agent](https://github.com/noho/dayu-agent): Agent system for buy-side financial report analysis with CLI prompt, interactive and WeChat question modes and auditable conclusions.
+- [NVIDIA-AI-Blueprints/quantitative-signal-discovery-agent](https://github.com/NVIDIA-AI-Blueprints/quantitative-signal-discovery-agent): Signal discovery workflow using NeMo Agent Toolkit where LLM agents generate, code and evaluate alpha signals in a closed loop.
+- [OctagonAI/kalshi-trading-bot-cli](https://github.com/OctagonAI/kalshi-trading-bot-cli): CLI that researches Kalshi prediction markets, computes edge against the live order book, and executes risk-filtered trades.
+- [oficcejo/aiagents-stock](https://github.com/oficcejo/aiagents-stock): Streamlit multi-agent system simulating an analyst team for A-share, Hong Kong and US stock analysis, screening and monitoring.
+- [ojasskapre/yahoo-finance-llm-agent](https://github.com/ojasskapre/yahoo-finance-llm-agent): Chat assistant using OpenAI models, LangChain agents and the Yahoo Finance library to answer stock data questions.
+- [olaxbt/ai-market-maker](https://github.com/olaxbt/ai-market-maker): Agentic AI Hedge Fund OS (AIMM).
+- [pipiku915/FinMem-LLM-StockTrading](https://github.com/pipiku915/FinMem-LLM-StockTrading): FinMem: A Performance-Enhanced LLM Trading Agent with Layered Memory and Character Design.
+- [QuantaAlpha/QuantaAlpha](https://github.com/QuantaAlpha/QuantaAlpha): Framework for generating and testing quantitative research hypotheses about market factors.
+- [RUC-NLPIR/FinSight](https://github.com/RUC-NLPIR/FinSight): ACL 2026 Main, SAC Highlight FinSight: Towards Real-World Financial Deep Research. 🎯One ticker, one click, one publication-ready report.
+- [ryanfrigo/kalshi-ai-trading-bot](https://github.com/ryanfrigo/kalshi-ai-trading-bot): Agent-native Kalshi toolkit with CLI tools, an MCP server and a Claude skill for measuring edge on settled trades.
+- [simonlin1212/TradingAgents-astock](https://github.com/simonlin1212/TradingAgents-astock): Research-oriented TradingAgents fork adapted to A-shares across data sources, analyst roles and trading rules.
+- [Tanglumy/Finance-Bro](https://github.com/Tanglumy/Finance-Bro): your finance bro Agent for trading and investing.
+- [The-Swarm-Corporation/AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge): Multi-agent autonomous trading system with director, quant, risk and execution agents, currently supporting trading on Solana.
+- [Tomortec/CryptoTradingAgents](https://github.com/Tomortec/CryptoTradingAgents): Multi-agent cryptocurrency trading decision framework built on TradingAgents, with custom investment preferences and PDF reports.
+- [ValueCell-ai/valuecell](https://github.com/ValueCell-ai/valuecell): ValueCell is a community-driven, multi-agent platform for financial applications.
+- [virattt/ai-financial-agent](https://github.com/virattt/ai-financial-agent): A financial agent for investment research.
+- [virattt/dexter](https://github.com/virattt/dexter): Financial research agent using task planning, reflection, and current market data.
+- [Y-Research-SBU/QuantHarness](https://github.com/Y-Research-SBU/QuantHarness): LangGraph multi-agent trading analysis system with indicator, pattern, trend and decision agents that analyze charts and output long/short directives.
+- [yashksaini-coder/Agno-AI-agent](https://github.com/yashksaini-coder/Agno-AI-agent): Building a Multi agent using Agno framework with Groq models for web search and financial data analysis.
+- [ygwyg/MAHORAGA](https://github.com/ygwyg/MAHORAGA): autonomous trading agent powered by social sentiment analysis and ai that learns, grows, and adapts.
+- [YizhiSong/FriesTrader](https://github.com/YizhiSong/FriesTrader): Template for a scheduled Claude Code agent trading on Robinhood through Agentic Trading MCP server under mechanical risk rules.
+- [Yunfan-Wang/Scalable-Agentic-Market-Simulator](https://github.com/Yunfan-Wang/Scalable-Agentic-Market-Simulator): Research PyTorch market simulator where a shared causal encoder feeds a population of recurrent agents predicting market changes.
+- [Zagadka-3906/ai-banking-agent](https://github.com/Zagadka-3906/ai-banking-agent): Runnable banking AI agent demo with an Android client, agent gateway and mock banking core, using fictional data.
+- [5afe/safe-ai-agent-tutorial](https://github.com/5afe/safe-ai-agent-tutorial): Reference Agent application that uses LangGraph tools to interact with Safe wallets on an Ethereum test network.
+- [Ad1tyaRaj/finingenius-Ai](https://github.com/Ad1tyaRaj/finingenius-Ai): A financial research web app combining a web-search Agent and a finance Agent with stock-price and analyst-recommendation tools, then presenting sourced investment research.
+- [ailabx/agilab](https://github.com/ailabx/agilab): An Agno investment-research workflow with a command-line entry point that routes stock questions to five analyst Agents running in parallel and returns their structured research output.
+- [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx): A trading application with an approval-based planning interface and a separately enabled Autopilot that gathers market/account context, requests model decisions, filters actions and dispatches orders through exchange adapters.

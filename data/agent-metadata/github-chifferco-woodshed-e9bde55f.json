@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-chifferco-woodshed-e9bde55f",
+  "links": {
+    "docs": "https://github.com/ChifferCo/woodshed/blob/bd76d2e49ac41d44dacae2b228297e1a0ee22728/README.md",
+    "homepage": "https://woodshed.run"
+  },
+  "repository": {
+    "databaseId": 1452630228,
+    "defaultBranch": "main",
+    "commit": "bd76d2e49ac41d44dacae2b228297e1a0ee22728",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:07.017102+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A5..49&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 14,
+    "pushedAt": "2026-12-09T21:23:51Z",
+    "sampledAt": "2026-12-09T22:46:07.017102+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-socialrobot-io-agent-kit-29aff4c1",
+  "links": {
+    "docs": "https://github.com/socialrobot-io/agent-kit/blob/496c56c6fc129d23d8fc35cb9c093ab625240302/README.md",
+    "homepage": "https://www.npmjs.com/package/@socialrobot-io/agent-kit-core"
+  },
+  "repository": {
+    "databaseId": 1314849058,
+    "defaultBranch": "main",
+    "commit": "496c56c6fc129d23d8fc35cb9c093ab625240302",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:44.256311+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-10-31T18:16:59Z",
+    "sampledAt": "2026-12-09T22:05:44.256311+00:00",
+    "release": {
+      "tagName": "v0.3.6",
+      "publishedAt": "2026-10-13T12:13:35Z"
+    }
+  }
+}

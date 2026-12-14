@@ -1,0 +1,61 @@
+{
+  "id": "github-chanzuckerberg-alhazen-58a7003c",
+  "name": "chanzuckerberg/alhazen",
+  "description": "AI agents + toolkits for scientific knowledge.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 14
+  },
+  "links": {
+    "primary": "https://github.com/chanzuckerberg/alhazen",
+    "repo": "https://github.com/chanzuckerberg/alhazen",
+    "docs": "https://github.com/chanzuckerberg/alhazen/blob/b8bc72da66cf92409a5d2e8970f65cd386bec207/README.md",
+    "homepage": "https://chanzuckerberg.github.io/alhazen/"
+  },
+  "repository": {
+    "databaseId": 674828174,
+    "defaultBranch": "main",
+    "commit": "b8bc72da66cf92409a5d2e8970f65cd386bec207",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:05.638676+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      6
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 44,
+    "pushedAt": "2026-07-17T19:41:29Z",
+    "sampledAt": "2026-12-09T22:46:05.638676+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "github-latchbio-scbench-85d724e8",
+  "name": "latchbio/scbench",
+  "description": "Benchmark for agentic single cell data analysis.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 122
+  },
+  "links": {
+    "primary": "https://github.com/latchbio/scbench",
+    "repo": "https://github.com/latchbio/scbench",
+    "docs": "https://github.com/latchbio/scbench/blob/106726f432e0221a3fdbf9ef8e39b21f638f9b60/README.md"
+  },
+  "repository": {
+    "databaseId": 1147471401,
+    "defaultBranch": "main",
+    "commit": "106726f432e0221a3fdbf9ef8e39b21f638f9b60",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:19.254496+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 41,
+    "pushedAt": "2026-11-16T17:54:49Z",
+    "sampledAt": "2026-12-09T22:47:19.254496+00:00",
+    "release": null
+  }
+}

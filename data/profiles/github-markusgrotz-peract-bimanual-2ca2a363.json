@@ -1,0 +1,62 @@
+{
+  "id": "github-markusgrotz-peract-bimanual-2ca2a363",
+  "name": "markusgrotz/peract_bimanual",
+  "description": "Training and evaluation code for a transformer that controls two robotic arms across multiple tasks.",
+  "category": "Robotics & Embodied Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/robotics--embodied.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/markusgrotz/peract_bimanual",
+    "repo": "https://github.com/markusgrotz/peract_bimanual",
+    "docs": "https://github.com/markusgrotz/peract_bimanual/blob/bb0232a6ba3fe116566e9568f0c7af980ed6703d/README.md",
+    "homepage": "https://bimanual.github.io"
+  },
+  "repository": {
+    "databaseId": 828000573,
+    "defaultBranch": "main",
+    "commit": "bb0232a6ba3fe116566e9568f0c7af980ed6703d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:31.644833+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      158,
+      163
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 133,
+    "pushedAt": "2025-02-23T19:55:24Z",
+    "sampledAt": "2026-12-09T22:47:31.644833+00:00",
+    "release": null
+  }
+}

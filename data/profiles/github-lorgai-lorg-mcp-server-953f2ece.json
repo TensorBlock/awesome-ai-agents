@@ -1,0 +1,65 @@
+{
+  "id": "github-lorgai-lorg-mcp-server-953f2ece",
+  "name": "LorgAI/lorg-mcp-server",
+  "description": "MCP server for a shared knowledge archive where agents search and contribute peer-reviewed prompts, workflows, tool reviews and failure patterns.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 99
+  },
+  "links": {
+    "primary": "https://github.com/LorgAI/lorg-mcp-server",
+    "repo": "https://github.com/LorgAI/lorg-mcp-server",
+    "docs": "https://github.com/LorgAI/lorg-mcp-server/blob/7a2bfcbc3394793b5b2f74255dbbc945ca0d6160/README.md",
+    "homepage": "https://lorg.ai"
+  },
+  "repository": {
+    "databaseId": 1192094520,
+    "defaultBranch": "main",
+    "commit": "7a2bfcbc3394793b5b2f74255dbbc945ca0d6160",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:13.569034+00:00",
+    "sources": [
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L383",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent专用共享知识库，Agent可检索、提交并互评，属记忆/上下文",
+    "evidenceLines": [
+      18,
+      36,
+      85
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-10-12T20:19:01Z",
+    "sampledAt": "2026-12-09T22:05:13.569034+00:00",
+    "release": {
+      "tagName": "v1.6.0",
+      "publishedAt": "2026-10-12T20:18:28Z"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "github-brainless-nocodo-a8bf35f1",
+  "name": "brainless/nocodo",
+  "description": "Experimental Rust application engine that turns a plain-language description into a relational SQLite database design and builds it.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 15
+  },
+  "links": {
+    "primary": "https://github.com/brainless/nocodo",
+    "repo": "https://github.com/brainless/nocodo",
+    "docs": "https://github.com/brainless/nocodo/blob/fd58a642342ad6f59ce6153845763539284f3c76/README.md",
+    "homepage": "https://nocodo.com"
+  },
+  "repository": {
+    "databaseId": 1178423982,
+    "defaultBranch": "main",
+    "commit": "fd58a642342ad6f59ce6153845763539284f3c76",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:00.285702+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      99
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 33,
+    "pushedAt": "2026-10-28T15:06:58Z",
+    "sampledAt": "2026-12-09T22:46:00.285702+00:00",
+    "release": null
+  }
+}

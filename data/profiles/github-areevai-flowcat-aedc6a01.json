@@ -1,0 +1,64 @@
+{
+  "id": "github-areevai-flowcat-aedc6a01",
+  "name": "AreevAI/flowcat",
+  "description": "Rust runtime for self-hosted voice agents that process phone and WebRTC calls.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 32
+  },
+  "links": {
+    "primary": "https://github.com/AreevAI/flowcat",
+    "repo": "https://github.com/AreevAI/flowcat",
+    "docs": "https://github.com/AreevAI/flowcat/blob/9eb2999c3325859d0b9afd233b97f22774e577df/README.md",
+    "homepage": "https://areevai.github.io/flowcat/"
+  },
+  "repository": {
+    "databaseId": 1269796643,
+    "defaultBranch": "main",
+    "commit": "9eb2999c3325859d0b9afd233b97f22774e577df",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.395233+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      8
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 133,
+    "pushedAt": "2026-11-02T21:27:54Z",
+    "sampledAt": "2026-12-09T22:45:49.395233+00:00",
+    "release": {
+      "tagName": "v0.1.1",
+      "publishedAt": "2026-10-04T16:08:11Z"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "github-kenn-io-agentsview-68551dc8",
+  "name": "kenn-io/agentsview",
+  "description": "Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 54
+  },
+  "links": {
+    "primary": "https://github.com/kenn-io/agentsview",
+    "repo": "https://github.com/kenn-io/agentsview",
+    "docs": "https://github.com/kenn-io/agentsview/blob/a518c500d3adc28cda2f28802f90d288c286844a/README.md",
+    "homepage": "https://agentsview.io"
+  },
+  "repository": {
+    "databaseId": 1162021647,
+    "defaultBranch": "main",
+    "commit": "a518c500d3adc28cda2f28802f90d288c286844a",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:13.144248+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      17,
+      36,
+      256
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6668,
+    "pushedAt": "2026-12-09T22:39:06Z",
+    "sampledAt": "2026-12-09T22:47:13.144248+00:00",
+    "release": {
+      "tagName": "v0.51.0",
+      "publishedAt": "2026-12-09T20:01:33Z"
+    }
+  }
+}

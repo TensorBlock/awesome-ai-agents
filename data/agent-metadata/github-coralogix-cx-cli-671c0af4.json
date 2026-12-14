@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-coralogix-cx-cli-671c0af4",
+  "links": {
+    "docs": "https://github.com/coralogix/cx-cli/blob/baf6fc93d76a277a21814c392093c645fcd770c8/README.md"
+  },
+  "repository": {
+    "databaseId": 1195206141,
+    "defaultBranch": "master",
+    "commit": "baf6fc93d76a277a21814c392093c645fcd770c8",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:11.397371+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      34
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 245,
+    "pushedAt": "2026-12-09T22:31:47Z",
+    "sampledAt": "2026-12-09T22:46:11.397371+00:00",
+    "release": {
+      "tagName": "v0.1.38",
+      "publishedAt": "2026-12-02T10:38:59Z"
+    }
+  }
+}

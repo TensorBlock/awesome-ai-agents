@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-microsoft-agent-governance-toolkit-699cb826",
+  "links": {
+    "docs": "https://github.com/microsoft/agent-governance-toolkit/blob/2a3d2529f5ab5584dca18af397f9ef13b1dee27e/README.md"
+  },
+  "repository": {
+    "databaseId": 1171111467,
+    "defaultBranch": "main",
+    "commit": "2a3d2529f5ab5584dca18af397f9ef13b1dee27e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:19.893387+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L307",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6660,
+    "pushedAt": "2026-12-08T16:30:10Z",
+    "sampledAt": "2026-12-09T22:05:19.893387+00:00",
+    "release": {
+      "tagName": "v4.1.0",
+      "publishedAt": "2026-06-09T23:11:52Z"
+    }
+  }
+}

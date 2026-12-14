@@ -1,0 +1,72 @@
+{
+  "id": "github-kaichennj-mdteamgpt-7f85ccfe",
+  "name": "KaiChenNJ/MDTeamGPT",
+  "description": "Multi-agent framework for medical multidisciplinary team consultations using LangGraph, with specialists calling web search and PubMed tools.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 40
+  },
+  "links": {
+    "primary": "https://github.com/KaiChenNJ/MDTeamGPT",
+    "repo": "https://github.com/KaiChenNJ/MDTeamGPT",
+    "docs": "https://github.com/KaiChenNJ/MDTeamGPT/blob/9c80d6be76fee4eb527c12bace54b3ae474065d7/README.md"
+  },
+  "repository": {
+    "databaseId": 947107212,
+    "defaultBranch": "main",
+    "commit": "9c80d6be76fee4eb527c12bace54b3ae474065d7",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:08.819684+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L491",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L966",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L253",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "研究实现：专科Agent调用工具取证，LangGraph状态机编排会诊流程",
+    "evidenceLines": [
+      3,
+      11,
+      16,
+      46
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 39,
+    "pushedAt": "2025-12-12T10:45:52Z",
+    "sampledAt": "2026-12-09T22:05:08.819684+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "github-niveshdandyan-happycapy-browser-agent-47610f49",
+  "name": "niveshdandyan/happycapy-browser-agent",
+  "description": "Browser-automation Agent service with model-driven planning, a FastAPI backend, and a live dashboard.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 32
+  },
+  "links": {
+    "primary": "https://github.com/niveshdandyan/happycapy-browser-agent",
+    "repo": "https://github.com/niveshdandyan/happycapy-browser-agent",
+    "docs": "https://github.com/niveshdandyan/happycapy-browser-agent/blob/589278b71510104151267a586468417d2cdcbebd/README.md"
+  },
+  "repository": {
+    "databaseId": 1149888246,
+    "defaultBranch": "main",
+    "commit": "589278b71510104151267a586468417d2cdcbebd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:49.754330+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "browser"
+        ],
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:29.877890+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T00:31:09.329626+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Browser-automation Agent service with model-driven planning, a FastAPI backend, and a live dashboard.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/niveshdandyan/happycapy-browser-agent/blob/589278b71510104151267a586468417d2cdcbebd/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          388
+        ],
+        "url": "https://github.com/niveshdandyan/happycapy-browser-agent/blob/589278b71510104151267a586468417d2cdcbebd/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "SKILL.md",
+        "blobSha": "311fb06f3e8e9fe8f59a0994355ef57012fb00d1",
+        "lines": [
+          2,
+          8
+        ],
+        "url": "https://github.com/niveshdandyan/happycapy-browser-agent/blob/589278b71510104151267a586468417d2cdcbebd/SKILL.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent_server.py",
+        "blobSha": "e8209c1cc11a58cbc02930db098d7691b2105921",
+        "lines": [
+          2084,
+          82
+        ],
+        "url": "https://github.com/niveshdandyan/happycapy-browser-agent/blob/589278b71510104151267a586468417d2cdcbebd/agent_server.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "setup.sh",
+        "blobSha": "695aea212578d66c91a02948b504586f47c063f0",
+        "lines": [
+          81
+        ],
+        "url": "https://github.com/niveshdandyan/happycapy-browser-agent/blob/589278b71510104151267a586468417d2cdcbebd/setup.sh"
+      }
+    ],
+    "verificationIndex": 1101
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

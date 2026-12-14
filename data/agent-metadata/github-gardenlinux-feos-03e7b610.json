@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-gardenlinux-feos-03e7b610",
+  "links": {
+    "docs": "https://github.com/gardenlinux/FeOS/blob/46627b7a41a568acbdd3258dc24d0b929c682e88/README.md"
+  },
+  "repository": {
+    "databaseId": 717785293,
+    "defaultBranch": "master",
+    "commit": "46627b7a41a568acbdd3258dc24d0b929c682e88",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.327240+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 27,
+    "pushedAt": "2026-12-09T18:43:12Z",
+    "sampledAt": "2026-12-09T22:46:41.327240+00:00",
+    "release": {
+      "tagName": "0.5.0",
+      "publishedAt": "2025-09-19T16:40:43Z"
+    }
+  }
+}

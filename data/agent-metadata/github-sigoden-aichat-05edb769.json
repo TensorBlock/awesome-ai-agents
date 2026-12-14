@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-sigoden-aichat-05edb769",
+  "links": {
+    "docs": "https://github.com/sigoden/aichat/blob/82976d349ad97ac9aae0655ad631dace5e2a6385/README.md"
+  },
+  "repository": {
+    "databaseId": 608896930,
+    "defaultBranch": "main",
+    "commit": "82976d349ad97ac9aae0655ad631dace5e2a6385",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.645501+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L524",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "README说明支持函数调用执行动作，并提供由指令+工具+文档构成的Agent",
+    "evidenceLines": [
+      7,
+      92,
+      98,
+      104
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10645,
+    "pushedAt": "2026-02-23T11:16:42Z",
+    "sampledAt": "2026-12-09T22:05:43.645501+00:00",
+    "release": {
+      "tagName": "v0.30.0",
+      "publishedAt": "2025-07-06T23:48:31Z"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "github-cocoonstack-sandbox-operator-d8c3aff7",
+  "name": "cocoonstack/sandbox-operator",
+  "description": "Kubernetes API server that manages pools of microVM sandboxes for agents through an E2B-compatible interface.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 32
+  },
+  "links": {
+    "primary": "https://github.com/cocoonstack/sandbox-operator",
+    "repo": "https://github.com/cocoonstack/sandbox-operator",
+    "docs": "https://github.com/cocoonstack/sandbox-operator/blob/eaf06e4bf5eec1a8f4a4608a1842b129b466cccb/README.md",
+    "homepage": "https://cocoonstack.github.io/sandbox-operator/"
+  },
+  "repository": {
+    "databaseId": 1301120666,
+    "defaultBranch": "master",
+    "commit": "eaf06e4bf5eec1a8f4a4608a1842b129b466cccb",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:08.990524+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      4
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 87,
+    "pushedAt": "2026-12-06T15:29:19Z",
+    "sampledAt": "2026-12-09T22:46:08.990524+00:00",
+    "release": {
+      "tagName": "v0.1.6",
+      "publishedAt": "2026-09-28T11:49:31Z"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-cuppibla-live-dj-8d73cadd",
+  "name": "cuppibla/live-dj",
+  "description": "Interruptible radio DJ voice agent on the Gemini Live API, built three ways: raw SDK, ADK, and ADK with gated tools.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/cuppibla/live-dj",
+    "repo": "https://github.com/cuppibla/live-dj",
+    "docs": "https://github.com/cuppibla/live-dj/blob/0aeb82a9101865bd348dd2ef73831df45436b3a8/README.md"
+  },
+  "repository": {
+    "databaseId": 1347007379,
+    "defaultBranch": "main",
+    "commit": "0aeb82a9101865bd348dd2ef73831df45436b3a8",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:12.408140+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      1
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 113,
+    "pushedAt": "2026-09-23T04:45:22Z",
+    "sampledAt": "2026-12-09T22:46:12.408140+00:00",
+    "release": null
+  }
+}

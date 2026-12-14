@@ -1,0 +1,65 @@
+{
+  "id": "github-seahyinghang8-blinky-aa01916c",
+  "name": "seahyinghang8/blinky",
+  "description": "An open-source debugging agent in VSCode.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 50
+  },
+  "links": {
+    "primary": "https://github.com/seahyinghang8/blinky",
+    "repo": "https://github.com/seahyinghang8/blinky",
+    "docs": "https://github.com/seahyinghang8/blinky/blob/f7a61326e72348c8cb3e50896095675c2ed98039/README.md"
+  },
+  "repository": {
+    "databaseId": 804482419,
+    "defaultBranch": "master",
+    "commit": "f7a61326e72348c8cb3e50896095675c2ed98039",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:40.326862+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L722",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L727",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L740",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 91,
+    "pushedAt": "2024-06-03T01:34:13Z",
+    "sampledAt": "2026-12-09T22:05:40.326862+00:00",
+    "release": null
+  }
+}

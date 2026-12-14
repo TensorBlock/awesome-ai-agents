@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-anton-abyzov-specwithcode-f5bcd940",
+  "links": {
+    "docs": "https://github.com/anton-abyzov/specwithcode/blob/56431e55cb565f005cdf0b444eaf103ebc0a7656/README.md",
+    "homepage": "https://persi.dev"
+  },
+  "repository": {
+    "databaseId": 1434606433,
+    "defaultBranch": "main",
+    "commit": "56431e55cb565f005cdf0b444eaf103ebc0a7656",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.604734+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "桌面应用，协调多个编码agent"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 30,
+    "pushedAt": "2026-12-09T22:02:42Z",
+    "sampledAt": "2026-12-09T22:04:36.604734+00:00",
+    "release": {
+      "tagName": "v1.1.66",
+      "publishedAt": "2026-12-09T12:04:21Z"
+    }
+  }
+}

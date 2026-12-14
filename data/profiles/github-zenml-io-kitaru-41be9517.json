@@ -1,0 +1,69 @@
+{
+  "id": "github-zenml-io-kitaru-41be9517",
+  "name": "zenml-io/kitaru",
+  "description": "Instill trust in your agent evals.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 263
+  },
+  "links": {
+    "primary": "https://github.com/zenml-io/kitaru",
+    "repo": "https://github.com/zenml-io/kitaru",
+    "docs": "https://github.com/zenml-io/kitaru/blob/de758e29566795bb6fdc6878711c5f7fd3d948d3/README.md",
+    "homepage": "https://kitaru.ai"
+  },
+  "repository": {
+    "databaseId": 1173563711,
+    "defaultBranch": "develop",
+    "commit": "de758e29566795bb6fdc6878711c5f7fd3d948d3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.146812+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L144",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L136",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 328,
+    "pushedAt": "2026-12-09T21:52:11Z",
+    "sampledAt": "2026-12-09T22:06:02.146812+00:00",
+    "release": {
+      "tagName": "python/kitaru/v0.29.0",
+      "publishedAt": "2026-12-07T14:17:52Z"
+    }
+  }
+}

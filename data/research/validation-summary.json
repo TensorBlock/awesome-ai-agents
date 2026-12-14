@@ -1,0 +1,13 @@
+{
+  "snapshot": "2026-12-09",
+  "cleanDependencyInstall": "passed",
+  "nodeTests": 6,
+  "pythonTests": 7,
+  "catalogEntries": 3778,
+  "originalListingsPreserved": 1289,
+  "generatedFilesStable": 3780,
+  "markdownFilesChecked": 57,
+  "brokenLocalLinks": 0,
+  "newListingReadmeLineBounds": "passed",
+  "runtimeTestsOfListedProjects": 0
+}

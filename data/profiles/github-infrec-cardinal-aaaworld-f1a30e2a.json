@@ -1,0 +1,62 @@
+{
+  "id": "github-infrec-cardinal-aaaworld-f1a30e2a",
+  "name": "InfRec-Cardinal/AAAWorld",
+  "description": "AAAWorld game generation, playable evaluation, and Game Review Agent.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 102
+  },
+  "links": {
+    "primary": "https://github.com/InfRec-Cardinal/AAAWorld",
+    "repo": "https://github.com/InfRec-Cardinal/AAAWorld",
+    "docs": "https://github.com/InfRec-Cardinal/AAAWorld/blob/2d6201499030321d23e208dddc9aedc23786533c/README.md",
+    "homepage": "https://bench.cardinal-agi.com/aaaworld/"
+  },
+  "repository": {
+    "databaseId": 1478059381,
+    "defaultBranch": "main",
+    "commit": "2d6201499030321d23e208dddc9aedc23786533c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:57.886703+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      18,
+      77
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 144,
+    "pushedAt": "2026-12-03T07:20:23Z",
+    "sampledAt": "2026-12-09T22:46:57.886703+00:00",
+    "release": null
+  }
+}

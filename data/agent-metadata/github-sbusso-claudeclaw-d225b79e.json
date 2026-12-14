@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-sbusso-claudeclaw-d225b79e",
+  "links": {
+    "docs": "https://github.com/sbusso/claudeclaw/blob/1395af4ed2b9be6dd6dc35a3c6596d0eaa80d753/README.md",
+    "homepage": "https://sbusso.github.io/claudeclaw/"
+  },
+  "repository": {
+    "databaseId": 1188535052,
+    "defaultBranch": "main",
+    "commit": "1395af4ed2b9be6dd6dc35a3c6596d0eaa80d753",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:40.325215+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L227",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 194,
+    "pushedAt": "2026-08-12T20:02:20Z",
+    "sampledAt": "2026-12-09T22:05:40.325215+00:00",
+    "release": null
+  }
+}

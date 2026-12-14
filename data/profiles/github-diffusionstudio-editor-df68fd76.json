@@ -1,0 +1,64 @@
+{
+  "id": "github-diffusionstudio-editor-df68fd76",
+  "name": "diffusionstudio/editor",
+  "description": "The VS Code of video editing, built for agents.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 67
+  },
+  "links": {
+    "primary": "https://github.com/diffusionstudio/editor",
+    "repo": "https://github.com/diffusionstudio/editor",
+    "docs": "https://github.com/diffusionstudio/editor/blob/af570c164a5d0ee961040feb1f8d1d40617c291d/README.md",
+    "homepage": "https://diffusion.studio"
+  },
+  "repository": {
+    "databaseId": 1291928218,
+    "defaultBranch": "main",
+    "commit": "af570c164a5d0ee961040feb1f8d1d40617c291d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:21.360143+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22video%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"video\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      61
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MPL-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3663,
+    "pushedAt": "2026-10-18T22:14:04Z",
+    "sampledAt": "2026-12-09T22:46:21.360143+00:00",
+    "release": {
+      "tagName": "v0.216.0",
+      "publishedAt": "2026-10-18T22:31:55Z"
+    }
+  }
+}

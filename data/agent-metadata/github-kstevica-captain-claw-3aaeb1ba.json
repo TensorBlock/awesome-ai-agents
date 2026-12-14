@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kstevica-captain-claw-3aaeb1ba",
+  "links": {
+    "docs": "https://github.com/kstevica/captain-claw/blob/5843780b3b1907d520275a95d7604c0b684069fd/README.md",
+    "homepage": "https://captain-claw.com"
+  },
+  "repository": {
+    "databaseId": 1160004652,
+    "defaultBranch": "main",
+    "commit": "5843780b3b1907d520275a95d7604c0b684069fd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:16.793402+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      9,
+      36,
+      203
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 204,
+    "pushedAt": "2026-12-09T16:58:32Z",
+    "sampledAt": "2026-12-09T22:47:16.793402+00:00",
+    "release": {
+      "tagName": "v0.9.4",
+      "publishedAt": "2026-12-08T07:39:07Z"
+    }
+  }
+}

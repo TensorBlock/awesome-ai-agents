@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-the-open-engine-zeroshot-16c9deb4",
+  "links": {
+    "docs": "https://github.com/the-open-engine/zeroshot/blob/4cffb68dd5c8ad170342877d051577e8b786c86a/README.md",
+    "homepage": "https://zeroshot.sh"
+  },
+  "repository": {
+    "databaseId": 1122859216,
+    "defaultBranch": "main",
+    "commit": "4cffb68dd5c8ad170342877d051577e8b786c86a",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:50.569812+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L146",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2345,
+    "pushedAt": "2026-12-09T20:15:38Z",
+    "sampledAt": "2026-12-09T22:05:50.569812+00:00",
+    "release": {
+      "tagName": "v17.7.0",
+      "publishedAt": "2026-12-08T20:48:31Z"
+    }
+  }
+}

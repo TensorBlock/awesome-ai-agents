@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-varmamaster-criogenai-d8782e57",
+  "links": {
+    "docs": "https://github.com/VARMAMASTER/criogenai/blob/8d0e903941b247feccf4d50f025c07c52132ce0c/README.md",
+    "homepage": "https://criogenai.com"
+  },
+  "repository": {
+    "databaseId": 1414179841,
+    "defaultBranch": "main",
+    "commit": "8d0e903941b247feccf4d50f025c07c52132ce0c",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:54.220922+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-11-21T15:24:02Z",
+    "sampledAt": "2026-12-09T22:05:54.220922+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "github-sno-ai-sno-station-9ae50083",
+  "name": "sno-ai/sno-station",
+  "description": "Coordinates coding agents from different vendors with shared memory, inboxes, scheduled tasks and handoff when one hits usage limits.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 270
+  },
+  "links": {
+    "primary": "https://github.com/sno-ai/sno-station",
+    "repo": "https://github.com/sno-ai/sno-station",
+    "docs": "https://github.com/sno-ai/sno-station/blob/59eec6e58a12f9dfb7ac324b31d168d1eb38e46e/README.md",
+    "homepage": "https://sno.ai"
+  },
+  "repository": {
+    "databaseId": 1376838660,
+    "defaultBranch": "main",
+    "commit": "59eec6e58a12f9dfb7ac324b31d168d1eb38e46e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:44.255608+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L68",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "让现有编码agent协同的本地工作站应用"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1031,
+    "pushedAt": "2026-12-06T20:40:08Z",
+    "sampledAt": "2026-12-09T22:05:44.255608+00:00",
+    "release": {
+      "tagName": "v2.4.1",
+      "publishedAt": "2026-12-04T01:37:21Z"
+    }
+  }
+}

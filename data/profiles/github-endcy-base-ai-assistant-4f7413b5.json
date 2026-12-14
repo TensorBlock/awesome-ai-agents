@@ -1,0 +1,66 @@
+{
+  "id": "github-endcy-base-ai-assistant-4f7413b5",
+  "name": "endcy/base-ai-assistant",
+  "description": "Enterprise AI assistant development framework on Spring Boot, Spring AI, and Spring AI Alibaba with RAG, MCP, and agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 82
+  },
+  "links": {
+    "primary": "https://github.com/endcy/base-ai-assistant",
+    "repo": "https://github.com/endcy/base-ai-assistant",
+    "docs": "https://github.com/endcy/base-ai-assistant/blob/91b6bba28b6101da9113824cbf3441d331bda317/README.md"
+  },
+  "repository": {
+    "databaseId": 1094830590,
+    "defaultBranch": "main",
+    "commit": "91b6bba28b6101da9113824cbf3441d331bda317",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.658079+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E5%AE%A2%E6%9C%8D+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "客服 智能体 in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E8%BF%90%E7%BB%B4+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "运维 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 137,
+    "pushedAt": "2026-08-15T08:20:30Z",
+    "sampledAt": "2026-12-09T22:46:29.658079+00:00",
+    "release": null
+  }
+}

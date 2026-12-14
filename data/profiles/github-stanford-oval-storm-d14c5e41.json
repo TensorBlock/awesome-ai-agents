@@ -1,0 +1,69 @@
+{
+  "id": "github-stanford-oval-storm-d14c5e41",
+  "name": "stanford-oval/storm",
+  "description": "Researches a topic from multiple perspectives and produces a report with citations.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 42
+  },
+  "links": {
+    "primary": "https://github.com/stanford-oval/storm",
+    "repo": "https://github.com/stanford-oval/storm",
+    "docs": "https://github.com/stanford-oval/storm/blob/fb951af7744dab086e34962e9bc6fe878e145f83/README.md",
+    "homepage": "http://storm.genie.stanford.edu"
+  },
+  "repository": {
+    "databaseId": 776854298,
+    "defaultBranch": "main",
+    "commit": "fb951af7744dab086e34962e9bc6fe878e145f83",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:46.463406+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L202",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L364",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://storm.genie.stanford.edu/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 32034,
+    "pushedAt": "2025-09-30T18:07:21Z",
+    "sampledAt": "2026-12-09T22:05:46.463406+00:00",
+    "release": {
+      "tagName": "v1.1.0",
+      "publishedAt": "2025-01-23T07:21:44Z"
+    }
+  }
+}

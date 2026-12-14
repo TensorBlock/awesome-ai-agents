@@ -1,0 +1,60 @@
+{
+  "id": "github-penn-rail-marc-v1-aaa0f52f",
+  "name": "Penn-RAIL/MARC-v1",
+  "description": "General purpose framework for multi-agent coordination.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 67
+  },
+  "links": {
+    "primary": "https://github.com/Penn-RAIL/MARC-v1",
+    "repo": "https://github.com/Penn-RAIL/MARC-v1",
+    "docs": "https://github.com/Penn-RAIL/MARC-v1/blob/a0a8ad520b1c7181918b9fc68f4fbe1ae13e8f2d/README.md"
+  },
+  "repository": {
+    "databaseId": 1133826185,
+    "defaultBranch": "main",
+    "commit": "a0a8ad520b1c7181918b9fc68f4fbe1ae13e8f2d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:30.898726+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L89",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L891",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11,
+    "pushedAt": "2026-08-14T19:45:54Z",
+    "sampledAt": "2026-12-09T22:05:30.898726+00:00",
+    "release": null
+  }
+}

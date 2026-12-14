@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-bigdata-ustc-agent4edu-26aca15f",
+  "links": {
+    "docs": "https://github.com/bigdata-ustc/Agent4Edu/blob/ecf065d1909c66691da7c2362a61ccd3dcf9169c/README.md"
+  },
+  "repository": {
+    "databaseId": 831263294,
+    "defaultBranch": "main",
+    "commit": "ecf065d1909c66691da7c2362a61ccd3dcf9169c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:58.246129+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22education%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"education\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 104,
+    "pushedAt": "2026-09-29T03:27:17Z",
+    "sampledAt": "2026-12-09T22:45:58.246129+00:00",
+    "release": null
+  }
+}

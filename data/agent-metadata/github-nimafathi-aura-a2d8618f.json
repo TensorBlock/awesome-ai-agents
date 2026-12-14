@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-nimafathi-aura-a2d8618f",
+  "links": {
+    "docs": "https://github.com/NimaFathi/AURA/blob/878643dcefb873ad69f0e0091bc2f3b47cfc807b/README.md",
+    "homepage": "https://nimafathi.github.io/AURA/"
+  },
+  "repository": {
+    "databaseId": 1021081738,
+    "defaultBranch": "main",
+    "commit": "878643dcefb873ad69f0e0091bc2f3b47cfc807b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:25.277055+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L556",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L704",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "研究实现，有LLM驱动的动态工具选择与编排",
+    "evidenceLines": [
+      1,
+      7,
+      20,
+      66,
+      71
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2025-09-23T10:57:49Z",
+    "sampledAt": "2026-12-09T22:05:25.277055+00:00",
+    "release": null
+  }
+}

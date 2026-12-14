@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ys-feng-pass-14d27768",
+  "links": {
+    "docs": "https://github.com/ys-feng/PASS/blob/6367b4b1445bfd95134f4e0c33c27810d4060383/README.md"
+  },
+  "repository": {
+    "databaseId": 1037074775,
+    "defaultBranch": "main",
+    "commit": "6367b4b1445bfd95134f4e0c33c27810d4060383",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:01.239703+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L741",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "论文实现，含自适应工具选择和Agent工作流",
+    "evidenceLines": [
+      17,
+      19,
+      33
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 13,
+    "pushedAt": "2026-01-07T13:22:34Z",
+    "sampledAt": "2026-12-09T22:06:01.239703+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-barty-bart-openai-realtime-api-voice-assistant-v2-6e7d2f40",
+  "links": {
+    "docs": "https://github.com/Barty-Bart/openai-realtime-api-voice-assistant-V2/blob/735f7487d98fd70e70656dba054b9ee4dab3df3e/README.md"
+  },
+  "repository": {
+    "databaseId": 871502126,
+    "defaultBranch": "main",
+    "commit": "735f7487d98fd70e70656dba054b9ee4dab3df3e",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:56.498205+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 134,
+    "pushedAt": "2024-10-14T01:39:16Z",
+    "sampledAt": "2026-12-09T22:45:56.498205+00:00",
+    "release": null
+  }
+}

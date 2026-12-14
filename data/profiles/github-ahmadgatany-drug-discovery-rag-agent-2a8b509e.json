@@ -1,0 +1,60 @@
+{
+  "id": "github-ahmadgatany-drug-discovery-rag-agent-2a8b509e",
+  "name": "Ahmadgatany/drug-discovery-rag-agent",
+  "description": "Combines knowledge graphs, literature search and web retrieval for drug discovery research.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/Ahmadgatany/drug-discovery-rag-agent",
+    "repo": "https://github.com/Ahmadgatany/drug-discovery-rag-agent",
+    "docs": "https://github.com/Ahmadgatany/drug-discovery-rag-agent/blob/a5e4afd97043175bef49c3607dd1c6e52c9a62a0/README.md"
+  },
+  "repository": {
+    "databaseId": 1122955568,
+    "defaultBranch": "main",
+    "commit": "a5e4afd97043175bef49c3607dd1c6e52c9a62a0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:39.700376+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 16,
+    "pushedAt": "2025-12-31T21:05:59Z",
+    "sampledAt": "2026-12-09T22:45:39.700376+00:00",
+    "release": null
+  }
+}

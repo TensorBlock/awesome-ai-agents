@@ -1,0 +1,62 @@
+{
+  "id": "github-stefanpenner-git-mq-14410450",
+  "name": "stefanpenner/git-mq",
+  "description": "Local PRs, stacked worktrees, and a merge queue in Git refs — for coding agents.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 157
+  },
+  "links": {
+    "primary": "https://github.com/stefanpenner/git-mq",
+    "repo": "https://github.com/stefanpenner/git-mq",
+    "docs": "https://github.com/stefanpenner/git-mq/blob/4d6e6844c3b82e86867cac05c7a39dbb80d77a91/README.md"
+  },
+  "repository": {
+    "databaseId": 1488808554,
+    "defaultBranch": "main",
+    "commit": "4d6e6844c3b82e86867cac05c7a39dbb80d77a91",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:29.553715+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      47,
+      60,
+      169
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 50,
+    "pushedAt": "2026-12-09T22:32:08Z",
+    "sampledAt": "2026-12-09T22:48:29.553715+00:00",
+    "release": null
+  }
+}

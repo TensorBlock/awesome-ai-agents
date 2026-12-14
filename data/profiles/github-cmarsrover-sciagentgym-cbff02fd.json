@@ -1,0 +1,60 @@
+{
+  "id": "github-cmarsrover-sciagentgym-cbff02fd",
+  "name": "CMarsRover/SciAgentGYM",
+  "description": "Code for Paper: Benchmarking Multi-step Scientific Tool-use in LLM Agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 46
+  },
+  "links": {
+    "primary": "https://github.com/CMarsRover/SciAgentGYM",
+    "repo": "https://github.com/CMarsRover/SciAgentGYM",
+    "docs": "https://github.com/CMarsRover/SciAgentGYM/blob/e9dbbea4369d67694e38bf8be67bedbcaf9e9300/README.md"
+  },
+  "repository": {
+    "databaseId": 1044835785,
+    "defaultBranch": "main",
+    "commit": "e9dbbea4369d67694e38bf8be67bedbcaf9e9300",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:08.618459+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 50,
+    "pushedAt": "2026-07-05T07:00:50Z",
+    "sampledAt": "2026-12-09T22:46:08.618459+00:00",
+    "release": null
+  }
+}

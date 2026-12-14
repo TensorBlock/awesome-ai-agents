@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-harbor-framework-terminal-bench-science-8ae1fb8c",
+  "links": {
+    "docs": "https://github.com/harbor-framework/terminal-bench-science/blob/6f3dd7ae7fa52f2ce6f6df2fa95a1b8d2e51806f/README.md",
+    "homepage": "https://www.terminal-bench-science.ai"
+  },
+  "repository": {
+    "databaseId": 1141514363,
+    "defaultBranch": "main",
+    "commit": "6f3dd7ae7fa52f2ce6f6df2fa95a1b8d2e51806f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:48.703775+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1030,
+    "pushedAt": "2026-12-09T19:45:52Z",
+    "sampledAt": "2026-12-09T22:46:48.703775+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-08-26T10:24:33Z"
+    }
+  }
+}

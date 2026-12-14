@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-fuxiailab-civagent-a402328e",
+  "links": {
+    "docs": "https://github.com/fuxiAIlab/CivAgent/blob/bd72fa0cd53ea681cee423360cb568115cb618e0/README.md",
+    "homepage": "https://github.com/yairm210/Unciv"
+  },
+  "repository": {
+    "databaseId": 810730643,
+    "defaultBranch": "release/release",
+    "commit": "bd72fa0cd53ea681cee423360cb568115cb618e0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:37.150526+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MPL-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 169,
+    "pushedAt": "2025-03-17T10:03:25Z",
+    "sampledAt": "2026-12-09T22:46:37.150526+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-venkat22022202-black-vault-59132f70",
+  "links": {
+    "docs": "https://github.com/venkat22022202/black-vault/blob/5dfad5d693f642c1e5c43b153421867da49a5c33/README.md",
+    "homepage": "https://black-vault-murex.vercel.app"
+  },
+  "repository": {
+    "databaseId": 1157077893,
+    "defaultBranch": "main",
+    "commit": "5dfad5d693f642c1e5c43b153421867da49a5c33",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:54.223399+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-10-04T19:11:02Z",
+    "sampledAt": "2026-12-09T22:05:54.223399+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-03-31T21:52:17Z"
+    }
+  }
+}

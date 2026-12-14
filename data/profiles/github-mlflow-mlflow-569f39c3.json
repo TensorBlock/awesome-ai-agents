@@ -1,0 +1,59 @@
+{
+  "id": "github-mlflow-mlflow-569f39c3",
+  "name": "mlflow/mlflow",
+  "description": "Platform for agent tracing, evaluation and prompt management with a gateway for model requests.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 72
+  },
+  "links": {
+    "primary": "https://github.com/mlflow/mlflow",
+    "repo": "https://github.com/mlflow/mlflow",
+    "docs": "https://github.com/mlflow/mlflow/blob/073772880391d8bb40302655397a4b22b8c65506/README.md",
+    "homepage": "https://mlflow.org"
+  },
+  "repository": {
+    "databaseId": 136202695,
+    "defaultBranch": "master",
+    "commit": "073772880391d8bb40302655397a4b22b8c65506",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:20.580308+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L408",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 29162,
+    "pushedAt": "2026-12-09T19:31:27Z",
+    "sampledAt": "2026-12-09T22:05:20.580308+00:00",
+    "release": {
+      "tagName": "v3.18.1",
+      "publishedAt": "2026-12-09T06:45:37Z"
+    }
+  }
+}

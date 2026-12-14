@@ -1,0 +1,55 @@
+{
+  "id": "github-felixbrock-lemon-agent-703a6569",
+  "name": "felixbrock/lemon-agent",
+  "description": "Plan-Validate-Solve (PVS) Agent for accurate, reliable and reproducable workflow automation.",
+  "category": "Workflow Automation",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/workflow-automation.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/felixbrock/lemon-agent",
+    "repo": "https://github.com/felixbrock/lemon-agent",
+    "docs": "https://github.com/felixbrock/lemon-agent/blob/2cd77db78a6fec8c6a681fd6b6a9746e7ff5373c/README.md"
+  },
+  "repository": {
+    "databaseId": 658937372,
+    "defaultBranch": "main",
+    "commit": "2cd77db78a6fec8c6a681fd6b6a9746e7ff5373c",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:56.183422+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1735",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 349,
+    "pushedAt": "2023-09-25T15:54:19Z",
+    "sampledAt": "2026-12-09T22:04:56.183422+00:00",
+    "release": null
+  }
+}

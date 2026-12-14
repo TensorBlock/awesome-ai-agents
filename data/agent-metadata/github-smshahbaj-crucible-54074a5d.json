@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-smshahbaj-crucible-54074a5d",
+  "links": {
+    "docs": "https://github.com/smshahbaj/crucible/blob/635f10de39c6850d69da4d31db23175e9561c750/README.md",
+    "homepage": "https://crucible.smshahbaj.com"
+  },
+  "repository": {
+    "databaseId": 1334300560,
+    "defaultBranch": "main",
+    "commit": "635f10de39c6850d69da4d31db23175e9561c750",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:25.579517+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 16,
+    "pushedAt": "2026-08-24T19:18:17Z",
+    "sampledAt": "2026-12-09T22:48:25.579517+00:00",
+    "release": {
+      "tagName": "v1.2.3",
+      "publishedAt": "2026-08-24T19:18:17Z"
+    }
+  }
+}

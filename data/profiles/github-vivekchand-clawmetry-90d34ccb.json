@@ -1,0 +1,70 @@
+{
+  "id": "github-vivekchand-clawmetry-90d34ccb",
+  "name": "vivekchand/clawmetry",
+  "description": "Observability and governance dashboard following agent sessions, tool calls, token usage and spend, with early physical AI pilots.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 86
+  },
+  "links": {
+    "primary": "https://github.com/vivekchand/clawmetry",
+    "repo": "https://github.com/vivekchand/clawmetry",
+    "docs": "https://github.com/vivekchand/clawmetry/blob/a74d772627835382854f74bbbc3e09a0c36f1969/README.md",
+    "homepage": "https://clawmetry.com"
+  },
+  "repository": {
+    "databaseId": 1156882085,
+    "defaultBranch": "main",
+    "commit": "a74d772627835382854f74bbbc3e09a0c36f1969",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:55.116477+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L102",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 443,
+    "pushedAt": "2026-12-09T21:36:25Z",
+    "sampledAt": "2026-12-09T22:05:55.116477+00:00",
+    "release": {
+      "tagName": "v0.12.960",
+      "publishedAt": "2026-12-06T12:00:13Z"
+    }
+  }
+}

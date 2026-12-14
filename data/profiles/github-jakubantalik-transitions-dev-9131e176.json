@@ -1,0 +1,62 @@
+{
+  "id": "github-jakubantalik-transitions-dev-9131e176",
+  "name": "Jakubantalik/transitions.dev",
+  "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 125
+  },
+  "links": {
+    "primary": "https://github.com/Jakubantalik/transitions.dev",
+    "repo": "https://github.com/Jakubantalik/transitions.dev",
+    "docs": "https://github.com/Jakubantalik/transitions.dev/blob/f76168ee34e4a12b9d88a099c22bfe15aec5c18c/README.md",
+    "homepage": "https://transitions.dev/"
+  },
+  "repository": {
+    "databaseId": 1217396442,
+    "defaultBranch": "main",
+    "commit": "f76168ee34e4a12b9d88a099c22bfe15aec5c18c",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:02.061064+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      47,
+      55
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6800,
+    "pushedAt": "2026-12-09T12:43:11Z",
+    "sampledAt": "2026-12-09T22:47:02.061064+00:00",
+    "release": null
+  }
+}

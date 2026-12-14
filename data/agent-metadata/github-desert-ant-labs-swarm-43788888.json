@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-desert-ant-labs-swarm-43788888",
+  "links": {
+    "docs": "https://github.com/Desert-Ant-Labs/swarm/blob/5f27255f52e007b2a564e916b7343704158dfaf9/README.md"
+  },
+  "repository": {
+    "databaseId": 1475985298,
+    "defaultBranch": "main",
+    "commit": "5f27255f52e007b2a564e916b7343704158dfaf9",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.580340+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A5..49&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11,
+    "pushedAt": "2026-12-09T21:16:14Z",
+    "sampledAt": "2026-12-09T22:46:18.580340+00:00",
+    "release": null
+  }
+}

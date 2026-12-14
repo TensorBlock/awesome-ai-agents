@@ -1,0 +1,65 @@
+{
+  "id": "github-innate-inc-innate-os-9efc9b15",
+  "name": "innate-inc/innate-os",
+  "description": "The lightweight agentic operating system for general-purpose robots.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 118
+  },
+  "links": {
+    "primary": "https://github.com/innate-inc/innate-os",
+    "repo": "https://github.com/innate-inc/innate-os",
+    "docs": "https://github.com/innate-inc/innate-os/blob/baa0062addcd7a18c7f789ee7d3365942ba67f16/README.md",
+    "homepage": "https://innate.bot"
+  },
+  "repository": {
+    "databaseId": 916450721,
+    "defaultBranch": "main",
+    "commit": "baa0062addcd7a18c7f789ee7d3365942ba67f16",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:57.887406+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      11,
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 149,
+    "pushedAt": "2026-12-02T19:36:24Z",
+    "sampledAt": "2026-12-09T22:46:57.887406+00:00",
+    "release": {
+      "tagName": "0.8.0",
+      "publishedAt": "2026-10-07T03:10:07Z"
+    }
+  }
+}

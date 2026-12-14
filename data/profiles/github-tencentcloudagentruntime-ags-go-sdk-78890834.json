@@ -1,0 +1,63 @@
+{
+  "id": "github-tencentcloudagentruntime-ags-go-sdk-78890834",
+  "name": "TencentCloudAgentRuntime/ags-go-sdk",
+  "description": "Go SDK for Tencent Cloud Agent Sandbox.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 97
+  },
+  "links": {
+    "primary": "https://github.com/TencentCloudAgentRuntime/ags-go-sdk",
+    "repo": "https://github.com/TencentCloudAgentRuntime/ags-go-sdk",
+    "docs": "https://github.com/TencentCloudAgentRuntime/ags-go-sdk/blob/351c2e5bbe88f5a508190d1f5fd484aac0fe3268/README.md"
+  },
+  "repository": {
+    "databaseId": 1135537489,
+    "defaultBranch": "main",
+    "commit": "351c2e5bbe88f5a508190d1f5fd484aac0fe3268",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:37.590873+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      104,
+      5,
+      18
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-04-27T08:15:40Z",
+    "sampledAt": "2026-12-09T22:48:37.590873+00:00",
+    "release": null
+  }
+}

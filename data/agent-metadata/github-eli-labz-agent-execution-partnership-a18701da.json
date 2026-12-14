@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-eli-labz-agent-execution-partnership-a18701da",
+  "links": {
+    "docs": "https://github.com/eli-labz/Agent-Execution-Partnership/blob/73d3bf89dde3e7dfbbc951fad505b6f642e67765/README.md",
+    "homepage": "https://aee.eli-labz.com/"
+  },
+  "repository": {
+    "databaseId": 1307070667,
+    "defaultBranch": "main",
+    "commit": "73d3bf89dde3e7dfbbc951fad505b6f642e67765",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.072874+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 120,
+    "pushedAt": "2026-07-22T03:24:16Z",
+    "sampledAt": "2026-12-09T22:46:29.072874+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-07-20T23:07:19Z"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-microsoft-financebenchmark-c0151359",
+  "links": {
+    "docs": "https://github.com/microsoft/FinanceBenchmark/blob/6ced62b961d4c18b2ba53f268b443eb852fb73ca/README.md"
+  },
+  "repository": {
+    "databaseId": 1217445466,
+    "defaultBranch": "main",
+    "commit": "6ced62b961d4c18b2ba53f268b443eb852fb73ca",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:19.894235+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L469",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-06-15T21:27:11Z",
+    "sampledAt": "2026-12-09T22:05:19.894235+00:00",
+    "release": null
+  }
+}

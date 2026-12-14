@@ -1,0 +1,63 @@
+{
+  "id": "github-elder-plinius-t3mp3st-3b439583",
+  "name": "elder-plinius/T3MP3ST",
+  "description": "autonomous red teaming platform; multi-agent offensive-security meta-harness.",
+  "category": "Security Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/security-agents.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/elder-plinius/T3MP3ST",
+    "repo": "https://github.com/elder-plinius/T3MP3ST",
+    "docs": "https://github.com/elder-plinius/T3MP3ST/blob/29824d5625ede419ac8cdae418c8f4c72c6270f7/README.md"
+  },
+  "repository": {
+    "databaseId": 1287460663,
+    "defaultBranch": "main",
+    "commit": "29824d5625ede419ac8cdae418c8f4c72c6270f7",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.072304+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      27
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7225,
+    "pushedAt": "2026-09-08T16:37:44Z",
+    "sampledAt": "2026-12-09T22:46:29.072304+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-09-08T03:14:21Z"
+    }
+  }
+}

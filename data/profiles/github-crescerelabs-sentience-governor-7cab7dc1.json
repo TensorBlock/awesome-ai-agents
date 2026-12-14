@@ -1,0 +1,59 @@
+{
+  "id": "github-crescerelabs-sentience-governor-7cab7dc1",
+  "name": "crescerelabs/sentience-governor",
+  "description": "Local-first runtime governance for AI agents. Declare intent, catch out-of-scope actions, and audit them in a verifiable trail.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 36
+  },
+  "links": {
+    "primary": "https://github.com/crescerelabs/sentience-governor",
+    "repo": "https://github.com/crescerelabs/sentience-governor",
+    "docs": "https://github.com/crescerelabs/sentience-governor/blob/d9f7a9f7ca64dfc65458bf3ed428000e7e61276c/README.md",
+    "homepage": "https://getsentience.ai"
+  },
+  "repository": {
+    "databaseId": 1322136356,
+    "defaultBranch": "main",
+    "commit": "d9f7a9f7ca64dfc65458bf3ed428000e7e61276c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:47.740801+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11,
+    "pushedAt": "2026-11-16T22:04:05Z",
+    "sampledAt": "2026-12-09T22:04:47.740801+00:00",
+    "release": {
+      "tagName": "v0.3.2.1",
+      "publishedAt": "2026-09-22T23:55:02Z"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-clipy-recorder-clipy-91b61cfe",
+  "links": {
+    "docs": "https://github.com/clipy-recorder/clipy/blob/f498b275d7976c14b9e333de32f45b3bf80736aa/README.md",
+    "homepage": "https://clipy.online"
+  },
+  "repository": {
+    "databaseId": 1467736489,
+    "defaultBranch": "main",
+    "commit": "f498b275d7976c14b9e333de32f45b3bf80736aa",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:08.185089+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      8
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2265,
+    "pushedAt": "2026-12-09T22:27:02Z",
+    "sampledAt": "2026-12-09T22:46:08.185089+00:00",
+    "release": {
+      "tagName": "v1.1.102",
+      "publishedAt": "2026-12-09T19:53:48Z"
+    }
+  }
+}

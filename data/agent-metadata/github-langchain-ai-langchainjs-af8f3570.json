@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-langchain-ai-langchainjs-af8f3570",
+  "links": {
+    "docs": "https://github.com/langchain-ai/langchainjs/blob/304b2453d972ed5e290639e3c2ec012fa7916f14/README.md",
+    "homepage": "https://docs.langchain.com/langchain/"
+  },
+  "repository": {
+    "databaseId": 598342280,
+    "defaultBranch": "main",
+    "commit": "304b2453d972ed5e290639e3c2ec012fa7916f14",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:10.353656+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L275",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 18393,
+    "pushedAt": "2026-12-09T21:48:53Z",
+    "sampledAt": "2026-12-09T22:05:10.353656+00:00",
+    "release": {
+      "tagName": "@langchain/neo4j@0.1.37",
+      "publishedAt": "2026-12-09T20:15:45Z"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "github-zagadka-3906-ai-banking-agent-48a9ac91",
+  "name": "Zagadka-3906/ai-banking-agent",
+  "description": "Runnable banking AI agent demo with an Android client, agent gateway and mock banking core, using fictional data.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 61
+  },
+  "links": {
+    "primary": "https://github.com/Zagadka-3906/ai-banking-agent",
+    "repo": "https://github.com/Zagadka-3906/ai-banking-agent",
+    "docs": "https://github.com/Zagadka-3906/ai-banking-agent/blob/b9cd6abfc4bc4ef9d216f1a1d6ab20bbcd591a01/README.md"
+  },
+  "repository": {
+    "databaseId": 1361513676,
+    "defaultBranch": "main",
+    "commit": "b9cd6abfc4bc4ef9d216f1a1d6ab20bbcd591a01",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:49:03.059510+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E8%AF%AD%E9%9F%B3+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "语音 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      16,
+      72,
+      8,
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-11-06T07:54:43Z",
+    "sampledAt": "2026-12-09T22:49:03.059510+00:00",
+    "release": {
+      "tagName": "v2.0.0-beta.1",
+      "publishedAt": "2026-11-02T16:54:19Z"
+    }
+  }
+}

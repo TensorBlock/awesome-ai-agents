@@ -1,0 +1,63 @@
+{
+  "id": "github-skeptrunedev-call4me-6d7f5e45",
+  "name": "skeptrunedev/call4me",
+  "description": "MCP server, plugins and Vercel AI SDK tools that let AI agents place real phone calls via Telnyx and a voice model.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 155
+  },
+  "links": {
+    "primary": "https://github.com/skeptrunedev/call4me",
+    "repo": "https://github.com/skeptrunedev/call4me",
+    "docs": "https://github.com/skeptrunedev/call4me/blob/e80bd5fa77d98c9ca57df24cb8bca9acd30ae9d5/README.md",
+    "homepage": "https://call4.me"
+  },
+  "repository": {
+    "databaseId": 1389883964,
+    "defaultBranch": "main",
+    "commit": "e80bd5fa77d98c9ca57df24cb8bca9acd30ae9d5",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.569461+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent专用的电话外呼能力，除MCP外还提供AI SDK工具包和插件",
+    "evidenceLines": [
+      16,
+      49,
+      58,
+      71
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 21,
+    "pushedAt": "2026-12-09T21:33:50Z",
+    "sampledAt": "2026-12-09T22:05:43.569461+00:00",
+    "release": null
+  }
+}

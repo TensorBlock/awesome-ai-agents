@@ -1,0 +1,59 @@
+{
+  "id": "github-nickscamara-open-deep-research-31a43fa9",
+  "name": "nickscamara/open-deep-research",
+  "description": "An open source deep research clone. AI Agent that reasons large amounts of web data extracted with Firecrawl.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 35
+  },
+  "links": {
+    "primary": "https://github.com/nickscamara/open-deep-research",
+    "repo": "https://github.com/nickscamara/open-deep-research",
+    "docs": "https://github.com/nickscamara/open-deep-research/blob/eea0962c8be343230d9571cbdeb82df12504ad72/README.md",
+    "homepage": "https://firecrawl.dev/extract"
+  },
+  "repository": {
+    "databaseId": 926639724,
+    "defaultBranch": "main",
+    "commit": "eea0962c8be343230d9571cbdeb82df12504ad72",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:23.918355+00:00",
+    "sources": [
+      {
+        "repository": "Damitoyinbo/open-source-ai-agents-directory",
+        "url": "https://github.com/Damitoyinbo/open-source-ai-agents-directory/blob/main/README.md#L135",
+        "sourceBlobSha": "f539a30c926e1d7066db3b9b25593f08d525e26a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6310,
+    "pushedAt": "2025-05-07T15:38:28Z",
+    "sampledAt": "2026-12-09T22:05:23.918355+00:00",
+    "release": {
+      "tagName": "v0.1",
+      "publishedAt": "2025-02-12T16:26:35Z"
+    }
+  }
+}

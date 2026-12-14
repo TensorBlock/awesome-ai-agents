@@ -1,0 +1,105 @@
+{
+  "id": "github-kaymen99-langgraph-email-automation-309f06c9",
+  "name": "kaymen99/langgraph-email-automation",
+  "description": "Multi AI agents for customer support email automation built with Langchain & Langgraph.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 48
+  },
+  "links": {
+    "primary": "https://github.com/kaymen99/langgraph-email-automation",
+    "repo": "https://github.com/kaymen99/langgraph-email-automation",
+    "docs": "https://github.com/kaymen99/langgraph-email-automation/blob/9ea0f54cb30a493bbc25114cfc1769a25d45169a/README.md"
+  },
+  "repository": {
+    "databaseId": 813154710,
+    "defaultBranch": "main",
+    "commit": "9ea0f54cb30a493bbc25114cfc1769a25d45169a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:12.024877+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "customer-support"
+        ],
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:39:50.680179+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.294141+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Multi AI agents for customer support email automation built with Langchain & Langgraph.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          2
+        ],
+        "url": "https://github.com/kaymen99/langgraph-email-automation/blob/9ea0f54cb30a493bbc25114cfc1769a25d45169a/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          4
+        ],
+        "url": "https://github.com/kaymen99/langgraph-email-automation/blob/9ea0f54cb30a493bbc25114cfc1769a25d45169a/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "requirements.txt",
+        "blobSha": "b3ede52d4963c86b093900bca864104befd93e7a",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/kaymen99/langgraph-email-automation/blob/9ea0f54cb30a493bbc25114cfc1769a25d45169a/requirements.txt"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "main.py",
+        "blobSha": "52f3bfde734e819b1445decf179c227c2d0a3718",
+        "lines": [
+          11,
+          9
+        ],
+        "url": "https://github.com/kaymen99/langgraph-email-automation/blob/9ea0f54cb30a493bbc25114cfc1769a25d45169a/main.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "create_index.py",
+        "blobSha": "0ed12bd936dc3d7ce8a03ec5f7f6bab84d260248",
+        "lines": [
+          53
+        ],
+        "url": "https://github.com/kaymen99/langgraph-email-automation/blob/9ea0f54cb30a493bbc25114cfc1769a25d45169a/create_index.py"
+      }
+    ],
+    "verificationIndex": 615
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

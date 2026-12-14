@@ -1,0 +1,512 @@
+{
+  "createdAt": "2026-12-09T19:16:53-08:00",
+  "scope": "Primary cache repair audit only; no edits to formal verification decisions, scripts, or other formal data.",
+  "summary": {
+    "formalDecisionCount": 241,
+    "repositoryTreeEvidenceRefs": 28,
+    "commitBoundTreesRequired": 20,
+    "commitBoundTreesComplete": 20,
+    "incompleteCommitBoundTrees": [],
+    "noCommitEmptyRootExceptionsPreserved": 8,
+    "READMEPathRootRepairs": 2,
+    "redactedREADMEBytesRefetched": 0,
+    "formalDecisionsChanged": 0
+  },
+  "treeRepairs": [
+    {
+      "index": 8,
+      "repositoryId": 1470199888,
+      "repo": "AamirAlam/AI-SRE",
+      "commit": "31248a76f0270fabf557b10d3119a0903fb8569a",
+      "rootTreeSha": "550fba05c12aa084bc4c5a8cbd1a4f9460faef1e",
+      "entryCount": 9,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 16,
+      "repositoryId": 1134220362,
+      "repo": "accomplish-ai/coworker",
+      "commit": "a60802b600b845f769367bdba0ccf768e9c10e4c",
+      "rootTreeSha": "2a852b84f9421055bbdb165a69806857dd9c69f1",
+      "entryCount": 1,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 21,
+      "repositoryId": 1307622136,
+      "repo": "Adeel-Gill/agentic-ai-clinical-decision-support",
+      "commit": "f49cedd23eaf0d883f1d7d976d1ec065f35c0191",
+      "rootTreeSha": "1729c64b49458120d3e8362e308da373470f3e77",
+      "entryCount": 472,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 28,
+      "repositoryId": 1445562300,
+      "repo": "ai-lawfirm/ai-lawfirm",
+      "commit": "23ff04dfa2faec7d7b53c7c3ee9d04483bcf6243",
+      "rootTreeSha": "99576e02913d50eb80d813583e31980121c849c2",
+      "entryCount": 1,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 47,
+      "repositoryId": 1239196488,
+      "repo": "Aloim/PhanOS",
+      "commit": "21f9e106ca99ba6749377e9d3b165c46addd06b4",
+      "rootTreeSha": "2a9093b4ae8cb4a89df37d46a1ff9941be6485ba",
+      "entryCount": 3,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 65,
+      "repositoryId": 992472934,
+      "repo": "Arisgod1/jobsensefrontpart",
+      "commit": "ef17d96bb41afb017d5cdffa419461e08e225447",
+      "rootTreeSha": "efdbaa11b3d3a6dca0276b0a88799c4092d010be",
+      "entryCount": 731,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 158,
+      "repositoryId": 612781022,
+      "repo": "cursor/cursor",
+      "commit": "654b1b4775ca67aef473bd31a14c8c04a1abde2d",
+      "rootTreeSha": "ce0e5e9989b2cf0c01a465aff6522185bc2d536a",
+      "entryCount": 5,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 207,
+      "repositoryId": 1488106035,
+      "repo": "drdebmath/IITIJan2027CS454",
+      "commit": "22ce4071d1c07214ad28c233ff86e604f27ef064",
+      "rootTreeSha": "59c0a48d8332e60f1d5ac9b33bc30a7d4467d9c1",
+      "entryCount": 49,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 218,
+      "repositoryId": 1489216045,
+      "repo": "egreen777/mxedu_aiagent",
+      "commit": "eea96defc61278fdbd48a75e5cbe4d50aa59edb0",
+      "rootTreeSha": "2630f9ef6221986d5dad548c494dda688b79a783",
+      "entryCount": 1,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 306,
+      "repositoryId": 1046268823,
+      "repo": "Gerrylgr/August_ws",
+      "commit": "917a52260f58dd37e54dfe02506c2b581beecb51",
+      "rootTreeSha": "8f57a99980891ccc68701b94b94342f7ae0e02d6",
+      "entryCount": 1,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 727,
+      "repositoryId": 1489777610,
+      "repo": "LeeHome2/agent-lab-synthetic-wallpaper",
+      "commit": "abf75282268bead2764970446823a249d4b99640",
+      "rootTreeSha": "50ef03b65c2cb321d28715dab0517c200aa7990f",
+      "entryCount": 1,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 962,
+      "repositoryId": 1490520426,
+      "repo": "mingtungl-flutterint/copilot-for-agentic-ai-coding",
+      "commit": "fda5e2559f607731d7d86d7c088712dfad0daf72",
+      "rootTreeSha": "4e2b13081f33ac537711ec187547a153c86dedfb",
+      "entryCount": 53,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 1002,
+      "repositoryId": 456507653,
+      "repo": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
+      "commit": "dc9884711356ebfe3da729c516dd7e2e555b4419",
+      "rootTreeSha": "512e2713299ecc1fc1618a3fc0160fa8e553f82e",
+      "entryCount": 848,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 1030,
+      "repositoryId": 214600372,
+      "repo": "Myhadi/FB-hack",
+      "commit": "61031fcffc3f191e471e8a052b18c3b11fd873e9",
+      "rootTreeSha": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+      "entryCount": 0,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object points to canonical empty tree 4b825dc642cb6eb9a060e54bf8d69288fbee4904; SHA-1 of Git empty-tree object header/body verified locally. Git Trees API returned 404 for the commit path and canonical root-tree SHA.",
+      "apiFailureCount": 3
+    },
+    {
+      "index": 1056,
+      "repositoryId": 1490410257,
+      "repo": "natt25/support-complaint-agent",
+      "commit": "cc59b3549c90fca0bc9f1f9a5faf881424fa87da",
+      "rootTreeSha": "ccd038031c5fa83ce40f61b0aab0507941f1e719",
+      "entryCount": 1,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 1217,
+      "repositoryId": 531115591,
+      "repo": "panbinibn/OpenPacketFix_",
+      "commit": "9fd7feed1119a1eea5ba843591a5e1e0dbcf8029",
+      "rootTreeSha": "6d989d45ffc81ef8acbbcf6af23ee84b129a0118",
+      "entryCount": 23,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 1355,
+      "repositoryId": 1490375460,
+      "repo": "rasras14921-byte/agentpad-legal",
+      "commit": "88320737782f6f3964542175169e0c3ef236efc3",
+      "rootTreeSha": "74e9d3c8fa4f57ac723e6fd4825a63fec6f8b799",
+      "entryCount": 4,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 1617,
+      "repositoryId": 1447274519,
+      "repo": "SpacelyDigital/agent-board-support",
+      "commit": "98f2733320358acc752a012b9d2b5c80ba6e4fa6",
+      "rootTreeSha": "1c4d24b9661d5a1c89642970cee4f91a762de4f3",
+      "entryCount": 5,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 1710,
+      "repositoryId": 212360997,
+      "repo": "Telzi/kudir",
+      "commit": "2f696c021437f6039881de4f6ce86913279f1f93",
+      "rootTreeSha": "7fb52cb7eced992d3232e9e1464c4ecee42894d2",
+      "entryCount": 2,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    },
+    {
+      "index": 2078,
+      "repositoryId": 527445421,
+      "repo": "zpc1314521/PCL2",
+      "commit": "bf19e001055b4f6c4898e22a2fe1a9f449b11bc0",
+      "rootTreeSha": "8c25d56df13f33bff6306e428dcde797d6e920c0",
+      "entryCount": 520,
+      "recursiveInventory": true,
+      "inventoryTruncated": false,
+      "cacheVerified": true,
+      "source": "Pinned commit object resolved to root tree SHA; Git Trees API recursively fetched by that tree SHA."
+    }
+  ],
+  "preservedNoCommitEmptyRootExceptions": [
+    {
+      "index": 346,
+      "repositoryId": 1481783162,
+      "repo": "harristasha67/agent-nova-education-286",
+      "reason": "Existing successful public empty-root observation has no pinned commit; preserved as the documented exception."
+    },
+    {
+      "index": 574,
+      "repositoryId": 1490421305,
+      "repo": "jsobralgitpush/agentic-support-engineer",
+      "reason": "Existing successful public empty-root observation has no pinned commit; preserved as the documented exception."
+    },
+    {
+      "index": 915,
+      "repositoryId": 87389278,
+      "repo": "mdxedia/Awsome-Cash",
+      "reason": "Existing successful public empty-root observation has no pinned commit; preserved as the documented exception."
+    },
+    {
+      "index": 1027,
+      "repositoryId": 510459439,
+      "repo": "myacep/bigtraderapp",
+      "reason": "Existing successful public empty-root observation has no pinned commit; preserved as the documented exception."
+    },
+    {
+      "index": 1310,
+      "repositoryId": 1489930741,
+      "repo": "pufferfish3007/im-not-a-robot-proof",
+      "reason": "Existing successful public empty-root observation has no pinned commit; preserved as the documented exception."
+    },
+    {
+      "index": 1356,
+      "repositoryId": 358678226,
+      "repo": "Rastaman4e/-1",
+      "reason": "Existing successful public empty-root observation has no pinned commit; preserved as the documented exception."
+    },
+    {
+      "index": 1736,
+      "repositoryId": 83752128,
+      "repo": "thewebdeveloper2017/ilearnmacquarie20178",
+      "reason": "Existing successful public empty-root observation has no pinned commit; preserved as the documented exception."
+    },
+    {
+      "index": 1808,
+      "repositoryId": 17645181,
+      "repo": "udinparla/aa.py",
+      "reason": "Existing successful public empty-root observation has no pinned commit; preserved as the documented exception."
+    }
+  ],
+  "readmePathRepairs": [
+    {
+      "index": 44,
+      "repositoryId": 1490310427,
+      "repo": "ali-hassan-dev/citedesk",
+      "commit": "0882a69637092f7a284f65a280158554d862b5c4",
+      "readmePath": "README.md",
+      "blobSha": "3ac39f353634beb4211a6aba84463dcf2f26932c",
+      "byteSize": 1475,
+      "foundInCompleteTree": true
+    },
+    {
+      "index": 1400,
+      "repositoryId": 1489616089,
+      "repo": "Rishabh-Kothari-tech/Rishabh-Kothari-tech.github.io",
+      "commit": "7cdb11f16cd6795efa8a336c24ef9839bca7b05a",
+      "readmePath": "README.md",
+      "blobSha": "08662ce03af0e5d752e6dc4a31ac52affb5ab823",
+      "byteSize": 1728,
+      "foundInCompleteTree": true
+    }
+  ],
+  "redactedReadmeIntegrityChecks": [
+    {
+      "index": 500,
+      "repositoryId": 1180343793,
+      "repo": "jarvismaximum-hue/profitplay-starter",
+      "path": ".cache/primary-readmes/1180343793.md",
+      "manifestRedactionDeclared": true,
+      "packagedSha256": "b1865f2ded66c2bd566c30be855a2394e30bfdede2cf79a81ac880b985bbc5bb",
+      "observedPackagedSha256": "b1865f2ded66c2bd566c30be855a2394e30bfdede2cf79a81ac880b985bbc5bb",
+      "packagedHashMatchesManifest": true,
+      "originalContentRefetched": false,
+      "action": "No source fetch; preserve packaged redacted bytes."
+    },
+    {
+      "index": 2120,
+      "repositoryId": 1032446492,
+      "repo": "FranciscoMoretti/ai-sdk-deep-research",
+      "path": ".cache/primary-readmes/1032446492.md",
+      "manifestRedactionDeclared": true,
+      "packagedSha256": "85119fdf09857851bc11989b1c6b091ba9a802e8e16e01813f7ef9c592289b6d",
+      "observedPackagedSha256": "85119fdf09857851bc11989b1c6b091ba9a802e8e16e01813f7ef9c592289b6d",
+      "packagedHashMatchesManifest": true,
+      "originalContentRefetched": false,
+      "action": "No source fetch; preserve packaged redacted bytes."
+    }
+  ],
+  "emptyTreeApiNote": {
+    "index": 1030,
+    "repositoryId": 214600372,
+    "repo": "Myhadi/FB-hack",
+    "commit": "61031fcffc3f191e471e8a052b18c3b11fd873e9",
+    "commitObjectTreeSha": "4b825dc642cb6eb9a060e54bf8d69288fbee4904",
+    "treeObjectHashVerified": true,
+    "treeAPIFailureCount": 3,
+    "decision": "Cache records an exact canonical empty pinned tree with no entries and a note describing the GitHub 404s; it is not based on the prior shallow empty observation."
+  },
+  "index21CorrectionReview": {
+    "sourceTreeComplete": true,
+    "pinnedSourceBlobs": [
+      {
+        "path": "05_Source_Code/src/acdss/api/app_dashboard.py",
+        "blobSha": "019388c6c45887ba94bb1f6e78cea1170fafefb2",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/agents/planner.py",
+        "blobSha": "b3f8630d645098620eebd678875d1bab4887af52",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/agents/coordinator.py",
+        "blobSha": "46255000a25f6f3b8ebbe1ab5629bef7ffe24447",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/orchestration/runner.py",
+        "blobSha": "fb215e22332864b321f53230a6e05f5a5b6717c5",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/agents/diagnosis.py",
+        "blobSha": "92f96a61d494bd606631d0248791c933ba53913f",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/agents/risk.py",
+        "blobSha": "5cbcdc99df46ec688ca2c28ac7848fa347e392df",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/agents/treatment.py",
+        "blobSha": "884a65b5c581aea997e5fa14163736116b585925",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/agents/explanation.py",
+        "blobSha": "f98c15c88b4ab31e9ae5ee5fc4888f3f49b1c942",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/config.py",
+        "blobSha": "fb21c959920a68fe614993fb8514faa1a3bd70f0",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/llm/factory.py",
+        "blobSha": "3b875e934dea44b28d701321de1a1fa84fc89cc4",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/llm/openai_compatible.py",
+        "blobSha": "691220e44a0c7f29768157b76f0f9ce846518570",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/api/main.py",
+        "blobSha": "2d44b5593fe503817a75781ff1ac8bd2ac8ae21c",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/src/acdss/mcp/server.py",
+        "blobSha": "84cabf8ecb3c4d64ea50d0d686ff16f632843f34",
+        "cached": true
+      },
+      {
+        "path": "05_Source_Code/README.md",
+        "blobSha": "ad33e9c6a378f5a87249bf43aa3f4390cd20fce3",
+        "cached": true
+      }
+    ],
+    "recommendationFile": ".cache/verification/editorial-batches/inherited-21-correction-ready.json",
+    "recommendation": "include as a narrowly scoped synthetic-data research/reference implementation: fixed CaseRunner sequence has specialist LLM completion calls, deterministic plan/routing and configurable adapters (default mock); README/UI describes research-only synthetic prototype, main /assess is 501 and MCP tool server remains TODO stubs. No runtime or clinical validation.",
+    "finalParentRecommendation": {
+      "status": "include",
+      "scope": "Research/reference evaluation workflow; synthetic dashboard and incomplete API/MCP are separate. No execution or clinical validation.",
+      "acceptedBatch": ".cache/verification/editorial-batches/inherited-21-root-accepted.json"
+    }
+  },
+  "requestProtocolAnomaly": {
+    "count": 3,
+    "details": [
+      {
+        "repository": "Adeel-Gill/agentic-ai-clinical-decision-support",
+        "path": "05_Source_Code/src/acdss/agents/coordinator.py",
+        "blobSha": "46255000a25f6f3b8ebbe1ab5629bef7ffe24447",
+        "reserved": false,
+        "subsequentReservedRetrievalShaVerified": true,
+        "cacheUsesVerifiedBytes": true
+      },
+      {
+        "repository": "Adeel-Gill/agentic-ai-clinical-decision-support",
+        "path": "05_Source_Code/src/acdss/eval/run_eval.py",
+        "blobSha": "58140281cc56b44b052ebffaaea95d43de5f3682",
+        "reserved": false,
+        "duplicateCall": true,
+        "contentHashVerified": false,
+        "cacheWritten": false
+      },
+      {
+        "repository": "Adeel-Gill/agentic-ai-clinical-decision-support",
+        "path": "05_Source_Code/src/acdss/eval/run_eval.py",
+        "blobSha": "58140281cc56b44b052ebffaaea95d43de5f3682",
+        "reserved": false,
+        "duplicateInspectionCall": true,
+        "contentHashVerified": false,
+        "cacheWritten": false
+      }
+    ]
+  },
+  "index21EvalEntrypointFollowup": {
+    "path": "05_Source_Code/src/acdss/eval/run_eval.py",
+    "treeBlobSha": "58140281cc56b44b052ebffaaea95d43de5f3682",
+    "treeByteSize": 7990,
+    "capturedUtf8ByteSize": 7990,
+    "computedGitBlobSha": "ffa7393bde463726489e152b67013751f1d1cfff",
+    "isTruncated": false,
+    "contentVerified": false,
+    "cacheSaved": false,
+    "observedEntry": "Documented python -m acdss.eval.run_eval CLI; main() constructs Runner; Runner._case builds an LLM client then calls run_arm with cohort timeline context; Runner.run iterates arms and writes results.",
+    "limitations": "Returned connector text had matching byte length but a different Git blob SHA; cause remains unknown, so not retained as verified blob evidence.",
+    "parentResolution": {
+      "checkedAt": "2026-12-10T03:20:04.148635+00:00",
+      "status": "resolved-by-separate-reserved-retrieval",
+      "source": "https://api.github.com/repos/Adeel-Gill/agentic-ai-clinical-decision-support/git/blobs/58140281cc56b44b052ebffaaea95d43de5f3682",
+      "verifiedFiles": [
+        {
+          "path": "05_Source_Code/src/acdss/eval/run_eval.py",
+          "blobSha": "58140281cc56b44b052ebffaaea95d43de5f3682",
+          "byteSize": 7990,
+          "gitBlobShaVerified": true
+        },
+        {
+          "path": "05_Source_Code/src/acdss/eval/arms.py",
+          "blobSha": "74e203b09786d3d99d3f5c559130d8396d47e03b",
+          "byteSize": 6362,
+          "gitBlobShaVerified": true
+        }
+      ],
+      "originalMismatchRecordRetained": true,
+      "causeOfPriorMismatch": "Unknown; rejected text was not used as evidence."
+    }
+  }
+}

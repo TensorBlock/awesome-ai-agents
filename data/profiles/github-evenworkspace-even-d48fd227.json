@@ -1,0 +1,57 @@
+{
+  "id": "github-evenworkspace-even-d48fd227",
+  "name": "evenworkspace/even",
+  "description": "Even: the desktop workspace for people and their agents. Terminal, browser, agents, MCP and local AI in one app.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 123
+  },
+  "links": {
+    "primary": "https://github.com/evenworkspace/even",
+    "repo": "https://github.com/evenworkspace/even",
+    "docs": "https://github.com/evenworkspace/even/blob/e44ca76a1acb85f4d058b636ba670ce415da2aec/README.md",
+    "homepage": "https://even.dev"
+  },
+  "repository": {
+    "databaseId": 1478096928,
+    "defaultBranch": "main",
+    "commit": "e44ca76a1acb85f4d058b636ba670ce415da2aec",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:55.433282+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "agent桌面工作区应用"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4,
+    "pushedAt": "2026-12-03T08:55:41Z",
+    "sampledAt": "2026-12-09T22:04:55.433282+00:00",
+    "release": null
+  }
+}

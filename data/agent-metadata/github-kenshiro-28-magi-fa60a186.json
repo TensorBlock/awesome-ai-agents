@@ -1,0 +1,88 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kenshiro-28-magi-fa60a186",
+  "links": {
+    "docs": "https://github.com/Kenshiro-28/MAGI/blob/3d09bbaabbb74173df2aeac230000a828e78b24e/README.md"
+  },
+  "repository": {
+    "databaseId": 635903996,
+    "defaultBranch": "main",
+    "commit": "3d09bbaabbb74173df2aeac230000a828e78b24e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:13.144750+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "autonomous-agents-5..49"
+        ],
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:5..49",
+        "checkedAt": "2026-12-09T22:41:25.125097+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.296382+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Multi-agent assistant with a configurable reasoning protocol and tools for generating and executing Python code.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          13
+        ],
+        "url": "https://github.com/Kenshiro-28/MAGI/blob/3d09bbaabbb74173df2aeac230000a828e78b24e/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          71
+        ],
+        "url": "https://github.com/Kenshiro-28/MAGI/blob/3d09bbaabbb74173df2aeac230000a828e78b24e/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "plugins/code_runner/code_runner.py",
+        "blobSha": "43c6ab0f1935f6a5ace15d8969cbeccf6cd32e2c",
+        "lines": [
+          22,
+          39
+        ],
+        "url": "https://github.com/Kenshiro-28/MAGI/blob/3d09bbaabbb74173df2aeac230000a828e78b24e/plugins/code_runner/code_runner.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent.py",
+        "blobSha": "ca61c77ead98d9537adcaee8b007bb12f4176ae8",
+        "lines": [
+          512,
+          686
+        ],
+        "url": "https://github.com/Kenshiro-28/MAGI/blob/3d09bbaabbb74173df2aeac230000a828e78b24e/agent.py"
+      }
+    ],
+    "verificationIndex": 627
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

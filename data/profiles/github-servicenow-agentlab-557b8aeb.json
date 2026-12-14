@@ -1,0 +1,66 @@
+{
+  "id": "github-servicenow-agentlab-557b8aeb",
+  "name": "ServiceNow/AgentLab",
+  "description": "AgentLab: An open-source framework for developing, testing, and benchmarking web agents on diverse tasks, designed for scalability and reproducibility.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 234
+  },
+  "links": {
+    "primary": "https://github.com/ServiceNow/AgentLab",
+    "repo": "https://github.com/ServiceNow/AgentLab",
+    "docs": "https://github.com/ServiceNow/AgentLab/blob/8488c564eea0525aaff5dea189bb03a9b529546e/README.md"
+  },
+  "repository": {
+    "databaseId": 803954003,
+    "defaultBranch": "main",
+    "commit": "8488c564eea0525aaff5dea189bb03a9b529546e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:21.708520+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      21,
+      35,
+      172,
+      279
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 669,
+    "pushedAt": "2026-10-06T00:20:52Z",
+    "sampledAt": "2026-12-09T22:48:21.708520+00:00",
+    "release": {
+      "tagName": "v0.4.2",
+      "publishedAt": "2026-01-20T20:27:43Z"
+    }
+  }
+}

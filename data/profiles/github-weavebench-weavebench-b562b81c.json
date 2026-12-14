@@ -1,0 +1,66 @@
+{
+  "id": "github-weavebench-weavebench-b562b81c",
+  "name": "weavebench/WeaveBench",
+  "description": "EMNLP 2026 WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 242
+  },
+  "links": {
+    "primary": "https://github.com/weavebench/WeaveBench",
+    "repo": "https://github.com/weavebench/WeaveBench",
+    "docs": "https://github.com/weavebench/WeaveBench/blob/acf203ae24386aa9bcc0da950c533c8c796dc38e/README.md",
+    "homepage": "https://weavebench.github.io"
+  },
+  "repository": {
+    "databaseId": 1260566992,
+    "defaultBranch": "main",
+    "commit": "acf203ae24386aa9bcc0da950c533c8c796dc38e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:53.362064+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      14,
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 178,
+    "pushedAt": "2026-08-22T09:03:53Z",
+    "sampledAt": "2026-12-09T22:48:53.362064+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-06-05T16:22:56Z"
+    }
+  }
+}

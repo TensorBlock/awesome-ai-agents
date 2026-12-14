@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-drdroidlab-voicesummary-6d7bbb58",
+  "links": {
+    "docs": "https://github.com/DrDroidLab/voicesummary/blob/c846b5bcea667e26fae9ffaae36d36ecce059bc5/README.md"
+  },
+  "repository": {
+    "databaseId": 1042574442,
+    "defaultBranch": "main",
+    "commit": "c846b5bcea667e26fae9ffaae36d36ecce059bc5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:25.853454+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      217
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 36,
+    "pushedAt": "2025-11-03T07:07:23Z",
+    "sampledAt": "2026-12-09T22:46:25.853454+00:00",
+    "release": {
+      "tagName": "v0.2",
+      "publishedAt": "2025-11-03T07:07:23Z"
+    }
+  }
+}

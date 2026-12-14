@@ -1,0 +1,63 @@
+{
+  "id": "github-balaena01-crunch-code-fd8dffdb",
+  "name": "balaena01/crunch-code",
+  "description": "Crunch Code — a game-like harness for AI coding agents (zero-dependency Node + vanilla JS).",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 58
+  },
+  "links": {
+    "primary": "https://github.com/balaena01/crunch-code",
+    "repo": "https://github.com/balaena01/crunch-code",
+    "docs": "https://github.com/balaena01/crunch-code/blob/9deb713ea7d73dc2fbdd66bb38498aa08ae2c106/README.md"
+  },
+  "repository": {
+    "databaseId": 1476228981,
+    "defaultBranch": "main",
+    "commit": "9deb713ea7d73dc2fbdd66bb38498aa08ae2c106",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:55.411458+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A5..49&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 20,
+    "pushedAt": "2026-12-09T20:55:59Z",
+    "sampledAt": "2026-12-09T22:45:55.411458+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-12-09T09:07:24Z"
+    }
+  }
+}

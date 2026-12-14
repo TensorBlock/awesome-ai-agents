@@ -1,0 +1,60 @@
+{
+  "id": "github-elkhn-mcp-playground-0360a3ed",
+  "name": "Elkhn/mcp-playground",
+  "description": "A Streamlit-based chat app for LLMs with plug-and-play tool support via Model Context Protocol (MCP), powered by LangChain, LangGraph, and Docker.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/Elkhn/mcp-playground",
+    "repo": "https://github.com/Elkhn/mcp-playground",
+    "docs": "https://github.com/Elkhn/mcp-playground/blob/868467f235797ed7c2894b35fd6f2a42e2896549/README.md"
+  },
+  "repository": {
+    "databaseId": 986329888,
+    "defaultBranch": "main",
+    "commit": "868467f235797ed7c2894b35fd6f2a42e2896549",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.073520+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      28
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 47,
+    "pushedAt": "2026-03-05T19:15:01Z",
+    "sampledAt": "2026-12-09T22:46:29.073520+00:00",
+    "release": null
+  }
+}

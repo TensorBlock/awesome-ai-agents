@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-open-responses-open-responses-967e2e27",
+  "links": {
+    "docs": "https://github.com/open-responses/open-responses/blob/8c0aade24230b6bbdb0c16aa2a15841bf67652d7/README.md",
+    "homepage": "https://docs.julep.ai/responses/quickstart"
+  },
+  "repository": {
+    "databaseId": 952354263,
+    "defaultBranch": "main",
+    "commit": "8c0aade24230b6bbdb0c16aa2a15841bf67652d7",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:54.198452+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      19,
+      25,
+      57
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 239,
+    "pushedAt": "2025-04-02T17:22:06Z",
+    "sampledAt": "2026-12-09T22:47:54.198452+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "github-kubernetes-sigs-devops-bench-e471f651",
+  "name": "kubernetes-sigs/devops-bench",
+  "description": "Benchmark suite that provisions real infrastructure, runs agents on DevOps tasks, verifies cluster state, and scores with LLM judges.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 118
+  },
+  "links": {
+    "primary": "https://github.com/kubernetes-sigs/devops-bench",
+    "repo": "https://github.com/kubernetes-sigs/devops-bench",
+    "docs": "https://github.com/kubernetes-sigs/devops-bench/blob/2172b6f23b5d228d5881a7fa92286546b81837e3/README.md"
+  },
+  "repository": {
+    "databaseId": 1239473694,
+    "defaultBranch": "main",
+    "commit": "2172b6f23b5d228d5881a7fa92286546b81837e3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:17.297350+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+devops+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent devops in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      18
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 36,
+    "pushedAt": "2026-12-08T07:19:17Z",
+    "sampledAt": "2026-12-09T22:47:17.297350+00:00",
+    "release": null
+  }
+}

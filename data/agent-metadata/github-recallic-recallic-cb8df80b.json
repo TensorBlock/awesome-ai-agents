@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-recallic-recallic-cb8df80b",
+  "links": {
+    "docs": "https://github.com/Recallic/Recallic/blob/8050e346a60939e12a77fd87ae6086785cf28d3d/README.md",
+    "homepage": "https://www.recallic.com/"
+  },
+  "repository": {
+    "databaseId": 1221410550,
+    "defaultBranch": "main",
+    "commit": "8050e346a60939e12a77fd87ae6086785cf28d3d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:36.776328+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-09T20:13:38Z",
+    "sampledAt": "2026-12-09T22:05:36.776328+00:00",
+    "release": {
+      "tagName": "v0.2.6",
+      "publishedAt": "2026-12-08T04:44:11Z"
+    }
+  }
+}

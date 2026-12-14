@@ -1,0 +1,71 @@
+{
+  "id": "github-ahacker-1-cre-acquisition-orchestrator-5c9e725a",
+  "name": "ahacker-1/cre-acquisition-orchestrator",
+  "description": "The first comprehensive open-source AI-native framework for CRE acquisitions, turning diligence, underwriting, financing, legal, and closing into executable agent workflows.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/ahacker-1/cre-acquisition-orchestrator",
+    "repo": "https://github.com/ahacker-1/cre-acquisition-orchestrator",
+    "docs": "https://github.com/ahacker-1/cre-acquisition-orchestrator/blob/a1cdd7f680a4dcf2f5e70a8380d6eb5eaccda878/README.md",
+    "homepage": "https://www.theaiconsultingnetwork.com/"
+  },
+  "repository": {
+    "databaseId": 1183306112,
+    "defaultBranch": "main",
+    "commit": "a1cdd7f680a4dcf2f5e70a8380d6eb5eaccda878",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:31.641090+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L405",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 132,
+    "pushedAt": "2026-07-28T22:27:02Z",
+    "sampledAt": "2026-12-09T22:04:31.641090+00:00",
+    "release": {
+      "tagName": "v3.6.0",
+      "publishedAt": "2026-07-28T22:27:07Z"
+    }
+  }
+}

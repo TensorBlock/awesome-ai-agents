@@ -1,0 +1,61 @@
+{
+  "id": "github-pguso-voice-agents-from-scratch-0a7dc39d",
+  "name": "pguso/voice-agents-from-scratch",
+  "description": "From-scratch voice agents in Python: end-to-end speech pipelines, runnable chapters, and a small shared library. Local models, explicit streaming behavior.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 206
+  },
+  "links": {
+    "primary": "https://github.com/pguso/voice-agents-from-scratch",
+    "repo": "https://github.com/pguso/voice-agents-from-scratch",
+    "docs": "https://github.com/pguso/voice-agents-from-scratch/blob/4c215bd4acd3247d87fa296326e005392938f0a4/README.md"
+  },
+  "repository": {
+    "databaseId": 1227095698,
+    "defaultBranch": "main",
+    "commit": "4c215bd4acd3247d87fa296326e005392938f0a4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:00.568479+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      10,
+      81
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 51,
+    "pushedAt": "2026-05-03T17:05:08Z",
+    "sampledAt": "2026-12-09T22:48:00.568479+00:00",
+    "release": null
+  }
+}

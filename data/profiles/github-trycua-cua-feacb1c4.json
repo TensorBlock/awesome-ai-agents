@@ -1,0 +1,59 @@
+{
+  "id": "github-trycua-cua-feacb1c4",
+  "name": "trycua/cua",
+  "description": "Computer-use infrastructure with desktop automation, virtual-machine sandboxes, and agent benchmarks.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 101
+  },
+  "links": {
+    "primary": "https://github.com/trycua/cua",
+    "repo": "https://github.com/trycua/cua",
+    "docs": "https://github.com/trycua/cua/blob/f797a6f32aa2cb1523959b13bb25a98ec991b86c/README.md",
+    "homepage": "https://cua.ai"
+  },
+  "repository": {
+    "databaseId": 925270205,
+    "defaultBranch": "main",
+    "commit": "f797a6f32aa2cb1523959b13bb25a98ec991b86c",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:53.575426+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L479",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35243,
+    "pushedAt": "2026-12-09T21:59:54Z",
+    "sampledAt": "2026-12-09T22:05:53.575426+00:00",
+    "release": {
+      "tagName": "cua-spaces-v0.41.68",
+      "publishedAt": "2026-12-09T15:20:11Z"
+    }
+  }
+}

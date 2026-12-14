@@ -1,0 +1,59 @@
+{
+  "id": "github-plumbnote-plumbcheck-784b6bfa",
+  "name": "plumbnote/plumbcheck",
+  "description": "Tests AI agent tool calls against JSON contracts using simulated fixtures, blocking forbidden or unapproved actions.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 171
+  },
+  "links": {
+    "primary": "https://github.com/plumbnote/plumbcheck",
+    "repo": "https://github.com/plumbnote/plumbcheck",
+    "docs": "https://github.com/plumbnote/plumbcheck/blob/e9fc44e26e6fff2cf20c9a6f487b4c110f134d42/README.md",
+    "homepage": "https://plumbnote.github.io/plumbcheck/"
+  },
+  "repository": {
+    "databaseId": 1457848743,
+    "defaultBranch": "main",
+    "commit": "e9fc44e26e6fff2cf20c9a6f487b4c110f134d42",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:32.934530+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-12-09T05:02:45Z",
+    "sampledAt": "2026-12-09T22:05:32.934530+00:00",
+    "release": {
+      "tagName": "v1.3.2",
+      "publishedAt": "2026-12-03T19:56:06Z"
+    }
+  }
+}

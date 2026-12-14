@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-anilsharmay-srenity-82208ebf",
+  "links": {
+    "docs": "https://github.com/anilsharmay/SREnity/blob/6bf93d1160b0b0684e804e1e76db0fca15546d87/README.md"
+  },
+  "repository": {
+    "databaseId": 1077264764,
+    "defaultBranch": "main",
+    "commit": "6bf93d1160b0b0684e804e1e76db0fca15546d87",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:46.297355+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary README documents tier tools, LangGraph orchestration, and a backend entry point",
+    "evidenceLines": [
+      19,
+      21,
+      36,
+      41,
+      45,
+      92
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2025-11-19T08:12:23Z",
+    "sampledAt": "2026-12-09T22:45:46.297355+00:00",
+    "release": null
+  }
+}

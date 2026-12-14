@@ -1,0 +1,59 @@
+{
+  "id": "github-traceroot-ai-traceroot-1fcbe738",
+  "name": "traceroot-ai/traceroot",
+  "description": "traceroot: the open-source platform that continuously improves your ai agents.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 85
+  },
+  "links": {
+    "primary": "https://github.com/traceroot-ai/traceroot",
+    "repo": "https://github.com/traceroot-ai/traceroot",
+    "docs": "https://github.com/traceroot-ai/traceroot/blob/229abe5151883a52f8f911938629a91b80742a5d/README.md",
+    "homepage": "https://traceroot.ai"
+  },
+  "repository": {
+    "databaseId": 1024499433,
+    "defaultBranch": "main",
+    "commit": "229abe5151883a52f8f911938629a91b80742a5d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.106451+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1600,
+    "pushedAt": "2026-12-09T20:56:07Z",
+    "sampledAt": "2026-12-09T22:05:51.106451+00:00",
+    "release": {
+      "tagName": "v1.3.15",
+      "publishedAt": "2026-12-08T02:45:35Z"
+    }
+  }
+}

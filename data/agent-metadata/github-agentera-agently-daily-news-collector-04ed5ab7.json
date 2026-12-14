@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agentera-agently-daily-news-collector-04ed5ab7",
+  "links": {
+    "docs": "https://github.com/AgentEra/Agently-Daily-News-Collector/blob/6812e1c78fb9a86c0c864e3fdb224c77534515b5/README.md",
+    "homepage": "http://agently.tech"
+  },
+  "repository": {
+    "databaseId": 794464470,
+    "defaultBranch": "main",
+    "commit": "6812e1c78fb9a86c0c864e3fdb224c77534515b5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.977050+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      6
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 646,
+    "pushedAt": "2026-03-10T12:54:53Z",
+    "sampledAt": "2026-12-09T22:45:35.977050+00:00",
+    "release": null
+  }
+}

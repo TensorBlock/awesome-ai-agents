@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-cantainer-cantainer-6986b4f6",
+  "links": {
+    "docs": "https://github.com/cantainer/cantainer/blob/0d454a59fcf144a49e94504d7e925d4dab19283c/README.md"
+  },
+  "repository": {
+    "databaseId": 1453572237,
+    "defaultBranch": "main",
+    "commit": "0d454a59fcf144a49e94504d7e925d4dab19283c",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:03.584296+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A5..49&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      58
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7,
+    "pushedAt": "2026-12-09T21:28:37Z",
+    "sampledAt": "2026-12-09T22:46:03.584296+00:00",
+    "release": {
+      "tagName": "v0.0.27",
+      "publishedAt": "2026-12-09T18:35:44Z"
+    }
+  }
+}

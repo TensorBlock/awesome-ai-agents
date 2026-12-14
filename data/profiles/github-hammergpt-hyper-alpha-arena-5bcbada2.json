@@ -1,0 +1,56 @@
+{
+  "id": "github-hammergpt-hyper-alpha-arena-5bcbada2",
+  "name": "HammerGPT/Hyper-Alpha-Arena",
+  "description": "AI trading platform for Hyperliquid and Binance Futures that mines quantitative factors and trades on market flow signals.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 23
+  },
+  "links": {
+    "primary": "https://github.com/HammerGPT/Hyper-Alpha-Arena",
+    "repo": "https://github.com/HammerGPT/Hyper-Alpha-Arena",
+    "docs": "https://github.com/HammerGPT/Hyper-Alpha-Arena/blob/2b5c064952c034d9a82b9caca9484478e7a0d32b/README.md",
+    "homepage": "https://www.akooi.com/"
+  },
+  "repository": {
+    "databaseId": 1084078617,
+    "defaultBranch": "main",
+    "commit": "2b5c064952c034d9a82b9caca9484478e7a0d32b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:01.337386+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L277",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1215,
+    "pushedAt": "2026-11-03T11:55:30Z",
+    "sampledAt": "2026-12-09T22:05:01.337386+00:00",
+    "release": null
+  }
+}

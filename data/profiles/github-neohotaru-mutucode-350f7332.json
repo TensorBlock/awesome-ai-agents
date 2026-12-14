@@ -1,0 +1,59 @@
+{
+  "id": "github-neohotaru-mutucode-350f7332",
+  "name": "NeoHotaru/mutucode",
+  "description": "Visual DAG multi-agent coding & debate workbench orchestrating 17 local AI coding CLIs and APIs.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 213
+  },
+  "links": {
+    "primary": "https://github.com/NeoHotaru/mutucode",
+    "repo": "https://github.com/NeoHotaru/mutucode",
+    "docs": "https://github.com/NeoHotaru/mutucode/blob/51bc70f0352aa6d66c0b37f5ec58cca4da93bb31/README.md"
+  },
+  "repository": {
+    "databaseId": 1485550626,
+    "defaultBranch": "main",
+    "commit": "51bc70f0352aa6d66c0b37f5ec58cca4da93bb31",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:23.023780+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "可视化DAG多agent编码工作台"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-12-07T01:16:27Z",
+    "sampledAt": "2026-12-09T22:05:23.023780+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-12-06T08:42:37Z"
+    }
+  }
+}

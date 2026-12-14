@@ -1,0 +1,56 @@
+{
+  "id": "github-ygwyg-mahoraga-c38cf53a",
+  "name": "ygwyg/MAHORAGA",
+  "description": "autonomous trading agent powered by social sentiment analysis and ai that learns, grows, and adapts.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 58
+  },
+  "links": {
+    "primary": "https://github.com/ygwyg/MAHORAGA",
+    "repo": "https://github.com/ygwyg/MAHORAGA",
+    "docs": "https://github.com/ygwyg/MAHORAGA/blob/b1a42cb8b17013760c8f5cdf8fcecad5741dc99c/README.md",
+    "homepage": "https://mahoraga.dev"
+  },
+  "repository": {
+    "databaseId": 1146981739,
+    "defaultBranch": "main",
+    "commit": "b1a42cb8b17013760c8f5cdf8fcecad5741dc99c",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:01.237118+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L278",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 870,
+    "pushedAt": "2026-02-17T01:37:56Z",
+    "sampledAt": "2026-12-09T22:06:01.237118+00:00",
+    "release": null
+  }
+}

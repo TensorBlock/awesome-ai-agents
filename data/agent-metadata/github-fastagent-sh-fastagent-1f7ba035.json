@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-fastagent-sh-fastagent-1f7ba035",
+  "links": {
+    "docs": "https://github.com/fastagent-sh/fastagent/blob/6a91c357699e28335405616c97c82ce2b915bc72/README.md",
+    "homepage": "https://fastagent.sh"
+  },
+  "repository": {
+    "databaseId": 1266321081,
+    "defaultBranch": "main",
+    "commit": "6a91c357699e28335405616c97c82ce2b915bc72",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:56.181525+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 69,
+    "pushedAt": "2026-12-09T13:20:08Z",
+    "sampledAt": "2026-12-09T22:04:56.181525+00:00",
+    "release": {
+      "tagName": "v0.43.1",
+      "publishedAt": "2026-12-08T17:53:43Z"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-oakcoderx-solopup-memory-774d635d",
+  "links": {
+    "docs": "https://github.com/OakcoderX/solopup-memory/blob/92541042bfe721d924e8ab909a67a6a3c5dc73a5/README.md",
+    "homepage": "https://oakcoderx.github.io/solopup-memory/guides/quickstart.html"
+  },
+  "repository": {
+    "databaseId": 1440422822,
+    "defaultBranch": "main",
+    "commit": "92541042bfe721d924e8ab909a67a6a3c5dc73a5",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:27.591549+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-12-07T12:08:50Z",
+    "sampledAt": "2026-12-09T22:05:27.591549+00:00",
+    "release": {
+      "tagName": "v0.30.0",
+      "publishedAt": "2026-12-04T06:33:28Z"
+    }
+  }
+}

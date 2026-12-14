@@ -1,0 +1,55 @@
+{
+  "id": "github-rajathbharadwaj-voice-agent-3d2cb261",
+  "name": "Rajathbharadwaj/voice-agent",
+  "description": "Voice AI SDR Agent - Automated sales calls with LangGraph.",
+  "category": "Marketing & Sales",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/marketing--sales.md",
+    "line": 24
+  },
+  "links": {
+    "primary": "https://github.com/Rajathbharadwaj/voice-agent",
+    "repo": "https://github.com/Rajathbharadwaj/voice-agent",
+    "docs": "https://github.com/Rajathbharadwaj/voice-agent/blob/5cd866489395578187cf0485c6eb5f3ed86fae0a/README.md"
+  },
+  "repository": {
+    "databaseId": 1127686440,
+    "defaultBranch": "master",
+    "commit": "5cd866489395578187cf0485c6eb5f3ed86fae0a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:36.773414+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1283",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-03-14T10:23:38Z",
+    "sampledAt": "2026-12-09T22:05:36.773414+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-safetycard-safetycard-9eed0ffc",
+  "links": {
+    "docs": "https://github.com/safetycard/safetycard/blob/7fe83c8076a807484d4f6bc7403e72b165f144bf/README.md",
+    "homepage": "https://safetycard.dev"
+  },
+  "repository": {
+    "databaseId": 1408626561,
+    "defaultBranch": "main",
+    "commit": "7fe83c8076a807484d4f6bc7403e72b165f144bf",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:40.419595+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-10-18T06:15:05Z",
+    "sampledAt": "2026-12-09T22:05:40.419595+00:00",
+    "release": null
+  }
+}

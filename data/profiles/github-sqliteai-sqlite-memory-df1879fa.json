@@ -1,0 +1,67 @@
+{
+  "id": "github-sqliteai-sqlite-memory-df1879fa",
+  "name": "sqliteai/sqlite-memory",
+  "description": "Markdown based AI agent memory with semantic search, hybrid retrieval, and offline-first sync between agents.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 152
+  },
+  "links": {
+    "primary": "https://github.com/sqliteai/sqlite-memory",
+    "repo": "https://github.com/sqliteai/sqlite-memory",
+    "docs": "https://github.com/sqliteai/sqlite-memory/blob/67716690f44cc3a7b1207ea33b936c7fb26860fe/README.md",
+    "homepage": "https://sqlite.ai"
+  },
+  "repository": {
+    "databaseId": 1145963944,
+    "defaultBranch": "main",
+    "commit": "67716690f44cc3a7b1207ea33b936c7fb26860fe",
+    "archived": false,
+    "isFork": false,
+    "language": "C"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:29.266833+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      8,
+      191,
+      195
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 134,
+    "pushedAt": "2026-11-01T14:51:44Z",
+    "sampledAt": "2026-12-09T22:48:29.266833+00:00",
+    "release": {
+      "tagName": "1.3.6",
+      "publishedAt": "2026-11-01T14:51:45Z"
+    }
+  }
+}

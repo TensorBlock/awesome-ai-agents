@@ -1,0 +1,69 @@
+{
+  "id": "github-web-arena-x-webarena-7ffe74e4",
+  "name": "web-arena-x/webarena",
+  "description": "Code repo for \"WebArena: A Realistic Web Environment for Building Autonomous Agents\".",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 244
+  },
+  "links": {
+    "primary": "https://github.com/web-arena-x/webarena",
+    "repo": "https://github.com/web-arena-x/webarena",
+    "docs": "https://github.com/web-arena-x/webarena/blob/dce04686a56253aefba7b18a4fa0937cf1dc987b/README.md",
+    "homepage": "https://webarena.dev"
+  },
+  "repository": {
+    "databaseId": 670111980,
+    "defaultBranch": "main",
+    "commit": "dce04686a56253aefba7b18a4fa0937cf1dc987b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:56.990587+00:00",
+    "sources": [
+      {
+        "repository": "awesome-llms-labs/awesome-ai-agents",
+        "url": "https://github.com/awesome-llms-labs/awesome-ai-agents/blob/main/README.md#L160",
+        "sourceBlobSha": "fbd4d584c1132e454a523fe92c63382267689ec9"
+      },
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L343",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L497",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1656,
+    "pushedAt": "2025-11-26T21:16:00Z",
+    "sampledAt": "2026-12-09T22:05:56.990587+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2023-10-21T04:35:19Z"
+    }
+  }
+}

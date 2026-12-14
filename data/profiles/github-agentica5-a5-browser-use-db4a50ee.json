@@ -1,0 +1,63 @@
+{
+  "id": "github-agentica5-a5-browser-use-db4a50ee",
+  "name": "AgenticA5/A5-Browser-Use",
+  "description": "Chrome extension and Python server for running Browser Use tasks with a choice of language models.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/AgenticA5/A5-Browser-Use",
+    "repo": "https://github.com/AgenticA5/A5-Browser-Use",
+    "docs": "https://github.com/AgenticA5/A5-Browser-Use/blob/72c8fd6661092d979fb71b3b189f9638f2fb25dc/README.md"
+  },
+  "repository": {
+    "databaseId": 915642200,
+    "defaultBranch": "main",
+    "commit": "72c8fd6661092d979fb71b3b189f9638f2fb25dc",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.029490+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 247,
+    "pushedAt": "2025-04-10T21:27:58Z",
+    "sampledAt": "2026-12-09T22:45:40.029490+00:00",
+    "release": {
+      "tagName": "v.0.0.5",
+      "publishedAt": "2025-01-20T10:57:24Z"
+    }
+  }
+}

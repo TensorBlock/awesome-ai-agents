@@ -1,0 +1,97 @@
+{
+  "id": "github-openai-symphony-c012d5b9",
+  "name": "openai/symphony",
+  "description": "An experimental Elixir service that polls a configured issue tracker, prioritizes eligible work, and dispatches isolated repository tasks to Codex-backed agents while tracking concurrency, retries, and blocked issues.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 43
+  },
+  "links": {
+    "primary": "https://github.com/openai/symphony",
+    "repo": "https://github.com/openai/symphony",
+    "docs": "https://github.com/openai/symphony/blob/be10a1b79df723d6d7612b5651c8522704dafb2e/README.md",
+    "homepage": "https://openai.com/index/open-source-codex-orchestration-symphony/"
+  },
+  "repository": {
+    "databaseId": 1167965563,
+    "defaultBranch": "main",
+    "commit": "be10a1b79df723d6d7612b5651c8522704dafb2e",
+    "archived": false,
+    "isFork": false,
+    "language": "Elixir"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:55.704305+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "The README describes Symphony as autonomous implementation runs coordinated from a Linear board and links a runnable experimental Elixir reference implementation. At the pinned implementation, the orchestrator polls active issues, filters and prioritizes work, enforces capacity, and starts AgentRunner workers. This is a coding-agent operations product, scoped to the Elixir reference implementation; the README warns it is an engineering preview.",
+    "evidenceLines": [
+      3,
+      4
+    ],
+    "reviewedAt": "2026-12-10T02:12:49.689178+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3,
+          8,
+          11,
+          28,
+          30,
+          31
+        ],
+        "url": "https://github.com/openai/symphony/blob/be10a1b79df723d6d7612b5651c8522704dafb2e/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "elixir/lib/symphony_elixir/orchestrator.ex",
+        "blobSha": "b52e991c08ac14d1d5c1c4e6f63e33c35f35bb8c",
+        "lines": [
+          781,
+          785,
+          788,
+          816,
+          826,
+          953,
+          955
+        ],
+        "url": "https://github.com/openai/symphony/blob/be10a1b79df723d6d7612b5651c8522704dafb2e/elixir/lib/symphony_elixir/orchestrator.ex"
+      }
+    ],
+    "verificationIndex": 2708
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 28363,
+    "pushedAt": "2026-09-15T22:14:59Z",
+    "sampledAt": "2026-12-09T22:47:55.704305+00:00",
+    "release": {
+      "tagName": "v0.0.3",
+      "publishedAt": "2026-09-15T22:06:25Z"
+    }
+  }
+}

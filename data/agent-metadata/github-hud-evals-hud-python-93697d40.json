@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-hud-evals-hud-python-93697d40",
+  "links": {
+    "docs": "https://github.com/hud-evals/hud-python/blob/c101c9c96b5d347b2fd5592885a8439cb18fda69/README.md",
+    "homepage": "https://www.hud.ai"
+  },
+  "repository": {
+    "databaseId": 941344611,
+    "defaultBranch": "main",
+    "commit": "c101c9c96b5d347b2fd5592885a8439cb18fda69",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.308852+00:00",
+    "sources": [
+      {
+        "repository": "steel-dev/awesome-web-agents",
+        "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md#L157",
+        "sourceBlobSha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 341,
+    "pushedAt": "2026-12-09T16:08:37Z",
+    "sampledAt": "2026-12-09T22:05:03.308852+00:00",
+    "release": {
+      "tagName": "v0.6.24",
+      "publishedAt": "2026-11-24T08:41:54Z"
+    }
+  }
+}

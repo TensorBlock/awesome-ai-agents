@@ -1,0 +1,68 @@
+{
+  "id": "github-zilliztech-deep-searcher-c3496543",
+  "name": "zilliztech/deep-searcher",
+  "description": "Research agent that decomposes questions, searches private data, reflects on evidence gaps, and produces answers or reports.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 48
+  },
+  "links": {
+    "primary": "https://github.com/zilliztech/deep-searcher",
+    "repo": "https://github.com/zilliztech/deep-searcher",
+    "docs": "https://github.com/zilliztech/deep-searcher/blob/ddc36db317836bd42302b36f03166bec5324708d/README.md",
+    "homepage": "https://zilliztech.github.io/deep-searcher/"
+  },
+  "repository": {
+    "databaseId": 929200745,
+    "defaultBranch": "master",
+    "commit": "ddc36db317836bd42302b36f03166bec5324708d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:02.182551+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L833",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "README usage and deepsearcher/agent/deep_search.py implementation inspected; no execution",
+    "notes": "DeepSearch implementation generates subqueries and iterates retrieval using reflection-generated gap queries",
+    "additionalEvidence": [
+      {
+        "url": "https://github.com/zilliztech/deep-searcher/blob/master/deepsearcher/agent/deep_search.py",
+        "blobSha": "ab60daa4a0d0b6883adf1356177420f6df8005fc"
+      }
+    ],
+    "evidenceLines": [
+      14,
+      93,
+      478
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8420,
+    "pushedAt": "2026-09-22T10:08:42Z",
+    "sampledAt": "2026-12-09T22:06:02.182551+00:00",
+    "release": null
+  }
+}

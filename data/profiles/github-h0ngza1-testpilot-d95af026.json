@@ -1,0 +1,60 @@
+{
+  "id": "github-h0ngza1-testpilot-d95af026",
+  "name": "H0nGzA1/testpilot",
+  "description": "Agentic E2E testing platform — natural-language test cases executed by a browser agent in real Chrome, judged by an LLM with video/screenshot evidence.",
+  "category": "Code Review & Testing Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/code-review--testing.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/H0nGzA1/testpilot",
+    "repo": "https://github.com/H0nGzA1/testpilot",
+    "docs": "https://github.com/H0nGzA1/testpilot/blob/a0aa3a1b206eab51f5e967e538155b892a309f0d/README.md"
+  },
+  "repository": {
+    "databaseId": 1353272338,
+    "defaultBranch": "main",
+    "commit": "a0aa3a1b206eab51f5e967e538155b892a309f0d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:48.010662+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-09-08T03:54:39Z",
+    "sampledAt": "2026-12-09T22:46:48.010662+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "github-gaurav-gosain-tuios-a8880d67",
+  "name": "Gaurav-Gosain/tuios",
+  "description": "Go terminal multiplexer and window manager with BSP tiling, workspaces, persistent sessions and coding-agent state reporting.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 130
+  },
+  "links": {
+    "primary": "https://github.com/Gaurav-Gosain/tuios",
+    "repo": "https://github.com/Gaurav-Gosain/tuios",
+    "docs": "https://github.com/Gaurav-Gosain/tuios/blob/7979bdee5279b29eee8965aef8b9b2e3cad69f23/README.md",
+    "homepage": "https://tuios.dev"
+  },
+  "repository": {
+    "databaseId": 1051789550,
+    "defaultBranch": "main",
+    "commit": "7979bdee5279b29eee8965aef8b9b2e3cad69f23",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.328234+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      53
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6945,
+    "pushedAt": "2026-12-09T22:42:05Z",
+    "sampledAt": "2026-12-09T22:46:41.328234+00:00",
+    "release": {
+      "tagName": "v0.13.3",
+      "publishedAt": "2026-11-16T18:43:47Z"
+    }
+  }
+}

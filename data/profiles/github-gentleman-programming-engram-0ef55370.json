@@ -1,0 +1,64 @@
+{
+  "id": "github-gentleman-programming-engram-0ef55370",
+  "name": "Gentleman-Programming/engram",
+  "description": "Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 68
+  },
+  "links": {
+    "primary": "https://github.com/Gentleman-Programming/engram",
+    "repo": "https://github.com/Gentleman-Programming/engram",
+    "docs": "https://github.com/Gentleman-Programming/engram/blob/11521f4f3776db6d94dc17c11731bad35b71c7bc/README.md",
+    "homepage": "https://engram.gentlemanprogramming.com/"
+  },
+  "repository": {
+    "databaseId": 1159234860,
+    "defaultBranch": "main",
+    "commit": "11521f4f3776db6d94dc17c11731bad35b71c7bc",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.776586+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8493,
+    "pushedAt": "2026-12-09T20:49:18Z",
+    "sampledAt": "2026-12-09T22:46:41.776586+00:00",
+    "release": {
+      "tagName": "v3.7.2",
+      "publishedAt": "2026-11-14T00:26:08Z"
+    }
+  }
+}

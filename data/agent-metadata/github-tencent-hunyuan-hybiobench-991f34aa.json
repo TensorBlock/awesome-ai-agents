@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tencent-hunyuan-hybiobench-991f34aa",
+  "links": {
+    "docs": "https://github.com/Tencent-Hunyuan/HyBioBench/blob/cb188e33ac8ca8bd0ccadcb65e5adc164b31401c/README.md",
+    "homepage": "https://hy.tencent.com/research/hybiobench"
+  },
+  "repository": {
+    "databaseId": 1478853335,
+    "defaultBranch": "main",
+    "commit": "cb188e33ac8ca8bd0ccadcb65e5adc164b31401c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:38.426254+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 40,
+    "pushedAt": "2026-12-08T08:15:53Z",
+    "sampledAt": "2026-12-09T22:48:38.426254+00:00",
+    "release": {
+      "tagName": "data-v1.0",
+      "publishedAt": "2026-12-08T07:15:37Z"
+    }
+  }
+}

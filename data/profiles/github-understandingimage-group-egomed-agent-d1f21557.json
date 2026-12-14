@@ -1,0 +1,60 @@
+{
+  "id": "github-understandingimage-group-egomed-agent-d1f21557",
+  "name": "UnderstandingImage-Group/EgoMed-Agent",
+  "description": "Code for “Understanding From Human Perspective: A Multi-agent System for Interactive Egocentric Medical Image Segmentation”.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 71
+  },
+  "links": {
+    "primary": "https://github.com/UnderstandingImage-Group/EgoMed-Agent",
+    "repo": "https://github.com/UnderstandingImage-Group/EgoMed-Agent",
+    "docs": "https://github.com/UnderstandingImage-Group/EgoMed-Agent/blob/38c67a4dadeeefe0ce06ef46bfe0c565f06bd5c7/README.md"
+  },
+  "repository": {
+    "databaseId": 1275910548,
+    "defaultBranch": "main",
+    "commit": "38c67a4dadeeefe0ce06ef46bfe0c565f06bd5c7",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:56.990064+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L118",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L680",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-07-24T10:39:49Z",
+    "sampledAt": "2026-12-09T22:05:56.990064+00:00",
+    "release": null
+  }
+}

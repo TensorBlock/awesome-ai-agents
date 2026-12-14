@@ -1,0 +1,60 @@
+{
+  "id": "github-hermillon-cawide-371067e0",
+  "name": "Hermillon/cawide",
+  "description": "iPhone app and CLI daemon for controlling coding agents on your computer with terminal, Git review and localhost preview.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 149
+  },
+  "links": {
+    "primary": "https://github.com/Hermillon/cawide",
+    "repo": "https://github.com/Hermillon/cawide",
+    "docs": "https://github.com/Hermillon/cawide/blob/12e9ab621a6c5d360bd633d18543005e683488c1/README.md",
+    "homepage": "https://cawide.dev"
+  },
+  "repository": {
+    "databaseId": 1456719503,
+    "defaultBranch": "main",
+    "commit": "12e9ab621a6c5d360bd633d18543005e683488c1",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:02.422512+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "手机端运行/控制编码agent会话的app+daemon"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-04T07:44:53Z",
+    "sampledAt": "2026-12-09T22:05:02.422512+00:00",
+    "release": {
+      "tagName": "v0.16.2",
+      "publishedAt": "2026-12-02T09:48:02Z"
+    }
+  }
+}

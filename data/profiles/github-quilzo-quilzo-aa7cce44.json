@@ -1,0 +1,59 @@
+{
+  "id": "github-quilzo-quilzo-aa7cce44",
+  "name": "Quilzo/Quilzo",
+  "description": "Self-hosted agent platform combining a control plane, agent studio, CMS and chatbots in one Go binary.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 249
+  },
+  "links": {
+    "primary": "https://github.com/Quilzo/Quilzo",
+    "repo": "https://github.com/Quilzo/Quilzo",
+    "docs": "https://github.com/Quilzo/Quilzo/blob/12d4d20bf8a76cda1a9f372721e575ac72a04db3/README.md",
+    "homepage": "https://quilzo.io"
+  },
+  "repository": {
+    "databaseId": 1334099172,
+    "defaultBranch": "main",
+    "commit": "12d4d20bf8a76cda1a9f372721e575ac72a04db3",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:36.048947+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-12-07T08:38:39Z",
+    "sampledAt": "2026-12-09T22:05:36.048947+00:00",
+    "release": {
+      "tagName": "v0.1.1",
+      "publishedAt": "2026-12-02T21:52:03Z"
+    }
+  }
+}

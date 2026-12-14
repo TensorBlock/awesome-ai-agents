@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-get-concord-ai-concord-mcp-b3cbfc18",
+  "links": {
+    "docs": "https://github.com/Get-Concord-AI/concord-mcp/blob/8419f9be5c7f7bd79a98f1b9fa793d1fcb445888/README.md",
+    "homepage": "https://getconcord.ai"
+  },
+  "repository": {
+    "databaseId": 1300719974,
+    "defaultBranch": "main",
+    "commit": "8419f9be5c7f7bd79a98f1b9fa793d1fcb445888",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.057981+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L173",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/README.md#L78",
+        "sourceBlobSha": "22c92fe39fcb0ea3e8eedf682d8a48e0160d7732"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2031,
+    "pushedAt": "2026-12-08T16:57:42Z",
+    "sampledAt": "2026-12-09T22:04:59.057981+00:00",
+    "release": {
+      "tagName": "v0.28.0",
+      "publishedAt": "2026-12-08T17:19:30Z"
+    }
+  }
+}

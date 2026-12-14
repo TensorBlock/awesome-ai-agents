@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agenticslabs-xyz-lurensic-316204a4",
+  "links": {
+    "docs": "https://github.com/agenticslabs-xyz/lurensic/blob/85bb216c551bbd5939fa6400d45640cd3725947f/README.md",
+    "homepage": "https://lurensic.com"
+  },
+  "repository": {
+    "databaseId": 1458598768,
+    "defaultBranch": "main",
+    "commit": "85bb216c551bbd5939fa6400d45640cd3725947f",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.030074+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      31
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 242,
+    "pushedAt": "2026-12-09T02:18:39Z",
+    "sampledAt": "2026-12-09T22:45:40.030074+00:00",
+    "release": {
+      "tagName": "v0.7.0",
+      "publishedAt": "2026-12-09T02:20:36Z"
+    }
+  }
+}

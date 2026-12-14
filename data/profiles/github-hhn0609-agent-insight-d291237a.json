@@ -1,0 +1,63 @@
+{
+  "id": "github-hhn0609-agent-insight-d291237a",
+  "name": "HHN0609/Agent-Insight",
+  "description": "Prototype AI agent observability system spanning SDK auto-instrumentation, data collection and storage, and dashboard visualization.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 43
+  },
+  "links": {
+    "primary": "https://github.com/HHN0609/Agent-Insight",
+    "repo": "https://github.com/HHN0609/Agent-Insight",
+    "docs": "https://github.com/HHN0609/Agent-Insight/blob/0287d8063dc8b4c6b6b456ab4621ec21ee6585e6/README.md"
+  },
+  "repository": {
+    "databaseId": 1294554141,
+    "defaultBranch": "master",
+    "commit": "0287d8063dc8b4c6b6b456ab4621ec21ee6585e6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:51.827500+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      3,
+      45,
+      130
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-07-23T01:56:35Z",
+    "sampledAt": "2026-12-09T22:46:51.827500+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-waynejin0918-omni-rewriter-f679610e",
+  "links": {
+    "docs": "https://github.com/WayneJin0918/Omni-Rewriter/blob/846fee695fbfd9b816d481e294b5e385dabc4581/README.md",
+    "homepage": "https://waynejin0918.github.io/Omni-Rewriter/"
+  },
+  "repository": {
+    "databaseId": 1321674874,
+    "defaultBranch": "main",
+    "commit": "846fee695fbfd9b816d481e294b5e385dabc4581",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:56.989510+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L160",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 92,
+    "pushedAt": "2026-08-20T13:18:15Z",
+    "sampledAt": "2026-12-09T22:05:56.989510+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-08-08T18:43:33Z"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "github-dicklesworthstone-destructive-command-guard-cd8ee8d2",
+  "name": "Dicklesworthstone/destructive_command_guard",
+  "description": "Rust hook that checks agent commands for potentially destructive Git and filesystem operations.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 42
+  },
+  "links": {
+    "primary": "https://github.com/Dicklesworthstone/destructive_command_guard",
+    "repo": "https://github.com/Dicklesworthstone/destructive_command_guard",
+    "docs": "https://github.com/Dicklesworthstone/destructive_command_guard/blob/92490c85eef48e3a36a74ebef3f88ae8c6112371/README.md",
+    "homepage": "https://dcg-tool.com"
+  },
+  "repository": {
+    "databaseId": 1130004860,
+    "defaultBranch": "main",
+    "commit": "92490c85eef48e3a36a74ebef3f88ae8c6112371",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:21.357638+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6423,
+    "pushedAt": "2026-12-09T05:03:00Z",
+    "sampledAt": "2026-12-09T22:46:21.357638+00:00",
+    "release": {
+      "tagName": "v0.18.1",
+      "publishedAt": "2026-12-06T01:11:48Z"
+    }
+  }
+}

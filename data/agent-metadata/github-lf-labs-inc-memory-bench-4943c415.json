@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-lf-labs-inc-memory-bench-4943c415",
+  "links": {
+    "docs": "https://github.com/LF-Labs-Inc/memory-bench/blob/3791728e1881f2089c5f0d2360e5a4df5bc05fd4/README.md"
+  },
+  "repository": {
+    "databaseId": 1449933577,
+    "defaultBranch": "main",
+    "commit": "3791728e1881f2089c5f0d2360e5a4df5bc05fd4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.359054+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-11-22T18:33:30Z",
+    "sampledAt": "2026-12-09T22:05:16.359054+00:00",
+    "release": null
+  }
+}

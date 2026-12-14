@@ -1,0 +1,60 @@
+{
+  "id": "github-catface996-op-stack-web-d4d2ab27",
+  "name": "catface996/op-stack-web",
+  "description": "Web console for an AI-driven operations stack with hierarchical multi-agent collaboration and agent configuration.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 76
+  },
+  "links": {
+    "primary": "https://github.com/catface996/op-stack-web",
+    "repo": "https://github.com/catface996/op-stack-web",
+    "docs": "https://github.com/catface996/op-stack-web/blob/dd3461233be71ecae23c719764325dff379f3976/README.md"
+  },
+  "repository": {
+    "databaseId": 1111817973,
+    "defaultBranch": "main",
+    "commit": "dd3461233be71ecae23c719764325dff379f3976",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:04.943512+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E8%BF%90%E7%BB%B4+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "运维 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      78
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-01-13T04:01:01Z",
+    "sampledAt": "2026-12-09T22:46:04.943512+00:00",
+    "release": null
+  }
+}

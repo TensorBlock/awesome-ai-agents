@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-xuiltul-animaworks-a29dcab3",
+  "links": {
+    "docs": "https://github.com/xuiltul/animaworks/blob/4366291af422c4ad5a1ed677cbd58d86d2fc6fb5/README.md"
+  },
+  "repository": {
+    "databaseId": 1160721237,
+    "defaultBranch": "main",
+    "commit": "4366291af422c4ad5a1ed677cbd58d86d2fc6fb5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:59.987910+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L125",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 269,
+    "pushedAt": "2026-12-09T13:39:23Z",
+    "sampledAt": "2026-12-09T22:05:59.987910+00:00",
+    "release": {
+      "tagName": "v0.19.0",
+      "publishedAt": "2026-11-29T07:34:19Z"
+    }
+  }
+}

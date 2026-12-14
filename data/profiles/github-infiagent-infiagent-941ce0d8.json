@@ -1,0 +1,63 @@
+{
+  "id": "github-infiagent-infiagent-941ce0d8",
+  "name": "InfiAgent/InfiAgent",
+  "description": "InfiAgent-DABench: Evaluating Agents on Data Analysis Tasks (ICML 2024).",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 101
+  },
+  "links": {
+    "primary": "https://github.com/InfiAgent/InfiAgent",
+    "repo": "https://github.com/InfiAgent/InfiAgent",
+    "docs": "https://github.com/InfiAgent/InfiAgent/blob/3d6c4a70198e0a41fadf539f5b43c88b8c1a2d9c/README.md",
+    "homepage": "https://arxiv.org/abs/2401.05507"
+  },
+  "repository": {
+    "databaseId": 732411759,
+    "defaultBranch": "main",
+    "commit": "3d6c4a70198e0a41fadf539f5b43c88b8c1a2d9c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:57.888617+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22data+analysis%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"data analysis\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      25,
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 209,
+    "pushedAt": "2025-05-29T02:30:44Z",
+    "sampledAt": "2026-12-09T22:46:57.888617+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "github-borjasolerme-openbuy-874e4e7f",
+  "name": "borjasolerme/Openbuy",
+  "description": "SDK for merchant checkouts that verifies a purchasing AI agent, applies spending guardrails and signs a receipt for each payment.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/borjasolerme/Openbuy",
+    "repo": "https://github.com/borjasolerme/Openbuy",
+    "docs": "https://github.com/borjasolerme/Openbuy/blob/7fcc58900a34d289449f194f23d26c39808a3197/README.md",
+    "homepage": "https://www.openbuy.dev"
+  },
+  "repository": {
+    "databaseId": 1484126678,
+    "defaultBranch": "main",
+    "commit": "7fcc58900a34d289449f194f23d26c39808a3197",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:40.732095+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-07T12:30:44Z",
+    "sampledAt": "2026-12-09T22:04:40.732095+00:00",
+    "release": null
+  }
+}

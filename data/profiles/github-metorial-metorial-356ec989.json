@@ -1,0 +1,56 @@
+{
+  "id": "github-metorial-metorial-356ec989",
+  "name": "metorial/metorial",
+  "description": "Connect any AI model to 1200+ integrations (MCP, CLI, API).",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 114
+  },
+  "links": {
+    "primary": "https://github.com/metorial/metorial",
+    "repo": "https://github.com/metorial/metorial",
+    "docs": "https://github.com/metorial/metorial/blob/173fcd136f6faa18f6ebd33a8d9002bd337dd706/README.md",
+    "homepage": "https://metorial.com"
+  },
+  "repository": {
+    "databaseId": 965998145,
+    "defaultBranch": "main",
+    "commit": "173fcd136f6faa18f6ebd33a8d9002bd337dd706",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:19.892301+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3388,
+    "pushedAt": "2026-12-09T17:37:54Z",
+    "sampledAt": "2026-12-09T22:05:19.892301+00:00",
+    "release": null
+  }
+}

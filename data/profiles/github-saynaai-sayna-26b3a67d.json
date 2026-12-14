@@ -1,0 +1,59 @@
+{
+  "id": "github-saynaai-sayna-26b3a67d",
+  "name": "SaynaAI/sayna",
+  "description": "Sayna is a unified Voice Layer for AI Agents with a seemless integration to an existing agentic frameworks.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 32
+  },
+  "links": {
+    "primary": "https://github.com/SaynaAI/sayna",
+    "repo": "https://github.com/SaynaAI/sayna",
+    "docs": "https://github.com/SaynaAI/sayna/blob/2be27ae0b8acf7d53fc574588e8a8ad0bb60ce09/README.md",
+    "homepage": "https://sayna.ai"
+  },
+  "repository": {
+    "databaseId": 1012828424,
+    "defaultBranch": "master",
+    "commit": "2be27ae0b8acf7d53fc574588e8a8ad0bb60ce09",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:40.325092+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 318,
+    "pushedAt": "2026-05-31T02:00:32Z",
+    "sampledAt": "2026-12-09T22:05:40.325092+00:00",
+    "release": {
+      "tagName": "v0.1.16",
+      "publishedAt": "2026-05-25T23:41:49Z"
+    }
+  }
+}

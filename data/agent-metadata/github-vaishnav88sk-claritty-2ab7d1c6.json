@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-vaishnav88sk-claritty-2ab7d1c6",
+  "links": {
+    "docs": "https://github.com/Vaishnav88sk/claritty/blob/cc93d1fc550d9b4ce42155b95e8cdc11ef56104c/README.md",
+    "homepage": "https://vaishnav88sk.github.io/claritty/"
+  },
+  "repository": {
+    "databaseId": 987040094,
+    "defaultBranch": "master",
+    "commit": "cc93d1fc550d9b4ce42155b95e8cdc11ef56104c",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:47.834692+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      16,
+      48,
+      81
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-11-09T10:16:27Z",
+    "sampledAt": "2026-12-09T22:48:47.834692+00:00",
+    "release": {
+      "tagName": "v1.2.0",
+      "publishedAt": "2026-11-09T08:47:36Z"
+    }
+  }
+}

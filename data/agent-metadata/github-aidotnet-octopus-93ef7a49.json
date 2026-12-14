@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aidotnet-octopus-93ef7a49",
+  "links": {
+    "docs": "https://github.com/AIDotNet/Octopus/blob/1e0be83c3a5555c1642836d080b5695522128406/README.md",
+    "homepage": "https://octoterm.si/"
+  },
+  "repository": {
+    "databaseId": 1454771232,
+    "defaultBranch": "main",
+    "commit": "1e0be83c3a5555c1642836d080b5695522128406",
+    "archived": false,
+    "isFork": false,
+    "language": "C#"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:39.695427+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      28
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 199,
+    "pushedAt": "2026-12-09T17:17:14Z",
+    "sampledAt": "2026-12-09T22:45:39.695427+00:00",
+    "release": {
+      "tagName": "v1.0.3042",
+      "publishedAt": "2026-12-09T17:21:14Z"
+    }
+  }
+}

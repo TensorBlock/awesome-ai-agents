@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-agentboxx-dev-agentboxx-d4459445",
+  "links": {
+    "docs": "https://github.com/Agentboxx-dev/Agentboxx/blob/ad3d6ffdec5f14262c46d0c020a73770c3320003/README.md",
+    "homepage": "https://pypi.org/project/agentboxx/"
+  },
+  "repository": {
+    "databaseId": 1429181121,
+    "defaultBranch": "main",
+    "commit": "ad3d6ffdec5f14262c46d0c020a73770c3320003",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.976657+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-12-09T08:31:10Z",
+    "sampledAt": "2026-12-09T22:45:35.976657+00:00",
+    "release": {
+      "tagName": "v0.4.2",
+      "publishedAt": "2026-12-09T07:36:25Z"
+    }
+  }
+}

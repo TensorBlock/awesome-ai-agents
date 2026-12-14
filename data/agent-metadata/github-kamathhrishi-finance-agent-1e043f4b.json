@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kamathhrishi-finance-agent-1e043f4b",
+  "links": {
+    "docs": "https://github.com/kamathhrishi/finance-agent/blob/d85b55fb2e28ac72aeaa0b613ebe2bedd1809480/README.md",
+    "homepage": "https://www.stratalens.ai"
+  },
+  "repository": {
+    "databaseId": 1110954677,
+    "defaultBranch": "main",
+    "commit": "d85b55fb2e28ac72aeaa0b613ebe2bedd1809480",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:08.820045+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L201",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 152,
+    "pushedAt": "2026-06-19T07:42:41Z",
+    "sampledAt": "2026-12-09T22:05:08.820045+00:00",
+    "release": null
+  }
+}

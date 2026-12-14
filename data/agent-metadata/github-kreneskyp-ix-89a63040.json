@@ -1,0 +1,64 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kreneskyp-ix-89a63040",
+  "links": {
+    "docs": "https://github.com/kreneskyp/ix/blob/d5868fc1d56d5616306e15b1a10a06256cc6e4d2/README.md"
+  },
+  "repository": {
+    "databaseId": 623760713,
+    "defaultBranch": "master",
+    "commit": "d5868fc1d56d5616306e15b1a10a06256cc6e4d2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:10.652474+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L220",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L49",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1642",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1647",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1043,
+    "pushedAt": "2026-10-10T23:41:06Z",
+    "sampledAt": "2026-12-09T22:05:10.652474+00:00",
+    "release": {
+      "tagName": "v0.19.1",
+      "publishedAt": "2024-02-08T17:24:17Z"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-giselles-ai-giselle-3a3bd913",
+  "links": {
+    "docs": "https://github.com/giselles-ai/giselle/blob/b9e42605126711501f09a792cf8a31f99fe4eeab/README.md",
+    "homepage": "https://giselles.ai"
+  },
+  "repository": {
+    "databaseId": 845317529,
+    "defaultBranch": "main",
+    "commit": "b9e42605126711501f09a792cf8a31f99fe4eeab",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.698998+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L293",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 562,
+    "pushedAt": "2026-12-08T00:46:06Z",
+    "sampledAt": "2026-12-09T22:04:59.698998+00:00",
+    "release": {
+      "tagName": "v0.75.6",
+      "publishedAt": "2026-04-27T00:15:56Z"
+    }
+  }
+}

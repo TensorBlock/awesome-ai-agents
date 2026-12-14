@@ -1,0 +1,99 @@
+{
+  "id": "github-kylin-starops-team-openkylin-ece0c43d",
+  "name": "Kylin-StarOps-Team/openKylin",
+  "description": "Linux operations assistant that coordinates model-driven monitoring and diagnostic tools through MCP-style protocols.",
+  "category": "DevOps & SRE",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/devops--sre.md",
+    "line": 49
+  },
+  "links": {
+    "primary": "https://github.com/Kylin-StarOps-Team/openKylin",
+    "repo": "https://github.com/Kylin-StarOps-Team/openKylin",
+    "docs": "https://github.com/Kylin-StarOps-Team/openKylin/blob/c8918797e6d4778c93070ca39cbdb69ed0f7d9b2/README.md"
+  },
+  "repository": {
+    "databaseId": 1124627451,
+    "defaultBranch": "main",
+    "commit": "c8918797e6d4778c93070ca39cbdb69ed0f7d9b2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.822371+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "sre-cn"
+        ],
+        "url": "https://github.com/search?q=%E8%BF%90%E7%BB%B4+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "运维 智能体 in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:46.689557+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.280689+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Linux operations assistant that coordinates model-driven monitoring and diagnostic tools through MCP-style protocols.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/Kylin-StarOps-Team/openKylin/blob/c8918797e6d4778c93070ca39cbdb69ed0f7d9b2/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/frontend/package.json",
+        "blobSha": "8a4c6d7f6f4d678949ac03450d82e3dc785016dd",
+        "lines": [
+          7,
+          8
+        ],
+        "url": "https://github.com/Kylin-StarOps-Team/openKylin/blob/c8918797e6d4778c93070ca39cbdb69ed0f7d9b2/src/frontend/package.json"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/core/ai_model.py",
+        "blobSha": "87e6f1559bab0912bc5ecfc72efbc83e58f1e355",
+        "lines": [
+          761,
+          794
+        ],
+        "url": "https://github.com/Kylin-StarOps-Team/openKylin/blob/c8918797e6d4778c93070ca39cbdb69ed0f7d9b2/src/core/ai_model.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/core/mcp_protocols.py",
+        "blobSha": "d40ef2e2237b1efe457f622b2d39696f53e2adf7",
+        "lines": [
+          1341,
+          1342
+        ],
+        "url": "https://github.com/Kylin-StarOps-Team/openKylin/blob/c8918797e6d4778c93070ca39cbdb69ed0f7d9b2/src/core/mcp_protocols.py"
+      }
+    ],
+    "verificationIndex": 697
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

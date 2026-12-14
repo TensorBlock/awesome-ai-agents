@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-fastclaw-ai-fastclaw-c8231344",
+  "links": {
+    "docs": "https://github.com/fastclaw-ai/fastclaw/blob/12f51337099ebb7103d85f80c3045a1035931ed7/README.md",
+    "homepage": "https://fastclaw.ai"
+  },
+  "repository": {
+    "databaseId": 1176677271,
+    "defaultBranch": "dev",
+    "commit": "12f51337099ebb7103d85f80c3045a1035931ed7",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:33.716873+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      11,
+      44,
+      54
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1421,
+    "pushedAt": "2026-12-09T11:22:26Z",
+    "sampledAt": "2026-12-09T22:46:33.716873+00:00",
+    "release": {
+      "tagName": "v1.7.6",
+      "publishedAt": "2026-12-09T11:29:10Z"
+    }
+  }
+}

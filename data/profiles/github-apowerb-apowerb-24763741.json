@@ -1,0 +1,60 @@
+{
+  "id": "github-apowerb-apowerb-24763741",
+  "name": "apowerb/apowerb",
+  "description": "The open-source agentic framework to build, orchestrate, and operate production AI agents.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 47
+  },
+  "links": {
+    "primary": "https://github.com/apowerb/apowerb",
+    "repo": "https://github.com/apowerb/apowerb",
+    "docs": "https://github.com/apowerb/apowerb/blob/18ca8990e7b0396e5763dcea7c144721034e4ac6/README.md",
+    "homepage": "https://docs.apowerb.com/"
+  },
+  "repository": {
+    "databaseId": 1315991751,
+    "defaultBranch": "main",
+    "commit": "18ca8990e7b0396e5763dcea7c144721034e4ac6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.824705+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "通过Web界面/REST API构建、运行、治理Agent的平台"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 152,
+    "pushedAt": "2026-12-03T10:08:47Z",
+    "sampledAt": "2026-12-09T22:04:36.824705+00:00",
+    "release": {
+      "tagName": "v0.2.100",
+      "publishedAt": "2026-12-03T10:08:47Z"
+    }
+  }
+}

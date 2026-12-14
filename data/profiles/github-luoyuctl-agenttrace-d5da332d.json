@@ -1,0 +1,59 @@
+{
+  "id": "github-luoyuctl-agenttrace-d5da332d",
+  "name": "luoyuctl/agenttrace",
+  "description": "Local-first terminal TUI and report generator analyzing AI coding-agent session cost, tokens, time and slow runs.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 66
+  },
+  "links": {
+    "primary": "https://github.com/luoyuctl/agenttrace",
+    "repo": "https://github.com/luoyuctl/agenttrace",
+    "docs": "https://github.com/luoyuctl/agenttrace/blob/15ed07f24f4d504dcf9c32d40caed36cd9e6c470/README.md",
+    "homepage": "https://github.com/luoyuctl/agenttrace"
+  },
+  "repository": {
+    "databaseId": 1226187070,
+    "defaultBranch": "master",
+    "commit": "15ed07f24f4d504dcf9c32d40caed36cd9e6c470",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:13.571111+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 159,
+    "pushedAt": "2026-11-30T01:09:01Z",
+    "sampledAt": "2026-12-09T22:05:13.571111+00:00",
+    "release": {
+      "tagName": "v0.10.1",
+      "publishedAt": "2026-10-05T10:06:38Z"
+    }
+  }
+}

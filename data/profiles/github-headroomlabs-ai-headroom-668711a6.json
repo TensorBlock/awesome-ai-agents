@@ -1,0 +1,70 @@
+{
+  "id": "github-headroomlabs-ai-headroom-668711a6",
+  "name": "headroomlabs-ai/headroom",
+  "description": "Compresses tool outputs, logs, RAG chunks, files, and conversation history locally before they reach the LLM.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 79
+  },
+  "links": {
+    "primary": "https://github.com/headroomlabs-ai/headroom",
+    "repo": "https://github.com/headroomlabs-ai/headroom",
+    "docs": "https://github.com/headroomlabs-ai/headroom/blob/af9f752c802aa9f249aa5be89e10f3f6bccb5623/README.md",
+    "homepage": "https://docs.headroomlabs.ai/docs"
+  },
+  "repository": {
+    "databaseId": 1129940957,
+    "defaultBranch": "main",
+    "commit": "af9f752c802aa9f249aa5be89e10f3f6bccb5623",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:02.421650+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L235",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L265",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 81801,
+    "pushedAt": "2026-12-09T20:44:41Z",
+    "sampledAt": "2026-12-09T22:05:02.421650+00:00",
+    "release": {
+      "tagName": "v0.46.0",
+      "publishedAt": "2026-12-09T19:25:57Z"
+    }
+  }
+}

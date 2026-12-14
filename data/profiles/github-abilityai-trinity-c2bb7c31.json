@@ -1,0 +1,64 @@
+{
+  "id": "github-abilityai-trinity-c2bb7c31",
+  "name": "Abilityai/trinity",
+  "description": "Self-hosted AI Agents Platform for AI Native companies. Claude Code, Codex, Gemini, OpenCode agents. Apache 2.0.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/Abilityai/trinity",
+    "repo": "https://github.com/Abilityai/trinity",
+    "docs": "https://github.com/Abilityai/trinity/blob/7acd06d62aca8acd08b5a33929e4a6ececff16fb/README.md",
+    "homepage": "https://www.ability.ai/trinity"
+  },
+  "repository": {
+    "databaseId": 1114031887,
+    "defaultBranch": "main",
+    "commit": "7acd06d62aca8acd08b5a33929e4a6ececff16fb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.536777+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      33
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 847,
+    "pushedAt": "2026-12-09T22:04:01Z",
+    "sampledAt": "2026-12-09T22:45:35.536777+00:00",
+    "release": {
+      "tagName": "v1.0.6",
+      "publishedAt": "2026-12-05T11:25:30Z"
+    }
+  }
+}

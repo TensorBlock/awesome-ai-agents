@@ -1,0 +1,66 @@
+{
+  "id": "github-nanmicoder-cc-haha-6ad48d2a",
+  "name": "NanmiCoder/cc-haha",
+  "description": "Desktop workspace for running Claude Code sessions in Git worktrees and reviewing diffs.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 210
+  },
+  "links": {
+    "primary": "https://github.com/NanmiCoder/cc-haha",
+    "repo": "https://github.com/NanmiCoder/cc-haha",
+    "docs": "https://github.com/NanmiCoder/cc-haha/blob/ef8fea5c3c91d8d1f3b1187119693cb73fdb7b60/README.md",
+    "homepage": "https://cchaha.ai"
+  },
+  "repository": {
+    "databaseId": 1197569406,
+    "defaultBranch": "main",
+    "commit": "ef8fea5c3c91d8d1f3b1187119693cb73fdb7b60",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:23.022066+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L754",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "桌面端Claude Code工作台"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15787,
+    "pushedAt": "2026-12-07T18:11:39Z",
+    "sampledAt": "2026-12-09T22:05:23.022066+00:00",
+    "release": {
+      "tagName": "v0.9.4",
+      "publishedAt": "2026-12-06T20:07:20Z"
+    }
+  }
+}

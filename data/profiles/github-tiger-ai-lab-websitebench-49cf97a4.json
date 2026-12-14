@@ -1,0 +1,61 @@
+{
+  "id": "github-tiger-ai-lab-websitebench-49cf97a4",
+  "name": "TIGER-AI-Lab/WebsiteBench",
+  "description": "Can AI agents rebuild websites through browser exploration?",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 227
+  },
+  "links": {
+    "primary": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+    "repo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+    "docs": "https://github.com/TIGER-AI-Lab/WebsiteBench/blob/073bdea2de81b0e74a4314ba615f840a16931cc9/README.md",
+    "homepage": "https://website-bench.com/"
+  },
+  "repository": {
+    "databaseId": 1445663842,
+    "defaultBranch": "main",
+    "commit": "073bdea2de81b0e74a4314ba615f840a16931cc9",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.233427+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L303",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "steel-dev/awesome-web-agents",
+        "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md#L218",
+        "sourceBlobSha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1025,
+    "pushedAt": "2026-12-09T05:36:32Z",
+    "sampledAt": "2026-12-09T22:05:51.233427+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-28naem-del-mnemosyne-5ae46544",
+  "links": {
+    "docs": "https://github.com/28naem-del/mnemosyne/blob/9dae42d0760d41091f405380b3ac5229711d196f/README.md",
+    "homepage": "https://mnemosy.ai"
+  },
+  "repository": {
+    "databaseId": 1166050099,
+    "defaultBranch": "main",
+    "commit": "9dae42d0760d41091f405380b3ac5229711d196f",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:29.229635+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L272",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 163,
+    "pushedAt": "2026-12-08T10:33:37Z",
+    "sampledAt": "2026-12-09T22:04:29.229635+00:00",
+    "release": {
+      "tagName": "v2.0.0",
+      "publishedAt": "2026-10-27T20:53:04Z"
+    }
+  }
+}

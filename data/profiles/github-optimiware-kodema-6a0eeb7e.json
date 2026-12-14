@@ -1,0 +1,60 @@
+{
+  "id": "github-optimiware-kodema-6a0eeb7e",
+  "name": "optimiware/kodema",
+  "description": "API-first software factory: pipelines, agents and people shipping software together.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 235
+  },
+  "links": {
+    "primary": "https://github.com/optimiware/kodema",
+    "repo": "https://github.com/optimiware/kodema",
+    "docs": "https://github.com/optimiware/kodema/blob/5b3b08b1dd6926c091a3bdc9ebf88f0acbfaff90/README.md",
+    "homepage": "https://optimi.com/en/docs/kodema"
+  },
+  "repository": {
+    "databaseId": 1455561244,
+    "defaultBranch": "master",
+    "commit": "5b3b08b1dd6926c091a3bdc9ebf88f0acbfaff90",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:29.624120+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "在Kubernetes上运行编码agent的软件工厂平台"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4,
+    "pushedAt": "2026-12-09T21:53:58Z",
+    "sampledAt": "2026-12-09T22:05:29.624120+00:00",
+    "release": {
+      "tagName": "v0.9.2",
+      "publishedAt": "2026-12-09T20:08:14Z"
+    }
+  }
+}

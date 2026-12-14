@@ -1,0 +1,63 @@
+{
+  "id": "github-dicklesworthstone-cass-memory-system-2aa8818c",
+  "name": "Dicklesworthstone/cass_memory_system",
+  "description": "Procedural memory for AI coding agents: transforms scattered session history into persistent, cross-agent memory so every agent learns from every other.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 47
+  },
+  "links": {
+    "primary": "https://github.com/Dicklesworthstone/cass_memory_system",
+    "repo": "https://github.com/Dicklesworthstone/cass_memory_system",
+    "docs": "https://github.com/Dicklesworthstone/cass_memory_system/blob/7167ed12631d2e65c59379c693f27f50006d61bb/README.md"
+  },
+  "repository": {
+    "databaseId": 1111896892,
+    "defaultBranch": "main",
+    "commit": "7167ed12631d2e65c59379c693f27f50006d61bb",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:21.356857+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 494,
+    "pushedAt": "2026-12-08T05:26:20Z",
+    "sampledAt": "2026-12-09T22:46:21.356857+00:00",
+    "release": {
+      "tagName": "v0.6.1",
+      "publishedAt": "2026-11-23T23:35:46Z"
+    }
+  }
+}

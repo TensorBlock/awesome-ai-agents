@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-som-shahlab-opt-paradox-19349d55",
+  "links": {
+    "docs": "https://github.com/som-shahlab/opt-paradox/blob/99f3d5dcac8ab297a7d0d68b5d3a507330e68226/README.md"
+  },
+  "repository": {
+    "databaseId": 996372578,
+    "defaultBranch": "master",
+    "commit": "99f3d5dcac8ab297a7d0d68b5d3a507330e68226",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:44.256702+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L963",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "论文实现，带单Agent和多Agent临床诊断的运行入口",
+    "evidenceLines": [
+      3,
+      36,
+      39,
+      45,
+      46
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2025-06-10T23:50:21Z",
+    "sampledAt": "2026-12-09T22:05:44.256702+00:00",
+    "release": null
+  }
+}

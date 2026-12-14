@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-thelunarcompany-lunar-01702c3c",
+  "links": {
+    "docs": "https://github.com/TheLunarCompany/lunar/blob/3956d71150d73e64f8f127c05537f0a821a48dbc/README.md",
+    "homepage": "https://lunar.dev"
+  },
+  "repository": {
+    "databaseId": 678765416,
+    "defaultBranch": "main",
+    "commit": "3956d71150d73e64f8f127c05537f0a821a48dbc",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:39.342933+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      13,
+      22
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 510,
+    "pushedAt": "2026-12-09T18:54:33Z",
+    "sampledAt": "2026-12-09T22:48:39.342933+00:00",
+    "release": {
+      "tagName": "lunar-proxy-v0.9.2",
+      "publishedAt": "2024-03-21T15:05:36Z"
+    }
+  }
+}

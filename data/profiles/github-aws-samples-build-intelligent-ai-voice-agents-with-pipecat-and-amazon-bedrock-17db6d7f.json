@@ -1,0 +1,61 @@
+{
+  "id": "github-aws-samples-build-intelligent-ai-voice-agents-with-pipecat-and-amazon-bedrock-17db6d7f",
+  "name": "aws-samples/build-intelligent-ai-voice-agents-with-pipecat-and-amazon-bedrock",
+  "description": "This repository shows you how to build real-time, voice-enabled AI agents with Pipecat and Amazon Bedrock.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/aws-samples/build-intelligent-ai-voice-agents-with-pipecat-and-amazon-bedrock",
+    "repo": "https://github.com/aws-samples/build-intelligent-ai-voice-agents-with-pipecat-and-amazon-bedrock",
+    "docs": "https://github.com/aws-samples/build-intelligent-ai-voice-agents-with-pipecat-and-amazon-bedrock/blob/8d821644c4c3229853bbb55a38f51b4f2e43c191/README.md",
+    "homepage": "https://aws.amazon.com/blogs/machine-learning/building-intelligent-ai-voice-agents-with-pipecat-and-amazon-bedrock-part-1/"
+  },
+  "repository": {
+    "databaseId": 966047249,
+    "defaultBranch": "main",
+    "commit": "8d821644c4c3229853bbb55a38f51b4f2e43c191",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.814056+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      1
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 38,
+    "pushedAt": "2026-03-30T14:44:27Z",
+    "sampledAt": "2026-12-09T22:45:52.814056+00:00",
+    "release": null
+  }
+}

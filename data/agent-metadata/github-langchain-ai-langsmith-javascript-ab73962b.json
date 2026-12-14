@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-langchain-ai-langsmith-javascript-ab73962b",
+  "links": {
+    "docs": "https://github.com/langchain-ai/langsmith-javascript/blob/8ecae9518f1c022148774d6b604004b982992589/README.md"
+  },
+  "repository": {
+    "databaseId": 1243727430,
+    "defaultBranch": "main",
+    "commit": "8ecae9518f1c022148774d6b604004b982992589",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:12.270638+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 23,
+    "pushedAt": "2026-12-09T19:33:29Z",
+    "sampledAt": "2026-12-09T22:05:12.270638+00:00",
+    "release": {
+      "tagName": "v0.14.6",
+      "publishedAt": "2026-12-08T11:27:02Z"
+    }
+  }
+}

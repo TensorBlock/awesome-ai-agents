@@ -1,0 +1,65 @@
+{
+  "id": "github-surescaleai-cleverbee-4133a4b9",
+  "name": "SureScaleAI/cleverbee",
+  "description": "Research assistant agent that plans browser research, extracts web content, and produces reports.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 44
+  },
+  "links": {
+    "primary": "https://github.com/SureScaleAI/cleverbee",
+    "repo": "https://github.com/SureScaleAI/cleverbee",
+    "docs": "https://github.com/SureScaleAI/cleverbee/blob/08b1b666bafa41320ab8f20047c46030607d7248/README.md",
+    "homepage": "https://cleverb.ee"
+  },
+  "repository": {
+    "databaseId": 969459256,
+    "defaultBranch": "main",
+    "commit": "08b1b666bafa41320ab8f20047c46030607d7248",
+    "archived": false,
+    "isFork": true,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.527229+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L156",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-and-upstream-comparison-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README excerpts and upstream changed-file comparison; no execution",
+    "notes": "primary-readme-and-independent-fork-changes-reviewed",
+    "evidenceLines": [
+      17,
+      24,
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 300,
+    "pushedAt": "2026-01-31T01:09:09Z",
+    "sampledAt": "2026-12-09T22:05:47.527229+00:00",
+    "release": {
+      "tagName": "v0.1.2",
+      "publishedAt": "2025-04-29T02:49:46Z"
+    }
+  }
+}

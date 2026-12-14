@@ -1,0 +1,59 @@
+{
+  "id": "github-vercel-labs-agent-browser-401c6af5",
+  "name": "vercel-labs/agent-browser",
+  "description": "Browser automation CLI for AI agents.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 175
+  },
+  "links": {
+    "primary": "https://github.com/vercel-labs/agent-browser",
+    "repo": "https://github.com/vercel-labs/agent-browser",
+    "docs": "https://github.com/vercel-labs/agent-browser/blob/95bad4a1944efb5f38824f9a81ab0b4c27825be6/README.md",
+    "homepage": "https://agent-browser.dev"
+  },
+  "repository": {
+    "databaseId": 1132001614,
+    "defaultBranch": "main",
+    "commit": "95bad4a1944efb5f38824f9a81ab0b4c27825be6",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:54.223585+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L141",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 55972,
+    "pushedAt": "2026-12-09T21:43:49Z",
+    "sampledAt": "2026-12-09T22:05:54.223585+00:00",
+    "release": {
+      "tagName": "v0.45.0",
+      "publishedAt": "2026-11-25T20:44:03Z"
+    }
+  }
+}

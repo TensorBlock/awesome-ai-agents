@@ -1,0 +1,58 @@
+{
+  "id": "github-alexgreensh-repo-forensics-017cfc61",
+  "name": "alexgreensh/repo-forensics",
+  "description": "Offline security scanner for AI-agent repos, skills, plugins, and MCP servers.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 20
+  },
+  "links": {
+    "primary": "https://github.com/alexgreensh/repo-forensics",
+    "repo": "https://github.com/alexgreensh/repo-forensics",
+    "docs": "https://github.com/alexgreensh/repo-forensics/blob/140ad70336de3a79faafd9967eff7b292e0004c6/README.md"
+  },
+  "repository": {
+    "databaseId": 1168786009,
+    "defaultBranch": "main",
+    "commit": "140ad70336de3a79faafd9967eff7b292e0004c6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:33.439011+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L320",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 215,
+    "pushedAt": "2026-12-07T18:46:55Z",
+    "sampledAt": "2026-12-09T22:04:33.439011+00:00",
+    "release": {
+      "tagName": "v2.14.22",
+      "publishedAt": "2026-12-07T18:26:34Z"
+    }
+  }
+}

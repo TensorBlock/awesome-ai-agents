@@ -1,0 +1,63 @@
+{
+  "id": "github-santiago68310-livekit-voice-agent-7eeeb853",
+  "name": "santiago68310/livekit-voice-agent",
+  "description": "A voice agent implementation using LiveKit and Python, featuring advanced conversational AI capabilities and optional telephony integration.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 31
+  },
+  "links": {
+    "primary": "https://github.com/santiago68310/livekit-voice-agent",
+    "repo": "https://github.com/santiago68310/livekit-voice-agent",
+    "docs": "https://github.com/santiago68310/livekit-voice-agent/blob/278d815b1de3fb88cea21f60e7beb7a5db030fbd/README.md"
+  },
+  "repository": {
+    "databaseId": 895207113,
+    "defaultBranch": "dev",
+    "commit": "278d815b1de3fb88cea21f60e7beb7a5db030fbd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:18.118805+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      9,
+      126,
+      281
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 25,
+    "pushedAt": "2025-08-27T18:47:20Z",
+    "sampledAt": "2026-12-09T22:48:18.118805+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-yjyddq-riosworld-1f159bd2",
+  "links": {
+    "docs": "https://github.com/yjyddq/RiOSWorld/blob/e717e7f2eab9f4cc0a2ceb552927ffb5233d4861/README.md",
+    "homepage": "https://yjyddq.github.io/RiOSWorld.github.io/"
+  },
+  "repository": {
+    "databaseId": 988835822,
+    "defaultBranch": "main",
+    "commit": "e717e7f2eab9f4cc0a2ceb552927ffb5233d4861",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:49:00.632350+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      27,
+      110,
+      113
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 126,
+    "pushedAt": "2025-12-02T14:06:20Z",
+    "sampledAt": "2026-12-09T22:49:00.632350+00:00",
+    "release": null
+  }
+}

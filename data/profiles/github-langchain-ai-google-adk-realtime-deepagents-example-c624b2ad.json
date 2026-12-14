@@ -1,0 +1,63 @@
+{
+  "id": "github-langchain-ai-google-adk-realtime-deepagents-example-c624b2ad",
+  "name": "langchain-ai/google-adk-realtime-deepagents-example",
+  "description": "Example realtime voice agent built with Google ADK and deepagents.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/langchain-ai/google-adk-realtime-deepagents-example",
+    "repo": "https://github.com/langchain-ai/google-adk-realtime-deepagents-example",
+    "docs": "https://github.com/langchain-ai/google-adk-realtime-deepagents-example/blob/b94966176abdddea652589d9cf8a59c00be26c8a/README.md"
+  },
+  "repository": {
+    "databaseId": 1284210058,
+    "defaultBranch": "main",
+    "commit": "b94966176abdddea652589d9cf8a59c00be26c8a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.848467+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      3,
+      28,
+      67
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 33,
+    "pushedAt": "2026-06-29T19:27:40Z",
+    "sampledAt": "2026-12-09T22:47:18.848467+00:00",
+    "release": null
+  }
+}

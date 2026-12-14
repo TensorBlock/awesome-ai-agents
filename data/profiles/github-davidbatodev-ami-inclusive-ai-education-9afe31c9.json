@@ -1,0 +1,61 @@
+{
+  "id": "github-davidbatodev-ami-inclusive-ai-education-9afe31c9",
+  "name": "DavidBatoDev/ami-inclusive-ai-education",
+  "description": "Multi-tenant platform adding an AI helper to business websites, answering from published knowledge with citations and page guidance.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 98
+  },
+  "links": {
+    "primary": "https://github.com/DavidBatoDev/ami-inclusive-ai-education",
+    "repo": "https://github.com/DavidBatoDev/ami-inclusive-ai-education",
+    "docs": "https://github.com/DavidBatoDev/ami-inclusive-ai-education/blob/539f7057a7424620357d856fb0e8a816a3d07b71/README.md",
+    "homepage": "https://ami-blue-phi.vercel.app"
+  },
+  "repository": {
+    "databaseId": 1469604170,
+    "defaultBranch": "main",
+    "commit": "539f7057a7424620357d856fb0e8a816a3d07b71",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.188583+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+education+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent education in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-03T04:01:37Z",
+    "sampledAt": "2026-12-09T22:46:18.188583+00:00",
+    "release": null
+  }
+}

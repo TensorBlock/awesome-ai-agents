@@ -1,0 +1,65 @@
+{
+  "id": "github-stepanov1975-better-hermes-hindsight-920e1751",
+  "name": "stepanov1975/better-hermes-hindsight",
+  "description": "Hindsight memory provider plugin for Hermes Agent with bounded recall, durable SQLite retention, and self-hosted deployment support.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 153
+  },
+  "links": {
+    "primary": "https://github.com/stepanov1975/better-hermes-hindsight",
+    "repo": "https://github.com/stepanov1975/better-hermes-hindsight",
+    "docs": "https://github.com/stepanov1975/better-hermes-hindsight/blob/5b485a62ee5d65c412268ce2a6d3c6d855925ab4/README.md"
+  },
+  "repository": {
+    "databaseId": 1312153624,
+    "defaultBranch": "main",
+    "commit": "5b485a62ee5d65c412268ce2a6d3c6d855925ab4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:29.554378+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+support+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent support in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      460,
+      118,
+      250
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T21:21:00Z",
+    "sampledAt": "2026-12-09T22:48:29.554378+00:00",
+    "release": {
+      "tagName": "v0.11.1",
+      "publishedAt": "2026-12-09T21:21:04Z"
+    }
+  }
+}

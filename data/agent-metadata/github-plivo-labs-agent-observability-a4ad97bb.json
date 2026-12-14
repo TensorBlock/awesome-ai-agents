@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-plivo-labs-agent-observability-a4ad97bb",
+  "links": {
+    "docs": "https://github.com/plivo-labs/agent-observability/blob/6caa9756f7ad7aea0c58609e292b80855b020a94/README.md",
+    "homepage": "https://plivo-labs.github.io/agent-observability/"
+  },
+  "repository": {
+    "databaseId": 1210223606,
+    "defaultBranch": "main",
+    "commit": "6caa9756f7ad7aea0c58609e292b80855b020a94",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:02.679597+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      9,
+      13,
+      201
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-11-17T12:32:08Z",
+    "sampledAt": "2026-12-09T22:48:02.679597+00:00",
+    "release": {
+      "tagName": "obs-sdk-v0.2.1",
+      "publishedAt": "2026-06-05T10:56:05Z"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "github-autometa-dev-whatsapp-mcp-voice-agent-1effe8a6",
+  "name": "autometa-dev/whatsapp-mcp-voice-agent",
+  "description": "Voice assistant that invokes a tool-using WhatsApp agent through a LiveKit audio pipeline.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 41
+  },
+  "links": {
+    "primary": "https://github.com/autometa-dev/whatsapp-mcp-voice-agent",
+    "repo": "https://github.com/autometa-dev/whatsapp-mcp-voice-agent",
+    "docs": "https://github.com/autometa-dev/whatsapp-mcp-voice-agent/blob/9d88932be77d11b5f619c43aa92e208132017355/README.md"
+  },
+  "repository": {
+    "databaseId": 978875019,
+    "defaultBranch": "main",
+    "commit": "9d88932be77d11b5f619c43aa92e208132017355",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.297788+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "voice"
+        ],
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:03.449842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:44:31.094964+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: Voice assistant that invokes a tool-using WhatsApp agent through a LiveKit audio pipeline.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/autometa-dev/whatsapp-mcp-voice-agent/blob/9d88932be77d11b5f619c43aa92e208132017355/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          8
+        ],
+        "url": "https://github.com/autometa-dev/whatsapp-mcp-voice-agent/blob/9d88932be77d11b5f619c43aa92e208132017355/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "whatsapp_agent.py",
+        "blobSha": "761c552970a41ca6988216ec9d4bb764d8873fbe",
+        "lines": [
+          21
+        ],
+        "url": "https://github.com/autometa-dev/whatsapp-mcp-voice-agent/blob/9d88932be77d11b5f619c43aa92e208132017355/whatsapp_agent.py"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "voice.py",
+        "blobSha": "ded2aca40cf001dd69fd72b56338f33a55a4e6f7",
+        "lines": [
+          110,
+          119
+        ],
+        "url": "https://github.com/autometa-dev/whatsapp-mcp-voice-agent/blob/9d88932be77d11b5f619c43aa92e208132017355/voice.py"
+      }
+    ],
+    "verificationIndex": 77
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": "github-legend-of-alan-ghostmode-3300cef8",
+  "name": "legend-of-alan/ghostmode",
+  "description": "Code Mode for Rust agents: sandboxed execute and poll tools for agentic REPL loops.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 59
+  },
+  "links": {
+    "primary": "https://github.com/legend-of-alan/ghostmode",
+    "repo": "https://github.com/legend-of-alan/ghostmode",
+    "docs": "https://github.com/legend-of-alan/ghostmode/blob/71e6e6ae5b2bec594dc85a80df538e7bf95b784d/README.md"
+  },
+  "repository": {
+    "databaseId": 1462022701,
+    "defaultBranch": "main",
+    "commit": "71e6e6ae5b2bec594dc85a80df538e7bf95b784d",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:21.476590+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      23,
+      8
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 15,
+    "pushedAt": "2026-11-27T12:19:13Z",
+    "sampledAt": "2026-12-09T22:47:21.476590+00:00",
+    "release": {
+      "tagName": "v0.1.1",
+      "publishedAt": "2026-11-27T12:19:14Z"
+    }
+  }
+}

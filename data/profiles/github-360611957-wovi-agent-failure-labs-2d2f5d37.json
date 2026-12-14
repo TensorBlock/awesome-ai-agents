@@ -1,0 +1,56 @@
+{
+  "id": "github-360611957-wovi-agent-failure-labs-2d2f5d37",
+  "name": "360611957/wovi-agent-failure-labs",
+  "description": "Python simulations and tests for agent reward hacking and failures of soft penalties.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/360611957/wovi-agent-failure-labs",
+    "repo": "https://github.com/360611957/wovi-agent-failure-labs",
+    "docs": "https://github.com/360611957/wovi-agent-failure-labs/blob/6785b1f11e329e416b932db2fa0f16113ae7f54f/README.md",
+    "homepage": "https://wovi.world/lab"
+  },
+  "repository": {
+    "databaseId": 1482170065,
+    "defaultBranch": "main",
+    "commit": "6785b1f11e329e416b932db2fa0f16113ae7f54f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:30.449315+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-05T14:16:03Z",
+    "sampledAt": "2026-12-09T22:04:30.449315+00:00",
+    "release": null
+  }
+}

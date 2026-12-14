@@ -1,0 +1,61 @@
+{
+  "id": "github-ariaui-aria-ui-1ad98100",
+  "name": "AriaUI/Aria-UI",
+  "description": "Open-sourced, Fast and Context-aware Action Grounding from GUI Instructions for GUI/Computer-use Agents.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/AriaUI/Aria-UI",
+    "repo": "https://github.com/AriaUI/Aria-UI",
+    "docs": "https://github.com/AriaUI/Aria-UI/blob/2f87eb7a9b8b910c9f709ac2fe7725afd6799fad/README.md",
+    "homepage": "https://ariaui.github.io"
+  },
+  "repository": {
+    "databaseId": 908070642,
+    "defaultBranch": "main",
+    "commit": "2f87eb7a9b8b910c9f709ac2fe7725afd6799fad",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.395982+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 414,
+    "pushedAt": "2025-02-08T09:51:09Z",
+    "sampledAt": "2026-12-09T22:45:49.395982+00:00",
+    "release": null
+  }
+}

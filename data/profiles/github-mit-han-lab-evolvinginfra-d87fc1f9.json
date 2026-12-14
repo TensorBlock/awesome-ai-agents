@@ -1,0 +1,64 @@
+{
+  "id": "github-mit-han-lab-evolvinginfra-d87fc1f9",
+  "name": "mit-han-lab/EvolvingInfra",
+  "description": "An inference framework that adapt to diverse and dynamic agent workloads.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 174
+  },
+  "links": {
+    "primary": "https://github.com/mit-han-lab/EvolvingInfra",
+    "repo": "https://github.com/mit-han-lab/EvolvingInfra",
+    "docs": "https://github.com/mit-han-lab/EvolvingInfra/blob/644c3c1491f063a0b5143ad0d7fb008cc777ca5b/README.md",
+    "homepage": "https://inference-rsi.com/"
+  },
+  "repository": {
+    "databaseId": 1452124646,
+    "defaultBranch": "main",
+    "commit": "644c3c1491f063a0b5143ad0d7fb008cc777ca5b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:38.852026+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      27,
+      85,
+      92
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 221,
+    "pushedAt": "2026-12-08T22:37:31Z",
+    "sampledAt": "2026-12-09T22:47:38.852026+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-dobermancore-doberman-core-3c197409",
+  "links": {
+    "docs": "https://github.com/DobermanCore/Doberman-Core/blob/ca0694ceda9410e51ed2c5f4986f614cadcc27e3/README.md",
+    "homepage": "https://pypi.org/project/doberman-core/"
+  },
+  "repository": {
+    "databaseId": 1261880172,
+    "defaultBranch": "main",
+    "commit": "ca0694ceda9410e51ed2c5f4986f614cadcc27e3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:23.016659+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 240,
+    "pushedAt": "2026-11-19T19:56:11Z",
+    "sampledAt": "2026-12-09T22:46:23.016659+00:00",
+    "release": {
+      "tagName": "v0.21.0",
+      "publishedAt": "2026-11-15T13:15:28Z"
+    }
+  }
+}

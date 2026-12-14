@@ -1,0 +1,56 @@
+{
+  "id": "github-scottcjn-shaprai-9e1de531",
+  "name": "Scottcjn/shaprai",
+  "description": "ShaprAI — Agent Sharpener by Elyan Labs. Sharpen raw models into principled, self-governing Elyan-class agents. Requires beacon-skill, grazer-skill, atlas, RustChain.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 231
+  },
+  "links": {
+    "primary": "https://github.com/Scottcjn/shaprai",
+    "repo": "https://github.com/Scottcjn/shaprai",
+    "docs": "https://github.com/Scottcjn/shaprai/blob/a625eccbca9f6afd689384aeb482a7c93ac6b2c6/README.md",
+    "homepage": "https://rustchain.org"
+  },
+  "repository": {
+    "databaseId": 1179058218,
+    "defaultBranch": "main",
+    "commit": "a625eccbca9f6afd689384aeb482a7c93ac6b2c6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:40.325912+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L59",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 73,
+    "pushedAt": "2026-09-26T23:33:49Z",
+    "sampledAt": "2026-12-09T22:05:40.325912+00:00",
+    "release": null
+  }
+}

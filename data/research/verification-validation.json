@@ -1,0 +1,94 @@
+{
+  "status": "complete-for-user-accepted-scan-scope",
+  "acceptedScope": "Scan all 3345 fixed targets; record specific uncertainties; deeply review priority projects. Do not represent all targets as semantically reviewed.",
+  "startedAtUtc": "2026-12-10T01:34:25+00:00",
+  "deadlineUtc": "2026-12-10T13:34:25+00:00",
+  "verifiedAtUtc": "2026-12-10T05:30:33.414297+00:00",
+  "verifiedAtLocal": "2026-12-09T21:30:33.414297-08:00",
+  "elapsedMinutes": 236.14,
+  "withinTwelveHours": true,
+  "scanAudit": {
+    "targets": 3345,
+    "successfulCurrentLookups": 3345,
+    "failedCurrentLookups": 0,
+    "currentLookupsPending": 0,
+    "editorialDecisions": 241,
+    "specificIssues": 12277
+  },
+  "semanticDecisions": 241,
+  "semanticReviewComplete": false,
+  "semanticUnreviewed": 3104,
+  "decisionProvenance": {
+    "inheritedUniqueIdentities": 144,
+    "currentUniqueIdentities": 241,
+    "newUniqueIdentities": 97,
+    "allInheritedIdentitiesRetained": true,
+    "decisionsSha256": "3d6f3b1aadcc400c1a7fdd35b81ef4afe148d262af253ccd0441b05a9c9e1309"
+  },
+  "priorityPending": 46,
+  "catalogCount": 3880,
+  "nonTargetBaselinePreserved": 2520,
+  "sourceObservationEarliest": "2026-12-10T01:39:18+00:00",
+  "sourceObservationLatest": "2026-12-10T05:25:48.034000+00:00",
+  "ownToolTests": {
+    "node": 6,
+    "python": 33,
+    "total": 39,
+    "exitCode": 0,
+    "checkedAt": "2026-12-10T05:28:48.349900+00:00"
+  },
+  "collectedProjectRuntimeTests": 0,
+  "offlineExactLedgerSnapshot": {
+    "passed": true,
+    "checkedAt": "2026-12-10T03:22:26.564291+00:00",
+    "decisions": 241,
+    "decisionsSha256": "3d6f3b1aadcc400c1a7fdd35b81ef4afe148d262af253ccd0441b05a9c9e1309",
+    "catalogCount": 3880,
+    "receiptScope": "Exact saved ledger and generated structure only; upstream source bytes were not independently reread in this no-cache snapshot."
+  },
+  "applicationPreview": {
+    "writeFiles": 0,
+    "deleteFiles": 0
+  },
+  "generationReproducibility": {
+    "byteIdentical": true,
+    "filesCompared": 7872,
+    "aggregateSha256": "fb4ab4956aa4e26553cecc5f8e5d2c9c5c9509972ae11ccb60bc3e82bff35a58",
+    "scope": "README.md, data and docs excluding this self-referential validation record"
+  },
+  "localLinks": "Local Markdown destinations checked: 132",
+  "categoryProseComparison": {
+    "categoriesCompared": 35,
+    "nonEntryProseChanged": [],
+    "originalZipSha256": "81601693faa696390a04360f7cc93c4cfdd7fdcd23b5a6c92ad25c65e405b132",
+    "decisionsSha256": "3d6f3b1aadcc400c1a7fdd35b81ef4afe148d262af253ccd0441b05a9c9e1309",
+    "sourceArchiveWasModifiedByThisRun": false
+  },
+  "cachedBlobIntegrity": {
+    "cachedBlobIntegrityChecks": 3591,
+    "cachedBlobsVerified": 3587,
+    "cachedBlobProblems": {
+      "blob-truncated": 4
+    }
+  },
+  "maximumTrackedCurrentLookupAttempts": 2,
+  "prefetchedWithoutWorkerAttemptCount": [
+    {
+      "index": 2113,
+      "repositoryId": 1469224953,
+      "repo": "fmariv/osm-agent-guardrails",
+      "previousStatus": "included",
+      "previousCategory": "Agent Skills & Plugins"
+    }
+  ],
+  "resolvedInitialLookupFailures": [
+    373,
+    1081,
+    1982
+  ],
+  "recoveredMissingCacheIndex": 200,
+  "baselineSha256": "ed11a3e2c29d285eb85ac684234126f7a8a266f41cfac6a2bbaefc75235760c1",
+  "inventorySha256": "65069c8ff4e5efd67af5ab93330f5340df76e86d4def16676589d73df4330a66",
+  "decisionsSha256": "3d6f3b1aadcc400c1a7fdd35b81ef4afe148d262af253ccd0441b05a9c9e1309",
+  "sourceArchiveSha256": "81601693faa696390a04360f7cc93c4cfdd7fdcd23b5a6c92ad25c65e405b132"
+}

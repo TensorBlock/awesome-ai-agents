@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-xraysight-hermes-memory-ui-e156a28e",
+  "links": {
+    "docs": "https://github.com/xraysight/hermes-memory-ui/blob/27d41b3e5e05fae0ccec6b7a9e4404276decfa43/README.md"
+  },
+  "repository": {
+    "databaseId": 1225701232,
+    "defaultBranch": "main",
+    "commit": "27d41b3e5e05fae0ccec6b7a9e4404276decfa43",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:57.294679+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      10,
+      369
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 83,
+    "pushedAt": "2026-12-06T19:08:50Z",
+    "sampledAt": "2026-12-09T22:48:57.294679+00:00",
+    "release": {
+      "tagName": "v0.7.6",
+      "publishedAt": "2026-12-06T19:08:51Z"
+    }
+  }
+}

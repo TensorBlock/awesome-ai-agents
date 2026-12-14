@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ggwhite-4x-3d110869",
+  "links": {
+    "docs": "https://github.com/ggwhite/4x/blob/1c6237825aa0d9decffcd196cf1f60a1efae9c5c/README.md",
+    "homepage": "https://ggwhite.github.io/4x/"
+  },
+  "repository": {
+    "databaseId": 1265260318,
+    "defaultBranch": "main",
+    "commit": "1c6237825aa0d9decffcd196cf1f60a1efae9c5c",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:40.194202+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      8
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35,
+    "pushedAt": "2026-11-09T04:18:04Z",
+    "sampledAt": "2026-12-09T22:46:40.194202+00:00",
+    "release": {
+      "tagName": "v0.5.7",
+      "publishedAt": "2026-08-25T01:17:04Z"
+    }
+  }
+}

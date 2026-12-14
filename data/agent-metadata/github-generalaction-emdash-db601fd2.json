@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-generalaction-emdash-db601fd2",
+  "links": {
+    "docs": "https://github.com/generalaction/emdash/blob/a6f5dcc3b6386ac36027cc27a933abcff0922663/README.md",
+    "homepage": "https://emdash.com/classic"
+  },
+  "repository": {
+    "databaseId": 1046096502,
+    "defaultBranch": "main",
+    "commit": "a6f5dcc3b6386ac36027cc27a933abcff0922663",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.386795+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6367,
+    "pushedAt": "2026-12-09T20:11:35Z",
+    "sampledAt": "2026-12-09T22:46:41.386795+00:00",
+    "release": {
+      "tagName": "v1.2.18",
+      "publishedAt": "2026-12-09T16:07:38Z"
+    }
+  }
+}

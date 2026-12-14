@@ -1,0 +1,61 @@
+{
+  "id": "github-freedomintelligence-gamecraft-bench-b60c59f7",
+  "name": "FreedomIntelligence/gamecraft-bench",
+  "description": "Code and Data for paper \"GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?\".",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 69
+  },
+  "links": {
+    "primary": "https://github.com/FreedomIntelligence/gamecraft-bench",
+    "repo": "https://github.com/FreedomIntelligence/gamecraft-bench",
+    "docs": "https://github.com/FreedomIntelligence/gamecraft-bench/blob/d64cc5d817bd331a840a378e6e42c873b1139055/README.md",
+    "homepage": "https://tongxuluo.github.io/gamecraft-bench-website/"
+  },
+  "repository": {
+    "databaseId": 1271267166,
+    "defaultBranch": "main",
+    "commit": "d64cc5d817bd331a840a378e6e42c873b1139055",
+    "archived": false,
+    "isFork": false,
+    "language": "Shell"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:37.148099+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 218,
+    "pushedAt": "2026-10-22T02:43:44Z",
+    "sampledAt": "2026-12-09T22:46:37.148099+00:00",
+    "release": null
+  }
+}

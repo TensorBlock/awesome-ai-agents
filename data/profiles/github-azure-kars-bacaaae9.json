@@ -1,0 +1,63 @@
+{
+  "id": "github-azure-kars-bacaaae9",
+  "name": "Azure/kars",
+  "description": "Kubernetes reference deployment that isolates agents in sandboxes and routes their external requests through a proxy.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 21
+  },
+  "links": {
+    "primary": "https://github.com/Azure/kars",
+    "repo": "https://github.com/Azure/kars",
+    "docs": "https://github.com/Azure/kars/blob/02bdfaefadbd2268cebedfb93662d34ccee5b481/README.md"
+  },
+  "repository": {
+    "databaseId": 1185164090,
+    "defaultBranch": "main",
+    "commit": "02bdfaefadbd2268cebedfb93662d34ccee5b481",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:55.998843+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-12-09T04:01:33Z",
+    "sampledAt": "2026-12-09T22:45:55.998843+00:00",
+    "release": {
+      "tagName": "v0.1.27",
+      "publishedAt": "2026-11-20T13:48:22Z"
+    }
+  }
+}

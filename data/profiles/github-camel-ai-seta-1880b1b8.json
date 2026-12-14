@@ -1,0 +1,59 @@
+{
+  "id": "github-camel-ai-seta-1880b1b8",
+  "name": "camel-ai/seta",
+  "description": "💻 SETA: Scaling Environments for Terminal Agents.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 39
+  },
+  "links": {
+    "primary": "https://github.com/camel-ai/seta",
+    "repo": "https://github.com/camel-ai/seta",
+    "docs": "https://github.com/camel-ai/seta/blob/5868a1b5e6ae7528db5904ccb87ff245c2761651/README.md"
+  },
+  "repository": {
+    "databaseId": 1123614235,
+    "defaultBranch": "main",
+    "commit": "5868a1b5e6ae7528db5904ccb87ff245c2761651",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:03.583052+00:00",
+    "sources": [
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://www.camel-ai.org/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      6
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 205,
+    "pushedAt": "2026-09-30T07:18:27Z",
+    "sampledAt": "2026-12-09T22:46:03.583052+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-solovieff-kibernikto-c7e2d33b",
+  "links": {
+    "docs": "https://github.com/solovieff/kibernikto/blob/8601fc3bb81d55b115ef01e15edee7bd3335dd7e/README.md",
+    "homepage": "https://kibernikto.com"
+  },
+  "repository": {
+    "databaseId": 717529685,
+    "defaultBranch": "pydantic-ai",
+    "commit": "8601fc3bb81d55b115ef01e15edee7bd3335dd7e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:28.643816+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35,
+    "pushedAt": "2026-11-29T19:21:23Z",
+    "sampledAt": "2026-12-09T22:48:28.643816+00:00",
+    "release": {
+      "tagName": "1.10.3",
+      "publishedAt": "2026-01-16T06:00:17Z"
+    }
+  }
+}

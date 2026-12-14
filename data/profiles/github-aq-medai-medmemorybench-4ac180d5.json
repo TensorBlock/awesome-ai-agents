@@ -1,0 +1,64 @@
+{
+  "id": "github-aq-medai-medmemorybench-4ac180d5",
+  "name": "AQ-MedAI/MedMemoryBench",
+  "description": "NeurIPS 2026 MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 27
+  },
+  "links": {
+    "primary": "https://github.com/AQ-MedAI/MedMemoryBench",
+    "repo": "https://github.com/AQ-MedAI/MedMemoryBench",
+    "docs": "https://github.com/AQ-MedAI/MedMemoryBench/blob/d9c0d5a006ab3e1380c1924c63dd2ae5980ee1f4/README.md",
+    "homepage": "https://x.com/AQ_MedAI"
+  },
+  "repository": {
+    "databaseId": 1231630576,
+    "defaultBranch": "main",
+    "commit": "d9c0d5a006ab3e1380c1924c63dd2ae5980ee1f4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:48.453686+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 94,
+    "pushedAt": "2026-10-08T09:25:24Z",
+    "sampledAt": "2026-12-09T22:45:48.453686+00:00",
+    "release": {
+      "tagName": "v1.0",
+      "publishedAt": "2026-08-07T06:25:50Z"
+    }
+  }
+}

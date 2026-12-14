@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-gitbot-hq-gitbot-c213ebd1",
+  "links": {
+    "docs": "https://github.com/gitbot-hq/GitBot/blob/34135f2edaf249a44ec9924ba9e4052002e4a3eb/README.md",
+    "homepage": "https://github.com/gitbot-hq/GitBot"
+  },
+  "repository": {
+    "databaseId": 1374177659,
+    "defaultBranch": "main",
+    "commit": "34135f2edaf249a44ec9924ba9e4052002e4a3eb",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:42.155927+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 248,
+    "pushedAt": "2026-10-19T11:19:05Z",
+    "sampledAt": "2026-12-09T22:46:42.155927+00:00",
+    "release": null
+  }
+}

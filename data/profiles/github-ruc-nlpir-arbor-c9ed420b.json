@@ -1,0 +1,72 @@
+{
+  "id": "github-ruc-nlpir-arbor-c9ed420b",
+  "name": "RUC-NLPIR/Arbor",
+  "description": "A generalist autonomous research agent — runs experiments, researches, and iteratively optimizes, autonomously.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 41
+  },
+  "links": {
+    "primary": "https://github.com/RUC-NLPIR/Arbor",
+    "repo": "https://github.com/RUC-NLPIR/Arbor",
+    "docs": "https://github.com/RUC-NLPIR/Arbor/blob/a633f56f2601387402194481e846e3375e822afa/README.md",
+    "homepage": "https://ruc-nlpir.github.io/Arbor/"
+  },
+  "repository": {
+    "databaseId": 1255291036,
+    "defaultBranch": "main",
+    "commit": "a633f56f2601387402194481e846e3375e822afa",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:15.361139+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      33,
+      387
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1166,
+    "pushedAt": "2026-11-03T05:57:10Z",
+    "sampledAt": "2026-12-09T22:48:15.361139+00:00",
+    "release": {
+      "tagName": "v0.1.4",
+      "publishedAt": "2026-07-12T02:40:30Z"
+    }
+  }
+}

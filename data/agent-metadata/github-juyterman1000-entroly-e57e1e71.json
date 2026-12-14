@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-juyterman1000-entroly-e57e1e71",
+  "links": {
+    "docs": "https://github.com/juyterman1000/entroly/blob/9a9c77236148b2c39010df3943358032c297cae9/README.md",
+    "homepage": "https://juyterman1000.github.io/entroly/docs/index.html"
+  },
+  "repository": {
+    "databaseId": 1175591394,
+    "defaultBranch": "main",
+    "commit": "9a9c77236148b2c39010df3943358032c297cae9",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:08.819542+00:00",
+    "sources": [
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L473",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 492,
+    "pushedAt": "2026-12-06T21:41:22Z",
+    "sampledAt": "2026-12-09T22:05:08.819542+00:00",
+    "release": {
+      "tagName": "entroly-v1.0.93",
+      "publishedAt": "2026-12-02T07:09:02Z"
+    }
+  }
+}

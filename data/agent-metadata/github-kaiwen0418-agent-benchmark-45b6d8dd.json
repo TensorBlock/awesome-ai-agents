@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kaiwen0418-agent-benchmark-45b6d8dd",
+  "links": {
+    "docs": "https://github.com/Kaiwen0418/agent-benchmark/blob/79058a825b8d30862331e688a50d0802d51afd38/README.md",
+    "homepage": "https://web.project-echo.xyz"
+  },
+  "repository": {
+    "databaseId": 1237773425,
+    "defaultBranch": "main",
+    "commit": "79058a825b8d30862331e688a50d0802d51afd38",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:12.114582+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 86,
+    "pushedAt": "2026-10-14T17:40:40Z",
+    "sampledAt": "2026-12-09T22:47:12.114582+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-07-28T10:37:28Z"
+    }
+  }
+}

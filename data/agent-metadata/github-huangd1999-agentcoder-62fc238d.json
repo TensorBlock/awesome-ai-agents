@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-huangd1999-agentcoder-62fc238d",
+  "links": {
+    "docs": "https://github.com/huangd1999/AgentCoder/blob/d8538d63675c2b805855e6deb7ddc39fefb5723d/README.md"
+  },
+  "repository": {
+    "databaseId": 774779660,
+    "defaultBranch": "main",
+    "commit": "d8538d63675c2b805855e6deb7ddc39fefb5723d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.308631+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L274",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 390,
+    "pushedAt": "2025-11-18T06:38:17Z",
+    "sampledAt": "2026-12-09T22:05:03.308631+00:00",
+    "release": null
+  }
+}

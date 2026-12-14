@@ -1,0 +1,62 @@
+{
+  "id": "github-pomerium-agentops-552d208e",
+  "name": "pomerium/agentops",
+  "description": "Agent operations tooling for chat platforms with Kubernetes agent-sandbox.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 82
+  },
+  "links": {
+    "primary": "https://github.com/pomerium/agentops",
+    "repo": "https://github.com/pomerium/agentops",
+    "docs": "https://github.com/pomerium/agentops/blob/cb55686a0351dfe428333caec82462a2bf4301b4/README.md"
+  },
+  "repository": {
+    "databaseId": 1263169091,
+    "defaultBranch": "main",
+    "commit": "cb55686a0351dfe428333caec82462a2bf4301b4",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:02.681378+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      8,
+      117
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2026-12-04T21:32:45Z",
+    "sampledAt": "2026-12-09T22:48:02.681378+00:00",
+    "release": null
+  }
+}

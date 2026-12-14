@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tykimos-agent-native-agent-cc991a2d",
+  "links": {
+    "docs": "https://github.com/tykimos/agent-native-agent/blob/73c736222d0525b8db6cc444b324be6b52899646/README.md",
+    "homepage": "https://github.com/tykimos/ana-starter"
+  },
+  "repository": {
+    "databaseId": 1275099421,
+    "defaultBranch": "main",
+    "commit": "73c736222d0525b8db6cc444b324be6b52899646",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:45.095377+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      9,
+      33,
+      41,
+      121
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 158,
+    "pushedAt": "2026-12-01T06:20:44Z",
+    "sampledAt": "2026-12-09T22:48:45.095377+00:00",
+    "release": {
+      "tagName": "v0.29.0",
+      "publishedAt": "2026-12-01T06:20:45Z"
+    }
+  }
+}

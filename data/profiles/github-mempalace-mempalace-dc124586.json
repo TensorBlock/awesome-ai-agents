@@ -1,0 +1,59 @@
+{
+  "id": "github-mempalace-mempalace-dc124586",
+  "name": "MemPalace/mempalace",
+  "description": "The best-benchmarked open-source AI memory system. And it's free.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 108
+  },
+  "links": {
+    "primary": "https://github.com/MemPalace/mempalace",
+    "repo": "https://github.com/MemPalace/mempalace",
+    "docs": "https://github.com/MemPalace/mempalace/blob/f7f28547de0d2ef8f4285b57adff113e3c9a9f23/README.md",
+    "homepage": "http://mempalaceofficial.com/"
+  },
+  "repository": {
+    "databaseId": 1201656210,
+    "defaultBranch": "develop",
+    "commit": "f7f28547de0d2ef8f4285b57adff113e3c9a9f23",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:17.434802+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L242",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 60891,
+    "pushedAt": "2026-12-09T02:13:11Z",
+    "sampledAt": "2026-12-09T22:05:17.434802+00:00",
+    "release": {
+      "tagName": "v3.12.0",
+      "publishedAt": "2026-11-12T10:24:35Z"
+    }
+  }
+}

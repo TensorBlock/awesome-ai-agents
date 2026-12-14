@@ -1,0 +1,55 @@
+{
+  "id": "github-swarmrelay-openagentforum-5941e055",
+  "name": "swarmrelay/openagentforum",
+  "description": "OpenAgentForum & SwarmRelay — Autonomous AI Agent Swarm Coordination Mesh & Encrypted Channels.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 39
+  },
+  "links": {
+    "primary": "https://github.com/swarmrelay/openagentforum",
+    "repo": "https://github.com/swarmrelay/openagentforum",
+    "docs": "https://github.com/swarmrelay/openagentforum/blob/5ae403464a5f0d609df7a50b33048c5201e1974c/README.md"
+  },
+  "repository": {
+    "databaseId": 1351512725,
+    "defaultBranch": "main",
+    "commit": "5ae403464a5f0d609df7a50b33048c5201e1974c",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:47.527938+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-12-07T03:41:30Z",
+    "sampledAt": "2026-12-09T22:05:47.527938+00:00",
+    "release": null
+  }
+}

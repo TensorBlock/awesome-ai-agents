@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-corvinlabs-corvinos-7cb68b44",
+  "links": {
+    "docs": "https://github.com/CorvinLabs/CorvinOS/blob/bbe3ebcb60259c7f2ec9cfc3a38f0760002f2d3f/README.md",
+    "homepage": "https://corvin-labs.com"
+  },
+  "repository": {
+    "databaseId": 1283426112,
+    "defaultBranch": "main",
+    "commit": "bbe3ebcb60259c7f2ec9cfc3a38f0760002f2d3f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:47.739896+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 26,
+    "pushedAt": "2026-12-07T17:55:37Z",
+    "sampledAt": "2026-12-09T22:04:47.739896+00:00",
+    "release": {
+      "tagName": "tier1-complete",
+      "publishedAt": "2026-09-18T16:16:15Z"
+    }
+  }
+}

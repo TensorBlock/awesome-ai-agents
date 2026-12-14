@@ -1,0 +1,63 @@
+{
+  "id": "github-rayhanadev-oxray-830e15b9",
+  "name": "rayhanadev/oxray",
+  "description": "Opinionated agent guardrails for TypeScript projects, powered by oxlint, oxfmt, oxclippy, and a small set of personal rules.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 90
+  },
+  "links": {
+    "primary": "https://github.com/rayhanadev/oxray",
+    "repo": "https://github.com/rayhanadev/oxray",
+    "docs": "https://github.com/rayhanadev/oxray/blob/f393992422759448352367fb8ce556f1b1b00ae3/README.md"
+  },
+  "repository": {
+    "databaseId": 1328280364,
+    "defaultBranch": "main",
+    "commit": "f393992422759448352367fb8ce556f1b1b00ae3",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:08.794120+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+guardrails%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent guardrails\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      30
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-11-09T00:16:14Z",
+    "sampledAt": "2026-12-09T22:48:08.794120+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-08-12T23:01:57Z"
+    }
+  }
+}

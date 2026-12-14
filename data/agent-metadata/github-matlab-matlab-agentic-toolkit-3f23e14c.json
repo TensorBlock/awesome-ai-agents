@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-matlab-matlab-agentic-toolkit-3f23e14c",
+  "links": {
+    "docs": "https://github.com/matlab/matlab-agentic-toolkit/blob/f4ea3b4521cf9ff518468cdaa92fc80c6e47f4da/README.md",
+    "homepage": "https://www.mathworks.com/campaigns/offers/next/agentic-ai-with-matlab.html"
+  },
+  "repository": {
+    "databaseId": 1200800171,
+    "defaultBranch": "main",
+    "commit": "f4ea3b4521cf9ff518468cdaa92fc80c6e47f4da",
+    "archived": false,
+    "isFork": false,
+    "language": "MATLAB"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:32.253325+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      14,
+      18,
+      88,
+      133
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1439,
+    "pushedAt": "2026-12-04T17:49:21Z",
+    "sampledAt": "2026-12-09T22:47:32.253325+00:00",
+    "release": {
+      "tagName": "MATK-2026.12.a",
+      "publishedAt": "2026-12-04T17:50:28Z"
+    }
+  }
+}

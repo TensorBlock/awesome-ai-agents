@@ -1,0 +1,66 @@
+{
+  "id": "github-xi-zhao-openquantum-40c8220a",
+  "name": "xi-zhao/OpenQuantum",
+  "description": "Open-source quantum Agent workspace with a desktop client, Web UI, messaging, Qiskit/MCP tools, and scientific validation.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 305
+  },
+  "links": {
+    "primary": "https://github.com/xi-zhao/OpenQuantum",
+    "repo": "https://github.com/xi-zhao/OpenQuantum",
+    "docs": "https://github.com/xi-zhao/OpenQuantum/blob/feb11c75caaa879aeed16c6bfe0512422a632dff/README.md",
+    "homepage": "https://xi-zhao.github.io/OpenQuantum/"
+  },
+  "repository": {
+    "databaseId": 1335086034,
+    "defaultBranch": "main",
+    "commit": "feb11c75caaa879aeed16c6bfe0512422a632dff",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:56.626827+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      10,
+      74,
+      95
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 76,
+    "pushedAt": "2026-12-06T02:10:39Z",
+    "sampledAt": "2026-12-09T22:48:56.626827+00:00",
+    "release": {
+      "tagName": "v0.8.11",
+      "publishedAt": "2026-11-09T07:22:11Z"
+    }
+  }
+}

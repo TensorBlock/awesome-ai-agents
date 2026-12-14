@@ -1,0 +1,63 @@
+{
+  "id": "github-os-copilot-scienceboard-0dfb63fa",
+  "name": "OS-Copilot/ScienceBoard",
+  "description": "ICLR 2026 Code, benchmark and environment for \"ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows\".",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 167
+  },
+  "links": {
+    "primary": "https://github.com/OS-Copilot/ScienceBoard",
+    "repo": "https://github.com/OS-Copilot/ScienceBoard",
+    "docs": "https://github.com/OS-Copilot/ScienceBoard/blob/d1ed4bcf9298661ea6916914fa9cf02ed81639af/README.md",
+    "homepage": "https://qiushisun.github.io/ScienceBoard-Home/"
+  },
+  "repository": {
+    "databaseId": 986176732,
+    "defaultBranch": "main",
+    "commit": "d1ed4bcf9298661ea6916914fa9cf02ed81639af",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:57.645612+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22scientific%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"scientific\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      13,
+      33,
+      119
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 144,
+    "pushedAt": "2026-11-25T19:17:18Z",
+    "sampledAt": "2026-12-09T22:47:57.645612+00:00",
+    "release": null
+  }
+}

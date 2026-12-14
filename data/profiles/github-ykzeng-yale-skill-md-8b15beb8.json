@@ -1,0 +1,59 @@
+{
+  "id": "github-ykzeng-yale-skill-md-8b15beb8",
+  "name": "ykzeng-yale/skill-md",
+  "description": "Conformance validator for SKILL.md (the Agent Skills format), plus converters that turn Chrome DevTools Recorder and Selenium IDE recordings into agent skills.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 185
+  },
+  "links": {
+    "primary": "https://github.com/ykzeng-yale/skill-md",
+    "repo": "https://github.com/ykzeng-yale/skill-md",
+    "docs": "https://github.com/ykzeng-yale/skill-md/blob/4c524050170190224e4c71a2dfd7900754b72c68/README.md",
+    "homepage": "https://skillforge.expert"
+  },
+  "repository": {
+    "databaseId": 1431447718,
+    "defaultBranch": "main",
+    "commit": "4c524050170190224e4c71a2dfd7900754b72c68",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:01.238687+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-10-28T07:24:32Z",
+    "sampledAt": "2026-12-09T22:06:01.238687+00:00",
+    "release": {
+      "tagName": "v1.5.0",
+      "publishedAt": "2026-10-25T04:27:42Z"
+    }
+  }
+}

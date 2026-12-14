@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-noho-dayu-agent-832e8dec",
+  "links": {
+    "docs": "https://github.com/noho/dayu-agent/blob/2115c86d5a9027bb51cbbc8a4d0175080732e4e6/README.md"
+  },
+  "repository": {
+    "databaseId": 1198353179,
+    "defaultBranch": "main",
+    "commit": "2115c86d5a9027bb51cbbc8a4d0175080732e4e6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:25.282728+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L196",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "面向财报分析的Agent系统，有明确使用入口",
+    "evidenceLines": [
+      4,
+      5,
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 507,
+    "pushedAt": "2026-05-05T13:05:28Z",
+    "sampledAt": "2026-12-09T22:05:25.282728+00:00",
+    "release": {
+      "tagName": "v0.1.4",
+      "publishedAt": "2026-05-03T09:14:00Z"
+    }
+  }
+}

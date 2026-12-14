@@ -1,0 +1,61 @@
+{
+  "id": "github-eth-medical-ai-lab-agent-gui-e333ae7c",
+  "name": "eth-medical-ai-lab/agent-gui",
+  "description": "EMNLP 2026 AgentGUI: An Interface for Observing and Steering Long-Running AI Agents.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 120
+  },
+  "links": {
+    "primary": "https://github.com/eth-medical-ai-lab/agent-gui",
+    "repo": "https://github.com/eth-medical-ai-lab/agent-gui",
+    "docs": "https://github.com/eth-medical-ai-lab/agent-gui/blob/d9518322e2df8e089526e86cef0bb945290d7613/README.md",
+    "homepage": "https://agent-gui-project.github.io/"
+  },
+  "repository": {
+    "databaseId": 1264805127,
+    "defaultBranch": "main",
+    "commit": "d9518322e2df8e089526e86cef0bb945290d7613",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:30.640793+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 37,
+    "pushedAt": "2026-10-25T13:33:43Z",
+    "sampledAt": "2026-12-09T22:46:30.640793+00:00",
+    "release": null
+  }
+}

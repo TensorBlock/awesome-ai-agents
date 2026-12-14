@@ -1,0 +1,59 @@
+{
+  "id": "github-dot-agent-nextpy-dfaf1cd2",
+  "name": "dot-agent/nextpy",
+  "description": "🤖Self-Modifying Framework from the Future 🔮 AMS.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 73
+  },
+  "links": {
+    "primary": "https://github.com/dot-agent/nextpy",
+    "repo": "https://github.com/dot-agent/nextpy",
+    "docs": "https://github.com/dot-agent/nextpy/blob/e8cc331f724da378d4325e3c9035ff867bf9a522/README.md",
+    "homepage": "https://dotagent.ai"
+  },
+  "repository": {
+    "databaseId": 675660259,
+    "defaultBranch": "main",
+    "commit": "e8cc331f724da378d4325e3c9035ff867bf9a522",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.047087+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1258",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2346,
+    "pushedAt": "2024-05-01T09:46:55Z",
+    "sampledAt": "2026-12-09T22:04:52.047087+00:00",
+    "release": {
+      "tagName": "0.3.2",
+      "publishedAt": "2024-01-15T19:54:33Z"
+    }
+  }
+}

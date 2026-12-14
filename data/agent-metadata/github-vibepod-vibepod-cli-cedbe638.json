@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-vibepod-vibepod-cli-cedbe638",
+  "links": {
+    "docs": "https://github.com/VibePod/vibepod-cli/blob/1abfb269ab2a48ff3fa96ad20313fc2e3ce25e5c/README.md",
+    "homepage": "https://vibepod.dev"
+  },
+  "repository": {
+    "databaseId": 1154878315,
+    "defaultBranch": "main",
+    "commit": "1abfb269ab2a48ff3fa96ad20313fc2e3ce25e5c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:49.289658+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      17,
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 203,
+    "pushedAt": "2026-12-08T19:46:49Z",
+    "sampledAt": "2026-12-09T22:48:49.289658+00:00",
+    "release": {
+      "tagName": "0.25.0",
+      "publishedAt": "2026-11-13T15:06:06Z"
+    }
+  }
+}

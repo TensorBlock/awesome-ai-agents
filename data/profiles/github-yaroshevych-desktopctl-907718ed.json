@@ -1,0 +1,66 @@
+{
+  "id": "github-yaroshevych-desktopctl-907718ed",
+  "name": "yaroshevych/desktopctl",
+  "description": "OSX launcher and GPU-accelerated CLI tool for AI agents. Open-source computer use tool.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 184
+  },
+  "links": {
+    "primary": "https://github.com/yaroshevych/desktopctl",
+    "repo": "https://github.com/yaroshevych/desktopctl",
+    "docs": "https://github.com/yaroshevych/desktopctl/blob/5eb011c2a020f6b6452d1782f9832952232578ff/README.md",
+    "homepage": "http://desktopctl.com"
+  },
+  "repository": {
+    "databaseId": 1192164412,
+    "defaultBranch": "main",
+    "commit": "5eb011c2a020f6b6452d1782f9832952232578ff",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:59.463778+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      16,
+      27
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 71,
+    "pushedAt": "2026-11-20T22:35:05Z",
+    "sampledAt": "2026-12-09T22:48:59.463778+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-09-08T20:46:12Z"
+    }
+  }
+}

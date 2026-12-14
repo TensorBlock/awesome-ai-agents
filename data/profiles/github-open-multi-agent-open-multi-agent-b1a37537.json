@@ -1,0 +1,65 @@
+{
+  "id": "github-open-multi-agent-open-multi-agent-b1a37537",
+  "name": "open-multi-agent/open-multi-agent",
+  "description": "Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 63
+  },
+  "links": {
+    "primary": "https://github.com/open-multi-agent/open-multi-agent",
+    "repo": "https://github.com/open-multi-agent/open-multi-agent",
+    "docs": "https://github.com/open-multi-agent/open-multi-agent/blob/4d2e0f56e77dffc8c138addb751a686ee1ab3613/README.md",
+    "homepage": "https://open-multi-agent.com/go/repo"
+  },
+  "repository": {
+    "databaseId": 1197656406,
+    "defaultBranch": "main",
+    "commit": "4d2e0f56e77dffc8c138addb751a686ee1ab3613",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:27.614191+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L68",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7100,
+    "pushedAt": "2026-12-08T14:54:05Z",
+    "sampledAt": "2026-12-09T22:05:27.614191+00:00",
+    "release": {
+      "tagName": "v1.27.0",
+      "publishedAt": "2026-12-04T09:03:53Z"
+    }
+  }
+}

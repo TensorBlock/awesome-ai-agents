@@ -1,0 +1,2349 @@
+{
+  "checkedAt": "2026-12-09T22:32:24.201573+00:00",
+  "method": "Ten purposive queries, top 25 by stars each; not random or an estimate of overall GitHub recall. Search relevance needs primary-document review. No collection changes made.",
+  "queries": [
+    {
+      "label": "broad-ai-agent",
+      "query": "\"AI agent\" in:name,description stars:>=100 fork:false archived:false",
+      "githubTotalMatches": 3442,
+      "incompleteResults": false,
+      "items": [
+        {
+          "repositoryId": 1266797999,
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "stars": 207850,
+          "status": "held",
+          "directoryReason": "host-not-established"
+        },
+        {
+          "repositoryId": 793375104,
+          "repo": "Shubhamsaboo/awesome-llm-apps",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+          "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+          "stars": 147456,
+          "status": "included",
+          "directoryReason": "templates--starter-agents"
+        },
+        {
+          "repositoryId": 1035029907,
+          "repo": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+          "stars": 126435,
+          "status": "included",
+          "directoryReason": "coding--software-development"
+        },
+        {
+          "repositoryId": 881458615,
+          "repo": "browser-use/browser-use",
+          "url": "https://github.com/browser-use/browser-use",
+          "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+          "stars": 123135,
+          "status": "included",
+          "directoryReason": "browser--web-agents"
+        },
+        {
+          "repositoryId": 1165277268,
+          "repo": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+          "stars": 119054,
+          "status": "included",
+          "directoryReason": "tools--integrations"
+        },
+        {
+          "repositoryId": 1223170290,
+          "repo": "nexu-io/open-design",
+          "url": "https://github.com/nexu-io/open-design",
+          "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+          "stars": 111707,
+          "status": "included",
+          "directoryReason": "content--media"
+        },
+        {
+          "repositoryId": 968197216,
+          "repo": "google-gemini/gemini-cli",
+          "url": "https://github.com/google-gemini/gemini-cli",
+          "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+          "stars": 109838,
+          "status": "included",
+          "directoryReason": "coding--software-development"
+        },
+        {
+          "repositoryId": 1174820787,
+          "repo": "karpathy/autoresearch",
+          "url": "https://github.com/karpathy/autoresearch",
+          "description": "AI agents running research on single-GPU nanochat training automatically",
+          "stars": 101789,
+          "status": "included",
+          "directoryReason": "science--ml-research"
+        },
+        {
+          "repositoryId": 798201435,
+          "repo": "unclecode/crawl4ai",
+          "url": "https://github.com/unclecode/crawl4ai",
+          "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+          "stars": 88695,
+          "status": "included",
+          "directoryReason": "tools--integrations"
+        },
+        {
+          "repositoryId": 1140843380,
+          "repo": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "stars": 82803,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 895508656,
+          "repo": "microsoft/ai-agents-for-beginners",
+          "url": "https://github.com/microsoft/ai-agents-for-beginners",
+          "description": "18 Lessons to Get Started Building AI Agents",
+          "stars": 82655,
+          "status": "excluded",
+          "directoryReason": "resource-list-or-course"
+        },
+        {
+          "repositoryId": 579082810,
+          "repo": "dair-ai/Prompt-Engineering-Guide",
+          "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+          "description": "🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+          "stars": 80660,
+          "status": "excluded",
+          "directoryReason": "resource-list-or-course"
+        },
+        {
+          "repositoryId": 323048702,
+          "repo": "openbq-org/OpenBB",
+          "url": "https://github.com/openbq-org/OpenBB",
+          "description": "Open Data Platform for analysts, quants and AI agents.",
+          "stars": 76206,
+          "status": "excluded",
+          "directoryReason": "non-agent-tool"
+        },
+        {
+          "repositoryId": 107111421,
+          "repo": "thedaviddias/Front-End-Checklist",
+          "url": "https://github.com/thedaviddias/Front-End-Checklist",
+          "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
+          "stars": 74965,
+          "status": "excluded",
+          "directoryReason": "resource-list-or-course"
+        },
+        {
+          "repositoryId": 656099147,
+          "repo": "mem0ai/mem0",
+          "url": "https://github.com/mem0ai/mem0",
+          "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+          "stars": 70275,
+          "status": "included",
+          "directoryReason": "memory--context"
+        },
+        {
+          "repositoryId": 955620917,
+          "repo": "upstash/context7",
+          "url": "https://github.com/upstash/context7",
+          "description": "Context7 Platform -- Up-to-date docs for AI agents",
+          "stars": 66176,
+          "status": "included",
+          "directoryReason": "tools--integrations"
+        },
+        {
+          "repositoryId": 1135212071,
+          "repo": "coreyhaines31/marketingskills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+          "stars": 65415,
+          "status": "included",
+          "directoryReason": "skills--plugins"
+        },
+        {
+          "repositoryId": 710601088,
+          "repo": "crewAIInc/crewAI",
+          "url": "https://github.com/crewAIInc/crewAI",
+          "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+          "stars": 61657,
+          "status": "included",
+          "directoryReason": "multi-agent-orchestration"
+        },
+        {
+          "repositoryId": 1053118194,
+          "repo": "bojieli/ai-agent-book",
+          "url": "https://github.com/bojieli/ai-agent-book",
+          "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
+          "stars": 61172,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1079456184,
+          "repo": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+          "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+          "stars": 60093,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 846698999,
+          "repo": "aaif-goose/goose",
+          "url": "https://github.com/aaif-goose/goose",
+          "description": "an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM",
+          "stars": 57487,
+          "status": "included",
+          "directoryReason": "coding--software-development"
+        },
+        {
+          "repositoryId": 1132001614,
+          "repo": "vercel-labs/agent-browser",
+          "url": "https://github.com/vercel-labs/agent-browser",
+          "description": "Browser automation CLI for AI agents",
+          "stars": 55973,
+          "status": "included",
+          "directoryReason": "tools--integrations"
+        },
+        {
+          "repositoryId": 838695230,
+          "repo": "DavidHDev/react-bits",
+          "url": "https://github.com/DavidHDev/react-bits",
+          "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+          "stars": 53884,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1134426800,
+          "repo": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "stars": 51239,
+          "status": "included",
+          "directoryReason": "skills--plugins"
+        },
+        {
+          "repositoryId": 1166102148,
+          "repo": "DeusData/codebase-memory-mcp",
+          "url": "https://github.com/DeusData/codebase-memory-mcp",
+          "description": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",
+          "stars": 49862,
+          "status": "not-discovered",
+          "directoryReason": null
+        }
+      ]
+    },
+    {
+      "label": "ai-agents-topic",
+      "query": "topic:ai-agents stars:>=50 fork:false archived:false",
+      "githubTotalMatches": 5780,
+      "incompleteResults": false,
+      "items": [
+        {
+          "repositoryId": 1136590548,
+          "repo": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "stars": 320198,
+          "status": "included",
+          "directoryReason": "skills--plugins"
+        },
+        {
+          "repositoryId": 1333065091,
+          "repo": "deepseek-ai/deepseek-harness",
+          "url": "https://github.com/deepseek-ai/deepseek-harness",
+          "description": "DeepSeek Harness: Everything is a Plugin.",
+          "stars": 292714,
+          "status": "included",
+          "directoryReason": "coding--software-development"
+        },
+        {
+          "repositoryId": 1024554267,
+          "repo": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "description": "The agent that grows with you",
+          "stars": 269656,
+          "status": "included",
+          "directoryReason": "personal-assistants"
+        },
+        {
+          "repositoryId": 787076358,
+          "repo": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "stars": 218669,
+          "status": "included",
+          "directoryReason": "tools--integrations"
+        },
+        {
+          "repositoryId": 1266797999,
+          "repo": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "stars": 207850,
+          "status": "held",
+          "directoryReason": "host-not-established"
+        },
+        {
+          "repositoryId": 614765452,
+          "repo": "Significant-Gravitas/AutoGPT",
+          "url": "https://github.com/Significant-Gravitas/AutoGPT",
+          "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+          "stars": 188389,
+          "status": "included",
+          "directoryReason": "general-purpose-agents"
+        },
+        {
+          "repositoryId": 1183888342,
+          "repo": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+          "stars": 169264,
+          "status": "included",
+          "directoryReason": "platforms--builders"
+        },
+        {
+          "repositoryId": 1200597263,
+          "repo": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+          "stars": 159079,
+          "status": "included",
+          "directoryReason": "skills--plugins"
+        },
+        {
+          "repositoryId": 552661142,
+          "repo": "langchain-ai/langchain",
+          "url": "https://github.com/langchain-ai/langchain",
+          "description": "The agent engineering platform.",
+          "stars": 150587,
+          "status": "included",
+          "directoryReason": "frameworks--sdks"
+        },
+        {
+          "repositoryId": 1179264259,
+          "repo": "garrytan/gstack",
+          "url": "https://github.com/garrytan/gstack",
+          "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+          "stars": 143058,
+          "status": "included",
+          "directoryReason": "skills--plugins"
+        },
+        {
+          "repositoryId": 1162099055,
+          "repo": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+          "stars": 127589,
+          "status": "included",
+          "directoryReason": "skills--plugins"
+        },
+        {
+          "repositoryId": 881458615,
+          "repo": "browser-use/browser-use",
+          "url": "https://github.com/browser-use/browser-use",
+          "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+          "stars": 123135,
+          "status": "included",
+          "directoryReason": "browser--web-agents"
+        },
+        {
+          "repositoryId": 1048065319,
+          "repo": "thedotmack/claude-mem",
+          "url": "https://github.com/thedotmack/claude-mem",
+          "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+          "stars": 122362,
+          "status": "included",
+          "directoryReason": "memory--context"
+        },
+        {
+          "repositoryId": 1170821064,
+          "repo": "paperclipai/paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "stars": 120722,
+          "status": "included",
+          "directoryReason": "platforms--builders"
+        },
+        {
+          "repositoryId": 968197216,
+          "repo": "google-gemini/gemini-cli",
+          "url": "https://github.com/google-gemini/gemini-cli",
+          "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+          "stars": 109838,
+          "status": "included",
+          "directoryReason": "coding--software-development"
+        },
+        {
+          "repositoryId": 1211139949,
+          "repo": "tt-a1i/archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+          "stars": 106854,
+          "status": "included",
+          "directoryReason": "skills--plugins"
+        },
+        {
+          "repositoryId": 1177402105,
+          "repo": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "stars": 97949,
+          "status": "included",
+          "directoryReason": "content--media"
+        },
+        {
+          "repositoryId": 1385896447,
+          "repo": "Ebony-Vinyl/dsh-our-free-model",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+          "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+          "stars": 96448,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 730534580,
+          "repo": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+          "stars": 95371,
+          "status": "held",
+          "directoryReason": "non-agent-tool"
+        },
+        {
+          "repositoryId": 1157102282,
+          "repo": "cheaper-inference/OmniRoute",
+          "url": "https://github.com/cheaper-inference/OmniRoute",
+          "description": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+          "stars": 93225,
+          "status": "excluded",
+          "directoryReason": "non-agent-tool"
+        },
+        {
+          "repositoryId": 798201435,
+          "repo": "unclecode/crawl4ai",
+          "url": "https://github.com/unclecode/crawl4ai",
+          "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
+          "stars": 88695,
+          "status": "included",
+          "directoryReason": "tools--integrations"
+        },
+        {
+          "repositoryId": 979115477,
+          "repo": "bytedance/deer-flow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+          "stars": 86311,
+          "status": "included",
+          "directoryReason": "general-purpose-agents"
+        },
+        {
+          "repositoryId": 995029641,
+          "repo": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+          "stars": 83778,
+          "status": "included",
+          "directoryReason": "multi-agent-orchestration"
+        },
+        {
+          "repositoryId": 1185590488,
+          "repo": "rohitg00/ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "stars": 82820,
+          "status": "excluded",
+          "directoryReason": "resource-list-or-course"
+        },
+        {
+          "repositoryId": 895508656,
+          "repo": "microsoft/ai-agents-for-beginners",
+          "url": "https://github.com/microsoft/ai-agents-for-beginners",
+          "description": "18 Lessons to Get Started Building AI Agents",
+          "stars": 82655,
+          "status": "excluded",
+          "directoryReason": "resource-list-or-course"
+        }
+      ]
+    },
+    {
+      "label": "robotics",
+      "query": "agent robotics in:name,description stars:>=5 fork:false archived:false",
+      "githubTotalMatches": 543,
+      "incompleteResults": false,
+      "items": [
+        {
+          "repositoryId": 1167034425,
+          "repo": "NVIDIA/skills",
+          "url": "https://github.com/NVIDIA/skills",
+          "description": "Agent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
+          "stars": 4411,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 778427389,
+          "repo": "ai-robots-txt/ai.robots.txt",
+          "url": "https://github.com/ai-robots-txt/ai.robots.txt",
+          "description": "A list of AI agents and robots to block.",
+          "stars": 4300,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 33331247,
+          "repo": "cirosantilli/china-dictatorship",
+          "url": "https://github.com/cirosantilli/china-dictatorship",
+          "description": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家贵低端人口西藏骚乱。Friends who live in China and have real name on account, please don't star this repo, or else the police might pay you a visit.  Home to the mega-FAQ, news compilation, restaurant and music recommendations.Heil Xi 卐. 大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左",
+          "stars": 3401,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 64765
+        },
+        {
+          "repositoryId": 1206210502,
+          "repo": "llm-as-a-verifier/llm-as-a-verifier",
+          "url": "https://github.com/llm-as-a-verifier/llm-as-a-verifier",
+          "description": "LLM-as-a-Verifier is a general-purpose framework that provides fine-grained feedback for any agent without requiring additional training. It achieves SOTA performance across coding, robotics, and medical agentic benchmarks.",
+          "stars": 3375,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1062167576,
+          "repo": "NVlabs/LongLive",
+          "url": "https://github.com/NVlabs/LongLive",
+          "description": "Agentic, Robotic, Transferable, Infra-native, Interactive Long Video Gen",
+          "stars": 2973,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 297003752,
+          "repo": "gege-circle/.github",
+          "url": "https://github.com/gege-circle/.github",
+          "description": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, mainly discusses anime, games, technology, lifing and other topics. You are welcome to share interest things here.  　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　缺氧修改器 捏脸 反光板 MySQL数据库 玉米杂草数据集 销售系统开发 疫情期间网民情绪识",
+          "stars": 2149,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 63267
+        },
+        {
+          "repositoryId": 668159220,
+          "repo": "zchoi/Awesome-Embodied-Robotics-and-Agent",
+          "url": "https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent",
+          "description": "This is a curated list of \"Embodied AI or robot with Large Language Models\" research. Watch this repository for the latest updates! 🔥",
+          "stars": 1932,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 838528318,
+          "repo": "nasa-jpl/rosa",
+          "url": "https://github.com/nasa-jpl/rosa",
+          "description": "ROSA 🤖 is an AI Agent designed to interact with ROS1- and ROS2-based robotics systems using natural language queries. ROSA helps robot developers inspect, diagnose, understand, and operate robots.",
+          "stars": 1708,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1322671404,
+          "repo": "autonomous-ai/openharness",
+          "url": "https://github.com/autonomous-ai/openharness",
+          "description": "The ultimate harness for coding agents and beyond. All your agents. All your machines. One command center. Start with code, then follow your curiosity and build across disciplines: CAD, circuits, robots, games and music.",
+          "stars": 1582,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 184384043,
+          "repo": "atb033/multi_agent_path_planning",
+          "url": "https://github.com/atb033/multi_agent_path_planning",
+          "description": "Python implementation of a bunch of multi-robot path-planning algorithms.",
+          "stars": 1471,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 17526798,
+          "repo": "monperrus/crawler-user-agents",
+          "url": "https://github.com/monperrus/crawler-user-agents",
+          "description": "Syntactic patterns of HTTP user-agents used by bots / robots / crawlers / scrapers / spiders. pull-request welcome :star:",
+          "stars": 1417,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1100945668,
+          "repo": "Dicklesworthstone/coding_agent_session_search",
+          "url": "https://github.com/Dicklesworthstone/coding_agent_session_search",
+          "description": "Unified TUI and CLI to index and search your local coding agent session history across 30+ providers (Codex, Claude Code, Gemini, Cursor, Aider, Copilot, and more) into one searchable timeline. Hybrid search plus robot/JSON output for agents.",
+          "stars": 1335,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 712599607,
+          "repo": "Genesis-Embodied-AI/RoboGen",
+          "url": "https://github.com/Genesis-Embodied-AI/RoboGen",
+          "description": "A generative and self-guided robotic agent that endlessly propose and master new skills.",
+          "stars": 1235,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1294032882,
+          "repo": "NVlabs/ASPIRE",
+          "url": "https://github.com/NVlabs/ASPIRE",
+          "description": "ASPIRE: Agentic /Skills Discovery for Robotics",
+          "stars": 1127,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 128145722,
+          "repo": "andyzeng/visual-pushing-grasping",
+          "url": "https://github.com/andyzeng/visual-pushing-grasping",
+          "description": "Train robotic agents to learn to plan pushing and grasping actions for manipulation with deep reinforcement learning.",
+          "stars": 1116,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1151396604,
+          "repo": "DravenALG/awesome-rua-vla-wam",
+          "url": "https://github.com/DravenALG/awesome-rua-vla-wam",
+          "description": "A curated list of research on Robot-Use Agents (RUAs), Vision-Language-Action Models (VLAs), World Action Models (WAMs), and related approaches.",
+          "stars": 1085,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 109744876,
+          "repo": "whoenig/libMultiRobotPlanning",
+          "url": "https://github.com/whoenig/libMultiRobotPlanning",
+          "description": "Library with search algorithms for task and path planning for multi robot/agent systems",
+          "stars": 1051,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1191141372,
+          "repo": "capgym/cap-x",
+          "url": "https://github.com/capgym/cap-x",
+          "description": "[ICML 2026] A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation",
+          "stars": 971,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1415164610,
+          "repo": "robosimstudio/robosimstudio",
+          "url": "https://github.com/robosimstudio/robosimstudio",
+          "description": "An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks",
+          "stars": 761,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 268833409,
+          "repo": "PaulDanielML/MuJoCo_RL_UR5",
+          "url": "https://github.com/PaulDanielML/MuJoCo_RL_UR5",
+          "description": "A MuJoCo/Gym environment for robot control using Reinforcement Learning. The task of agents in this environment is pixel-wise prediction of grasp success chances.",
+          "stars": 693,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1359995118,
+          "repo": "showlab/Show-Harness",
+          "url": "https://github.com/showlab/Show-Harness",
+          "description": "Just a VLM Agent Can Play Robots",
+          "stars": 663,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1443296161,
+          "repo": "Open-RUA/uni-robot-agent",
+          "url": "https://github.com/Open-RUA/uni-robot-agent",
+          "description": "A Unified Robot-Use Agent Harness Across Environments",
+          "stars": 650,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 491560977,
+          "repo": "proroklab/VectorizedMultiAgentSimulator",
+          "url": "https://github.com/proroklab/VectorizedMultiAgentSimulator",
+          "description": "VMAS is a vectorized differentiable simulator designed for efficient Multi-Agent Reinforcement Learning benchmarking. It is comprised of a vectorized 2D physics engine written in PyTorch and a set of challenging multi-robot scenarios. Additional scenarios can be implemented through a simple and modular interface.",
+          "stars": 639,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 810385004,
+          "repo": "RobotecAI/rai",
+          "url": "https://github.com/RobotecAI/rai",
+          "description": "RAI is a vendor agnostic agentic framework for Physical AI robotics, utilizing ROS 2 tools to perform complex actions, defined scenarios, free interface execution, log summaries, voice interaction and more.",
+          "stars": 635,
+          "status": "included",
+          "directoryReason": "frameworks--sdks"
+        },
+        {
+          "repositoryId": 1408250760,
+          "repo": "BinceQu/RoboHarness",
+          "url": "https://github.com/BinceQu/RoboHarness",
+          "description": "A robotic harness that gives LLM agents a visual-geometric control panel so that they can directly understand and invoke embodied tasks.",
+          "stars": 563,
+          "status": "not-discovered",
+          "directoryReason": null
+        }
+      ]
+    },
+    {
+      "label": "education",
+      "query": "agent education in:name,description stars:>=5 fork:false archived:false",
+      "githubTotalMatches": 87,
+      "incompleteResults": false,
+      "items": [
+        {
+          "repositoryId": 906251482,
+          "repo": "ashishpatel26/500-AI-Agents-Projects",
+          "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+          "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
+          "stars": 41237,
+          "status": "excluded",
+          "directoryReason": "resource-list-or-course"
+        },
+        {
+          "repositoryId": 1170158614,
+          "repo": "GarethManning/education-agent-skills",
+          "url": "https://github.com/GarethManning/education-agent-skills",
+          "description": "Evidence-based teaching & curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigravity, OpenAI Codex & Hermes.",
+          "stars": 1120,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 218151890,
+          "repo": "jettbrains/-L-",
+          "url": "https://github.com/jettbrains/-L-",
+          "description": "W3C Strategic Highlights  September 2019  This report was prepared for the September 2019 W3C Advisory Committee Meeting (W3C Member link). See the accompanying W3C Fact Sheet — September 2019. For the previous edition, see the April 2019 W3C Strategic Highlights. For future editions of this report, please consult the latest version.  A Chinese translation is available.  ☰ Contents  Introduction F",
+          "stars": 178,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 37339
+        },
+        {
+          "repositoryId": 1202737353,
+          "repo": "bcefghj/multi-agent-education",
+          "url": "https://github.com/bcefghj/multi-agent-education",
+          "description": "多Agent智能教育与个性化学习系统 | 5-Agent Mesh+事件驱动 | Java/Go/Python三语言实现 | 面试项目 | 八股文+STAR+简历",
+          "stars": 172,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 941903942,
+          "repo": "aieducations/edumcp",
+          "url": "https://github.com/aieducations/edumcp",
+          "description": "EDUMCP is a protocol that integrates the Model Context Protocol (MCP) with applications in the education field, dedicated to achieving seamless interconnection and interoperability among different AI models, educational applications, smart hardware, and teaching AGENTs.",
+          "stars": 156,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1149185412,
+          "repo": "opena2a-org/damn-vulnerable-ai-agent",
+          "url": "https://github.com/opena2a-org/damn-vulnerable-ai-agent",
+          "description": "Damn Vulnerable AI Agent is a deliberately vulnerable AI agent platform for security testing and education. ",
+          "stars": 154,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1236403282,
+          "repo": "Oriole-FDU/Wisepen",
+          "url": "https://github.com/Oriole-FDU/Wisepen",
+          "description": "面向高校教学、学习与科研的开源知识与 AI Agent 协作平台 | Open-source platform for education and research",
+          "stars": 131,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 831263294,
+          "repo": "bigdata-ustc/Agent4Edu",
+          "url": "https://github.com/bigdata-ustc/Agent4Edu",
+          "description": "Agent4Edu: Generating Learner Response Data by LLM-based Agents for Intelligent Education Systems (AAAI 2025, Oral Presentation)",
+          "stars": 104,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1077661391,
+          "repo": "A-R007/Multi-Agent-Study-Assistant",
+          "url": "https://github.com/A-R007/Multi-Agent-Study-Assistant",
+          "description": "AI-powered learning platform with 6 specialized agents for personalized education. Features adaptive roadmaps, quizzes, tutoring, RAG document Q&A, and learning style adaptation. Built with Phidata, Streamlit, and LangChain.",
+          "stars": 72,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1011887415,
+          "repo": "rocketseat-education/nlw-agents-aulas-server",
+          "url": "https://github.com/rocketseat-education/nlw-agents-aulas-server",
+          "description": "Projeto desenvolvido durante o NLW Agents da Rocketseat",
+          "stars": 66,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1302741039,
+          "repo": "MengC-OvO/easy-teaching",
+          "url": "https://github.com/MengC-OvO/easy-teaching",
+          "description": "Safety-aware teacher agent for Australian early childhood education.",
+          "stars": 58,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1153298515,
+          "repo": "SunFish98/VideoDigestAgent",
+          "url": "https://github.com/SunFish98/VideoDigestAgent",
+          "description": "Automatically monitors YouTube channels for new videos, extracts transcripts, auto-detects the content type (stocks, crypto, podcast, tech review, education, news, etc.), generates tailored summaries using your choice of LLM (Gemini, OpenAI, or Claude), and emails them to you.",
+          "stars": 52,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1165955731,
+          "repo": "harvard-lil/lawskills-hub",
+          "url": "https://github.com/harvard-lil/lawskills-hub",
+          "description": "A collection of AI agent skills for legal education",
+          "stars": 51,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 214600372,
+          "repo": "Myhadi/FB-hack",
+          "url": "https://github.com/Myhadi/FB-hack",
+          "description": "#decompiled by PDM31 import os, sys print '\\x1b[1;32mSudah punya ID dan Password nya?' print '\\x1b[1;32mSilahkan Login ' import os, sys  def wa():     os.system('xdg-open https://api.whatsapp.com/send?phone=6281291977644&text=Assalamualaikum')   def restart():     ngulang = sys.executable     os.execl(ngulang, ngulang, *sys.argv)   user = raw_input('ID: ') import getpass sandi = raw_input('Passwor",
+          "stars": 51,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 90900
+        },
+        {
+          "repositoryId": 1011886988,
+          "repo": "rocketseat-education/nlw-agents-aulas-web",
+          "url": "https://github.com/rocketseat-education/nlw-agents-aulas-web",
+          "description": "Projeto desenvolvido durante o NLW Agents da Rocketseat",
+          "stars": 50,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 655895483,
+          "repo": "mateuszbaransanok/BubbleCV",
+          "url": "https://github.com/mateuszbaransanok/BubbleCV",
+          "description": "This is a professional CV template inspired by the legendary secret agent James Bond. BubbleCV is designed to effectively showcase your skills, work experience, education, and contact information in a sleek and impactful manner.",
+          "stars": 50,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1211288094,
+          "repo": "pradeepsiddappa/indian-trading-agent",
+          "url": "https://github.com/pradeepsiddappa/indian-trading-agent",
+          "description": "Indian market (NSE/BSE) adaptation of TauricResearch/TradingAgents: multi-agent analysis, a market scanner, and a web terminal over the original CLI. Research and education only, not financial advice.",
+          "stars": 43,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1202156546,
+          "repo": "bcefghj/math-education-agent",
+          "url": "https://github.com/bcefghj/math-education-agent",
+          "description": "📐 K12数学教育智能Agent - 智能解题/拍照解题/一题多解/错题本/知识图谱/智能出题/口诀助记/真题练习",
+          "stars": 42,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1007874222,
+          "repo": "rocketseat-education/nlw-agents-iniciante",
+          "url": "https://github.com/rocketseat-education/nlw-agents-iniciante",
+          "description": "Aplicação desenvolvida durante o NLW Agents da Rocketseat. 💜",
+          "stars": 38,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 540121019,
+          "repo": "hashicorp-education/learn-consul-get-started-vms",
+          "url": "https://github.com/hashicorp-education/learn-consul-get-started-vms",
+          "description": "Scripts to generate Consul agent configuration for VMs",
+          "stars": 35,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 852983045,
+          "repo": "aws-samples/AI-Agents-for-Education",
+          "url": "https://github.com/aws-samples/AI-Agents-for-Education",
+          "description": null,
+          "stars": 34,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1169266727,
+          "repo": "idoforgod/Vibe-learning-AgenticWorkflow",
+          "url": "https://github.com/idoforgod/Vibe-learning-AgenticWorkflow",
+          "description": "Socratic AI Tutor Builder — 21-step agentic workflow for personalized education system",
+          "stars": 28,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 231937822,
+          "repo": "Yogapriya2512/A-Simple-Chatbot-",
+          "url": "https://github.com/Yogapriya2512/A-Simple-Chatbot-",
+          "description": "A chatbot (also known as a talkbot, chatterbot, Bot, IM bot, interactive agent, or Artificial Conversational Entity)The classic historic early chatbots are ELIZA (1966) and PARRY (1972).More recent notable programs include A.L.I.C.E., Jabberwacky and D.U.D.E (Agence Nationale de la Recherche and CNRS 2006). While ELIZA and PARRY were used exclusively to simulate typed conversation, many chatbots n",
+          "stars": 28,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 3697
+        },
+        {
+          "repositoryId": 1432896639,
+          "repo": "gyorgysh/openradview",
+          "url": "https://github.com/gyorgysh/openradview",
+          "description": "Free, open-source desktop viewer for exploring your own DICOM and NIfTI images. Local viewing with GPU rendering, linked MPR and optional MCP agent access. For personal education and research; not for diagnosis or care decisions.",
+          "stars": 26,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 953475305,
+          "repo": "chaoshu1201/reasoning-and-agents-education",
+          "url": "https://github.com/chaoshu1201/reasoning-and-agents-education",
+          "description": "Public teaching materials for Reasoning and Agents",
+          "stars": 25,
+          "status": "not-discovered",
+          "directoryReason": null
+        }
+      ]
+    },
+    {
+      "label": "legal",
+      "query": "agent legal in:name,description stars:>=5 fork:false archived:false",
+      "githubTotalMatches": 190,
+      "incompleteResults": false,
+      "items": [
+        {
+          "repositoryId": 1192370538,
+          "repo": "zubair-trabzada/ai-legal-claude",
+          "url": "https://github.com/zubair-trabzada/ai-legal-claude",
+          "description": "AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compliance auditing, negotiation strategy, and PDF reports — 14 skills, 5 parallel agents. If you want to learn how to sell this to real businesses, check out the Skool community",
+          "stars": 1908,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1196468510,
+          "repo": "harveyai/harvey-labs",
+          "url": "https://github.com/harveyai/harvey-labs",
+          "description": "A benchmark built to evaluate and improve agent capabilities for supporting legal work.",
+          "stars": 1744,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 556553471,
+          "repo": "Open-Source-Legal/OpenContracts",
+          "url": "https://github.com/Open-Source-Legal/OpenContracts",
+          "description": "The open document intelligence platform for builders and hackers - DMS for the agentic world",
+          "stars": 1578,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1118981983,
+          "repo": "lawve-ai/awesome-legal-skills",
+          "url": "https://github.com/lawve-ai/awesome-legal-skills",
+          "description": "A curated list of awesome Agent Skills for automating legal work",
+          "stars": 1011,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1310715414,
+          "repo": "DevnorsAI/devnors-data-python",
+          "url": "https://github.com/DevnorsAI/devnors-data-python",
+          "description": "Devnors Data - Python SDK: 接口,数据API,裁判文书,Legal Case,法律法规,法条,Law Article,企业工商,Company Registry,企业年报,Annual Report,税号开票,Tax Invoice,失信核查,Dishonest Judgment Debtor,被执行人,Enforcement Debtor,关键词指数,Keyword Index,微信指数,WeChat Index,热搜榜,Hot Rank,微博热搜,抖音热搜,快递查询,Express Tracking,快递公司编号,统一查询,/v1/data/query,API Key,MCP,AI Agent",
+          "stars": 980,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1310716843,
+          "repo": "DevnorsAI/devnors-data-mcp",
+          "url": "https://github.com/DevnorsAI/devnors-data-mcp",
+          "description": "Devnors Data - MCP Server: MCP,Model Context Protocol,Claude,Cursor,WorkBuddy,接口,数据API,裁判文书,Legal Case,法律法规,法条,Law Article,企业工商,Company Registry,企业年报,Annual Report,税号开票,Tax Invoice,失信核查,被执行人,关键词指数,微信指数,WeChat Index,热搜榜,微博热搜,抖音热搜,快递查询,Express Tracking,统一查询,/v1/data/query,API Key,AI Agent,LLM",
+          "stars": 903,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1178356315,
+          "repo": "worldwidelaw/legal-sources",
+          "url": "https://github.com/worldwidelaw/legal-sources",
+          "description": "Open-source collection scripts for open legal data from 110+ countries maintained by the Legal Data Hunter agent. Request your government's data source or contribute a script.",
+          "stars": 487,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1070296870,
+          "repo": "bybren-llc/safe-agentic-workflow",
+          "url": "https://github.com/bybren-llc/safe-agentic-workflow",
+          "description": "SAW — SAFe Agentic Workflow AI Agent Harness for Multi-Agent Team Workflows Built on SAFe methodology (Scaled Agile Framework), adapted for AI agent teams (Now With AI-DLC!) Works for any team with repeatable processes: Software, Marketing, Research, Legal, Operations.",
+          "stars": 431,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1172012416,
+          "repo": "get-zeked/perplexity-super-skills",
+          "url": "https://github.com/get-zeked/perplexity-super-skills",
+          "description": "Complete collection of 12 Perplexity Computer Super-Skills merging Perplexity + Claude Code capabilities across AI agents, dev, marketing, sales, finance, legal, PM, ops, research, content, security, and token efficiency.",
+          "stars": 410,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1182885915,
+          "repo": "shawnpang/startup-founder-skills",
+          "url": "https://github.com/shawnpang/startup-founder-skills",
+          "description": "AI agent skills for tech startup founders — fundraising, sales, product, recruiting, engineering, legal, ops, and growth. Works with Claude Code, Cursor, Codex, and any Agent Skills-compatible tool.",
+          "stars": 403,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1306036434,
+          "repo": "mvalentsev/awesome-free-ai-coding",
+          "url": "https://github.com/mvalentsev/awesome-free-ai-coding",
+          "description": "📡 Legal free LLM APIs & coding agents — self-updating, probe-verified twice a week. Free tiers, no-card trials, free models.",
+          "stars": 321,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1206910786,
+          "repo": "lawchat-oss/mcp-taiwan-legal-db",
+          "url": "https://github.com/lawchat-oss/mcp-taiwan-legal-db",
+          "description": "台灣司法院判決 + 全國法規資料庫 MCP server · Query Taiwan legal data from any MCP AI agent",
+          "stars": 239,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 500990573,
+          "repo": "danderfer/Comp_Sci_Sem_2",
+          "url": "https://github.com/danderfer/Comp_Sci_Sem_2",
+          "description": "According to all known laws of aviation, there is no way that a bee should be able to fly. Its wings are too small to get its fat little body off the ground. The bee, of course, flies anyway. Because bees don’t care what humans think is impossible.” SEQ. 75 - “INTRO TO BARRY” INT. BENSON HOUSE - DAY ANGLE ON: Sneakers on the ground. Camera PANS UP to reveal BARRY BENSON’S BEDROOM ANGLE ON: Barry’s",
+          "stars": 235,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 113241
+        },
+        {
+          "repositoryId": 1182086512,
+          "repo": "Paparusi/legal-ai-agent",
+          "url": "https://github.com/Paparusi/legal-ai-agent",
+          "description": null,
+          "stars": 214,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1169352221,
+          "repo": "Golden2002/legal-research-skill",
+          "url": "https://github.com/Golden2002/legal-research-skill",
+          "description": "本项目提供一套专业的法律检索 Agent Skill，可用于 Cursor、Claude Code、OpenCode 等 AI 编程工具。无论是非法律专业人士需要了解法律知识，还是法律从业者进行法律检索，都能提供系统性的法律规范查找与整理服务。",
+          "stars": 176,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1202466391,
+          "repo": "zubair-trabzada/ai-agency-claude",
+          "url": "https://github.com/zubair-trabzada/ai-agency-claude",
+          "description": "AI Agency Command Center for Claude Code — orchestrates 5 AI teams (Marketing, Sales, Legal, Reputation, GEO/SEO) into a unified zero-employee agency. 9 skills, 5 parallel agents, composite scoring, and professional PDF reports.",
+          "stars": 169,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 946671426,
+          "repo": "tomasonjo-labs/legal-tech-chat",
+          "url": "https://github.com/tomasonjo-labs/legal-tech-chat",
+          "description": "Extract structured data from CUAD contracts using LangChain, build a knowledge graph, and query insights through a LangGraph agent - transforming legal agreements into actionable intelligence.",
+          "stars": 163,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1246688479,
+          "repo": "ThomasMoreAI/legal-skills-open",
+          "url": "https://github.com/ThomasMoreAI/legal-skills-open",
+          "description": "Open library of legal AI skills (SKILL.md) for MCP-compatible agents — 18,000+ skills, 54 jurisdictions, 410+ plugins, Apache-2.0.",
+          "stars": 157,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1196756529,
+          "repo": "ahacker-1/cre-agent-skills",
+          "url": "https://github.com/ahacker-1/cre-agent-skills",
+          "description": "Commercial real estate AI agent skills for CRE underwriting, due diligence, financing, brokerage, legal and closing workflows - standalone prompts for Claude Code, ChatGPT, Cursor, and other LLMs.",
+          "stars": 156,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1164226057,
+          "repo": "zoharbabin/due-diligence-agents",
+          "url": "https://github.com/zoharbabin/due-diligence-agents",
+          "description": "Legal flags a risk. Finance flags another. We connect and cite. Open-source forensic M&A due diligence: 13 AI agents read your data room across 9 domains (Legal, Finance, Commercial, Tech, Cyber, HR, Tax, Regulatory, ESG), cross-reference findings no single reviewer connects, and trace every one to an exact page & quote.",
+          "stars": 145,
+          "status": "included",
+          "directoryReason": "legal--compliance"
+        },
+        {
+          "repositoryId": 1278160330,
+          "repo": "eigenweltlabs/legalwork",
+          "url": "https://github.com/eigenweltlabs/legalwork",
+          "description": "LegalWork, a local computer-use agent for law firms, by Eigenwelt Labs. Review, redline, and draft documents on your own machine with the model you choose.",
+          "stars": 142,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1183306112,
+          "repo": "ahacker-1/cre-acquisition-orchestrator",
+          "url": "https://github.com/ahacker-1/cre-acquisition-orchestrator",
+          "description": "The first comprehensive open-source AI-native framework for CRE acquisitions, turning diligence, underwriting, financing, legal, and closing into executable agent workflows.",
+          "stars": 132,
+          "status": "included",
+          "directoryReason": "finance--trading"
+        },
+        {
+          "repositoryId": 1226643987,
+          "repo": "EimanTahir027/100-AI-Agents-independent-projects",
+          "url": "https://github.com/EimanTahir027/100-AI-Agents-independent-projects",
+          "description": "You’ll begin by building practical personal productivity agents . From there, you’ll move into writing, research, and analysis agents that generate content, summarize complex information, and extract insights from data. As the course progresses, you’ll build business-focused agents for operations, marketing, HR, legal, finance.",
+          "stars": 131,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1270817407,
+          "repo": "pa1nrui1/legal-skills",
+          "url": "https://github.com/pa1nrui1/legal-skills",
+          "description": "Chinese legal workflow skills for AI agents",
+          "stars": 123,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 131232767,
+          "repo": "CNTRUN/Termux-command",
+          "url": "https://github.com/CNTRUN/Termux-command",
+          "description": "char const* const commands[] = { \"aapt\", \" aapt\", \" zipalign\", \"abduco\", \" abduco\", \"abook\", \" abook\", \"alpine\", \" alpine\", \" pico\", \" pilot\", \" rpdump\", \" rpload\", \"angband\", \" angband\", \"apache2\", \" ab\", \" apachectl\", \" apxs\", \" checkgid\", \" dbmmanage\", \" envvars-std\", \" fcgistarter\", \" htcacheclean\", \" htdbm\", \" htdigest\", \" htpasswd\", \" httpd\", \" httxt2dbm\", \" logresolve\", \" rotatelogs\", \" sue",
+          "stars": 121,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 37263
+        }
+      ]
+    },
+    {
+      "label": "customer-support",
+      "query": "agent customer support in:name,description stars:>=5 fork:false archived:false",
+      "githubTotalMatches": 129,
+      "incompleteResults": false,
+      "items": [
+        {
+          "repositoryId": 985303505,
+          "repo": "cossistantcom/cossistant",
+          "url": "https://github.com/cossistantcom/cossistant",
+          "description": "Open-source, customer support platform with fully customizable AI support agents for developers / startups shipping SaaS.",
+          "stars": 747,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1098866858,
+          "repo": "tgoai/tgo",
+          "url": "https://github.com/tgoai/tgo",
+          "description": "Open-source AI Agent Customer Service Platform. Build AI agent teams with LLM orchestration, RAG knowledge base, multi-channel support, and human collaboration.",
+          "stars": 684,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1051751539,
+          "repo": "liangdabiao/langgraph_multi-agent-rag-customer-support",
+          "url": "https://github.com/liangdabiao/langgraph_multi-agent-rag-customer-support",
+          "description": "本项目实现了一个基于多智能体（Multi-Agent）和检索增强生成（Retrieval-Augmented Generation, RAG）技术的客户支持系统。它利用 Python、LangChain 和 LangGraph 构建了一个能够处理各种旅行相关查询的对话式 AI，包括航班预订、租车、酒店预订和行程推荐。还有对接了woocommerce商城进行商品查询，文章查询，表单提交，订单查询等商城功能。",
+          "stars": 360,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1191342623,
+          "repo": "huabeitech/agent-desk",
+          "url": "https://github.com/huabeitech/agent-desk",
+          "description": "Open-source AI customer support system. AI-first support, human-ready operations.",
+          "stars": 321,
+          "status": "included",
+          "directoryReason": "customer-support"
+        },
+        {
+          "repositoryId": 813154710,
+          "repo": "kaymen99/langgraph-email-automation",
+          "url": "https://github.com/kaymen99/langgraph-email-automation",
+          "description": "Multi AI agents for customer support email automation built with Langchain & Langgraph",
+          "stars": 284,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 500990573,
+          "repo": "danderfer/Comp_Sci_Sem_2",
+          "url": "https://github.com/danderfer/Comp_Sci_Sem_2",
+          "description": "According to all known laws of aviation, there is no way that a bee should be able to fly. Its wings are too small to get its fat little body off the ground. The bee, of course, flies anyway. Because bees don’t care what humans think is impossible.” SEQ. 75 - “INTRO TO BARRY” INT. BENSON HOUSE - DAY ANGLE ON: Sneakers on the ground. Camera PANS UP to reveal BARRY BENSON’S BEDROOM ANGLE ON: Barry’s",
+          "stars": 235,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 113241
+        },
+        {
+          "repositoryId": 895937211,
+          "repo": "techwithtim/Langflow-Customer-Support-Agent",
+          "url": "https://github.com/techwithtim/Langflow-Customer-Support-Agent",
+          "description": null,
+          "stars": 225,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1222375486,
+          "repo": "linkcraftstudio/feedlog",
+          "url": "https://github.com/linkcraftstudio/feedlog",
+          "description": "Open-source AI customer support for SaaS teams — AI agent, help center, shared inbox, and feedback-to-changelog loop in one self-hostable platform.",
+          "stars": 216,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 955514685,
+          "repo": "openai/openai-support-agent-demo",
+          "url": "https://github.com/openai/openai-support-agent-demo",
+          "description": "Demo of a customer support agent interface using NextJS and the OpenAI Responses API with File Search",
+          "stars": 210,
+          "status": "included",
+          "directoryReason": "customer-support"
+        },
+        {
+          "repositoryId": 1382589669,
+          "repo": "GroundedCoreAI/nexusdesk",
+          "url": "https://github.com/GroundedCoreAI/nexusdesk",
+          "description": "Open-source, self-hosted, extensible Agent platform built around ReAct and Harness engineering, with AI customer support as its first complete reference application.",
+          "stars": 200,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 823880568,
+          "repo": "199ocero/filachat",
+          "url": "https://github.com/199ocero/filachat",
+          "description": "Filachat is a plugin for integrating real-time customer support chat into your application. Provides tools for both customer and agent chat interfaces, with features for managing and maintaining chat conversations.",
+          "stars": 183,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 218151890,
+          "repo": "jettbrains/-L-",
+          "url": "https://github.com/jettbrains/-L-",
+          "description": "W3C Strategic Highlights  September 2019  This report was prepared for the September 2019 W3C Advisory Committee Meeting (W3C Member link). See the accompanying W3C Fact Sheet — September 2019. For the previous edition, see the April 2019 W3C Strategic Highlights. For future editions of this report, please consult the latest version.  A Chinese translation is available.  ☰ Contents  Introduction F",
+          "stars": 178,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 37339
+        },
+        {
+          "repositoryId": 802767163,
+          "repo": "akj2018/Multi-AI-Agent-Systems-with-crewAI",
+          "url": "https://github.com/akj2018/Multi-AI-Agent-Systems-with-crewAI",
+          "description": "Automate complex business workflows with our Multi-AI-Agent Systems using crewAI. This framework leverages autonomous, role-specific AI agents to collaboratively perform multi-step tasks, enhancing efficiency and accuracy across various domains. Ideal for applications in resume tailoring, website design, research, customer support, and more.",
+          "stars": 174,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1201596922,
+          "repo": "Hesper-Labs/owly",
+          "url": "https://github.com/Hesper-Labs/owly",
+          "description": "AI-powered customer support agent with WhatsApp, Email & Phone channels",
+          "stars": 154,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 856579936,
+          "repo": "ro-anderson/multi-agent-rag-customer-support",
+          "url": "https://github.com/ro-anderson/multi-agent-rag-customer-support",
+          "description": "Multi-Agent Retrieval-Augmented Generation (RAG) Customer Support System using Python, LangChain, and LangGraph.",
+          "stars": 152,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1189822631,
+          "repo": "harris21/ship-ai-with-laravel",
+          "url": "https://github.com/harris21/ship-ai-with-laravel",
+          "description": "Build a production-ready AI-powered customer support platform with Laravel's official AI SDK. An 11-episode video series covering agents, tools, embeddings, RAG, streaming, and security.",
+          "stars": 89,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1169238519,
+          "repo": "helpin-ai/helpin",
+          "url": "https://github.com/helpin-ai/helpin",
+          "description": "Open-source alternative to Intercom, Fin and Linear. Support, projects, CRM, meetings, and docs in one workspace—with AI agents that use customer history to answer questions, plan work, and follow up.",
+          "stars": 81,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1125332719,
+          "repo": "foleng/deskflow-saas",
+          "url": "https://github.com/foleng/deskflow-saas",
+          "description": "Deskflow SaaS is a modern, full-featured customer service platform built with cutting-edge web technologies. It streamlines customer support operations by providing real-time chat, complete agent lifecycle management, conversation history, knowledge base, and powerful analytics.",
+          "stars": 80,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1477572247,
+          "repo": "kristofermeyer9-cloud/coregold-usdt-vcc-zendesk-ai-support-agents-spend-caps-guide",
+          "url": "https://github.com/kristofermeyer9-cloud/coregold-usdt-vcc-zendesk-ai-support-agents-spend-caps-guide",
+          "description": " AI Now Resolves Up to 90% of Customer Support Tickets—How Builders Cap Per-Agent API Spend",
+          "stars": 70,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1319035464,
+          "repo": "shanananana/deepticket",
+          "url": "https://github.com/shanananana/deepticket",
+          "description": "An AI troubleshooting workbench for internal systems: it integrates ticketing and alerting systems via HTTP APIs and webhooks, connects code, logs, configurations, and agents, and provides a web-based self-service analysis interface for product, operations, and customer support teams.",
+          "stars": 70,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 119237971,
+          "repo": "flussonic/ssh-proxy",
+          "url": "https://github.com/flussonic/ssh-proxy",
+          "description": "SSH proxy that allows support agents go to customers servers with using intermediate corporate SSH key",
+          "stars": 64,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 714206929,
+          "repo": "bakrianoo/rafah-support",
+          "url": "https://github.com/bakrianoo/rafah-support",
+          "description": "An AI Digital Assistant Extension for Helping Customer Support Agents",
+          "stars": 52,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1195382531,
+          "repo": "clawpod-app/awesome-openclaw-agent-packs",
+          "url": "https://github.com/clawpod-app/awesome-openclaw-agent-packs",
+          "description": "30 ready-to-deploy OpenClaw agent packs — Sales, Engineering, Marketing, Legal, Finance, Customer Support, and more",
+          "stars": 47,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1126071922,
+          "repo": "mallahyari/customer-support-agent",
+          "url": "https://github.com/mallahyari/customer-support-agent",
+          "description": null,
+          "stars": 46,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1030537702,
+          "repo": "aws-solutions-library-samples/guidance-for-multi-agent-orchestration-langgraph-on-aws",
+          "url": "https://github.com/aws-solutions-library-samples/guidance-for-multi-agent-orchestration-langgraph-on-aws",
+          "description": "This Guidance demonstrates how to effectively orchestrate multiple specialized AI agents to solve complex customer support challenges through different coordination mechanisms on AWS.",
+          "stars": 40,
+          "status": "not-discovered",
+          "directoryReason": null
+        }
+      ]
+    },
+    {
+      "label": "devops-sre",
+      "query": "agent SRE in:name,description stars:>=5 fork:false archived:false",
+      "githubTotalMatches": 113,
+      "incompleteResults": false,
+      "items": [
+        {
+          "repositoryId": 808146034,
+          "repo": "HolmesGPT/holmesgpt",
+          "url": "https://github.com/HolmesGPT/holmesgpt",
+          "description": "SRE Agent - CNCF Sandbox Project",
+          "stars": 4093,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 731068194,
+          "repo": "mxsm/rocketmq-rust",
+          "url": "https://github.com/mxsm/rocketmq-rust",
+          "description": "🚀 Apache RocketMQ built in Rust 🦀 — faster, safer, and more memory-efficient. Powering high-performance messaging for the AI era, with AI Agent, MCP, and AI-SRE capabilities.",
+          "stars": 1560,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 998134875,
+          "repo": "SmythOS/sre",
+          "url": "https://github.com/SmythOS/sre",
+          "description": "The SmythOS Runtime Environment (SRE) is an open-source, cloud-native runtime for agentic AI. Secure, modular, and production-ready, it lets developers build, run, and manage intelligent agents across local, cloud, and edge environments.",
+          "stars": 1308,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1143707508,
+          "repo": "BagelHole/DevOps-Security-Agent-Skills",
+          "url": "https://github.com/BagelHole/DevOps-Security-Agent-Skills",
+          "description": "Agent-ready DevOps, security, infrastructure, and compliance knowledge base with 80+ skills across Kubernetes, Terraform, AWS/Azure/GCP, AI platform operations, container hardening, SOC2/ISO27001, and incident response—plus ready-to-run scripts, templates, and playbooks for SRE, platform, and security teams.",
+          "stars": 1248,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 927203006,
+          "repo": "VersusControl/versus-incident",
+          "url": "https://github.com/VersusControl/versus-incident",
+          "description": "The self-hosted AI SRE agent. You don't have to monitor your systems alone. Versus Incident will keep track of your services, applications, and systems, detect new or unexpected problems, and provide your team with the evidence needed to investigate.",
+          "stars": 980,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1232221554,
+          "repo": "nudgebee/nudgebee",
+          "url": "https://github.com/nudgebee/nudgebee",
+          "description": "Open-source agentic ops platform for cloud, SRE, DevOps, support and FinOps teams. AI agents investigate incidents, cut cloud and Kubernetes waste and run approval-gated runbooks across Kubernetes, AWS, Azure, GCP and your databases. Self-hosted, bring your own models.",
+          "stars": 523,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1139861340,
+          "repo": "Arvo-AI/aurora",
+          "url": "https://github.com/Arvo-AI/aurora",
+          "description": "Aurora — Open source AI-powered agentic incident management & root cause analysis for SREs. LangGraph agents investigate across AWS, Azure, GCP, Kubernetes. Integrates with PagerDuty, Datadog, Grafana, Slack and More. Apache 2.0.",
+          "stars": 482,
+          "status": "included",
+          "directoryReason": "devops--sre"
+        },
+        {
+          "repositoryId": 986527564,
+          "repo": "SREGym/SREGym",
+          "url": "https://github.com/SREGym/SREGym",
+          "description": "Can AI agents resolve production incidents?",
+          "stars": 445,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1171124338,
+          "repo": "mezmo/aura",
+          "url": "https://github.com/mezmo/aura",
+          "description": "AURA is a production-tested SRE agent platform you can deploy in minutes.  AURA handles the guardrails, APIs, state management, streaming, and failure handling required to put AI to work safely on production infrastructure.",
+          "stars": 416,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1122891845,
+          "repo": "a2wio/lucas",
+          "url": "https://github.com/a2wio/lucas",
+          "description": "A2W's SRE agent for Kubernetes",
+          "stars": 361,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1220947600,
+          "repo": "Ajay150313/agentsre",
+          "url": "https://github.com/Ajay150313/agentsre",
+          "description": "SRE reliability instrumentation for agentic AI — DQR, TIE, HER, AQD",
+          "stars": 312,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 962038877,
+          "repo": "fuzzylabs/sre-agent",
+          "url": "https://github.com/fuzzylabs/sre-agent",
+          "description": "A Site Reliability Engineer AI agent that can monitor application and infrastructure logs, diagnose issues, and report on diagnostics.",
+          "stars": 267,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1447672794,
+          "repo": "rainyZhou2/SreAgentHarness",
+          "url": "https://github.com/rainyZhou2/SreAgentHarness",
+          "description": "Self-hosted, multi-tenant agent harness for SRE incident diagnosis — risk-gated tool approvals, durable resumable runs, audit trail, model gateway, MCP tools, and a native desktop chat client. Written in Go.",
+          "stars": 267,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1291114277,
+          "repo": "srelens/srelens",
+          "url": "https://github.com/srelens/srelens",
+          "description": "The Kubernetes control room—built in Rust, ready for engineers and AI agents.",
+          "stars": 220,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1062030045,
+          "repo": "microsoft/sre-agent",
+          "url": "https://github.com/microsoft/sre-agent",
+          "description": "Azure SRE Agent is an AI-powered reliability assistant that helps teams diagnose and resolve production issues, reduce operational toil, and lower mean time to resolution",
+          "stars": 198,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1224048424,
+          "repo": "EthanChan050430/Saki-Panel",
+          "url": "https://github.com/EthanChan050430/Saki-Panel",
+          "description": "Next-gen AI-native server ops panel with an in-workspace SRE agent. Crash self-healing, safe rollbacks, Docker/game servers, and local Ollama support.",
+          "stars": 185,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1171927455,
+          "repo": "agamm/awesome-ai-sre",
+          "url": "https://github.com/agamm/awesome-ai-sre",
+          "description": "A curated list of 100+ AI-powered tools, platforms, and resources for Site Reliability Engineering (SRE) — agents, incident management, observability, AIOps, chaos engineering, and more.",
+          "stars": 154,
+          "status": "excluded",
+          "directoryReason": "resource-list-or-course"
+        },
+        {
+          "repositoryId": 1440196202,
+          "repo": "mawero83/google-sre-skills",
+          "url": "https://github.com/mawero83/google-sre-skills",
+          "description": "Agent skills for Google SRE (SLOs, incidents, AI ops).",
+          "stars": 153,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 912156034,
+          "repo": "last9/awesome-sre-agents",
+          "url": "https://github.com/last9/awesome-sre-agents",
+          "description": "A curated list of AI-powered DevOps & SRE (Site Reliability Engineering) agents, tools, and resources for automating and enhancing reliability practices",
+          "stars": 106,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1298710636,
+          "repo": "pro-deploy/aegil",
+          "url": "https://github.com/pro-deploy/aegil",
+          "description": "An autonomous Site Reliability Engineering (SRE) and DevOps agent for Kubernetes with deterministic log analysis.",
+          "stars": 104,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1306485176,
+          "repo": "skundu42/opendevops",
+          "url": "https://github.com/skundu42/opendevops",
+          "description": "An autonomous DevOps agent which assists your SRE team.",
+          "stars": 100,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1286709310,
+          "repo": "DevOpsAIguru123/awesome-agentic-devops",
+          "url": "https://github.com/DevOpsAIguru123/awesome-agentic-devops",
+          "description": "Curated + scored map of official MCP servers and agents for DevOps, Cloud, SRE, and Platform Engineering — every entry rated on production access, approval gates, and audit evidence.",
+          "stars": 89,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1146096999,
+          "repo": "matthansen0/azure-sre-agent-sandbox",
+          "url": "https://github.com/matthansen0/azure-sre-agent-sandbox",
+          "description": "Fully automated deployment of Azure SRE Agent, multi-pod AKS, and \"break scenarios\" with prompt guides to experiment with Azure SRE Agent.",
+          "stars": 81,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1308924757,
+          "repo": "ricmmartins/azure-sre-agent-skills",
+          "url": "https://github.com/ricmmartins/azure-sre-agent-skills",
+          "description": "Custom proactive skills for Azure SRE Agent — governance, cost intelligence, architecture quality, AI workload posture",
+          "stars": 70,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1186319298,
+          "repo": "langchain-samples/sre-agent",
+          "url": "https://github.com/langchain-samples/sre-agent",
+          "description": "An autonomous Kubernetes SRE agent. It monitors cluster health, diagnoses issues, and applies fixes — with human approval required before any write operation.",
+          "stars": 67,
+          "status": "not-discovered",
+          "directoryReason": null
+        }
+      ]
+    },
+    {
+      "label": "voice",
+      "query": "agent voice in:name,description stars:>=5 fork:false archived:false",
+      "githubTotalMatches": 1557,
+      "incompleteResults": false,
+      "items": [
+        {
+          "repositoryId": 600596928,
+          "repo": "LibreChat-AI/LibreChat",
+          "url": "https://github.com/LibreChat-AI/LibreChat",
+          "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+          "stars": 48034,
+          "status": "included",
+          "directoryReason": "general-purpose-agents"
+        },
+        {
+          "repositoryId": 818331198,
+          "repo": "pydantic/pydantic-ai",
+          "url": "https://github.com/pydantic/pydantic-ai",
+          "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+          "stars": 21618,
+          "status": "included",
+          "directoryReason": "frameworks--sdks"
+        },
+        {
+          "repositoryId": 736272311,
+          "repo": "pipecat-ai/pipecat",
+          "url": "https://github.com/pipecat-ai/pipecat",
+          "description": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
+          "stars": 17691,
+          "status": "included",
+          "directoryReason": "frameworks--sdks"
+        },
+        {
+          "repositoryId": 707441527,
+          "repo": "livekit/agents",
+          "url": "https://github.com/livekit/agents",
+          "description": "A framework for building realtime voice AI agents 🤖🎙️📹 ",
+          "stars": 15536,
+          "status": "included",
+          "directoryReason": "frameworks--sdks"
+        },
+        {
+          "repositoryId": 1165361576,
+          "repo": "cactus-compute/cactus",
+          "url": "https://github.com/cactus-compute/cactus",
+          "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
+          "stars": 15330,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 839428333,
+          "repo": "huggingface/speech-to-speech",
+          "url": "https://github.com/huggingface/speech-to-speech",
+          "description": "Build voice agents with open-source models",
+          "stars": 13981,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 867866058,
+          "repo": "moonshine-ai/moonshine",
+          "url": "https://github.com/moonshine-ai/moonshine",
+          "description": "Very low latency speech to text, intent recognition, and text to speech, for building voice agents and interfaces",
+          "stars": 11696,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 817354652,
+          "repo": "TEN-framework/ten-framework",
+          "url": "https://github.com/TEN-framework/ten-framework",
+          "description": " Open-source framework for conversational voice AI agents",
+          "stars": 11265,
+          "status": "included",
+          "directoryReason": "frameworks--sdks"
+        },
+        {
+          "repositoryId": 1036205124,
+          "repo": "GetStream/Agents",
+          "url": "https://github.com/GetStream/Agents",
+          "description": "Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.",
+          "stars": 8236,
+          "status": "included",
+          "directoryReason": "frameworks--sdks"
+        },
+        {
+          "repositoryId": 1154009261,
+          "repo": "PeonPing/peon-ping",
+          "url": "https://github.com/PeonPing/peon-ping",
+          "description": "Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, and any AI agent. Stop babysitting your terminal. Employ a Peon today.",
+          "stars": 5132,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 993521808,
+          "repo": "openai/openai-agents-js",
+          "url": "https://github.com/openai/openai-agents-js",
+          "description": "A lightweight, powerful framework for multi-agent workflows and voice agents",
+          "stars": 4078,
+          "status": "included",
+          "directoryReason": "frameworks--sdks"
+        },
+        {
+          "repositoryId": 606164768,
+          "repo": "vocodedev/vocode-core",
+          "url": "https://github.com/vocodedev/vocode-core",
+          "description": "🤖 Build voice-based LLM agents. Modular + open source.",
+          "stars": 3812,
+          "status": "included",
+          "directoryReason": "frameworks--sdks"
+        },
+        {
+          "repositoryId": 1069927724,
+          "repo": "usemoss/moss",
+          "url": "https://github.com/usemoss/moss",
+          "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+          "stars": 3535,
+          "status": "excluded",
+          "directoryReason": "non-agent-tool"
+        },
+        {
+          "repositoryId": 1313435339,
+          "repo": "QwenAudio/qwen-audio-agent",
+          "url": "https://github.com/QwenAudio/qwen-audio-agent",
+          "description": "A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents",
+          "stars": 3364,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1010767195,
+          "repo": "Project-N-E-K-O/N.E.K.O",
+          "url": "https://github.com/Project-N-E-K-O/N.E.K.O",
+          "description": " Open-source companion agents, and the community that raises them: realtime voice & vision, long-term memory, Live2D / 3D avatars, game companions, social visits and a plugin market. 🐱开源的伙伴 Agent，和一个人与猫娘共同生活的社区。",
+          "stars": 3336,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1145420469,
+          "repo": "moltis-org/moltis",
+          "url": "https://github.com/moltis-org/moltis",
+          "description": "A secure persistent personal agent server in Rust. One binary, sandboxed execution, multi-provider LLMs, voice, memory, Telegram, WhatsApp, Discord, Teams, and MCP tools. Secure by design, runs on your hardware.",
+          "stars": 3000,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1336971041,
+          "repo": "xzf-thu/VoiceMem",
+          "url": "https://github.com/xzf-thu/VoiceMem",
+          "description": "Infrastructure for the next generation of voice agents, designed to provide universal memory. It is divided into a left brain and a right brain, storing information and emotions respectively, while a fully streaming architecture eliminates latency at the fundamental level.",
+          "stars": 2910,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1151130619,
+          "repo": "Intent-Lab/VisionClaw",
+          "url": "https://github.com/Intent-Lab/VisionClaw",
+          "description": "Real-time AI assistant for Meta Ray-Ban smart glasses -- voice + vision + agentic actions via Gemini Live and OpenClaw",
+          "stars": 2670,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1175857225,
+          "repo": "skalesapp/skales",
+          "url": "https://github.com/skalesapp/skales",
+          "description": "Personal AI agent harness for macOS, Windows, Linux, Android & iOS. New: Skales Scout, lasting AI agents that keep working on your desk, each optionally in its own virtual machine. Chat, coding (Skales Code), Flow, automations, computer use, browser, voice, MCP, local LLMs (Ollama). BYOK, 26 providers. No Docker, no terminal.",
+          "stars": 2246,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1214423832,
+          "repo": "Lynpoint/CyberVerse",
+          "url": "https://github.com/Lynpoint/CyberVerse",
+          "description": "Self hosted, real-time digital human agent platform. Build voice-first AI agents with WebRTC, persona memory, tools, RAG, and optional digital-human video.",
+          "stars": 2139,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 625710399,
+          "repo": "szczyglis-dev/py-gpt",
+          "url": "https://github.com/szczyglis-dev/py-gpt",
+          "description": "Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Perplexity, and more - chat, agents, tools, MCP, plugins, RAG, vision, voice, image and video generation, speech synthesis and speech recognition, web search, memory, presets, canvas, assistants, themes, computer use. Windows, Linux, and Mac.",
+          "stars": 2053,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 736198723,
+          "repo": "u14app/neo-chat",
+          "url": "https://github.com/u14app/neo-chat",
+          "description": "A local-first AI chat workspace for models, agents, skills, plugins, search, RAG, voice, memory, and artifacts.",
+          "stars": 1886,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1387743071,
+          "repo": "vincentsch/explainroo",
+          "url": "https://github.com/vincentsch/explainroo",
+          "description": "Explainer videos and product demos made by your AI agent. Free and open source: a local voice (Kokoro), word timing (Whisper) and a canvas renderer turn a script into a narrated MP4.",
+          "stars": 1622,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1219748199,
+          "repo": "heardlabs/heard",
+          "url": "https://github.com/heardlabs/heard",
+          "description": "Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.",
+          "stars": 1554,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1453357079,
+          "repo": "Aaryan1524/Visualize",
+          "url": "https://github.com/Aaryan1524/Visualize",
+          "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+          "stars": 1514,
+          "status": "not-discovered",
+          "directoryReason": null
+        }
+      ]
+    },
+    {
+      "label": "recent",
+      "query": "agent in:name,description created:>=2026-11-09 stars:>=10 fork:false archived:false",
+      "githubTotalMatches": 2100,
+      "incompleteResults": false,
+      "items": [
+        {
+          "repositoryId": 1481116531,
+          "repo": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "stars": 15758,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1461163610,
+          "repo": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand",
+          "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+          "stars": 9238,
+          "status": "included",
+          "directoryReason": "coding--software-development"
+        },
+        {
+          "repositoryId": 1466635339,
+          "repo": "EL4CTEO/fast-anything",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+          "stars": 7151,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1452175380,
+          "repo": "simplexai-labs/linger",
+          "url": "https://github.com/simplexai-labs/linger",
+          "description": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+          "stars": 6471,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1471624301,
+          "repo": "nexu-io/opengame",
+          "url": "https://github.com/nexu-io/opengame",
+          "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+          "stars": 6465,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1460452633,
+          "repo": "pierridotite/mobile-agent-testers",
+          "url": "https://github.com/pierridotite/mobile-agent-testers",
+          "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
+          "stars": 4199,
+          "status": "included",
+          "directoryReason": "code-review--testing"
+        },
+        {
+          "repositoryId": 1466035287,
+          "repo": "xikhar/papercraft",
+          "url": "https://github.com/xikhar/papercraft",
+          "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+          "stars": 4007,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1451803034,
+          "repo": "erkamyaman/unslop-anything",
+          "url": "https://github.com/erkamyaman/unslop-anything",
+          "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+          "stars": 3472,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1460417668,
+          "repo": "sybil-solutions/inference-optimisation-skill",
+          "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+          "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+          "stars": 3332,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1477558518,
+          "repo": "ibelick/skills",
+          "url": "https://github.com/ibelick/skills",
+          "description": "Making things with agents.",
+          "stars": 2891,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1450794567,
+          "repo": "agentes-chat/agentes-chat",
+          "url": "https://github.com/agentes-chat/agentes-chat",
+          "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
+          "stars": 2277,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1467736489,
+          "repo": "clipy-recorder/clipy",
+          "url": "https://github.com/clipy-recorder/clipy",
+          "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+          "stars": 2265,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1482853152,
+          "repo": "xikhar/pixelcore",
+          "url": "https://github.com/xikhar/pixelcore",
+          "description": "An Agent Skill for making pixel art games and animations",
+          "stars": 2249,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1465531278,
+          "repo": "danielwh2/sprite-stacking",
+          "url": "https://github.com/danielwh2/sprite-stacking",
+          "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+          "stars": 2137,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1486665636,
+          "repo": "sai2fast/zword",
+          "url": "https://github.com/sai2fast/zword",
+          "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+          "stars": 1795,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1464795219,
+          "repo": "ThreatDefence/agentic-attack-detections",
+          "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+          "description": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.",
+          "stars": 1790,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1451084291,
+          "repo": "Moh4696/cinematic-skill",
+          "url": "https://github.com/Moh4696/cinematic-skill",
+          "description": "Agent skill for narrated cinematic films built entirely from code.",
+          "stars": 1672,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1453357079,
+          "repo": "Aaryan1524/Visualize",
+          "url": "https://github.com/Aaryan1524/Visualize",
+          "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+          "stars": 1514,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1460814476,
+          "repo": "openartifactsai/open-artifacts",
+          "url": "https://github.com/openartifactsai/open-artifacts",
+          "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+          "stars": 1495,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1483386487,
+          "repo": "datawhalechina/how-agentic",
+          "url": "https://github.com/datawhalechina/how-agentic",
+          "description": "📚 《从零开始设计智能体》",
+          "stars": 1340,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1457605310,
+          "repo": "mankidev/antialgorithm",
+          "url": "https://github.com/mankidev/antialgorithm",
+          "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+          "stars": 1328,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1455216001,
+          "repo": "huggingface/pybot",
+          "url": "https://github.com/huggingface/pybot",
+          "description": "PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules.",
+          "stars": 1322,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1478572029,
+          "repo": "NebuSec/ArtexPot",
+          "url": "https://github.com/NebuSec/ArtexPot",
+          "description": "Honeypots that hack the hacking agent back",
+          "stars": 1294,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1451775929,
+          "repo": "alexeyw/lot-map",
+          "url": "https://github.com/alexeyw/lot-map",
+          "description": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
+          "stars": 1284,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1452639214,
+          "repo": "failsafe-security/artex",
+          "url": "https://github.com/failsafe-security/artex",
+          "description": "Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater & browser tools.",
+          "stars": 1188,
+          "status": "not-discovered",
+          "directoryReason": null
+        }
+      ]
+    },
+    {
+      "label": "chinese",
+      "query": "智能体 in:name,description stars:>=20 fork:false archived:false",
+      "githubTotalMatches": 1013,
+      "incompleteResults": false,
+      "items": [
+        {
+          "repositoryId": 1052050442,
+          "repo": "datawhalechina/hello-agents",
+          "url": "https://github.com/datawhalechina/hello-agents",
+          "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
+          "stars": 89556,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1104332987,
+          "repo": "666ghj/MiroFish",
+          "url": "https://github.com/666ghj/MiroFish",
+          "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
+          "stars": 87989,
+          "status": "included",
+          "directoryReason": "games--simulation"
+        },
+        {
+          "repositoryId": 145553672,
+          "repo": "fighting41love/funNLP",
+          "url": "https://github.com/fighting41love/funNLP",
+          "description": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中文词向量、公司名字大全、古诗词库、IT词库、财经词库、成语词库、地名词库、历史名人词库、诗词词库、医学词库、饮食词库、法律词库、汽车词库、动物词库、中文聊天语料、中文谣言数据、百度中文问答数据集、句子相似度匹配算法集合、bert资源、文本生成&摘要相关工具、cocoNLP信息抽取工具、国内电话号码正则匹配、清华大学XLORE:中英文跨语言百科知识图谱、清华大学人工智能技术系列报告、自然语言生成、NLU太难了系列、自动对联数据及机器人、用户名黑名单列表、罪名法务名词及分类模型、",
+          "stars": 84978,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 5835
+        },
+        {
+          "repositoryId": 291438522,
+          "repo": "siyuan-note/siyuan",
+          "url": "https://github.com/siyuan-note/siyuan",
+          "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+          "stars": 47623,
+          "status": "excluded",
+          "directoryReason": "non-agent-tool"
+        },
+        {
+          "repositoryId": 1008857871,
+          "repo": "hsliuping/TradingAgents-CN",
+          "url": "https://github.com/hsliuping/TradingAgents-CN",
+          "description": "基于多智能体LLM的中文金融交易框架 - TradingAgents中文增强版",
+          "stars": 33256,
+          "status": "included",
+          "directoryReason": "finance--trading"
+        },
+        {
+          "repositoryId": 403254193,
+          "repo": "Dujltqzv/Some-Many-Books",
+          "url": "https://github.com/Dujltqzv/Some-Many-Books",
+          "description": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 　 　 　 　 　 　 　 　 　 　 PDF下载 百度云 电子书下载 ==礠緢舝揽躋瑥玮獺捈遍縤湑玤怃顷橲誕鞀覄琤镾忺鬵",
+          "stars": 27100,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 55700
+        },
+        {
+          "repositoryId": 691347156,
+          "repo": "1Panel-dev/MaxKB",
+          "url": "https://github.com/1Panel-dev/MaxKB",
+          "description": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
+          "stars": 23288,
+          "status": "included",
+          "directoryReason": "platforms--builders"
+        },
+        {
+          "repositoryId": 1174369519,
+          "repo": "jnMetaCode/agency-agents-zh",
+          "url": "https://github.com/jnMetaCode/agency-agents-zh",
+          "description": "🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。",
+          "stars": 22607,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1020533866,
+          "repo": "jd-opensource/joyagent-jdgenie",
+          "url": "https://github.com/jd-opensource/joyagent-jdgenie",
+          "description": "开源的端到端产品级通用智能体",
+          "stars": 11972,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1431851693,
+          "repo": "rddmwmddr/android-ad-cleaner",
+          "url": "https://github.com/rddmwmddr/android-ad-cleaner",
+          "description": "关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。",
+          "stars": 9524,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 77290612,
+          "repo": "We5ter/Scanners-Box",
+          "url": "https://github.com/We5ter/Scanners-Box",
+          "description": "The Ultimate Open-Source Security Arsenal for Hackers, Enterprises, and AI Agents——面向极客、企业与 AI 智能体的全域开源网络安全工具矩阵",
+          "stars": 9265,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 791124680,
+          "repo": "TeamWiseFlow/xiaobei",
+          "url": "https://github.com/TeamWiseFlow/xiaobei",
+          "description": "为OPC/中小微企业量身打造的自媒体获客智能体",
+          "stars": 8805,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 824541776,
+          "repo": "xerrors/Yuxi",
+          "url": "https://github.com/xerrors/Yuxi",
+          "description": "可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.",
+          "stars": 7808,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 86599573,
+          "repo": "nndl/llm-beginner",
+          "url": "https://github.com/nndl/llm-beginner",
+          "description": "《大模型与智能体》电子书与 6 个编程任务：Transformer、mini-GPT、SFT/DPO、RAG、工具调用与编程智能体。",
+          "stars": 6927,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1287740001,
+          "repo": "zerx-lab/FluxDown",
+          "url": "https://github.com/zerx-lab/FluxDown",
+          "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
+          "stars": 6472,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1144764199,
+          "repo": "didilili/ai-agents-from-zero",
+          "url": "https://github.com/didilili/ai-agents-from-zero",
+          "description": " 🚀 2026 最系统的 AI Agent 速成指南｜智能体实战教程 · 完整学习路径  + 实战项目 + 面试题库 · 对标大模型应用开发工程师岗位 · 覆盖LangChain / LangGraph / Coze / Dify / MCP / skills / LLM / RAG / 提示词 · 企业级部署与微调 · 从0到企业级落地 + 从学习到上线项目 + 面试准备一体化 ",
+          "stars": 6343,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 42005280,
+          "repo": "cirosantilli/x86-bare-metal-examples",
+          "url": "https://github.com/cirosantilli/x86-bare-metal-examples",
+          "description": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real hardware. Userland cheat at: https://github.com/cirosantilli/linux-kernel-module-cheat#userland-assembly ARM baremetal setup at: https://github.com/cirosantilli/linux-kernel-module-cheat#baremetal-setup 学习x86系统编程的数十个最小操作系统。 已在QEMU 2.10中的Ubuntu 17.10主机和真实硬件上进行了测试。 Userland作弊网址：http",
+          "stars": 5488,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 59284
+        },
+        {
+          "repositoryId": 1349122168,
+          "repo": "ZJU-REAL/Easel",
+          "url": "https://github.com/ZJU-REAL/Easel",
+          "description": "An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Douyin, Zhihu, Bilibili, and more.🎨一个开源的 AI 社交媒体智能体——发现热点趋势、创作内容、一键发布至各大平台，并学习分析哪些内容真正有效，覆盖小红书、抖音、知乎、哔哩哔哩等平台。",
+          "stars": 5313,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1100363827,
+          "repo": "nageoffer/ragent",
+          "url": "https://github.com/nageoffer/ragent",
+          "description": "企业级 Agentic RAG 智能体 - 全链路覆盖文档解析、多路检索、意图识别、问题重写、会话记忆、MCP 工具调用与深度思考。面向真实业务场景，从 0 到 1 完整工程实现。",
+          "stars": 4566,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 111991760,
+          "repo": "qq547276542/Agriculture_KnowledgeGraph",
+          "url": "https://github.com/qq547276542/Agriculture_KnowledgeGraph",
+          "description": "农业知识图谱(AgriKG)：农业领域的信息检索，命名实体识别，关系抽取，智能问答，辅助决策",
+          "stars": 4412,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 422148948,
+          "repo": "IDEA-CCNL/Fengshenbang-LM",
+          "url": "https://github.com/IDEA-CCNL/Fengshenbang-LM",
+          "description": "Fengshenbang-LM(封神榜大模型)是IDEA研究院认知计算与自然语言研究中心主导的大模型开源体系，成为中文AIGC和认知智能的基础设施。",
+          "stars": 4115,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 1296036886,
+          "repo": "AlephAITech/WorkBuddyGuide",
+          "url": "https://github.com/AlephAITech/WorkBuddyGuide",
+          "description": "A practical, open-source guide to mastering WorkBuddy through real-world workflows.开源的 WorkBuddy 实战蓝皮书：教程、真实工作流、Skills、MCP、自动化与多智能体实践。",
+          "stars": 3981,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 935930270,
+          "repo": "MashiroSaber03/Saber-Translator",
+          "url": "https://github.com/MashiroSaber03/Saber-Translator",
+          "description": "✨ 一款小白也能轻松使用的漫画翻译工具，旨在帮助漫画爱好者轻松跨越语言障碍，畅享原汁原味的日文漫画。  利用先进的 AI 技术，智能检测漫画中的对话气泡，精准识别日文文本，并快速翻译成流畅自然的中文。  ✨ 无论是图片还是 PDF 格式的漫画，Saber-Translator 都能轻松应对，让你无压力阅读心爱的漫画作品。在线体验：https://saber.mashirosaber.work/",
+          "stars": 3780,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 982554785,
+          "repo": "Deepractice/PromptX",
+          "url": "https://github.com/Deepractice/PromptX",
+          "description": "PromptX · 领先的AI 智能体上下文平台 ｜ PromptX · Leading AI Agent Context Platform",
+          "stars": 3683,
+          "status": "not-discovered",
+          "directoryReason": null
+        },
+        {
+          "repositoryId": 33331247,
+          "repo": "cirosantilli/china-dictatorship",
+          "url": "https://github.com/cirosantilli/china-dictatorship",
+          "description": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家贵低端人口西藏骚乱。Friends who live in China and have real name on account, please don't star this repo, or else the police might pay you a visit.  Home to the mega-FAQ, news compilation, restaurant and music recommendations.Heil Xi 卐. 大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左",
+          "stars": 3401,
+          "status": "not-discovered",
+          "directoryReason": null,
+          "descriptionOriginalLength": 64765
+        }
+      ]
+    }
+  ]
+}

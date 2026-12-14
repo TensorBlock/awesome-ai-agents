@@ -1,0 +1,61 @@
+{
+  "id": "github-genia-dev-genia-21da55fb",
+  "name": "genia-dev/GeniA",
+  "description": "Engineering assistant for deployment, troubleshooting, log summarization, builds, and pull-request summaries.",
+  "category": "DevOps & SRE",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/devops--sre.md",
+    "line": 21
+  },
+  "links": {
+    "primary": "https://github.com/genia-dev/GeniA",
+    "repo": "https://github.com/genia-dev/GeniA",
+    "docs": "https://github.com/genia-dev/GeniA/blob/39a206b85d84d72c8bab3ff1e724f821443e52ad/README.md",
+    "homepage": "https://genia-dev.github.io/GeniA/"
+  },
+  "repository": {
+    "databaseId": 670350959,
+    "defaultBranch": "main",
+    "commit": "39a206b85d84d72c8bab3ff1e724f821443e52ad",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.056476+00:00",
+    "sources": [
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1412",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      },
+      {
+        "repository": "e2b-dev/awesome-ai-agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents/blob/main/README.md#L1417",
+        "sourceBlobSha": "2f684bb381f2e16d63dc683db75c295bfe9eb277"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 410,
+    "pushedAt": "2023-11-22T15:25:21Z",
+    "sampledAt": "2026-12-09T22:04:59.056476+00:00",
+    "release": null
+  }
+}

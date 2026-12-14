@@ -1,0 +1,59 @@
+{
+  "id": "github-modem-dev-hunk-14a52968",
+  "name": "modem-dev/hunk",
+  "description": "Review-first terminal diff viewer for agentic coders.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 117
+  },
+  "links": {
+    "primary": "https://github.com/modem-dev/hunk",
+    "repo": "https://github.com/modem-dev/hunk",
+    "docs": "https://github.com/modem-dev/hunk/blob/924f95a1fec4d554ce61abae61e3a75333820809/README.md",
+    "homepage": "https://hunk.dev"
+  },
+  "repository": {
+    "databaseId": 1184626912,
+    "defaultBranch": "main",
+    "commit": "924f95a1fec4d554ce61abae61e3a75333820809",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:20.582362+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L569",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9983,
+    "pushedAt": "2026-12-09T04:12:18Z",
+    "sampledAt": "2026-12-09T22:05:20.582362+00:00",
+    "release": {
+      "tagName": "v0.25.0",
+      "publishedAt": "2026-11-11T18:09:23Z"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-dortort-ai-tool-guard-cf3e0e95",
+  "name": "dortort/ai-tool-guard",
+  "description": "Policy enforcement middleware for AI SDK tool calls — guards, approvals, rate limiting, and observability.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 46
+  },
+  "links": {
+    "primary": "https://github.com/dortort/ai-tool-guard",
+    "repo": "https://github.com/dortort/ai-tool-guard",
+    "docs": "https://github.com/dortort/ai-tool-guard/blob/a50ce43a5ab50130506a6913621ec7e0bd9a514f/README.md",
+    "homepage": "https://ai-tool-guard.readthedocs.io/"
+  },
+  "repository": {
+    "databaseId": 1158925892,
+    "defaultBranch": "main",
+    "commit": "a50ce43a5ab50130506a6913621ec7e0bd9a514f",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.046742+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-07T15:22:25Z",
+    "sampledAt": "2026-12-09T22:04:52.046742+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-03-29T18:29:57Z"
+    }
+  }
+}

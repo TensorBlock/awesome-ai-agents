@@ -1,0 +1,55 @@
+{
+  "id": "github-ncbi-nlp-geneagent-83d64b8f",
+  "name": "ncbi-nlp/GeneAgent",
+  "description": "The code for gene set analysis by accessing domain databases.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 56
+  },
+  "links": {
+    "primary": "https://github.com/ncbi-nlp/GeneAgent",
+    "repo": "https://github.com/ncbi-nlp/GeneAgent",
+    "docs": "https://github.com/ncbi-nlp/GeneAgent/blob/88fd1adb40dce9545bde5b904ef3a628c09d747c/README.md"
+  },
+  "repository": {
+    "databaseId": 947423268,
+    "defaultBranch": "main",
+    "commit": "88fd1adb40dce9545bde5b904ef3a628c09d747c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:23.023497+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L819",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 121,
+    "pushedAt": "2025-12-25T08:39:11Z",
+    "sampledAt": "2026-12-09T22:05:23.023497+00:00",
+    "release": null
+  }
+}

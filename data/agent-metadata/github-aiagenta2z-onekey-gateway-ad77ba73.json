@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-aiagenta2z-onekey-gateway-ad77ba73",
+  "links": {
+    "docs": "https://github.com/aiagenta2z/onekey-gateway/blob/d2d6b7552abf689b0c1778bb6d903a42d8a74926/README.md",
+    "homepage": "https://www.deepnlp.org/doc/onekey_gateway"
+  },
+  "repository": {
+    "databaseId": 958905017,
+    "defaultBranch": "main",
+    "commit": "d2d6b7552abf689b0c1778bb6d903a42d8a74926",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:40.032139+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      18
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 53,
+    "pushedAt": "2026-04-10T09:03:22Z",
+    "sampledAt": "2026-12-09T22:45:40.032139+00:00",
+    "release": null
+  }
+}

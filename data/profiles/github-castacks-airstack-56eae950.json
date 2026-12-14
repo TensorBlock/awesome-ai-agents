@@ -1,0 +1,64 @@
+{
+  "id": "github-castacks-airstack-56eae950",
+  "name": "castacks/AirStack",
+  "description": "ROS 2 stack for simulating aerial robots and coordinating onboard software with ground control.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 53
+  },
+  "links": {
+    "primary": "https://github.com/castacks/AirStack",
+    "repo": "https://github.com/castacks/AirStack",
+    "docs": "https://github.com/castacks/AirStack/blob/92bbb1e3edb1b84b0bcf52a21a365a31b5e12891/README.md",
+    "homepage": "http://docs.theairlab.org/"
+  },
+  "repository": {
+    "databaseId": 812053723,
+    "defaultBranch": "main",
+    "commit": "92bbb1e3edb1b84b0bcf52a21a365a31b5e12891",
+    "archived": false,
+    "isFork": false,
+    "language": "C++"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:04.941339+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      77
+    ]
+  },
+  "license": {
+    "detectedSpdx": "BSD-3-Clause-Clear",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 100,
+    "pushedAt": "2026-12-09T22:20:32Z",
+    "sampledAt": "2026-12-09T22:46:04.941339+00:00",
+    "release": {
+      "tagName": "0.20.0",
+      "publishedAt": "2026-08-29T22:04:38Z"
+    }
+  }
+}

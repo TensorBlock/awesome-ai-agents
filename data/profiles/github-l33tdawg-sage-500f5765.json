@@ -1,0 +1,72 @@
+{
+  "id": "github-l33tdawg-sage-500f5765",
+  "name": "l33tdawg/sage",
+  "description": "Governed memory and messaging layer for AI agents with agent-signed writes, reviewable admission, permissions, a Python SDK and REST API.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 91
+  },
+  "links": {
+    "primary": "https://github.com/l33tdawg/sage",
+    "repo": "https://github.com/l33tdawg/sage",
+    "docs": "https://github.com/l33tdawg/sage/blob/3adcc00663e01937cd578f0ad5a96431b3f640e8/README.md",
+    "homepage": "https://orcid.org/0009-0001-7248-2411"
+  },
+  "repository": {
+    "databaseId": 1169735215,
+    "defaultBranch": "main",
+    "commit": "3adcc00663e01937cd578f0ad5a96431b3f640e8",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:10.352330+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L261",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "Agent专用记忆层，含签名、准入与权限控制",
+    "evidenceLines": [
+      7,
+      8,
+      16,
+      41,
+      43
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 268,
+    "pushedAt": "2026-12-09T18:24:26Z",
+    "sampledAt": "2026-12-09T22:05:10.352330+00:00",
+    "release": {
+      "tagName": "v11.26.0",
+      "publishedAt": "2026-12-07T14:20:04Z"
+    }
+  }
+}

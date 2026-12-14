@@ -1,0 +1,61 @@
+{
+  "id": "github-duartecaldascardoso-article-explainer-f3bbc3e5",
+  "name": "duartecaldascardoso/article-explainer",
+  "description": "Agentic AI team to simplify research article reading.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 19
+  },
+  "links": {
+    "primary": "https://github.com/duartecaldascardoso/article-explainer",
+    "repo": "https://github.com/duartecaldascardoso/article-explainer",
+    "docs": "https://github.com/duartecaldascardoso/article-explainer/blob/2cf067dc4b9158b03361c7b3e2544e067b75f1ae/README.md",
+    "homepage": "https://medium.com/@caldasdcardoso/swarm-architecture-agents-in-langgraph-b8b1b53c61b3"
+  },
+  "repository": {
+    "databaseId": 1057372809,
+    "defaultBranch": "main",
+    "commit": "2cf067dc4b9158b03361c7b3e2544e067b75f1ae",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:25.378480+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      16
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 189,
+    "pushedAt": "2025-10-19T18:16:03Z",
+    "sampledAt": "2026-12-09T22:46:25.378480+00:00",
+    "release": null
+  }
+}

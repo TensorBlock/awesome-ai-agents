@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-three-feathers-agent-durbar-c49a33fe",
+  "links": {
+    "docs": "https://github.com/three-feathers/agent-durbar/blob/0bd79e2ba29021bc5c7bb453919fc634d1cf88ea/README.md",
+    "homepage": "https://three-feathers.github.io/agent-durbar/"
+  },
+  "repository": {
+    "databaseId": 1422035952,
+    "defaultBranch": "main",
+    "commit": "0bd79e2ba29021bc5c7bb453919fc634d1cf88ea",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.232293+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "agent会话桌面指挥中心"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-12-09T15:08:46Z",
+    "sampledAt": "2026-12-09T22:05:51.232293+00:00",
+    "release": {
+      "tagName": "v0.1.42",
+      "publishedAt": "2026-12-09T03:18:58Z"
+    }
+  }
+}

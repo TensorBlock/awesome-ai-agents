@@ -1,0 +1,64 @@
+{
+  "id": "github-getphoneflow-phoneflow-1ec2b5b7",
+  "name": "getphoneflow/phoneflow",
+  "description": "Voice agent platform for building agents as node graphs and handling inbound and outbound phone calls with monitoring.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 134
+  },
+  "links": {
+    "primary": "https://github.com/getphoneflow/phoneflow",
+    "repo": "https://github.com/getphoneflow/phoneflow",
+    "docs": "https://github.com/getphoneflow/phoneflow/blob/e032e82e0aecd53731a6d5a6671ed75169817312/README.md",
+    "homepage": "https://getphoneflow.com"
+  },
+  "repository": {
+    "databaseId": 1240830830,
+    "defaultBranch": "main",
+    "commit": "e032e82e0aecd53731a6d5a6671ed75169817312",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:40.192803+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 95,
+    "pushedAt": "2026-12-09T10:04:27Z",
+    "sampledAt": "2026-12-09T22:46:40.192803+00:00",
+    "release": {
+      "tagName": "v0.1.3",
+      "publishedAt": "2026-12-09T10:04:28Z"
+    }
+  }
+}

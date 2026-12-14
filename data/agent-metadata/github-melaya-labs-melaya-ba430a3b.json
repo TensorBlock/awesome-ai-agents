@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-melaya-labs-melaya-ba430a3b",
+  "links": {
+    "docs": "https://github.com/melaya-labs/melaya/blob/d716b4a3ac67c0c2d6652ea74c36d9cf9f9da674/README.md",
+    "homepage": "https://melaya.org"
+  },
+  "repository": {
+    "databaseId": 1272913471,
+    "defaultBranch": "main",
+    "commit": "d716b4a3ac67c0c2d6652ea74c36d9cf9f9da674",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:17.433712+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-10-16T16:56:14Z",
+    "sampledAt": "2026-12-09T22:05:17.433712+00:00",
+    "release": null
+  }
+}

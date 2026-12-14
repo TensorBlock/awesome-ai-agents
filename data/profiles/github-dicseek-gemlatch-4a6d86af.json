@@ -1,0 +1,63 @@
+{
+  "id": "github-dicseek-gemlatch-4a6d86af",
+  "name": "DicSeek/gemlatch",
+  "description": "Lets Claude Code, Cursor or Antigravity delegate repository work to Gemini Web through Google's MCP Developer Mode.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 65
+  },
+  "links": {
+    "primary": "https://github.com/DicSeek/gemlatch",
+    "repo": "https://github.com/DicSeek/gemlatch",
+    "docs": "https://github.com/DicSeek/gemlatch/blob/e04fbb208572deb54a8611afb6eff2c9e301902c/README.md"
+  },
+  "repository": {
+    "databaseId": 1477761073,
+    "defaultBranch": "main",
+    "commit": "e04fbb208572deb54a8611afb6eff2c9e301902c",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:21.359115+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22subagents%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"subagents\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 133,
+    "pushedAt": "2026-12-09T10:45:33Z",
+    "sampledAt": "2026-12-09T22:46:21.359115+00:00",
+    "release": {
+      "tagName": "v0.5.2",
+      "publishedAt": "2026-12-09T10:50:32Z"
+    }
+  }
+}

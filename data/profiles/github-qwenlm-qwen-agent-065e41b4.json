@@ -1,0 +1,100 @@
+{
+  "id": "github-qwenlm-qwen-agent-065e41b4",
+  "name": "QwenLM/Qwen-Agent",
+  "description": "A framework for building Qwen-based LLM applications with reusable agent components, function calling, tool execution, planning, memory, and example assistants.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 214
+  },
+  "links": {
+    "primary": "https://github.com/QwenLM/Qwen-Agent",
+    "repo": "https://github.com/QwenLM/Qwen-Agent",
+    "docs": "https://github.com/QwenLM/Qwen-Agent/blob/31a4d36d123688581a9e9744427272b33ce940e0/README.md",
+    "homepage": "https://pypi.org/project/qwen-agent/"
+  },
+  "repository": {
+    "databaseId": 694939378,
+    "defaultBranch": "main",
+    "commit": "31a4d36d123688581a9e9744427272b33ce940e0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:07.799924+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-source-verification",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "notes": "The README describes a developer framework, example Browser Assistant and Code Interpreter apps, and composable LLM, Tool, and Agent components. The pinned ReActChat implementation repeatedly calls the model, parses actions, invokes tools, and feeds observations back into the next turn, establishing agent behavior beyond retrieval-only functionality.",
+    "evidenceLines": [
+      32,
+      35,
+      39
+    ],
+    "reviewedAt": "2026-12-10T02:12:49.690688+00:00",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          32,
+          34,
+          85,
+          87,
+          90,
+          91
+        ],
+        "url": "https://github.com/QwenLM/Qwen-Agent/blob/31a4d36d123688581a9e9744427272b33ce940e0/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "qwen_agent/agents/react_chat.py",
+        "blobSha": "65316684d6f448a7e7400c67ba62ac58fbf737db",
+        "lines": [
+          50,
+          53,
+          61,
+          73,
+          78,
+          91,
+          96,
+          97,
+          107
+        ],
+        "url": "https://github.com/QwenLM/Qwen-Agent/blob/31a4d36d123688581a9e9744427272b33ce940e0/qwen_agent/agents/react_chat.py"
+      }
+    ],
+    "verificationIndex": 2819
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17324,
+    "pushedAt": "2026-03-04T08:15:07Z",
+    "sampledAt": "2026-12-09T22:48:07.799924+00:00",
+    "release": {
+      "tagName": "v0.0.26",
+      "publishedAt": "2025-05-29T09:36:00Z"
+    }
+  }
+}

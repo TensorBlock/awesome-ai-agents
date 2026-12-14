@@ -1,0 +1,59 @@
+{
+  "id": "github-google-agents-cli-3e957fd6",
+  "name": "google/agents-cli",
+  "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 87
+  },
+  "links": {
+    "primary": "https://github.com/google/agents-cli",
+    "repo": "https://github.com/google/agents-cli",
+    "docs": "https://github.com/google/agents-cli/blob/0a7dacd87a6785c8b842f3edf3110af2bccf256c/README.md",
+    "homepage": "https://google.github.io/agents-cli/"
+  },
+  "repository": {
+    "databaseId": 1205137520,
+    "defaultBranch": "main",
+    "commit": "0a7dacd87a6785c8b842f3edf3110af2bccf256c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.977509+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L206",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6544,
+    "pushedAt": "2026-12-09T17:01:01Z",
+    "sampledAt": "2026-12-09T22:04:59.977509+00:00",
+    "release": {
+      "tagName": "v1.18.0",
+      "publishedAt": "2026-12-09T17:01:05Z"
+    }
+  }
+}

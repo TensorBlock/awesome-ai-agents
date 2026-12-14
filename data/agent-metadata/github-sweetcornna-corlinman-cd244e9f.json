@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-sweetcornna-corlinman-cd244e9f",
+  "links": {
+    "docs": "https://github.com/sweetcornna/corlinman/blob/27bdf9c8f7a8f103aff82fde8fc822d8695e0906/README.md",
+    "homepage": "https://sweetcornna.github.io/corlinman/"
+  },
+  "repository": {
+    "databaseId": 1215698783,
+    "defaultBranch": "main",
+    "commit": "27bdf9c8f7a8f103aff82fde8fc822d8695e0906",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:33.895115+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E8%BF%90%E7%BB%B4+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "运维 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      12,
+      47,
+      60,
+      120
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-08-15T10:53:29Z",
+    "sampledAt": "2026-12-09T22:48:33.895115+00:00",
+    "release": {
+      "tagName": "v1.56.5",
+      "publishedAt": "2026-07-31T04:12:19Z"
+    }
+  }
+}

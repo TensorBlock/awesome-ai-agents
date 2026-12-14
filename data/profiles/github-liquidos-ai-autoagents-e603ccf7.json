@@ -1,0 +1,67 @@
+{
+  "id": "github-liquidos-ai-autoagents-e603ccf7",
+  "name": "liquidos-ai/AutoAgents",
+  "description": "A multi-agent framework written in Rust that enables you to build, deploy, and coordinate multiple intelligent agents.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 52
+  },
+  "links": {
+    "primary": "https://github.com/liquidos-ai/AutoAgents",
+    "repo": "https://github.com/liquidos-ai/AutoAgents",
+    "docs": "https://github.com/liquidos-ai/AutoAgents/blob/9805c780501300c6b008bde835afe653e57a1953/README.md",
+    "homepage": "https://liquidos-ai.github.io/AutoAgents/"
+  },
+  "repository": {
+    "databaseId": 937077469,
+    "defaultBranch": "main",
+    "commit": "9805c780501300c6b008bde835afe653e57a1953",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:24.913730+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      31,
+      32,
+      38
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 808,
+    "pushedAt": "2026-12-08T16:03:37Z",
+    "sampledAt": "2026-12-09T22:47:24.913730+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-07-08T11:29:11Z"
+    }
+  }
+}

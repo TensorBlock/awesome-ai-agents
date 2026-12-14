@@ -1,0 +1,70 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-kylecampbell-livekit-voice-agent-form-filler-e311c676",
+  "links": {
+    "docs": "https://github.com/kylecampbell/livekit-voice-agent-form-filler/blob/536cf04d03d82aaf15842ab4ccfca5a8b359e9f5/README.md"
+  },
+  "repository": {
+    "databaseId": 984970964,
+    "defaultBranch": "main",
+    "commit": "536cf04d03d82aaf15842ab4ccfca5a8b359e9f5",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.822280+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "voice"
+        ],
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:03.449842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:56:29.284803+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: NextJS Frontend + LiveKit Agent Backend to tell a voice ai agent to fill out a form and submit.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/kylecampbell/livekit-voice-agent-form-filler/blob/536cf04d03d82aaf15842ab4ccfca5a8b359e9f5/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "agent/agent.py",
+        "blobSha": "b2f86dfbeab83c0dfd557dc1c03eac8fdebb5b70",
+        "lines": [
+          66,
+          78
+        ],
+        "url": "https://github.com/kylecampbell/livekit-voice-agent-form-filler/blob/536cf04d03d82aaf15842ab4ccfca5a8b359e9f5/agent/agent.py"
+      }
+    ],
+    "verificationIndex": 696
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

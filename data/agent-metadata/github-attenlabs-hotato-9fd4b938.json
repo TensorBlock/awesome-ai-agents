@@ -1,0 +1,61 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-attenlabs-hotato-9fd4b938",
+  "links": {
+    "docs": "https://github.com/attenlabs/hotato/blob/a44f120db4aeaf0995bb9305b72e55da113c9a28/README.md",
+    "homepage": "https://hotato.dev"
+  },
+  "repository": {
+    "databaseId": 1290364502,
+    "defaultBranch": "main",
+    "commit": "a44f120db4aeaf0995bb9305b72e55da113c9a28",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:52.837589+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+voice+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent voice in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-editorial-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "complete README documents call analysis, platform-specific findings and CI regression contracts",
+    "evidenceLines": [
+      7,
+      9,
+      33,
+      36,
+      49,
+      51,
+      64
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3,
+    "pushedAt": "2026-12-09T21:40:54Z",
+    "sampledAt": "2026-12-09T22:45:52.837589+00:00",
+    "release": {
+      "tagName": "v2.1.1",
+      "publishedAt": "2026-12-09T21:03:58Z"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "github-oktolabsai-okto-nexus-cd0ae201",
+  "name": "OktoLabsAI/okto-nexus",
+  "description": "Local-first MCP coordination hub for multi-agent teams, with durable messaging, handoffs, governance, and observability.",
+  "category": "Protocols & Interoperability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/protocols--interoperability.md",
+    "line": 32
+  },
+  "links": {
+    "primary": "https://github.com/OktoLabsAI/okto-nexus",
+    "repo": "https://github.com/OktoLabsAI/okto-nexus",
+    "docs": "https://github.com/OktoLabsAI/okto-nexus/blob/8d77b50c00b417c86818d027aed7497fababac34/README.md",
+    "homepage": "https://oktolabs.ai/platform/nexus/"
+  },
+  "repository": {
+    "databaseId": 1263449296,
+    "defaultBranch": "main",
+    "commit": "8d77b50c00b417c86818d027aed7497fababac34",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:26.306635+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 107,
+    "pushedAt": "2026-11-27T18:08:12Z",
+    "sampledAt": "2026-12-09T22:05:26.306635+00:00",
+    "release": {
+      "tagName": "v0.1.3",
+      "publishedAt": "2026-07-16T15:40:26Z"
+    }
+  }
+}

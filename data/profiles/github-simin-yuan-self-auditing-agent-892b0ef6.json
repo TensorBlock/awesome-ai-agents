@@ -1,0 +1,55 @@
+{
+  "id": "github-simin-yuan-self-auditing-agent-892b0ef6",
+  "name": "simin-yuan/self-auditing-agent",
+  "description": "Audit archive that pairs findings with reproducible checks and documents gaps in rule enforcement.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 203
+  },
+  "links": {
+    "primary": "https://github.com/simin-yuan/self-auditing-agent",
+    "repo": "https://github.com/simin-yuan/self-auditing-agent",
+    "docs": "https://github.com/simin-yuan/self-auditing-agent/blob/e4a2a00a5ac8f377ccea204b01eeecc6103bdd8d/README.md"
+  },
+  "repository": {
+    "databaseId": 1425119783,
+    "defaultBranch": "main",
+    "commit": "e4a2a00a5ac8f377ccea204b01eeecc6103bdd8d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:43.645725+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-11-11T17:13:52Z",
+    "sampledAt": "2026-12-09T22:05:43.645725+00:00",
+    "release": null
+  }
+}

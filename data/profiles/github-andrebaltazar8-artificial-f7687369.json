@@ -1,0 +1,61 @@
+{
+  "id": "github-andrebaltazar8-artificial-f7687369",
+  "name": "AndreBaltazar8/artificial",
+  "description": "Open source multi-agent harness for orchestrating AI workers. Supports Claude Code, OpenAI Codex, Cursor Agent, and local models.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 42
+  },
+  "links": {
+    "primary": "https://github.com/AndreBaltazar8/artificial",
+    "repo": "https://github.com/AndreBaltazar8/artificial",
+    "docs": "https://github.com/AndreBaltazar8/artificial/blob/e284d737502e24a30a8a4146f607de947a6ac90f/README.md",
+    "homepage": "https://artificial.pt"
+  },
+  "repository": {
+    "databaseId": 1205255470,
+    "defaultBranch": "master",
+    "commit": "e284d737502e24a30a8a4146f607de947a6ac90f",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:46.025428+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 48,
+    "pushedAt": "2026-04-27T22:14:05Z",
+    "sampledAt": "2026-12-09T22:45:46.025428+00:00",
+    "release": null
+  }
+}

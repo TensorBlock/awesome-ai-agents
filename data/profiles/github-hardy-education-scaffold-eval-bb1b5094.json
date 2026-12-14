@@ -1,0 +1,61 @@
+{
+  "id": "github-hardy-education-scaffold-eval-bb1b5094",
+  "name": "hardy-education/scaffold_eval",
+  "description": "HAL agent evaluation.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 84
+  },
+  "links": {
+    "primary": "https://github.com/hardy-education/scaffold_eval",
+    "repo": "https://github.com/hardy-education/scaffold_eval",
+    "docs": "https://github.com/hardy-education/scaffold_eval/blob/896328ccf1dab76d0e40a1b1e500d4cc0253e673/README.md"
+  },
+  "repository": {
+    "databaseId": 1231570536,
+    "defaultBranch": "main",
+    "commit": "896328ccf1dab76d0e40a1b1e500d4cc0253e673",
+    "archived": false,
+    "isFork": false,
+    "language": "R"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:49.781274+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+education+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent education in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      4
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-12-08T21:32:56Z",
+    "sampledAt": "2026-12-09T22:46:49.781274+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-geminilight-gen-mentor-a379c08a",
+  "links": {
+    "docs": "https://github.com/GeminiLight/gen-mentor/blob/79fc182c5d8027297f5233f9a6e790081da616f2/README.md",
+    "homepage": "https://genmentor.aurax.live"
+  },
+  "repository": {
+    "databaseId": 889542705,
+    "defaultBranch": "main",
+    "commit": "79fc182c5d8027297f5233f9a6e790081da616f2",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.329054+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22tutor%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"tutor\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      18
+    ]
+  },
+  "license": {
+    "detectedSpdx": "CC0-1.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 138,
+    "pushedAt": "2026-10-23T12:21:40Z",
+    "sampledAt": "2026-12-09T22:46:41.329054+00:00",
+    "release": null
+  }
+}

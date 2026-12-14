@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-sport-agents-sport-agents-a01b1b1f",
+  "links": {
+    "docs": "https://github.com/SPORT-Agents/SPORT-Agents/blob/c4cabf5432284ad9ac2536cafa71f5126de3c4d9/README.md"
+  },
+  "repository": {
+    "databaseId": 976023660,
+    "defaultBranch": "main",
+    "commit": "c4cabf5432284ad9ac2536cafa71f5126de3c4d9",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:46.461925+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L171",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "NeurIPS论文实现，包含核心Agent实现和自探索闭环",
+    "evidenceLines": [
+      11,
+      18,
+      36,
+      37
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 22,
+    "pushedAt": "2025-12-18T07:42:34Z",
+    "sampledAt": "2026-12-09T22:05:46.461925+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-limenagent-prodagent-15c66c34",
+  "links": {
+    "docs": "https://github.com/limenagent/prodagent/blob/8227ac75124cfbb3d6a5ee58b51e9b298fd1b6e3/README.md"
+  },
+  "repository": {
+    "databaseId": 1322938843,
+    "defaultBranch": "main",
+    "commit": "8227ac75124cfbb3d6a5ee58b51e9b298fd1b6e3",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:24.911622+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      1,
+      11,
+      12,
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 166,
+    "pushedAt": "2026-10-21T10:31:07Z",
+    "sampledAt": "2026-12-09T22:47:24.911622+00:00",
+    "release": null
+  }
+}

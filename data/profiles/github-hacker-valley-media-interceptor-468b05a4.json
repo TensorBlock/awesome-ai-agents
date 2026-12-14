@@ -1,0 +1,63 @@
+{
+  "id": "github-hacker-valley-media-interceptor-468b05a4",
+  "name": "Hacker-Valley-Media/Interceptor",
+  "description": "Browser automation and computer use for AI agents. One CLI and MCP server for your signed-in browser, native macOS apps, and real iPhones.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 90
+  },
+  "links": {
+    "primary": "https://github.com/Hacker-Valley-Media/Interceptor",
+    "repo": "https://github.com/Hacker-Valley-Media/Interceptor",
+    "docs": "https://github.com/Hacker-Valley-Media/Interceptor/blob/b1778be1160970353483ea281d99b9d33f535f4e/README.md"
+  },
+  "repository": {
+    "databaseId": 1185435385,
+    "defaultBranch": "main",
+    "commit": "b1778be1160970353483ea281d99b9d33f535f4e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:48.011437+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      46
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 686,
+    "pushedAt": "2026-12-09T04:09:00Z",
+    "sampledAt": "2026-12-09T22:46:48.011437+00:00",
+    "release": {
+      "tagName": "v2.1.20",
+      "publishedAt": "2026-12-08T23:24:03Z"
+    }
+  }
+}

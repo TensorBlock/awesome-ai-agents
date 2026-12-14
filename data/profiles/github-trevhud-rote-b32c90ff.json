@@ -1,0 +1,59 @@
+{
+  "id": "github-trevhud-rote-b32c90ff",
+  "name": "trevhud/rote",
+  "description": "Compile AI agent skills into cheap, fast, deterministic pipelines that run without an LLM in the loop.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 170
+  },
+  "links": {
+    "primary": "https://github.com/trevhud/rote",
+    "repo": "https://github.com/trevhud/rote",
+    "docs": "https://github.com/trevhud/rote/blob/9bc524ea52bd57a5c4fb01baad0d45728d0a553f/README.md",
+    "homepage": "https://roteskills.com"
+  },
+  "repository": {
+    "databaseId": 1204263942,
+    "defaultBranch": "main",
+    "commit": "9bc524ea52bd57a5c4fb01baad0d45728d0a553f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:53.573483+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-12-04T00:53:31Z",
+    "sampledAt": "2026-12-09T22:05:53.573483+00:00",
+    "release": {
+      "tagName": "v0.19.4",
+      "publishedAt": "2026-10-30T00:08:57Z"
+    }
+  }
+}

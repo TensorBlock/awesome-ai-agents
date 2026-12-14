@@ -1,0 +1,61 @@
+{
+  "id": "github-coleam00-dark-factory-experiment-f5c619bb",
+  "name": "coleam00/dark-factory-experiment",
+  "description": "Experiment where AI workflows triage, implement, review and merge issues for a YouTube transcript chat web application.",
+  "category": "Coding & Software Development",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/coding--software-development.md",
+    "line": 22
+  },
+  "links": {
+    "primary": "https://github.com/coleam00/dark-factory-experiment",
+    "repo": "https://github.com/coleam00/dark-factory-experiment",
+    "docs": "https://github.com/coleam00/dark-factory-experiment/blob/eaf804b4cad7606496d54298b9c42d47731119d0/README.md",
+    "homepage": "https://chat.dynamous.ai"
+  },
+  "repository": {
+    "databaseId": 1199494686,
+    "defaultBranch": "main",
+    "commit": "eaf804b4cad7606496d54298b9c42d47731119d0",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:10.653041+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 177,
+    "pushedAt": "2026-08-14T23:45:48Z",
+    "sampledAt": "2026-12-09T22:46:10.653041+00:00",
+    "release": null
+  }
+}

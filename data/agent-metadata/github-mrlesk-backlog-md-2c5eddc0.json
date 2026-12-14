@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-mrlesk-backlog-md-2c5eddc0",
+  "links": {
+    "docs": "https://github.com/MrLesk/Backlog.md/blob/2c8ecdcc8381088838cb04866f37a71ff2e5b302/README.md",
+    "homepage": "https://backlog.md"
+  },
+  "repository": {
+    "databaseId": 996329491,
+    "defaultBranch": "main",
+    "commit": "2c8ecdcc8381088838cb04866f37a71ff2e5b302",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:21.917099+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L753",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7655,
+    "pushedAt": "2026-12-09T21:57:29Z",
+    "sampledAt": "2026-12-09T22:05:21.917099+00:00",
+    "release": {
+      "tagName": "v1.57.4",
+      "publishedAt": "2026-11-22T13:49:31Z"
+    }
+  }
+}

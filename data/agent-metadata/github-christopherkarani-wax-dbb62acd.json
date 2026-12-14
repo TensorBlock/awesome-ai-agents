@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-christopherkarani-wax-dbb62acd",
+  "links": {
+    "docs": "https://github.com/christopherkarani/Wax/blob/17b211996af3774c2fbc4c676e2e750b04aa3027/README.md"
+  },
+  "repository": {
+    "databaseId": 1138007869,
+    "defaultBranch": "main",
+    "commit": "17b211996af3774c2fbc4c676e2e750b04aa3027",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:07.678407+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22video%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"video\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 815,
+    "pushedAt": "2026-11-20T22:35:52Z",
+    "sampledAt": "2026-12-09T22:46:07.678407+00:00",
+    "release": {
+      "tagName": "waxmcp-v0.1.51",
+      "publishedAt": "2026-11-19T09:36:16Z"
+    }
+  }
+}

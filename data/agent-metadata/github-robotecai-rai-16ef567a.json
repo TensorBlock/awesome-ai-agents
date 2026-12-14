@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-robotecai-rai-16ef567a",
+  "links": {
+    "docs": "https://github.com/RobotecAI/rai/blob/0b19ba94a1c6420113b4767396b588e02f53656f/README.md"
+  },
+  "repository": {
+    "databaseId": 810385004,
+    "defaultBranch": "main",
+    "commit": "0b19ba94a1c6420113b4767396b588e02f53656f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:37.977003+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L155",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "自述为具身AI的agent framework"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 635,
+    "pushedAt": "2026-12-07T00:40:43Z",
+    "sampledAt": "2026-12-09T22:05:37.977003+00:00",
+    "release": {
+      "tagName": "2.12.4",
+      "publishedAt": "2026-09-08T11:30:54Z"
+    }
+  }
+}

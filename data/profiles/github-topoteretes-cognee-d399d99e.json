@@ -1,0 +1,70 @@
+{
+  "id": "github-topoteretes-cognee-d399d99e",
+  "name": "topoteretes/cognee",
+  "description": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 164
+  },
+  "links": {
+    "primary": "https://github.com/topoteretes/cognee",
+    "repo": "https://github.com/topoteretes/cognee",
+    "docs": "https://github.com/topoteretes/cognee/blob/351fc3274bd7697307e5caec3cd487fdcac62329/README.md",
+    "homepage": "https://www.cognee.ai"
+  },
+  "repository": {
+    "databaseId": 679343504,
+    "defaultBranch": "main",
+    "commit": "351fc3274bd7697307e5caec3cd487fdcac62329",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.105286+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L269",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 33910,
+    "pushedAt": "2026-12-09T18:12:01Z",
+    "sampledAt": "2026-12-09T22:05:51.105286+00:00",
+    "release": {
+      "tagName": "v1.6.12",
+      "publishedAt": "2026-12-04T17:22:01Z"
+    }
+  }
+}

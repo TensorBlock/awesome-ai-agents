@@ -1,0 +1,64 @@
+{
+  "id": "github-humanlayer-fold-754fbf3e",
+  "name": "humanlayer/fold",
+  "description": "Agent framework built on Effect with an optional command-line coding assistant and support for subagents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 116
+  },
+  "links": {
+    "primary": "https://github.com/humanlayer/fold",
+    "repo": "https://github.com/humanlayer/fold",
+    "docs": "https://github.com/humanlayer/fold/blob/4bd8c58c4c644ad43df573c156ecdf8bddedd04d/README.md"
+  },
+  "repository": {
+    "databaseId": 1286548050,
+    "defaultBranch": "main",
+    "commit": "4bd8c58c4c644ad43df573c156ecdf8bddedd04d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:53.992887+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22subagents%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"subagents\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      18
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 191,
+    "pushedAt": "2026-10-23T22:11:52Z",
+    "sampledAt": "2026-12-09T22:46:53.992887+00:00",
+    "release": {
+      "tagName": "v0.1.33",
+      "publishedAt": "2026-10-09T00:03:07Z"
+    }
+  }
+}

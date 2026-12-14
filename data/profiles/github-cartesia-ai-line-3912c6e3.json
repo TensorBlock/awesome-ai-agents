@@ -1,0 +1,64 @@
+{
+  "id": "github-cartesia-ai-line-3912c6e3",
+  "name": "cartesia-ai/line",
+  "description": "Cartesia Line SDK for voice agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 52
+  },
+  "links": {
+    "primary": "https://github.com/cartesia-ai/line",
+    "repo": "https://github.com/cartesia-ai/line",
+    "docs": "https://github.com/cartesia-ai/line/blob/e2a8d6d31175a95dbc1bef29986fdc89a7533c4f/README.md",
+    "homepage": "https://cartesia.ai/agents"
+  },
+  "repository": {
+    "databaseId": 1040572148,
+    "defaultBranch": "main",
+    "commit": "e2a8d6d31175a95dbc1bef29986fdc89a7533c4f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:04.554104+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 106,
+    "pushedAt": "2026-11-19T04:25:10Z",
+    "sampledAt": "2026-12-09T22:46:04.554104+00:00",
+    "release": {
+      "tagName": "v0.2.20",
+      "publishedAt": "2026-10-27T18:07:05Z"
+    }
+  }
+}

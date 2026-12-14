@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-cnoe-io-openapi-mcp-codegen-94364978",
+  "links": {
+    "docs": "https://github.com/cnoe-io/openapi-mcp-codegen/blob/8c2b065497cf32ecbb7cf7e28dad3a99c6706c3f/README.md",
+    "homepage": "https://cnoe-io.github.io/openapi-mcp-codegen/"
+  },
+  "repository": {
+    "databaseId": 979987290,
+    "defaultBranch": "main",
+    "commit": "8c2b065497cf32ecbb7cf7e28dad3a99c6706c3f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:08.618933+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      36
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 45,
+    "pushedAt": "2026-12-07T19:43:05Z",
+    "sampledAt": "2026-12-09T22:46:08.618933+00:00",
+    "release": {
+      "tagName": "0.2.4",
+      "publishedAt": "2025-09-03T14:44:26Z"
+    }
+  }
+}

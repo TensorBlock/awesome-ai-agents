@@ -1,0 +1,66 @@
+{
+  "id": "github-open-gitagent-gitagent-b30568b0",
+  "name": "open-gitagent/gitagent",
+  "description": "A universal git-native AI agent framework. Your agent lives inside a git repo — identity, rules, memory, tools, and skills are all version-controlled files.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 194
+  },
+  "links": {
+    "primary": "https://github.com/open-gitagent/gitagent",
+    "repo": "https://github.com/open-gitagent/gitagent",
+    "docs": "https://github.com/open-gitagent/gitagent/blob/f4a309cd600b877177c17ac789e83bd7355d0383/README.md"
+  },
+  "repository": {
+    "databaseId": 1172540122,
+    "defaultBranch": "main",
+    "commit": "f4a309cd600b877177c17ac789e83bd7355d0383",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:54.197722+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+framework%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent framework\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      35,
+      316,
+      322
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 759,
+    "pushedAt": "2026-11-08T16:10:24Z",
+    "sampledAt": "2026-12-09T22:47:54.197722+00:00",
+    "release": {
+      "tagName": "v3.0.0",
+      "publishedAt": "2026-11-08T16:15:46Z"
+    }
+  }
+}

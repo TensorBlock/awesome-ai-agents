@@ -1,0 +1,64 @@
+{
+  "id": "github-ctrl-gaurav-effgen-41b60e63",
+  "name": "ctrl-gaurav/effGen",
+  "description": "ICML 2026 effGen: Enabling Small Language Models as Capable Autonomous Agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 66
+  },
+  "links": {
+    "primary": "https://github.com/ctrl-gaurav/effGen",
+    "repo": "https://github.com/ctrl-gaurav/effGen",
+    "docs": "https://github.com/ctrl-gaurav/effGen/blob/37de05a6b4ed01c90ee38b9c254a162927ca2ac2/README.md",
+    "homepage": "http://effgen.org/"
+  },
+  "repository": {
+    "databaseId": 1146498042,
+    "defaultBranch": "main",
+    "commit": "37de05a6b4ed01c90ee38b9c254a162927ca2ac2",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:12.407832+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      84
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 211,
+    "pushedAt": "2026-10-01T23:59:19Z",
+    "sampledAt": "2026-12-09T22:46:12.407832+00:00",
+    "release": {
+      "tagName": "v1.3.0",
+      "publishedAt": "2026-10-01T22:42:19Z"
+    }
+  }
+}

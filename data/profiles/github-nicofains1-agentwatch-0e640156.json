@@ -1,0 +1,56 @@
+{
+  "id": "github-nicofains1-agentwatch-0e640156",
+  "name": "nicofains1/agentwatch",
+  "description": "Multi-agent observability: cascade failure detection, heartbeat monitoring, cross-agent tracing, and forensic replay.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 75
+  },
+  "links": {
+    "primary": "https://github.com/nicofains1/agentwatch",
+    "repo": "https://github.com/nicofains1/agentwatch",
+    "docs": "https://github.com/nicofains1/agentwatch/blob/d063d0d2ee6ace041554b0646ce614c54104df78/README.md",
+    "homepage": "https://github.com/nicofains1/agentwatch"
+  },
+  "repository": {
+    "databaseId": 1177602006,
+    "defaultBranch": "main",
+    "commit": "d063d0d2ee6ace041554b0646ce614c54104df78",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:24.867389+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1,
+    "pushedAt": "2026-04-16T16:51:03Z",
+    "sampledAt": "2026-12-09T22:05:24.867389+00:00",
+    "release": null
+  }
+}

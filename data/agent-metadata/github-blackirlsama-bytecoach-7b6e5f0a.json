@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-blackirlsama-bytecoach-7b6e5f0a",
+  "links": {
+    "docs": "https://github.com/blackirlsama/ByteCoach/blob/39c6f82822e97522af54371757c9a01e38f4d5c5/README.md"
+  },
+  "repository": {
+    "databaseId": 1168277226,
+    "defaultBranch": "main",
+    "commit": "39c6f82822e97522af54371757c9a01e38f4d5c5",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:59.545008+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "机器人 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      50
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 75,
+    "pushedAt": "2026-04-22T16:02:07Z",
+    "sampledAt": "2026-12-09T22:45:59.545008+00:00",
+    "release": null
+  }
+}

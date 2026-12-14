@@ -1,0 +1,154 @@
+{
+  "counts": {
+    "archived": 34,
+    "excluded": 1204,
+    "held": 1912,
+    "included": 3880
+  },
+  "categories": {
+    "Agent Skills & Plugins": 588,
+    "Agent Tools & Integrations": 187,
+    "Browser & Web Agents": 65,
+    "Code Review & Testing Agents": 40,
+    "Coding & Software Development": 191,
+    "Content & Media": 50,
+    "Customer Support": 68,
+    "Data Analysis & Analytics": 44,
+    "Desktop & Mobile Agents": 59,
+    "DevOps & SRE": 95,
+    "Education & Learning": 43,
+    "Evaluation & Benchmarks": 260,
+    "Finance & Trading": 123,
+    "Frameworks & SDKs": 292,
+    "Games & Simulation": 44,
+    "General-Purpose Agents": 109,
+    "Guardrails & Safety": 124,
+    "Healthcare & Life Sciences": 94,
+    "Legal & Compliance": 57,
+    "Marketing & Sales": 50,
+    "Memory & Context": 176,
+    "Multi-Agent Orchestration": 87,
+    "Observability": 84,
+    "Personal Assistants": 93,
+    "Platforms & Builders": 310,
+    "Protocols & Interoperability": 40,
+    "Research & Deep Research": 66,
+    "Robotics & Embodied Agents": 56,
+    "Sandboxes & Execution": 101,
+    "Science & ML Research": 65,
+    "Security Agents": 45,
+    "Subagents & Roles": 58,
+    "Templates & Starter Agents": 35,
+    "Voice & Realtime Agents": 68,
+    "Workflow Automation": 13
+  },
+  "kinds": {
+    "agent": 1538,
+    "agent-pack": 681,
+    "framework": 379,
+    "infrastructure": 972,
+    "platform": 310
+  },
+  "perSource": {
+    "ANative-Lab/Awesome-Self-Evolving-Agents": {
+      "archived": 3,
+      "excluded": 50,
+      "held": 15,
+      "included": 68
+    },
+    "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare": {
+      "archived": 2,
+      "excluded": 38,
+      "held": 23,
+      "included": 91
+    },
+    "Damitoyinbo/open-source-ai-agents-directory": {
+      "archived": 1,
+      "excluded": 12,
+      "held": 2,
+      "included": 38
+    },
+    "GitHub Search": {
+      "excluded": 714,
+      "held": 1805,
+      "included": 2758
+    },
+    "Project homepages": {
+      "archived": 5,
+      "excluded": 8,
+      "held": 6,
+      "included": 55
+    },
+    "T-AI-Labs/awesome-agents": {
+      "archived": 1,
+      "excluded": 9,
+      "included": 107
+    },
+    "aloth/awesome-ai-agents": {
+      "excluded": 30,
+      "held": 3,
+      "included": 203
+    },
+    "aowang-ai/awesome-finance-agents": {
+      "excluded": 133,
+      "held": 20,
+      "included": 145
+    },
+    "awesome-llms-labs/awesome-ai-agents": {
+      "archived": 3,
+      "excluded": 6,
+      "held": 1,
+      "included": 46
+    },
+    "e2b-dev/awesome-ai-agents": {
+      "archived": 11,
+      "excluded": 18,
+      "held": 8,
+      "included": 78
+    },
+    "kaushikb11/awesome-llm-agents": {
+      "archived": 3,
+      "excluded": 5,
+      "held": 2,
+      "included": 99
+    },
+    "korchasa/awesome-ai-agents": {
+      "archived": 15,
+      "excluded": 114,
+      "held": 6,
+      "included": 321
+    },
+    "kyrolabs/awesome-agents": {
+      "archived": 1,
+      "excluded": 14,
+      "held": 3,
+      "included": 244
+    },
+    "ojwiya/awesome-ai-agents-now": {
+      "archived": 10,
+      "excluded": 30,
+      "held": 6,
+      "included": 77
+    },
+    "slavakurilyak/awesome-ai-agents": {
+      "archived": 1,
+      "excluded": 121,
+      "held": 26,
+      "included": 571
+    },
+    "steel-dev/awesome-web-agents": {
+      "archived": 3,
+      "excluded": 5,
+      "held": 1,
+      "included": 34
+    },
+    "tioraicom/awesome-ai-agents": {
+      "excluded": 1,
+      "included": 1
+    },
+    "ysymyth/awesome-language-agents": {
+      "excluded": 4
+    }
+  },
+  "unresolvedRequestedNames": 30
+}

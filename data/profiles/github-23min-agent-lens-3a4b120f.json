@@ -1,0 +1,63 @@
+{
+  "id": "github-23min-agent-lens-3a4b120f",
+  "name": "23min/agent-lens",
+  "description": "VS Code extension that makes your AI coding agents observable. Works with GitHub Copilot and Claude Code.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 7
+  },
+  "links": {
+    "primary": "https://github.com/23min/agent-lens",
+    "repo": "https://github.com/23min/agent-lens",
+    "docs": "https://github.com/23min/agent-lens/blob/5074fb50d7f864b136cb85535569bc05442fdd7b/README.md"
+  },
+  "repository": {
+    "databaseId": 1156589953,
+    "defaultBranch": "main",
+    "commit": "5074fb50d7f864b136cb85535569bc05442fdd7b",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.320442+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      8
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-05-11T15:02:29Z",
+    "sampledAt": "2026-12-09T22:45:32.320442+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-03-23T13:27:06Z"
+    }
+  }
+}

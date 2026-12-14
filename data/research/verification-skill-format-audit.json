@@ -1,0 +1,130 @@
+{
+  "scope": "Required Agent Skills name/description metadata and instruction body only; no complete specification/client validation and no automatic admission decision",
+  "specification": "https://agentskills.io/specification",
+  "findings": [
+    {
+      "index": 49,
+      "repo": "anbeime/skill",
+      "path": "skills/RuiC-card-skill/RuiC-card-skill/SKILL.md",
+      "blobSha": "54caa2b36ef4f74f2ef349b95add5103de7b18e6",
+      "finding": "confirmed-minimum-format-nonconformance",
+      "observed": "YAML frontmatter and substantive task body are present, but name is RuiC-card-skill with uppercase R and C. The required skill-name pattern permits lowercase letters, digits and hyphens only.",
+      "parserLimitation": "No apparent parser limitation for this finding; the source uses a simple one-line name field. This checks only minimum name/description/body requirements, not full specification conformance.",
+      "bodyPresent": true,
+      "decision": "Audit finding only; do not auto-exclude the repository.",
+      "refs": [
+        "skills/RuiC-card-skill/RuiC-card-skill/SKILL.md:1,2,3,6,8"
+      ],
+      "minimumCheckFailure": "Invalid required skill name"
+    },
+    {
+      "index": 370,
+      "repo": "heshengtao/super-agent-party",
+      "path": "skills/officeCLI/SKILL.md",
+      "blobSha": "28d610aa4237eccfe21f0b58887383f8272eaeee",
+      "finding": "confirmed-minimum-format-nonconformance",
+      "observed": "YAML frontmatter and a substantive task body are present, but name is officeCLI and contains uppercase letters.",
+      "parserLimitation": "No apparent parser limitation for this finding; this checks only minimum name/description/body requirements, not full specification conformance.",
+      "bodyPresent": true,
+      "decision": "Audit finding only; do not auto-exclude the repository.",
+      "refs": [
+        "skills/officeCLI/SKILL.md:1,2,3"
+      ],
+      "minimumCheckFailure": "Invalid required skill name"
+    },
+    {
+      "index": 1518,
+      "repo": "second-state/echokit_server",
+      "path": ".claude/skills/echokit-config-generator/SKILL.md",
+      "blobSha": "0f11bba07aa382f49378195986bd471396a989e6",
+      "finding": "confirmed-minimum-format-nonconformance",
+      "observed": "Frontmatter and a long substantive configuration workflow are present, but name is EchoKit Config Generator, which contains uppercase letters and spaces.",
+      "parserLimitation": "No apparent parser limitation for this finding; the metadata is a simple scalar. This checks only minimum name/description/body requirements, not full specification conformance.",
+      "bodyPresent": true,
+      "decision": "Audit finding only; do not auto-exclude the repository.",
+      "refs": [
+        ".claude/skills/echokit-config-generator/SKILL.md:1,2,3,4,5,6,7"
+      ],
+      "minimumCheckFailure": "Invalid required skill name"
+    },
+    {
+      "index": 1636,
+      "repo": "steel-dev/leaderboard",
+      "path": ".claude/skills/benchmark-discovery/SKILL.md",
+      "blobSha": "f604a7ca30fec007cff9327a76067eb70ec766b3",
+      "finding": "confirmed-minimum-format-nonconformance",
+      "observed": "The name is valid and task body is substantive, but the one-line description contains 1165 characters, exceeding the 1024-character minimum-format limit.",
+      "parserLimitation": "No apparent parser limitation: the description is a simple one-line scalar and was counted directly. This checks only minimum name/description/body requirements, not full specification conformance.",
+      "bodyPresent": true,
+      "decision": "Audit finding only; do not auto-exclude the repository.",
+      "refs": [
+        ".claude/skills/benchmark-discovery/SKILL.md:1,2,3,4,6"
+      ],
+      "minimumCheckFailure": "Skill description must contain 1..1024 characters"
+    },
+    {
+      "index": 3335,
+      "repo": "zubair-trabzada/ai-marketing-claude",
+      "path": "skills/market-ads/SKILL.md",
+      "blobSha": "a1266f0b183747f8b2dd2c17d46a1239da82285f",
+      "finding": "confirmed-missing-Agent-Skills-frontmatter",
+      "observed": "File begins with a Markdown title and contains substantial ad-campaign instructions, but has no YAML frontmatter, hence no required name or description fields. README describes Claude Code skills and /market ads invocation.",
+      "parserLimitation": "Not a limited-parser false positive for the Agent Skills minimum format. This may be a Claude Code-specific prompt-file convention; format compatibility was not inferred from that.",
+      "bodyPresent": true,
+      "decision": "Format audit only; this does not determine repository admission.",
+      "refs": [
+        "skills/market-ads/SKILL.md:1,3,5,7",
+        "R86,92,151,152,153,154,155"
+      ],
+      "minimumCheckFailure": "Skill frontmatter or task body missing"
+    },
+    {
+      "index": 3335,
+      "repo": "zubair-trabzada/ai-marketing-claude",
+      "path": "skills/market-audit/SKILL.md",
+      "blobSha": "1ee0707f86624fe4025fc99d48331c13bf3953aa",
+      "finding": "confirmed-missing-Agent-Skills-frontmatter",
+      "observed": "File begins with a Markdown title and contains substantial marketing-audit orchestration instructions, but has no YAML frontmatter, hence no required name or description fields. README describes Claude Code skills and /market audit invocation.",
+      "parserLimitation": "Not a limited-parser false positive for the Agent Skills minimum format. This may be a Claude Code-specific prompt-file convention; format compatibility was not inferred from that.",
+      "bodyPresent": true,
+      "decision": "Format audit only; this does not determine repository admission.",
+      "refs": [
+        "skills/market-audit/SKILL.md:1,3,5,7",
+        "R86,88,151,152,153,154,155"
+      ],
+      "minimumCheckFailure": "Skill frontmatter or task body missing"
+    },
+    {
+      "index": 3337,
+      "repo": "zubair-trabzada/ai-sales-team-claude",
+      "path": "skills/sales-competitors/SKILL.md",
+      "blobSha": "5859587f1eff581be2277009a890d3663d7f4f59",
+      "finding": "confirmed-missing-Agent-Skills-frontmatter",
+      "observed": "File begins with a Markdown title and contains substantial competitive-intelligence instructions, but has no YAML frontmatter, hence no required name or description fields. README describes Claude Code skills and /sales competitors invocation.",
+      "parserLimitation": "Not a limited-parser false positive for the Agent Skills minimum format. This may be a Claude Code-specific prompt-file convention; format compatibility was not inferred from that.",
+      "bodyPresent": true,
+      "decision": "Format audit only; this does not determine repository admission.",
+      "refs": [
+        "skills/sales-competitors/SKILL.md:1,3,5,7,8",
+        "R12,13,47,49,50,55,57,58,72,73,76,77,78"
+      ],
+      "minimumCheckFailure": "Skill frontmatter or task body missing"
+    },
+    {
+      "index": 3337,
+      "repo": "zubair-trabzada/ai-sales-team-claude",
+      "path": "skills/sales-contacts/SKILL.md",
+      "blobSha": "b0e6555aae7ad429a383f1e2a14324e394f9f9c6",
+      "finding": "confirmed-missing-Agent-Skills-frontmatter",
+      "observed": "File begins with a Markdown title and contains substantial decision-maker workflow instructions, but has no YAML frontmatter, hence no required name or description fields. README describes Claude Code skills and standalone/subagent invocation.",
+      "parserLimitation": "Not a limited-parser false positive for the Agent Skills minimum format. This may be a Claude Code-specific prompt-file convention; format compatibility was not inferred from that.",
+      "bodyPresent": true,
+      "decision": "Format audit only; this does not determine repository admission.",
+      "refs": [
+        "skills/sales-contacts/SKILL.md:1,3,5,7,8",
+        "R12,13,47,49,50,55,57,58,72,73,76,77,78"
+      ],
+      "minimumCheckFailure": "Skill frontmatter or task body missing"
+    }
+  ]
+}

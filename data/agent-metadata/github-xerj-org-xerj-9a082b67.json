@@ -1,0 +1,73 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-xerj-org-xerj-9a082b67",
+  "links": {
+    "docs": "https://github.com/xerj-org/xerj/blob/0de55cf94911b822734d8479707c34fd90b84af1/README.md",
+    "homepage": "https://xerj.org"
+  },
+  "repository": {
+    "databaseId": 1284653133,
+    "defaultBranch": "main",
+    "commit": "0de55cf94911b822734d8479707c34fd90b84af1",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:58.118456+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L275",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L480",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "面向Agent的检索与记忆后端，不只是MCP接口",
+    "evidenceLines": [
+      114,
+      115,
+      119
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 26711,
+    "pushedAt": "2026-12-09T21:50:20Z",
+    "sampledAt": "2026-12-09T22:05:58.118456+00:00",
+    "release": {
+      "tagName": "v1.0.0-rc.105",
+      "publishedAt": "2026-11-23T23:54:39Z"
+    }
+  }
+}

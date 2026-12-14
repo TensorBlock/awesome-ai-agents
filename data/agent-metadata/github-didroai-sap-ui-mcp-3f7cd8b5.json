@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-didroai-sap-ui-mcp-3f7cd8b5",
+  "links": {
+    "docs": "https://github.com/DidroAI/sap-ui-mcp/blob/518581263a6de97f730722bcc52d6ceab3a0e6ec/README.md",
+    "homepage": "https://docs.didro.ai/sap-ui-automation/"
+  },
+  "repository": {
+    "databaseId": 1457754937,
+    "defaultBranch": "main",
+    "commit": "518581263a6de97f730722bcc52d6ceab3a0e6ec",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:21.359597+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 81,
+    "pushedAt": "2026-12-09T19:28:34Z",
+    "sampledAt": "2026-12-09T22:46:21.359597+00:00",
+    "release": {
+      "tagName": "v0.6.2",
+      "publishedAt": "2026-12-04T09:08:59Z"
+    }
+  }
+}

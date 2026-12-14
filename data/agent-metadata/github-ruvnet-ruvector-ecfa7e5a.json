@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ruvnet-ruvector-ecfa7e5a",
+  "links": {
+    "docs": "https://github.com/ruvnet/RuVector/blob/36563ffdc72bccdfcc7560093b5bf740e5bcc9fe/README.md",
+    "homepage": "https://ruv.io"
+  },
+  "repository": {
+    "databaseId": 1099547803,
+    "defaultBranch": "main",
+    "commit": "36563ffdc72bccdfcc7560093b5bf740e5bcc9fe",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:14.693805+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      5,
+      28,
+      34
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4739,
+    "pushedAt": "2026-12-09T14:30:53Z",
+    "sampledAt": "2026-12-09T22:48:14.693805+00:00",
+    "release": {
+      "tagName": "ruvector-wasm-v2.3.1",
+      "publishedAt": "2026-10-06T03:13:48Z"
+    }
+  }
+}

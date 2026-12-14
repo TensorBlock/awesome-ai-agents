@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-katosh-agent-sandbox-49d380a8",
+  "links": {
+    "docs": "https://github.com/katosh/agent_sandbox/blob/b7bfbdb72bb287cd8fc087319c28176696482f35/README.md",
+    "homepage": "https://katosh.github.io/agent_sandbox/"
+  },
+  "repository": {
+    "databaseId": 1177203215,
+    "defaultBranch": "main",
+    "commit": "b7bfbdb72bb287cd8fc087319c28176696482f35",
+    "archived": false,
+    "isFork": false,
+    "language": "Shell"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:12.995785+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 18,
+    "pushedAt": "2026-12-01T22:21:42Z",
+    "sampledAt": "2026-12-09T22:47:12.995785+00:00",
+    "release": {
+      "tagName": "v0.18.0",
+      "publishedAt": "2026-12-01T22:20:54Z"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-dmitryglhf-pg-gym-8f606735",
+  "name": "dmitryglhf/pg-gym",
+  "description": "A self-hosted workspace for PostgreSQL agent benchmarks, GRPO training, model evaluation and vLLM inference.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 55
+  },
+  "links": {
+    "primary": "https://github.com/dmitryglhf/pg-gym",
+    "repo": "https://github.com/dmitryglhf/pg-gym",
+    "docs": "https://github.com/dmitryglhf/pg-gym/blob/c7e8ca1114e87eb09fce40f4c738b6d97430e383/README.md"
+  },
+  "repository": {
+    "databaseId": 1374757055,
+    "defaultBranch": "main",
+    "commit": "c7e8ca1114e87eb09fce40f4c738b6d97430e383",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:22.963275+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-09-19T07:40:06Z",
+    "sampledAt": "2026-12-09T22:46:22.963275+00:00",
+    "release": null
+  }
+}

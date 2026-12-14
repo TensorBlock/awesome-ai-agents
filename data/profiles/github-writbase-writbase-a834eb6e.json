@@ -1,0 +1,59 @@
+{
+  "id": "github-writbase-writbase-a834eb6e",
+  "name": "Writbase/writbase",
+  "description": "MCP-native task management for AI agent fleets.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 303
+  },
+  "links": {
+    "primary": "https://github.com/Writbase/writbase",
+    "repo": "https://github.com/Writbase/writbase",
+    "docs": "https://github.com/Writbase/writbase/blob/598bef6f417c55e693bf03b73360d0d502ee997e/README.md"
+  },
+  "repository": {
+    "databaseId": 1178182568,
+    "defaultBranch": "main",
+    "commit": "598bef6f417c55e693bf03b73360d0d502ee997e",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:57.866653+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "agent舰队任务管理控制面"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12,
+    "pushedAt": "2026-03-29T14:03:47Z",
+    "sampledAt": "2026-12-09T22:05:57.866653+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-03-21T23:43:42Z"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "github-oppo-personalai-agent-foundation-models-544bebf0",
+  "name": "OPPO-PersonalAI/Agent_Foundation_Models",
+  "description": "Research code for agent foundation models trained by multi-agent distillation and RL, with web, multi-hop QA and code agents using search and sandbox tools.",
+  "category": "General-Purpose Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/general-purpose-agents.md",
+    "line": 33
+  },
+  "links": {
+    "primary": "https://github.com/OPPO-PersonalAI/Agent_Foundation_Models",
+    "repo": "https://github.com/OPPO-PersonalAI/Agent_Foundation_Models",
+    "docs": "https://github.com/OPPO-PersonalAI/Agent_Foundation_Models/blob/9a6594d4661fa994f189074ecfdfd259eea87c6d/README.md"
+  },
+  "repository": {
+    "databaseId": 1032636090,
+    "defaultBranch": "main",
+    "commit": "9a6594d4661fa994f189074ecfdfd259eea87c6d",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:29.623982+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L236",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "除训练外还提供带搜索、爬取和代码沙箱工具的Agent能力与评测入口",
+    "evidenceLines": [
+      14,
+      53,
+      54
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 591,
+    "pushedAt": "2025-09-08T13:17:33Z",
+    "sampledAt": "2026-12-09T22:05:29.623982+00:00",
+    "release": null
+  }
+}

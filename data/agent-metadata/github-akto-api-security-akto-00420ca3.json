@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-akto-api-security-akto-00420ca3",
+  "links": {
+    "docs": "https://github.com/akto-api-security/akto/blob/8a8d2c3fa25c3636992423b25453c90e83df8270/README.md",
+    "homepage": "https://www.akto.io/"
+  },
+  "repository": {
+    "databaseId": 595526110,
+    "defaultBranch": "master",
+    "commit": "8a8d2c3fa25c3636992423b25453c90e83df8270",
+    "archived": false,
+    "isFork": false,
+    "language": "Java"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:42.405817+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      73
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1558,
+    "pushedAt": "2026-12-09T16:57:07Z",
+    "sampledAt": "2026-12-09T22:45:42.405817+00:00",
+    "release": {
+      "tagName": "v2.51.5",
+      "publishedAt": "2026-12-09T16:57:08Z"
+    }
+  }
+}

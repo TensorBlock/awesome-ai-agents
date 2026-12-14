@@ -1,0 +1,60 @@
+{
+  "id": "github-erickong-aura-agent-f8a69241",
+  "name": "erickong/aura-agent",
+  "description": "Goal-Driven agent for long-running tasks, docker-isolated workers, intelligent task decomposition, and autonomous execution.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 117
+  },
+  "links": {
+    "primary": "https://github.com/erickong/aura-agent",
+    "repo": "https://github.com/erickong/aura-agent",
+    "docs": "https://github.com/erickong/aura-agent/blob/6dc0dc5f7ffd5ca5b19399453c877be3a0d4e878/README.md"
+  },
+  "repository": {
+    "databaseId": 1230094821,
+    "defaultBranch": "main",
+    "commit": "6dc0dc5f7ffd5ca5b19399453c877be3a0d4e878",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:30.638570+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-05-25T06:57:40Z",
+    "sampledAt": "2026-12-09T22:46:30.638570+00:00",
+    "release": null
+  }
+}

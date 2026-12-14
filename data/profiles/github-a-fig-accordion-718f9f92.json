@@ -1,0 +1,64 @@
+{
+  "id": "github-a-fig-accordion-718f9f92",
+  "name": "a-Fig/Accordion",
+  "description": "🏆 AI Hackathon 2026 @ UC Berkeley Intelligent context management for developers.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 10
+  },
+  "links": {
+    "primary": "https://github.com/a-Fig/Accordion",
+    "repo": "https://github.com/a-Fig/Accordion",
+    "docs": "https://github.com/a-Fig/Accordion/blob/7e2c8cd10999f9d9079b6c1f2fcddfa790e51680/README.md",
+    "homepage": "https://get-accordion.dev"
+  },
+  "repository": {
+    "databaseId": 1275508434,
+    "defaultBranch": "main",
+    "commit": "7e2c8cd10999f9d9079b6c1f2fcddfa790e51680",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:32.464473+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      23
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 248,
+    "pushedAt": "2026-12-08T22:24:29Z",
+    "sampledAt": "2026-12-09T22:45:32.464473+00:00",
+    "release": {
+      "tagName": "0.1",
+      "publishedAt": "2026-07-25T07:08:23Z"
+    }
+  }
+}

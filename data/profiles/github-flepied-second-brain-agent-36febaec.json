@@ -1,0 +1,58 @@
+{
+  "id": "github-flepied-second-brain-agent-36febaec",
+  "name": "flepied/second-brain-agent",
+  "description": "🧠 Second Brain AI agent.",
+  "category": "Personal Assistants",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/personal-assistants.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/flepied/second-brain-agent",
+    "repo": "https://github.com/flepied/second-brain-agent",
+    "docs": "https://github.com/flepied/second-brain-agent/blob/8b8735d11c1dd94610c3244df37cb6fcc8dc368b/README.md"
+  },
+  "repository": {
+    "databaseId": 655253031,
+    "defaultBranch": "main",
+    "commit": "8b8735d11c1dd94610c3244df37cb6fcc8dc368b",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:56.178458+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L260",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 315,
+    "pushedAt": "2026-04-05T10:04:37Z",
+    "sampledAt": "2026-12-09T22:04:56.178458+00:00",
+    "release": {
+      "tagName": "0.6.0",
+      "publishedAt": "2024-03-07T21:19:42Z"
+    }
+  }
+}

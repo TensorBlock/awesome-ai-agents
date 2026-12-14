@@ -1,0 +1,72 @@
+{
+  "id": "github-tech-leads-club-agent-skills-3f220f35",
+  "name": "tech-leads-club/agent-skills",
+  "description": "The secure, validated skill registry for professional AI coding agents. Extend Antigravity, Claude Code, Cursor, Copilot and more with absolute confidence.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 163
+  },
+  "links": {
+    "primary": "https://github.com/tech-leads-club/agent-skills",
+    "repo": "https://github.com/tech-leads-club/agent-skills",
+    "docs": "https://github.com/tech-leads-club/agent-skills/blob/dfcc75e2e0da06c9696be0a515ebb143c78db598/README.md",
+    "homepage": "https://agent-skills.techleads.club"
+  },
+  "repository": {
+    "databaseId": 1137515077,
+    "defaultBranch": "main",
+    "commit": "dfcc75e2e0da06c9696be0a515ebb143c78db598",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:37.020073+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+skills%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent skills\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      30,
+      35,
+      105
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 7256,
+    "pushedAt": "2026-12-05T13:33:05Z",
+    "sampledAt": "2026-12-09T22:48:37.020073+00:00",
+    "release": {
+      "tagName": "skills-catalog-v0.17.25",
+      "publishedAt": "2026-12-05T13:33:07Z"
+    }
+  }
+}

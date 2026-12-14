@@ -1,0 +1,62 @@
+{
+  "id": "github-phombal-voicebun-e72d9250",
+  "name": "phombal/voicebun",
+  "description": "Open source voice agent builder | 🏆 #6 Product of the Day on Product Hunt 🏆.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 244
+  },
+  "links": {
+    "primary": "https://github.com/phombal/voicebun",
+    "repo": "https://github.com/phombal/voicebun",
+    "docs": "https://github.com/phombal/voicebun/blob/cbee7be151cc67c36ab0e938604ff3719cf4a96f/README.md",
+    "homepage": "https://www.voicebun.com"
+  },
+  "repository": {
+    "databaseId": 997709990,
+    "defaultBranch": "main",
+    "commit": "cbee7be151cc67c36ab0e938604ff3719cf4a96f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:00.569459+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      7
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 128,
+    "pushedAt": "2025-09-23T00:12:59Z",
+    "sampledAt": "2026-12-09T22:48:00.569459+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "github-jhonnysabino-moedux-agent-tools-c17f4922",
+  "name": "jhonnysabino/moedux-agent-tools",
+  "description": "Agent-facing artifacts for the Moedux personal finance app: a CLI skill, OpenAPI contract and MCP calculator guidance.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 100
+  },
+  "links": {
+    "primary": "https://github.com/jhonnysabino/moedux-agent-tools",
+    "repo": "https://github.com/jhonnysabino/moedux-agent-tools",
+    "docs": "https://github.com/jhonnysabino/moedux-agent-tools/blob/609e6a067a0f428dc684fdb9e466f22abe5ba10b/README.md",
+    "homepage": "https://jhonnysabino.github.io/moedux-agent-tools/"
+  },
+  "repository": {
+    "databaseId": 1465983855,
+    "defaultBranch": "main",
+    "commit": "609e6a067a0f428dc684fdb9e466f22abe5ba10b",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.566679+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L440",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "专为Agent使用Moedux提供SKILL.md、OpenAPI与MCP计算器；未写明具体宿主，故归工具集成而非Agent包",
+    "evidenceLines": [
+      1,
+      5,
+      84,
+      94
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-05T23:57:21Z",
+    "sampledAt": "2026-12-09T22:05:07.566679+00:00",
+    "release": {
+      "tagName": "skill-v1.0.0",
+      "publishedAt": "2026-12-02T05:19:20Z"
+    }
+  }
+}

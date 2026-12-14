@@ -1,0 +1,63 @@
+{
+  "id": "github-basarsubasi-kampfire-64f5fb70",
+  "name": "basarsubasi/kampfire",
+  "description": "Docker-style CLI for managing Kubernetes Agent Sandboxes.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 22
+  },
+  "links": {
+    "primary": "https://github.com/basarsubasi/kampfire",
+    "repo": "https://github.com/basarsubasi/kampfire",
+    "docs": "https://github.com/basarsubasi/kampfire/blob/00ca82607c101293cece0d10ae3dd66d69c41800/README.md"
+  },
+  "repository": {
+    "databaseId": 1355201665,
+    "defaultBranch": "main",
+    "commit": "00ca82607c101293cece0d10ae3dd66d69c41800",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:56.498431+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      2
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-09-06T20:10:27Z",
+    "sampledAt": "2026-12-09T22:45:56.498431+00:00",
+    "release": {
+      "tagName": "1.3.0",
+      "publishedAt": "2026-09-06T07:40:33Z"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-vocodedev-vocode-core-e0196bc9",
+  "links": {
+    "docs": "https://github.com/vocodedev/vocode-core/blob/e054c33a72787b6a4920f91eb8598ad0bafb4240/README.md",
+    "homepage": "https://vocode.dev"
+  },
+  "repository": {
+    "databaseId": 606164768,
+    "defaultBranch": "main",
+    "commit": "e054c33a72787b6a4920f91eb8598ad0bafb4240",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:55.116805+00:00",
+    "sources": [
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L228",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 3812,
+    "pushedAt": "2024-11-15T22:16:58Z",
+    "sampledAt": "2026-12-09T22:05:55.116805+00:00",
+    "release": {
+      "tagName": "v0.1.113",
+      "publishedAt": "2024-06-18T00:04:18Z"
+    }
+  }
+}

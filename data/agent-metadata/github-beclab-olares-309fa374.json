@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-beclab-olares-309fa374",
+  "links": {
+    "docs": "https://github.com/beclab/Olares/blob/9547cf8b2809b5f2d6bce2d46059aea2ea1be504/README.md",
+    "homepage": "https://www.olares.com/"
+  },
+  "repository": {
+    "databaseId": 793379298,
+    "defaultBranch": "main",
+    "commit": "9547cf8b2809b5f2d6bce2d46059aea2ea1be504",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:57.150644+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      29
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5414,
+    "pushedAt": "2026-12-09T19:51:31Z",
+    "sampledAt": "2026-12-09T22:45:57.150644+00:00",
+    "release": {
+      "tagName": "1.12.8",
+      "publishedAt": "2026-11-16T04:23:04Z"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "github-hithink-research-finmtm-6e49f9c9",
+  "name": "HiThink-Research/FinMTM",
+  "description": "FinMTM: A Multi-Turn Multimodal Benchmark for Financial Reasoning and Agent Evaluation.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 90
+  },
+  "links": {
+    "primary": "https://github.com/HiThink-Research/FinMTM",
+    "repo": "https://github.com/HiThink-Research/FinMTM",
+    "docs": "https://github.com/HiThink-Research/FinMTM/blob/40557ba95438e3e9f00ea501ad16542324615983/README.md"
+  },
+  "repository": {
+    "databaseId": 1128972247,
+    "defaultBranch": "main",
+    "commit": "40557ba95438e3e9f00ea501ad16542324615983",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:02.926519+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L464",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 36,
+    "pushedAt": "2026-07-27T17:25:38Z",
+    "sampledAt": "2026-12-09T22:05:02.926519+00:00",
+    "release": null
+  }
+}

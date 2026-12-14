@@ -1,0 +1,64 @@
+{
+  "id": "github-agentic-os-org-anolisa-01725d08",
+  "name": "agentic-os-org/ANOLISA",
+  "description": "System software for managing agent context, recovering workspaces and monitoring agent activity.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/agentic-os-org/ANOLISA",
+    "repo": "https://github.com/agentic-os-org/ANOLISA",
+    "docs": "https://github.com/agentic-os-org/ANOLISA/blob/6d4db3f9b988a11295ed636977bbe044920a829a/README.md",
+    "homepage": "https://agentic-os.sh/"
+  },
+  "repository": {
+    "databaseId": 1195873793,
+    "defaultBranch": "main",
+    "commit": "6d4db3f9b988a11295ed636977bbe044920a829a",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.978322+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+security+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent security in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 704,
+    "pushedAt": "2026-12-09T21:29:16Z",
+    "sampledAt": "2026-12-09T22:45:35.978322+00:00",
+    "release": {
+      "tagName": "ckpt/v0.7.6",
+      "publishedAt": "2026-12-09T11:23:22Z"
+    }
+  }
+}

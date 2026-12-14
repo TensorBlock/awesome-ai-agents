@@ -1,0 +1,64 @@
+{
+  "id": "github-grigorij-dudnik-robocrew-3dfcf118",
+  "name": "Grigorij-Dudnik/RoboCrew",
+  "description": "🦾Make your robot autonomous with LLM agent. Set it up with the same ease as normal agents in CrewAI or Autogen.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 104
+  },
+  "links": {
+    "primary": "https://github.com/Grigorij-Dudnik/RoboCrew",
+    "repo": "https://github.com/Grigorij-Dudnik/RoboCrew",
+    "docs": "https://github.com/Grigorij-Dudnik/RoboCrew/blob/356adc610ed8b3a728b2f9e0922bb2e56d91ee0e/README.md",
+    "homepage": "https://grigorij-dudnik.github.io/RoboCrew-docs/"
+  },
+  "repository": {
+    "databaseId": 1061157005,
+    "defaultBranch": "master",
+    "commit": "356adc610ed8b3a728b2f9e0922bb2e56d91ee0e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:45.701653+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 146,
+    "pushedAt": "2026-11-29T16:50:29Z",
+    "sampledAt": "2026-12-09T22:46:45.701653+00:00",
+    "release": {
+      "tagName": "v0.4.0",
+      "publishedAt": "2026-09-30T09:12:55Z"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-weaviate-query-agent-benchmarking-7cd7727d",
+  "links": {
+    "docs": "https://github.com/weaviate/query-agent-benchmarking/blob/e4fa40420c0998909cccd81ba426b33dc774fbf0/README.md"
+  },
+  "repository": {
+    "databaseId": 933357246,
+    "defaultBranch": "main",
+    "commit": "e4fa40420c0998909cccd81ba426b33dc774fbf0",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:53.362403+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      37,
+      96
+    ]
+  },
+  "license": {
+    "detectedSpdx": "BSD-3-Clause",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17,
+    "pushedAt": "2026-11-05T17:11:23Z",
+    "sampledAt": "2026-12-09T22:48:53.362403+00:00",
+    "release": {
+      "tagName": "v0.7",
+      "publishedAt": "2026-05-08T12:56:58Z"
+    }
+  }
+}

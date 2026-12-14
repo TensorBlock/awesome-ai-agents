@@ -1,0 +1,63 @@
+{
+  "id": "github-diqierjia-stratagate-agentmemory-367b9cdc",
+  "name": "diqierjia/StrataGate-AgentMemory",
+  "description": "Cross-session memory plugin for DeepSeek Harness with daily notes, layered conversation memory and long-term events.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 49
+  },
+  "links": {
+    "primary": "https://github.com/diqierjia/StrataGate-AgentMemory",
+    "repo": "https://github.com/diqierjia/StrataGate-AgentMemory",
+    "docs": "https://github.com/diqierjia/StrataGate-AgentMemory/blob/194b36aeab82053d9340fb268623c994c7f7bd81/README.md"
+  },
+  "repository": {
+    "databaseId": 1329972465,
+    "defaultBranch": "main",
+    "commit": "194b36aeab82053d9340fb268623c994c7f7bd81",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:22.268894+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      92
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 123,
+    "pushedAt": "2026-12-09T11:02:47Z",
+    "sampledAt": "2026-12-09T22:46:22.268894+00:00",
+    "release": {
+      "tagName": "stratagate-dsh-v0.4.0",
+      "publishedAt": "2026-12-09T10:04:03Z"
+    }
+  }
+}

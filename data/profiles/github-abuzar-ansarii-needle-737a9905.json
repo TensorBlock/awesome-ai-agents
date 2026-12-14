@@ -1,0 +1,60 @@
+{
+  "id": "github-abuzar-ansarii-needle-737a9905",
+  "name": "AbuZar-Ansarii/Needle",
+  "description": "This 14 MB Agentic LLM(Cactus Needle 2) can control your phone completely.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/AbuZar-Ansarii/Needle",
+    "repo": "https://github.com/AbuZar-Ansarii/Needle",
+    "docs": "https://github.com/AbuZar-Ansarii/Needle/blob/374eaaf4b77379c7866ca45ff2a9d47cf545f376/README.md"
+  },
+  "repository": {
+    "databaseId": 1351167897,
+    "defaultBranch": "main",
+    "commit": "374eaaf4b77379c7866ca45ff2a9d47cf545f376",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.963601+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 217,
+    "pushedAt": "2026-10-22T10:27:22Z",
+    "sampledAt": "2026-12-09T22:45:35.963601+00:00",
+    "release": null
+  }
+}

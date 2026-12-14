@@ -1,0 +1,65 @@
+{
+  "id": "github-langwatch-langwatch-23feb21f",
+  "name": "langwatch/langwatch",
+  "description": "Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 59
+  },
+  "links": {
+    "primary": "https://github.com/langwatch/langwatch",
+    "repo": "https://github.com/langwatch/langwatch",
+    "docs": "https://github.com/langwatch/langwatch/blob/81f6605dc3d6c04099e9693b68cb1c00a0a3d3ce/README.md",
+    "homepage": "https://langwatch.ai"
+  },
+  "repository": {
+    "databaseId": 689299900,
+    "defaultBranch": "main",
+    "commit": "81f6605dc3d6c04099e9693b68cb1c00a0a3d3ce",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.849102+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      13,
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5072,
+    "pushedAt": "2026-12-09T22:41:48Z",
+    "sampledAt": "2026-12-09T22:47:18.849102+00:00",
+    "release": {
+      "tagName": "ksuid-python@v1.1.1",
+      "publishedAt": "2026-12-09T16:29:10Z"
+    }
+  }
+}

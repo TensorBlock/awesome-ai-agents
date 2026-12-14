@@ -1,0 +1,65 @@
+{
+  "id": "github-symworx-symkit-ce7015d8",
+  "name": "symworx/symkit",
+  "description": "Agentic harnesses for a variety of topics/workflows including education, coding, creative, and more.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 248
+  },
+  "links": {
+    "primary": "https://github.com/symworx/symkit",
+    "repo": "https://github.com/symworx/symkit",
+    "docs": "https://github.com/symworx/symkit/blob/ddeab01dd5a3a22b740f935fdd10117d91330318/README.md"
+  },
+  "repository": {
+    "databaseId": 1333543764,
+    "defaultBranch": "worx",
+    "commit": "ddeab01dd5a3a22b740f935fdd10117d91330318",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:35.946910+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+education+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A0..4&type=repositories",
+        "query": "agent education in:name,description fork:false archived:false stars:0..4"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3,
+      6,
+      51
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 0,
+    "pushedAt": "2026-12-09T17:57:15Z",
+    "sampledAt": "2026-12-09T22:48:35.946910+00:00",
+    "release": {
+      "tagName": "v0.6.0",
+      "publishedAt": "2026-12-09T20:19:54Z"
+    }
+  }
+}

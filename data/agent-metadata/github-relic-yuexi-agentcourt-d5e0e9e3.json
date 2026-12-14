@@ -1,0 +1,53 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-relic-yuexi-agentcourt-d5e0e9e3",
+  "links": {
+    "docs": "https://github.com/relic-yuexi/AgentCourt/blob/002849595642c984b2d20fad5923b59a22bd76bb/README.md"
+  },
+  "repository": {
+    "databaseId": 842883375,
+    "defaultBranch": "main",
+    "commit": "002849595642c984b2d20fad5923b59a22bd76bb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:36.875877+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L315",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "研究实现，多个自主Agent模拟庭审并从案例中积累经验",
+    "evidenceLines": [
+      40,
+      44,
+      45,
+      47
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 98,
+    "pushedAt": "2026-11-09T07:50:44Z",
+    "sampledAt": "2026-12-09T22:05:36.875877+00:00",
+    "release": null
+  }
+}

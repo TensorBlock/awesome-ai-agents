@@ -1,0 +1,59 @@
+{
+  "id": "github-mohammadhijjawi97-since-cutoff-64faa7f9",
+  "name": "MohammadHijjawi97/since-cutoff",
+  "description": "CLI and MCP server finding Python dependency API changes after a model's training cutoff and writing agent notes.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 115
+  },
+  "links": {
+    "primary": "https://github.com/MohammadHijjawi97/since-cutoff",
+    "repo": "https://github.com/MohammadHijjawi97/since-cutoff",
+    "docs": "https://github.com/MohammadHijjawi97/since-cutoff/blob/e13cf02e6b63caee81808f7933cc6fd80399a823/README.md",
+    "homepage": "https://mohammadhijjawi97.github.io/since-cutoff/"
+  },
+  "repository": {
+    "databaseId": 1388166708,
+    "defaultBranch": "main",
+    "commit": "e13cf02e6b63caee81808f7933cc6fd80399a823",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:20.582895+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2026-10-25T07:34:48Z",
+    "sampledAt": "2026-12-09T22:05:20.582895+00:00",
+    "release": {
+      "tagName": "v0.5.0",
+      "publishedAt": "2026-09-28T14:32:22Z"
+    }
+  }
+}

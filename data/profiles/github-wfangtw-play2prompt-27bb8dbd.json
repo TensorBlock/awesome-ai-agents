@@ -1,0 +1,62 @@
+{
+  "id": "github-wfangtw-play2prompt-27bb8dbd",
+  "name": "wfangtw/play2prompt",
+  "description": "Research code that generates tool-use examples and optimizes tool documentation for LLM agents through tool play and beam search.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 178
+  },
+  "links": {
+    "primary": "https://github.com/wfangtw/play2prompt",
+    "repo": "https://github.com/wfangtw/play2prompt",
+    "docs": "https://github.com/wfangtw/play2prompt/blob/124c0261cbeb7349f0bb46990558a1377c2aa0fd/README.md"
+  },
+  "repository": {
+    "databaseId": 950342309,
+    "defaultBranch": "main",
+    "commit": "124c0261cbeb7349f0bb46990558a1377c2aa0fd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:57.863503+00:00",
+    "sources": [
+      {
+        "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+        "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents/blob/main/README.md#L182",
+        "sourceBlobSha": "c1f32ea45e39ad3b48d7e579ae1a4901c2f4cb18"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "面向Agent工具使用的文档和示例优化，属于Agent专用支持能力",
+    "evidenceLines": [
+      1,
+      75,
+      76,
+      87
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2025-07-29T09:45:00Z",
+    "sampledAt": "2026-12-09T22:05:57.863503+00:00",
+    "release": null
+  }
+}

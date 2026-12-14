@@ -1,0 +1,62 @@
+{
+  "id": "github-jaiswal-naman-agentland-2c707ac5",
+  "name": "jaiswal-naman/agentland",
+  "description": "AI Agent Observability Platform.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 50
+  },
+  "links": {
+    "primary": "https://github.com/jaiswal-naman/agentland",
+    "repo": "https://github.com/jaiswal-naman/agentland",
+    "docs": "https://github.com/jaiswal-naman/agentland/blob/0a57e92cff793ac81d77cbf494cdea44bbc4fee8/README.md"
+  },
+  "repository": {
+    "databaseId": 1173809757,
+    "defaultBranch": "main",
+    "commit": "0a57e92cff793ac81d77cbf494cdea44bbc4fee8",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:02.060449+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      12,
+      98
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 51,
+    "pushedAt": "2026-04-06T15:00:46Z",
+    "sampledAt": "2026-12-09T22:47:02.060449+00:00",
+    "release": null
+  }
+}

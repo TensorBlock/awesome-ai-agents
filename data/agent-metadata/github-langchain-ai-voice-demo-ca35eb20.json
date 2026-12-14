@@ -1,0 +1,103 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-langchain-ai-voice-demo-ca35eb20",
+  "links": {
+    "docs": "https://github.com/langchain-ai/voice-demo/blob/29ba619c4c41a4377d469bb748c46350e744eee5/README.md"
+  },
+  "repository": {
+    "databaseId": 1251068284,
+    "defaultBranch": "main",
+    "commit": "29ba619c4c41a4377d469bb748c46350e744eee5",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.848677+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "voice"
+        ],
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:03.449842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T01:46:35.059221+00:00",
+    "notes": "README gives concrete environment setup and per-backend run commands, and the pinned LiveKit implementation builds an AgentSession with STT/LLM/TTS and a native weather function tool whose execution is owned by the Agent framework.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          1,
+          3,
+          6,
+          15,
+          16,
+          20,
+          24,
+          30,
+          37,
+          38,
+          43,
+          45,
+          46,
+          47,
+          57,
+          58,
+          62,
+          63,
+          72,
+          76,
+          77
+        ],
+        "url": "https://github.com/langchain-ai/voice-demo/blob/29ba619c4c41a4377d469bb748c46350e744eee5/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/voice_demo/livekit/agent.py",
+        "blobSha": "8563c54cd6fcd043d8a759215ea28640fc042c5a",
+        "lines": [
+          1,
+          19,
+          20,
+          73,
+          74,
+          75,
+          78,
+          115,
+          129,
+          139,
+          145,
+          150,
+          153,
+          157,
+          180
+        ],
+        "url": "https://github.com/langchain-ai/voice-demo/blob/29ba619c4c41a4377d469bb748c46350e744eee5/src/voice_demo/livekit/agent.py"
+      }
+    ],
+    "verificationIndex": 706
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "github-yetone-cumora-b2006345",
+  "name": "yetone/cumora",
+  "description": "Where agent teams gather. Cross-platform team chat where AI agents are first-class teammates — with cloud or bring-your-own (Claude Code / Codex) brains.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 310
+  },
+  "links": {
+    "primary": "https://github.com/yetone/cumora",
+    "repo": "https://github.com/yetone/cumora",
+    "docs": "https://github.com/yetone/cumora/blob/c9dab4ae53ef2f8169cbbbf11977f0900ab54c0b/README.md",
+    "homepage": "https://cumora.ai"
+  },
+  "repository": {
+    "databaseId": 1336933337,
+    "defaultBranch": "main",
+    "commit": "c9dab4ae53ef2f8169cbbbf11977f0900ab54c0b",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:06:01.236446+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L42",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "agent作为一等成员的团队聊天应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4278,
+    "pushedAt": "2026-11-30T11:52:38Z",
+    "sampledAt": "2026-12-09T22:06:01.236446+00:00",
+    "release": {
+      "tagName": "v0.18.10",
+      "publishedAt": "2026-12-01T03:58:31Z"
+    }
+  }
+}

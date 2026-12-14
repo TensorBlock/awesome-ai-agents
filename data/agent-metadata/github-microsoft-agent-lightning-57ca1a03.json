@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-microsoft-agent-lightning-57ca1a03",
+  "links": {
+    "docs": "https://github.com/microsoft/agent-lightning/blob/6a48944cbf0cc9a466f067d703b525ad66e262cd/README.md",
+    "homepage": "https://microsoft.github.io/agent-lightning/"
+  },
+  "repository": {
+    "databaseId": 1004147641,
+    "defaultBranch": "main",
+    "commit": "6a48944cbf0cc9a466f067d703b525ad66e262cd",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:19.893548+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L347",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19061,
+    "pushedAt": "2026-12-09T03:24:02Z",
+    "sampledAt": "2026-12-09T22:05:19.893548+00:00",
+    "release": {
+      "tagName": "v1.0.4",
+      "publishedAt": "2026-12-09T03:28:18Z"
+    }
+  }
+}

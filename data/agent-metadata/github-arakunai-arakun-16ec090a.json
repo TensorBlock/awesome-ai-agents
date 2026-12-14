@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-arakunai-arakun-16ec090a",
+  "links": {
+    "docs": "https://github.com/ArakunAI/arakun/blob/63dd8be7437983f581155e27f61ab5d99c08a117/README.md",
+    "homepage": "https://arakun.ai"
+  },
+  "repository": {
+    "databaseId": 1458074519,
+    "defaultBranch": "main",
+    "commit": "63dd8be7437983f581155e27f61ab5d99c08a117",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.393820+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A5..49&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      38
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-12-09T22:34:12Z",
+    "sampledAt": "2026-12-09T22:45:49.393820+00:00",
+    "release": {
+      "tagName": "v0.41.0",
+      "publishedAt": "2026-12-05T07:15:24Z"
+    }
+  }
+}

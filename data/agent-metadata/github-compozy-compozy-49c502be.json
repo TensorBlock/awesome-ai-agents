@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-compozy-compozy-49c502be",
+  "links": {
+    "docs": "https://github.com/compozy/compozy/blob/b6411296bc30a973b664a94c55f3cb054ad946fa/README.md",
+    "homepage": "https://compozy.com"
+  },
+  "repository": {
+    "databaseId": 1194256273,
+    "defaultBranch": "main",
+    "commit": "b6411296bc30a973b664a94c55f3cb054ad946fa",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:46.582014+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L155",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent会话控制面/桌面应用"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2938,
+    "pushedAt": "2026-12-09T21:59:55Z",
+    "sampledAt": "2026-12-09T22:04:46.582014+00:00",
+    "release": {
+      "tagName": "v0.8.4",
+      "publishedAt": "2026-12-07T01:57:19Z"
+    }
+  }
+}

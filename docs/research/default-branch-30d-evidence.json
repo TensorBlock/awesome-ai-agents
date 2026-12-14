@@ -1,0 +1,3891 @@
+{
+  "method": "GitHub default-branch REST commit history, 30-day UTC window; capped repositories paginated up to 1000 commits. Capped counts and observed days are lower bounds. Counts include merge and generated commits, not independent editorial actions. No numeric maintenance ranking inferred.",
+  "results": [
+    {
+      "repo": "kyrolabs/awesome-agents",
+      "window": "2026-11-09T21:50:04Z..2026-12-09T21:50:04Z",
+      "commit_count": 71,
+      "capped": false,
+      "observed_utc_commit_days": 15,
+      "commits": [
+        {
+          "date": "2026-12-09T12:42:42Z",
+          "title": "Add bello to software development",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/0b1e8ba4b02026cab896a279304e241e547630ed",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T11:11:01Z",
+          "title": "Update Rudder entry formatting per review feedback",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/13746cf8f7b36439398bb01be5b8fb13ee16161a",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T11:11:01Z",
+          "title": "Add Rudder to Conversational / General Agents",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/1d306b14d77b8d10140143c6deb5c5eddf7c54a4",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T11:09:45Z",
+          "title": "Shorten API Anything description per review",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/1990bc8b1f25f1291dff7b10e3c24e3a4c2118f4",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T11:09:45Z",
+          "title": "Add API Anything to Automation > Browser",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/f2f97d1aea76fc97c4a783ee18c85989b02407ac",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T03:58:03Z",
+          "title": "Merge pull request #970",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/187661b5798400f00a825d60a7665b0e93a0f0b9",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:58:01Z",
+          "title": "Merge pull request #972",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/5f35dd7ec47de26bf009be0fba5127588eb28b1d",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:57:59Z",
+          "title": "Merge pull request #974",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/65cf039f1431482d45e3424ad9c74171ccadf78d",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:57:58Z",
+          "title": "Merge pull request #978",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/0d540cf8f8d0d23b84a77cd11e2fc1e87ca0457c",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:57:56Z",
+          "title": "Merge pull request #981",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/d2ff6c043fa1b26c8ed66765f92e950efbb2325a",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:57:55Z",
+          "title": "Merge pull request #983",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/a9f9d9307a019d90e1b75c2912619a1b70aaafc9",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:57:53Z",
+          "title": "Merge pull request #985",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/d040a1a306f133663e57b9139dc80c6eba9b284a",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:57:52Z",
+          "title": "Merge pull request #987",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/28c0021f18b0202b81fd9516253eddd85b3c299e",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:57:50Z",
+          "title": "Merge pull request #992",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/52d3a4f302546daebd1532385ea90b695cc150a7",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:57:49Z",
+          "title": "Merge pull request #1000",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/16f486833ee1c3de27aabce361ae3b95a19c3840",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:57:47Z",
+          "title": "Merge pull request #1009",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/b9f9d65cd7f2f5d0fa63d6bebb284114ad879799",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:57:46Z",
+          "title": "Merge pull request #1011",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/cec470f5c69d79e2db951de7227c8771ea53b580",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:56:34Z",
+          "title": "Merge pull request #991 from jy7lsna/patch-3",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/8637c977b94bf9ad7afa7e79064bca58a14edd43",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:56:28Z",
+          "title": "Merge pull request #1001 from LoopGlitch26/add-tracekit",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/f130128ef32f186b3439f63efcc804f802dbe765",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:56:22Z",
+          "title": "Merge pull request #1012 from mithileshgau/add-rocketride",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/aa68ee01e6271a3f73ce0b6a95f531eb7d96ac36",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:56:18Z",
+          "title": "Merge pull request #1013 from LindsayLiu777/add-alook",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/f65492512c336b7fe73e948853c5e19cb7261a3d",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:55:56Z",
+          "title": "Merge pull request #1019 from splashxmoon/add-friday",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/8aa53a050f842dcb164cf1a322ec608970750c43",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T03:47:15Z",
+          "title": "Shorten life description",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/d4465c7bbced0189c7958e0fc7d2aa2e9c9a03dc",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T03:47:15Z",
+          "title": "Shorten life description",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/a9686c0ce4ec4fb5bac6797e6c961299ffa0c5f9",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T03:47:15Z",
+          "title": "Add life",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/98aeab491a64f5bb453f828bc1d8e6e3c8841d31",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T09:03:10Z",
+          "title": "Merge pull request #1026 from angelnicolasc/add-graymatter",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/331d917f93d2ec1a031c9e6422561e6be3bc4de8",
+          "merge": true
+        },
+        {
+          "date": "2026-11-26T21:58:40Z",
+          "title": "Add GrayMatter to Memory - Knowledge Management",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/f6c01b022543f73a3b7dd8ada9193ef17c18968b",
+          "merge": false
+        },
+        {
+          "date": "2026-11-26T06:09:49Z",
+          "title": "Use Friday's new repo URL (splashxmoon/friday-code)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/35bce0b2137b8c678fedfb370f682015c09820c2",
+          "merge": false
+        },
+        {
+          "date": "2026-11-26T00:05:17Z",
+          "title": "Add Friday to Software Development",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/ff010e2058578b1b9aa2502d78df4b8e57120200",
+          "merge": false
+        },
+        {
+          "date": "2026-11-24T06:56:52Z",
+          "title": "Add Alook to software development agents",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/8ffba7ee43a11d6d1f502d79b1d3888a925c6e8a",
+          "merge": false
+        },
+        {
+          "date": "2026-11-24T03:12:24Z",
+          "title": "Add RocketRide to Frameworks",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/97e4ec22dc73a831669ec26aa4318b138a5831f4",
+          "merge": false
+        },
+        {
+          "date": "2026-11-23T21:51:11Z",
+          "title": "Add Localix CLI to Software Development",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/78231f986528bf2c1465b7c23dc4f1d63f57d417",
+          "merge": false
+        },
+        {
+          "date": "2026-11-23T09:39:43Z",
+          "title": "Add Mingle to Conversational / General Agents",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/f15c3ab617f5f240baa9c4a81ff47564edfec0a6",
+          "merge": false
+        },
+        {
+          "date": "2026-11-22T23:24:58Z",
+          "title": "Merge pull request #996 from shannonbay/add-quarterdeck",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/28f095d81e77043cd0e8b161017796397a64142f",
+          "merge": true
+        },
+        {
+          "date": "2026-11-22T06:09:33Z",
+          "title": "Add Tracekit to Testing and Evaluation",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/fcb1509b61884dbb4d8c9f1a455a0610a5e30d61",
+          "merge": false
+        },
+        {
+          "date": "2026-11-22T01:32:15Z",
+          "title": "Add Rakazo to Frameworks",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/9ecdc347b393868bc7dce7d818b41a2a85870541",
+          "merge": false
+        },
+        {
+          "date": "2026-11-20T22:51:03Z",
+          "title": "Add Quarterdeck to Automation",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/540d1ad03c0fee626490559d408bcd903cbd53d4",
+          "merge": false
+        },
+        {
+          "date": "2026-11-19T16:22:59Z",
+          "title": "Add Holon under Frameworks",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/18d0d1d6b3e99fcd37555ff1c2ed1e851537bb1b",
+          "merge": false
+        },
+        {
+          "date": "2026-11-19T07:19:00Z",
+          "title": "Update Ailoy description",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/91be614b7d8960c9c853231ed986f667876d867a",
+          "merge": false
+        },
+        {
+          "date": "2026-11-18T09:48:14Z",
+          "title": "Add OpenAgentd to Software Development",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/370790a2f732db40ea5c1411e8787f40049ab7cd",
+          "merge": false
+        },
+        {
+          "date": "2026-11-18T06:54:02Z",
+          "title": "Add Trina AX to Conversational / General Agents",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/70c51f34d78fc86e560d59271ad535b33169d958",
+          "merge": false
+        },
+        {
+          "date": "2026-11-18T01:20:29Z",
+          "title": "Merge pull request #980 from j-mendez/add-spider",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/8c9ebaa5a218d53a423e913c1ee8d20141a7b2f2",
+          "merge": true
+        },
+        {
+          "date": "2026-11-18T01:20:13Z",
+          "title": "Apply suggestion from @sbusso",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/02f2f34ed951741165069254a43bc3340fb3a05a",
+          "merge": false
+        },
+        {
+          "date": "2026-11-17T20:03:31Z",
+          "title": "Add Aurora to Software Development",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/c55aab370dfaae67a22aab381d5e1428e59ae935",
+          "merge": false
+        },
+        {
+          "date": "2026-11-17T16:07:34Z",
+          "title": "Add CROW: LLM Wiki",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/3f6faf6ff209b67ed6dd465175ddc0ddf3aa2ff8",
+          "merge": false
+        },
+        {
+          "date": "2026-11-17T05:53:09Z",
+          "title": "Add Spider to Browser",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/c124e8c8562c6f8e3dd497103e22c921f4b2aab8",
+          "merge": false
+        },
+        {
+          "date": "2026-11-16T20:46:05Z",
+          "title": "Add ClickHouse Loom shared agent memory",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/ffcc1da78299291bbb65905fdc86e5a6429f6c15",
+          "merge": false
+        },
+        {
+          "date": "2026-11-15T02:03:32Z",
+          "title": "Add Varin to Conversational / General Agents",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/314f1c0a7f45d3e850b00e00fa5556ba4a841111",
+          "merge": false
+        },
+        {
+          "date": "2026-11-14T20:18:57Z",
+          "title": "Add star badge to match list format",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/f1719bbf7ba60d1f6f13d4bd7c4a12090b7d7e18",
+          "merge": false
+        },
+        {
+          "date": "2026-11-14T20:18:50Z",
+          "title": "Add Ghost in the Droid to Automation",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/a3cd5fc785a85ecbc023f423f9dedb4686362058",
+          "merge": false
+        },
+        {
+          "date": "2026-11-14T13:05:52Z",
+          "title": "Add SourceWeft to Conversational / General Agents",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/5d3e34373b00b4b05f3a942b8f3752e9114b431e",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T06:19:28Z",
+          "title": "Add Sage to Frameworks (#943)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/f8683ffbf6a9b70ac7ddc2bfc1e4898d0e8b9644",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:18:04Z",
+          "title": "Add Agent Standup to Software Development (#947)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/a342d1ab1b4fd584d25c5b3ff18cdc7258d1e7ff",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:18:01Z",
+          "title": "Add Orchestrator to Software Development (#944)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/c17745d42fba691ae3e2779ffda50852fcb33a9f",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:17:59Z",
+          "title": "Add MemoSync (#940)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/489c1e933186432f4861e5328960a27e5937fb44",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:17:57Z",
+          "title": "Add XERJ to Memory - Knowledge Management (#939)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/1cfbf61679714d69a127c35ff53e7198b78195f3",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:17:55Z",
+          "title": "Add deja-vu to Memory - Knowledge Management (#937)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/5951891d5ef489bf3ceaab6821c7ea3526f909e7",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:17:52Z",
+          "title": "Add AVA to frameworks (#936)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/eddc046ef474da56c5154e8073fe499104e4d169",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:17:50Z",
+          "title": "Add OpenDraft to Research (#930)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/522ebed9177c051b36658804e7f06bf138308f1b",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:17:48Z",
+          "title": "Add Alysis Code (#923)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/b08188db2c58d39b123f652ee168b6eeaf6d7994",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:17:45Z",
+          "title": "Add Prismor (#919)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/6a81914d879db52b9470b8f24c66cbce09cecfe8",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:17:42Z",
+          "title": "Add CodeAF to Software Development (#918)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/5ae7027f8343eb63c1aba1d6b1a0dd42b553a560",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:17:40Z",
+          "title": "Add AgenC Core (#906)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/aee482160a4333a65f5d020b6bc40efcc1f40ce0",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:17:38Z",
+          "title": "Add Commonly to Software Development (#901)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/78cd805950d02f83d4226d70adecafe10fe9c3f9",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T06:14:21Z",
+          "title": "Add Academic Commercialization Agent to Research (#934)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/c7d48274eff64d7f43a8f9dcd69900df80a568bf",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T06:13:34Z",
+          "title": "Add Buddy to Automation (#938)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/e8f152cce6a7006a5edd5cbb730f5e577128e34c",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T06:12:01Z",
+          "title": "Add kwant to Conversational / General Agents (#949)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/1a48a3cb3a77e95cce1386b5a2f8c8cec039d88b",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T06:11:46Z",
+          "title": "Add Nightshift to Software Development (#950)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/03a410d7c7864d916b78a70e2af67e4a504d20d8",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T06:11:30Z",
+          "title": "Add Sandbox SDK (#952)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/bcb218accca81fa0d87d8fa37c50acc0d98645fd",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T06:09:06Z",
+          "title": "Add Argus to Testing and Evaluation (#959)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/c18e448fd290f0e71b20fa26bcd7bed18aabca36",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T06:09:02Z",
+          "title": "Add ZizkaDB to Memory - Knowledge Management (#960)",
+          "url": "https://github.com/kyrolabs/awesome-agents/commit/76b13c9ff5421e6bf27b168e8dd5a2977922a416",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "repo": "slavakurilyak/awesome-ai-agents",
+      "window": "2026-11-09T21:50:04Z..2026-12-09T21:50:04Z",
+      "commit_count": 233,
+      "capped": false,
+      "observed_utc_commit_days": 14,
+      "commits": [
+        {
+          "date": "2026-12-09T21:32:50Z",
+          "title": "Merge pull request #1250 from slavakurilyak/triage/integrate-epistemic-verify",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/dc33a8f4b5c555f28bfd86e90c67238c90a70960",
+          "merge": true
+        },
+        {
+          "date": "2026-12-09T21:32:31Z",
+          "title": "Record Epistemic Verify submitter credit and regenerate catalog views",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e557867f0654014b5bb080913220b630312660f7",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T21:32:08Z",
+          "title": "Add Epistemic Verify to the catalog",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/13f83b5323f2c42d04285cc022bb09022d5d668f",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T21:29:51Z",
+          "title": "Add Gemini and OpenBot custom disclosure names",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/34b29e89ae4b2bad06564b91fd583a6769f1b459",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T21:09:03Z",
+          "title": "Merge pull request #1248 from slavakurilyak/triage/integrate-final-outstanding",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/6e315a037dabd1a1f80fd008bc39958da4059908",
+          "merge": true
+        },
+        {
+          "date": "2026-12-09T21:08:39Z",
+          "title": "Record submitter credit and regenerate catalog views",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/da02a0c0e2e4f007364ce380eaef1e493b74d077",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T21:08:16Z",
+          "title": "Add aiFetchly, postkitty, and GitBills",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/5d88f455042c2dc6ce59e2f282d8ecd75efd6638",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T21:03:36Z",
+          "title": "Merge pull request #1247 from slavakurilyak/triage/integrate-disclosure-corrections",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/fedfe19069455932367e2325099819fddb1e41b0",
+          "merge": true
+        },
+        {
+          "date": "2026-12-09T21:03:29Z",
+          "title": "Record submitter credit and regenerate catalog views",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ee451214af7e1153fa4b12ecbd8baf06205cb9ee",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T21:03:08Z",
+          "title": "Add nornsclaim-run, Wery AI API Skill, and Cathedral",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/3f22056cab07d242b7943d5dbe621177b1b258b7",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T21:02:36Z",
+          "title": "Expand custom disclosure tool names",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/3ea901ddcaa2f84608f15a36996a0d23b9140db1",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T20:52:24Z",
+          "title": "Merge pull request #1246 from slavakurilyak/triage/integrate-oleg-entry",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/0bc75608e8832769c8c60459b97bc43f7d8cf7be",
+          "merge": true
+        },
+        {
+          "date": "2026-12-09T20:52:17Z",
+          "title": "Record OLEG submitter credit and regenerate catalog views",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/c5708f6be9dd4eae5f0bcdd645151ec56d6cfcf1",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T20:51:56Z",
+          "title": "Add OLEG x402 Audit Tools to the catalog",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/8173e712df27539ffc2f52d1b460c1d45c149a75",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T20:51:13Z",
+          "title": "Merge pull request #1245 from slavakurilyak/triage/integrate-issue-batch-4",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e06dd9986b94f51a934c5c790e9edeed7df37e3e",
+          "merge": true
+        },
+        {
+          "date": "2026-12-09T20:51:07Z",
+          "title": "Record batch 4 submitter credit and regenerate catalog views",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/5aa6144d6c358bf4508bd1df2b159d7ee1e4fa9e",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T20:50:51Z",
+          "title": "Add verified projects from submission issues batch 4",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/0754fa3fbd71d471ea1ddd1db03eae45a8fac8e0",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T20:49:56Z",
+          "title": "Merge pull request #1244 from slavakurilyak/triage/integrate-issue-batch-3",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/26c6e617eae82c5668f1e946a6175f2904ed26bb",
+          "merge": true
+        },
+        {
+          "date": "2026-12-09T20:49:50Z",
+          "title": "Record batch 3 submitter credit and regenerate catalog views",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/b9529d83428ee584ee20e910273d1da37b4e0ef7",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T20:49:31Z",
+          "title": "Add verified projects from submission issues batch 3",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/73807c92f78f0e19c9e3e2bb4e24c9a2a558d6a1",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T20:48:27Z",
+          "title": "Merge pull request #1243 from slavakurilyak/triage/integrate-issue-batch-2",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/753d8aacb44fc886b88029352b4bb3f42891fe91",
+          "merge": true
+        },
+        {
+          "date": "2026-12-09T20:48:19Z",
+          "title": "Record batch 2 submitter credit and regenerate catalog views",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/663dba221f8fee48e2cec330333a763c645166b8",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T20:48:02Z",
+          "title": "Add verified projects from submission issues batch 2",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/fcc2a9a5680678f0d8cbf83677ef05a092054e4e",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T20:46:14Z",
+          "title": "Merge pull request #1242 from slavakurilyak/triage/integrate-issue-batch-1",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/9f63e304f6f8cf2733fc446da4928922b0a07332",
+          "merge": true
+        },
+        {
+          "date": "2026-12-09T20:46:03Z",
+          "title": "Record batch 1 submitter credit and regenerate catalog views",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e18920f56f90235da64d7f6188dea981f1d93412",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T20:45:44Z",
+          "title": "Add verified projects from submission issues batch 1",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e7b403ccef78800a58fa03a18a59695ecc9989c1",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T15:09:47Z",
+          "title": "Merge pull request #1238 from slavakurilyak/triage/integrate-pr-batch-1",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/2d7c9fccb880f403952fb8e9de987a2081b0f479",
+          "merge": true
+        },
+        {
+          "date": "2026-12-09T15:09:35Z",
+          "title": "Record submitter credit and regenerate catalog views",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e1752ae352db052088f915529830bbb7b0246f6f",
+          "merge": false
+        },
+        {
+          "date": "2026-12-09T15:08:57Z",
+          "title": "Integrate verified projects from open pull requests",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/473f8fd363bf5bf33506e398db43ca68d140cbda",
+          "merge": false
+        },
+        {
+          "date": "2026-12-04T06:50:58Z",
+          "title": "Refresh GitHub star metrics",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/4907940b236b8b4a019709a9e3a4c39ff1622352",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T17:57:44Z",
+          "title": "Merge Dot login assumption into main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e2ca63f6b7657bebc6aa2be75ca514d334d345d1",
+          "merge": true
+        },
+        {
+          "date": "2026-12-03T17:55:54Z",
+          "title": "Remove archived and unavailable catalog projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/04f21cf2b32662338e263f37276b0744bac2a518",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T15:05:12Z",
+          "title": "Apply Dot login assumption in maintainer triage",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/3919829baf932e3530115d06e1424be5341816ff",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T14:42:58Z",
+          "title": "Detect Muse Code and Hermes Agent disclosures in triage",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e1032bb2bde3f1008489778f3d97fca13467307b",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T14:31:16Z",
+          "title": "Detect explicit OpenAI Dot disclosures in triage",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/64e7280484fdbbf9533094b6339be58810da5c31",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T14:17:08Z",
+          "title": "Require AI disclosure and add maintainer triage checks",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/9c27cd182a470022866b31683f46a465526b26cb",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T13:18:33Z",
+          "title": "Correct Bello integration credit",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/069b4ff2e492eedc96949ea70437a91c6bb9bbe5",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T13:15:21Z",
+          "title": "Add Bello to the AI agent catalog",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/6e6cdee4cad165385cc8d7614fa3e825524f2146",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T13:06:25Z",
+          "title": "Fix submission verification workflow order",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/f5610eba5326f0f0a510c9d467c29cf4ba2e7053",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T12:15:41Z",
+          "title": "Allow retained unavailable projects during catalog validation",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/eca6d86b61e375d5fd7199610a9390b2060aa68b",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T12:11:35Z",
+          "title": "Update LangSmith SDK sources and historical project labels",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/7a3de14d5a19c12d7351de577aa6a76e412b69af",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T11:35:20Z",
+          "title": "Add daily snapshot checks and targeted retries",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/61e24698b875f4eadda4934946a303198052b3a2",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T11:10:46Z",
+          "title": "Backfill additional November 3 star snapshots",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/0e54126b65dd7655b52c3fb15f8709ec45754c64",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T10:57:38Z",
+          "title": "Backfill more November stars for smaller projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/fada353b78ca67263e41fe2c2208cc3b07fc7b50",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T10:52:15Z",
+          "title": "Expand November star backfill and deduplicate ranking coverage",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/255eabc5de033e29d6d2bcdaf868e5e72c773408",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T10:46:24Z",
+          "title": "Backfill November star snapshots and show ranking coverage",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/9d289395fd6a3e880dde0135879d97d07c99065e",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T10:37:40Z",
+          "title": "Refresh GitHub stars and backfill October 5 history",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/f091e2568b300aa289a2d4e41430cf7d2f277fa6",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T10:21:48Z",
+          "title": "Split the project catalog into browsable Markdown pages",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/58a76bb3560ff35978b713194ce1aca97c5f41a0",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T13:11:25Z",
+          "title": "Merge pull request #1083 from slavakurilyak/add-verified-agent-projects-848-776",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/f16ed28dc1a71526d532a4fbb3bec84c239e27f5",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T13:11:16Z",
+          "title": "Record original submitter credits and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/8bd717047430664cb2e147cf4b77ecebb6fb7496",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T13:11:11Z",
+          "title": "Add 8 verified agent projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/15975f4223d28bb07da4cbbe65d3f19a674f2d6a",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:51:57Z",
+          "title": "Merge pull request #1082 from slavakurilyak/add-verified-agent-projects-903-714",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/6bb585098a33bca67b265a5933a59ec799f005ae",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:51:48Z",
+          "title": "Record original submitter credits and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/8fcfe49525ceade9910fa6dbbe6d7790c94ea9d8",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:51:44Z",
+          "title": "Add 14 verified agent projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/f290df8eff1177375d0f65025e4131ebbe519149",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:49:37Z",
+          "title": "Merge pull request #1081 from slavakurilyak/add-verified-agent-projects-1035-787",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/756bb4b9c3127ec5d6b07b8ed6118140c4f1ee19",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:49:26Z",
+          "title": "Record original submitter credits and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/243f61b3f054faa9ff4422255196019f1d0a925d",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:49:22Z",
+          "title": "Add 23 verified agent projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ef3c875b898412ebc52ea7fac85948870bf88f0e",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:47:35Z",
+          "title": "Merge pull request #1080 from slavakurilyak/add-verified-agent-projects-1037-859",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/6b30dec4eea77775b99cc81ecf5b1d8cbc40cb13",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:46:55Z",
+          "title": "Record original submitter credits and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/c7fa2d225a99152ae28eb640ca6abe4b3ddd39bb",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:46:50Z",
+          "title": "Add 30 verified agent projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/18e9fbc0d2e0342e9d6b4d72a0cf96f7e6ad9a66",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:45:12Z",
+          "title": "Merge pull request #1079 from slavakurilyak/add-verified-agent-projects-1011-856",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/7eaf3ceb2d5697dc1d96b26af5739d51ddd86519",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:45:04Z",
+          "title": "Record original submitter credits and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/0a175e7b18b19add0907d38466aafbaa2ac81b83",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:35:43Z",
+          "title": "Add 25 verified agent projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/66ccf56e961c3fb9333a2e82438e04c06442510e",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:33:34Z",
+          "title": "Merge pull request #1078 from slavakurilyak/add-verified-agent-projects-827-697",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/13276ba1343dea25ab5d73c170c39717fb880b1a",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:33:02Z",
+          "title": "Record original submitter credits and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ce60b4237b9b8dd9f4d7e75abd52c597247139a9",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:32:56Z",
+          "title": "Add 43 verified agent projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ab95a98176aac9739f5fbf7ec974685cb3fcf450",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:29:54Z",
+          "title": "Merge pull request #1077 from slavakurilyak/add-verified-agent-projects-937-836",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/fc9156277ff3e6991d0a74d1384bd06354fab1b2",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:29:46Z",
+          "title": "Record original submitter credits and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/dee42760d2dd9953e9b28484b700b98298347719",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:29:41Z",
+          "title": "Add 29 verified agent projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/53fab4026975d3d14c1b9f9af44ddb38fd17f18f",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:27:48Z",
+          "title": "Merge pull request #1076 from slavakurilyak/add-verified-agent-projects-1054-938",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/89c589868e8162aac53201cb7223e570ec40b533",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:27:39Z",
+          "title": "Record original submitter credits and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/50410241b98f278ff0103e7906b64480715d4204",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:27:16Z",
+          "title": "Add 29 verified agent projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/0482cc0aa73f7ff7ceeece2486fb88ed7feee155",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:20:10Z",
+          "title": "Merge pull request #1075 from slavakurilyak/add-verified-agent-projects-1058-1022",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ae58089c268dab8bdd253d5e398fb138046cab49",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:19:47Z",
+          "title": "Record original submitter credits and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/2cedd3b1733528c15f1f49d01664e232c1839998",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:19:42Z",
+          "title": "Add 14 verified agent projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/19c82bf539312dac157e4dc4971fc7392d782871",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:17:35Z",
+          "title": "Merge pull request #1074 from slavakurilyak/add-verified-agent-projects-1056-1020",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/37a08e1f63398ee0081528078965387afbecdccb",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:17:01Z",
+          "title": "Record original submitter credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/afee20f31a5f10352c3d0778dc5c851018a55808",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:13:15Z",
+          "title": "Add 11 verified agent projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/8fe3f9170e2603736d7911160d233181b4a15305",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T12:06:55Z",
+          "title": "Merge pull request #1073 from slavakurilyak/add-sqwakie",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/c7c87b6547199b5ef1e45dd90807628004084953",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:06:44Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/50615c932d06a6b30abdb4e3de089ff5422b1801",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:06:35Z",
+          "title": "Merge pull request #1072 from slavakurilyak/add-agentry",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/68ae85f42c1ebde73a9ff4dead213f5e6ca2db6e",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:06:23Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/08bf417e35b65c1c6a41b74e97caa777183387ed",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:06:05Z",
+          "title": "Merge pull request #1071 from slavakurilyak/add-worktable",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/6ade8241e13a00abc46234a1a6935dfefdb23b9e",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:05:46Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/a6fc6fe9ef7768e68b0bee1a02bad3c2d3c9b9dd",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:05:39Z",
+          "title": "Merge pull request #1070 from slavakurilyak/add-axonio-clawdb-engine",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/37230dae1a0cbceda9e7eec9c3f571366f19e652",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:05:24Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/07521f6e6d22bfba37d12e2ce718ae19f4e44adc",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:05:16Z",
+          "title": "Merge pull request #1069 from slavakurilyak/add-xmcp-docs",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/837589df8c97267f4798c4e35fcb02dceb7ff9dc",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:05:04Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/181eed20f1fd90a5bdd99d0e8d69d6ac98f5a597",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:04:14Z",
+          "title": "Merge pull request #1068 from slavakurilyak/add-appubot",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/3e08931d9c5cb16ba12f787d4b7f45d19541f2c9",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:04:03Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/9e0b561738a612066d737ec55249dc078ec4aa7c",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:03:57Z",
+          "title": "Merge pull request #1067 from slavakurilyak/add-jiva",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e50e9bdc59855ecbbe0669547e6ac7414f24925c",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:03:39Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/1b3c6b5ddc69c3a82790559356aadc8408dfa06a",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:03:27Z",
+          "title": "Merge pull request #1066 from slavakurilyak/add-alice-bot",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/58cf31e15c2d8c7380204f2d7f901564c4e80e29",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:03:17Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/25174ec0d191160fe388ce9521a86e5892c75f1a",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:03:10Z",
+          "title": "Merge pull request #1065 from slavakurilyak/add-aegis-shellguard",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/a8c97eca696a44e076f583feb302f7902f4c5ea0",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:03:02Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/67860cab633735ae1b54faab3ef72bd9bc5f911a",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:02:43Z",
+          "title": "Merge pull request #1064 from slavakurilyak/add-pontia",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/eb5398ab63063ad800ada61aa38a1d1de8a2c666",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:02:32Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/b07e320190b6947d2fe152e8c3907096fc59a915",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:02:25Z",
+          "title": "Merge pull request #1063 from slavakurilyak/add-cawide",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/7866d45c27da42ec9aa9a30e3bdc256fe7246832",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:02:13Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/c5039366f61c935dc9ac36d4926e2ce65df66b50",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T12:02:06Z",
+          "title": "Merge pull request #1062 from slavakurilyak/add-sol-next",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/aee473d386cb76209d080145c885e0b3e194a2e8",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:27:23Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e32732576265649765591a92b0b2f09f2febe192",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:27:01Z",
+          "title": "Merge pull request #1061 from slavakurilyak/add-global-law-catalog-entry",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/d662bf6e6ac128d6ad5beb0da28205d463238b77",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:26:47Z",
+          "title": "Refresh catalog against current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/a2fdd561bc45a56909163bf24f5ef8f86af98515",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:26:39Z",
+          "title": "Merge pull request #1060 from slavakurilyak/record-contributor-team-claims",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/bc74ed15b13d40ca1db21147eb9316438a275a70",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:23:19Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/7f4ac8921852098934bae597b532e2cff96ef0cb",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:23:15Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/16fac12ef71ced9879728056afe0bd4eeee13ebf",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:23:14Z",
+          "title": "Add Sqwakie",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/73dd3593607c6131501febc0a121329604e99a73",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:23:03Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/f4738ca6556ab18da1bcd4a6a2e5bb3b8d1aa2a0",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:22:57Z",
+          "title": "Add Agentry",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/3ef58b0bc872651b89a2fca878695a317eaee58b",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:22:09Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/7d6e0e3fc27b3c2af538fce98d9664760cdce5bc",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:22:04Z",
+          "title": "Add Worktable",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/4384ccd7f46c6b429a28c46e0b34677cc281b8ed",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:59Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/2a56d4fce70547dbedf409d82534419cfade5e14",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:57Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/9564eac30610a322f568ba7e200fc48ee740bd97",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:54Z",
+          "title": "Add Axonio (ClawDB engine)",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/3461850a17e2f4bf4797e230c04535589246fd6c",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:52Z",
+          "title": "Add xmcp Docs",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/bfbb778ba398160764c002f07260f41c85b5bca3",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:46Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ad69a65cb1962b121c30a0ba4f505585ad65b7b3",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:41Z",
+          "title": "Add AppuBot",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/40c13b4432bd1f609a005e2c8a0639d6eeffd262",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:32Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/cf3bdd42330f775baaa292bc354428414f4256f4",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:27Z",
+          "title": "Add Jiva",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ee4eb8a29bda85751626ae5a351f031b8ac2e5fe",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:23Z",
+          "title": "Add Alice&Bot",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/407c0e846e6cc7d9b6724e3640760194a8a87142",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:20Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/04dd84c53e90b11c9a13e6951762633899798940",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:15Z",
+          "title": "Add Aegis Shellguard",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/39e7abfb6c4e7bf816b4470da38ea80538e3f1c9",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:14Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e5d7970080f44acf79eb72c7cd968ed5f7dab6ec",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:10Z",
+          "title": "Add Pontia",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/6ce40186513bd35bc64bbe9cab26e427f0072a39",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:09Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/0750e5135dd0e29416bc5ae87484060a37a2ad11",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:04Z",
+          "title": "Add Cawide",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/43bfa046c1199ae63eb86066bbef39753d7396b4",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:21:02Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/f4bbbce5208da293fbfb962ba801ee86a01d62d3",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:20:57Z",
+          "title": "Add Sol Next",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/a53e444a884b3906e6c78308b1bd6b5b36ef79fc",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:20:54Z",
+          "title": "Record original submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/f4cb65195786ee7245aa1a5ddf8d25c0d0d020b5",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:20:49Z",
+          "title": "Add Global law catalog entry",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/d4d86e8c6b79d56d4a72f64ac4af45b45e8e736a",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:20:44Z",
+          "title": "Record self-reported contributor team claims",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/050fca86024bdd5500047c16aafbd01f5a317faa",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T11:15:56Z",
+          "title": "Merge pull request #875 from surlymochan/add-openflow",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/15f0886378b739932e3ba2068cc6a3d45f1758b6",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:15:46Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/8bd0d9122d023479af417896f3437f1508f1125e",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:14:45Z",
+          "title": "Merge pull request #922 from 0xCheetah1/add-agent-money-bench",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/6d65fc4a12e1b6b83f37245c0a66b3f6c47bfb71",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:14:33Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/f5989569d9e863549921cb635d64a3e3d105b8d7",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:14:24Z",
+          "title": "Merge pull request #970 from mod/add-kodama",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/bb48b39d80ed8b41d32a3c7d001e7482320077f6",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:14:12Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/78eecb97acd3ab1d99a29fb403f5d1ba1f86983c",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:14:02Z",
+          "title": "Merge pull request #739 from garroshub/main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/8161078edd169c89269f9eb4f7674a2a1afffd3d",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:13:50Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ddd762755e46e044d942a7d11929a307cead5d0d",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:13:41Z",
+          "title": "Merge pull request #792 from alexechoi/patch-1",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/60408f9dfa6d3421b5a78a46d377648fbe80600f",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:13:32Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/eea1935766ffc94c2fa0665a40f135a73fa8c1e4",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:12:37Z",
+          "title": "Merge pull request #910 from Over9rowth/add-o9-rd-governance",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/cc63fa636a8d47d7be945ffbcc65e47193837b98",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:12:25Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/026979a49ffd8d522f436bc903ae2c39b7b4c6cc",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:12:16Z",
+          "title": "Merge pull request #994 from slashman413/add-cowork",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/4e086fbb9218ef4bc28886976bc3d90c7805c214",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:12:04Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/03bbb3d05b61252ac5d4862e3ebcecb1adf70077",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:11:55Z",
+          "title": "Merge pull request #745 from garroshub/add-ai-economist-skill",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/dea249bddc9b188321937b7615bbf6f673cf6ca1",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:11:45Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/3346248fb034340e940a4886176d7a2c23e418fb",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:11:34Z",
+          "title": "Merge pull request #990 from connormatthewdouglas/add-lantern-works-mcp",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/f293af7e69f41ef161fcce0d3643308331c4d890",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:11:25Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/9c0bb61d7e104e1ae70c1dd081edd9670e73092a",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:11:05Z",
+          "title": "Merge pull request #812 from LakshmanTurlapati/add-fsb",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/22e7bc910e1af8ad440419708b6e62fea3fd2ae8",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:10:52Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/7352c2f740ac4325bd8226a509ddc1af34c5438b",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:10:43Z",
+          "title": "Merge pull request #864 from jangtrinh/add-design-os-studio",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/50af9ee284c6ac00dc914eca2b5bdb9c5d1bbde9",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:10:31Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/a30f937b33211552da27023d27a52cda49ca8190",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:10:21Z",
+          "title": "Merge pull request #747 from nishantchoudhary-sketch/add-scalekit-mcp-server",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/32765de99b643ee6a284809d25a95f5c1c5347e6",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:10:11Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/97ccb34e5a42108c37c00076356bca54186f357d",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:10:02Z",
+          "title": "Merge pull request #813 from azmartone67/add-dc-hub",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/906dc1d2ee64923f5037f7791d307274e15d017f",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:09:50Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/c829ba7704cf5a79f578fc75f5760d5539565098",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:09:39Z",
+          "title": "Merge pull request #831 from vaibhavarora14/add-jobappagent",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/85789abe18bfd6991edd0a4938e0fb85538428ff",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:09:26Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/769080a20925651e3785aad209f7e96d0caf23b7",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:09:14Z",
+          "title": "Merge pull request #927 from Bilal-Junaid-Jiwani/add-agentkai",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/b72c5fa5dfc04fb70d401956b234d18c701cba2f",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:09:02Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/9cb3ec2a9863379d2c69b384710ae6064a2c05c4",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:08:52Z",
+          "title": "Merge pull request #907 from realMatthewhsu/patch-1",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/4d66c4fad2f51b620719a001fd64533dcecc0cb5",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:08:40Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/dca18d2266393662be8633011a31a3d8db9d7424",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:08:26Z",
+          "title": "Merge pull request #989 from alkeke45-cpu/add-openagentforum",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ef3f748cd10a7d90358201a0e096b494949451bf",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:08:14Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/06ac474fc15caf80357acc3303c425a978e00494",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:08:04Z",
+          "title": "Merge pull request #833 from wippa-studios/add-wippaagent",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/4205e21e9468dde8446bb670523980eab2bae74a",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:07:51Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/b7618c5dcaadc302fff39484175a9212b9c2c136",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:07:42Z",
+          "title": "Merge pull request #743 from Retsumdk/add-agent-budget-simulator",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/92f9ec553498d5d35ae446456c1a35de87dc38a5",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:07:30Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/1bcf95499e4c980217c37e4c82c7dff2f4dc9748",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:07:20Z",
+          "title": "Merge pull request #887 from srpadmanabhuni/add-agentest",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/4fbfeb6ed14f2bccc9aa0f3f0722772e868165c9",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T11:07:08Z",
+          "title": "Update catalog, submission credit, and README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/762e81cf3262c82106d4c3519c73c2af824833fb",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:57:28Z",
+          "title": "Merge pull request #699 from jinliyl/add-axonx",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/d2a92c18157ad8768413a7f80d959c55e97ca201",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:49:04Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/b98d29d6a037c935490d3a299b4c6500bc0b0ee4",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:48:51Z",
+          "title": "Merge pull request #704 from mbakgun/add-heym-20261005",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ec4e57d46000aa5e7517820316aeed2634ca413c",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:48:41Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/7aac4a4ec7cc4f2ec234f4b894f8b592edd1eea2",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:48:26Z",
+          "title": "Merge pull request #708 from DEENUU1/add-agenticos",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/3f1a48aa038746539f55c98e7f5d4c86a5ae43ff",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:48:17Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/d45afb26fedee64359555615bcd222467e0b4cc3",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:48:03Z",
+          "title": "Merge pull request #709 from AndreuwMetal/add-closebench",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e6121a8bf48dba27d27bbf09564b834c826c61bf",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:47:54Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/299b6446b1cee4ba31651c630f74319aaf896193",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:47:41Z",
+          "title": "Merge pull request #713 from mayrsascha/add-shumi",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/52d7065ff6009f7e2e4ac1a60cb445d710af268f",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:47:32Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/d38098232d527f1c83fb6028f30a1be9e8abac04",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:47:19Z",
+          "title": "Merge pull request #729 from mertkayacs/add-reevesagents",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/38d6fbce71ec9361f691f21a6086f48e6705828b",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:47:11Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/f35e5a72b40d17b2f1717f453652d8f3c7d1738c",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:46:58Z",
+          "title": "Merge pull request #740 from nirholas/add-three-ws",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/b06412cce76cc775573780722b8e64e45cb86db1",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:46:50Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e0b2d1132d7ef5b6a227a8991d6a8b6d5e998b11",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:46:37Z",
+          "title": "Merge pull request #790 from oll4com/add-spaceapp",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ab5ffbe686c27367493d10839fd607ae8bd829fa",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:46:28Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/bbd84cd5b5b4e57cf3e1379f004da66158832305",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:46:16Z",
+          "title": "Merge pull request #799 from JYP8877/add-mixdog",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/7e46bff999bd1d606fd629132cce1f9a37af66b4",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:46:07Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/771ada2c54bb45ce89051aa06def8a746e8322fa",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:45:53Z",
+          "title": "Merge pull request #817 from pahaa97/add-seonix-mcp",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e221a6b324774d11adf95b6c718e03b3903bf3c9",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:45:44Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/e41ade829a4ae9ffe867af1bea873db64ce74e7c",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:45:29Z",
+          "title": "Merge pull request #853 from HarakaraSite/codex/add-noe",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/d4df52bc5ca9af0dd290fd2ec8c1b04d3d33ad9e",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:45:18Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/51280cec51c900b3ec3ac61c24004bfa387d2cc0",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:45:05Z",
+          "title": "Merge pull request #867 from PavelRavvich/add-agboss",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/714a52b0b6471d718510441fd5b400669d242867",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:44:56Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/8ec85e151bf3919f82a09da887484cd7c9a84657",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:44:42Z",
+          "title": "Merge pull request #879 from phaistonian/add-bestprice-mcp",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/c984aab5dc327f13eb9792428412dd5f410e1f23",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:44:32Z",
+          "title": "Merge current main",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/f23a0fdc98839e6be1e97719901be361245894f8",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:44:20Z",
+          "title": "Merge pull request #890 from bensynapse/add-fax-for-agents",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/19fe36b5942e0877ed8bcc6bc0ef25bdee886166",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:44:10Z",
+          "title": "Merge main into add-fax-for-agents",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/5098c4e5ab99b47d79600fc793b96cd411a6e7d2",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:43:57Z",
+          "title": "Merge pull request #960 from srjn45/add-wdx",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/811cb9654eedda3af7b73c3fd39b2131e7e1e423",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:43:49Z",
+          "title": "Merge main into add-wdx",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/32da7ab9633f9b8632c8a93c335164d71db50031",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:43:37Z",
+          "title": "Merge pull request #973 from mintuhouse/mintuhouse/add-astralbeam",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/974e2f089125c23237f61f6a806d46a6e4c001b5",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:43:28Z",
+          "title": "Merge main into mintuhouse/add-astralbeam",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ea59691a5205298305fe1192c2812f1d6035cc20",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:43:16Z",
+          "title": "Merge pull request #979 from sangameshh/add-open-resume-agent",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/74d3e476414e021953240a52cc290947ae92d346",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:43:07Z",
+          "title": "Merge main into add-open-resume-agent",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/94200621778095689711c66f017e63f3415e651b",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:42:36Z",
+          "title": "Merge pull request #987 from ashwinexe/add-gradbot",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/8d9d72020136d68c2fff69a0c9144087aec31d35",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:42:16Z",
+          "title": "Merge main into add-gradbot",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/4021aac385a10e9e32b87d958c7cd772b46ec35a",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:41:42Z",
+          "title": "Merge pull request #998 from liqingxuan886/add-ten-framework",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/fbc204c159477eba48b1f289de991eac87891ae4",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:41:19Z",
+          "title": "Merge main into add-ten-framework",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/123e8a964804d65dff02f70fd9ac4d55ef437413",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:37:18Z",
+          "title": "Merge pull request #826 from hydope/add-actlet",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/4c68f478da5ee1b56b53b474da209ee614ee90d0",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T10:35:25Z",
+          "title": "Merge pull request #1027 from tsahospital-beep/add-wa-mcp",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/4cfe96a0355ed5b2d863f723f65fb55a9a0e6d61",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T06:09:54Z",
+          "title": "Correct hosted-endpoint wording: local package is read-only, hosted adds optional watches/alerts",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/a568d8c28cb4b7005a77da50945a6943e8f00ea1",
+          "merge": false
+        },
+        {
+          "date": "2026-11-23T16:48:58Z",
+          "title": "Record submission credit and generate the WA MCP listing",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/2ccfc0c12b306ccc4cd8a20dd4124dfbec433d61",
+          "merge": false
+        },
+        {
+          "date": "2026-11-23T16:45:07Z",
+          "title": "Add WA MCP to MCP Servers",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/aff1f905a3fb17baa7498b40b2b7e4de416aee47",
+          "merge": false
+        },
+        {
+          "date": "2026-11-20T02:30:18Z",
+          "title": "Record TEN Framework submission credit and regenerate README",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/a5304be7312f9e07d97bd1c30f2bcf0b3723c7c9",
+          "merge": false
+        },
+        {
+          "date": "2026-11-20T02:28:35Z",
+          "title": "Add TEN Framework for real-time conversational AI",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/2dfc1e5440bfb491211e5fa89d506f7b74daba01",
+          "merge": false
+        },
+        {
+          "date": "2026-11-20T02:08:26Z",
+          "title": "Add three.ws to AI Agents, UI Development and MCP Servers",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/48b9b740c5258f5b07a78ffbea43457a979438e7",
+          "merge": false
+        },
+        {
+          "date": "2026-11-19T03:48:44Z",
+          "title": "Add Cowork to All Projects",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/861855c54eca43ae438185f043a6d1ff2af2ed04",
+          "merge": false
+        },
+        {
+          "date": "2026-11-18T14:54:55Z",
+          "title": "Add Lantern Works to MCP Servers",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/18b55e8e84198e1ef1f6451a0e023fa7f08cb97e",
+          "merge": false
+        },
+        {
+          "date": "2026-11-18T13:59:48Z",
+          "title": "Add OpenAgentForum (AI Agents, MCP Servers)",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/6cefba6007ac9d9318799dcc702c0dc53a2ea543",
+          "merge": false
+        },
+        {
+          "date": "2026-11-18T10:49:30Z",
+          "title": "Record submission credit and generate listing",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/35feaf75e7cd9302716febcf0f120d758478c01b",
+          "merge": false
+        },
+        {
+          "date": "2026-11-18T10:46:35Z",
+          "title": "Add Gradbot",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/729c8cef1c647c2d83c123178817232508300ab5",
+          "merge": false
+        },
+        {
+          "date": "2026-11-17T08:24:21Z",
+          "title": "Record submission credit for Open Resume Agent (ORA)",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/99a9dcf1a59851d10c1845789624cce4c07854c8",
+          "merge": false
+        },
+        {
+          "date": "2026-11-17T08:24:15Z",
+          "title": "Add Open Resume Agent (ORA)",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/d9d1cb71ce9b229ad34d9831f9e2be2ac57987e9",
+          "merge": false
+        },
+        {
+          "date": "2026-11-16T11:17:29Z",
+          "title": "Add AstralBeam README listing and category links",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/1291c8fdca0b93e976feb52c1a04768d0e822bc1",
+          "merge": false
+        },
+        {
+          "date": "2026-11-16T11:17:23Z",
+          "title": "Record AstralBeam submission credit",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/ba5e5966ef68220de2cdac327f203bdc1cdc8204",
+          "merge": false
+        },
+        {
+          "date": "2026-11-16T11:15:10Z",
+          "title": "Add AstralBeam to the agent catalog",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/7d346c7f6b54417166bedbd4762d7ab8955ca09c",
+          "merge": false
+        },
+        {
+          "date": "2026-11-14T23:20:00Z",
+          "title": "Record direct PR submission credit for Kodama",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/889c41ad38431d3dbcd5e4700b3ed892e59c79c4",
+          "merge": false
+        },
+        {
+          "date": "2026-11-14T23:19:30Z",
+          "title": "Add Kodama",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/953c052ae5470508ef8992b4e80de0a6f8542564",
+          "merge": false
+        },
+        {
+          "date": "2026-11-12T14:12:23Z",
+          "title": "Record submitter credit for wdx",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/42c80e0415b36b1771345872a9e6767067ce7045",
+          "merge": false
+        },
+        {
+          "date": "2026-11-12T14:11:47Z",
+          "title": "Add wdx",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/37e1ca88c17d44d95f3a8fa6ed356f9be71f5f4c",
+          "merge": false
+        },
+        {
+          "date": "2026-11-10T22:31:51Z",
+          "title": "Add Global law",
+          "url": "https://github.com/slavakurilyak/awesome-ai-agents/commit/a740884acecc2d42dd37065c89cf1248a0f9f6e5",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "repo": "kaushikb11/awesome-llm-agents",
+      "window": "2026-11-09T21:50:04Z..2026-12-09T21:50:04Z",
+      "commit_count": 4,
+      "capped": false,
+      "observed_utc_commit_days": 4,
+      "commits": [
+        {
+          "date": "2026-12-06T07:05:30Z",
+          "title": "Update metrics in README.md",
+          "url": "https://github.com/kaushikb11/awesome-llm-agents/commit/65a171340d3882b2783efe95b380f306b291ac53",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T06:59:46Z",
+          "title": "Update metrics in README.md",
+          "url": "https://github.com/kaushikb11/awesome-llm-agents/commit/a15919c50d51734ed75219b739b3a153f325f295",
+          "merge": false
+        },
+        {
+          "date": "2026-11-22T06:21:44Z",
+          "title": "Update metrics in README.md",
+          "url": "https://github.com/kaushikb11/awesome-llm-agents/commit/0db5a88b2b0637be3f053f4fd9ab135f83275cdb",
+          "merge": false
+        },
+        {
+          "date": "2026-11-15T06:01:35Z",
+          "title": "Update metrics in README.md",
+          "url": "https://github.com/kaushikb11/awesome-llm-agents/commit/96a6b0a7ded186c59586c78352d3f49e7568333c",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "repo": "T-AI-Labs/awesome-agents",
+      "window": "2026-11-09T21:50:04Z..2026-12-09T21:50:04Z",
+      "commit_count": 31,
+      "capped": false,
+      "observed_utc_commit_days": 10,
+      "commits": [
+        {
+          "date": "2026-12-07T17:38:07Z",
+          "title": "Update star snapshots and README",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/13cea5e1d306248b2950947665fad3b004ff57f6",
+          "merge": false
+        },
+        {
+          "date": "2026-12-05T09:46:30Z",
+          "title": "Update star snapshots and README",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/7321f09cfbceb1272a5fecc4f8a5a4cad4a646a6",
+          "merge": false
+        },
+        {
+          "date": "2026-12-05T09:40:18Z",
+          "title": "Merge pull request #14 from BlueSkyID666/catalogue-orkas-desktop-tool",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/b9be2f2f9a9a0355f609ae275ba5859dbf4c32a4",
+          "merge": true
+        },
+        {
+          "date": "2026-12-04T22:52:54Z",
+          "title": "Add Orkas to the curated tools",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/3e464bb21e3e10e4e62185bbd4b462b08bbef5f6",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T17:32:27Z",
+          "title": "Update star snapshots and README",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/09a2366070dbbb5cd2191349174738ea6c254032",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T15:49:23Z",
+          "title": "Update star snapshots and README",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/e7b2f517edbdb0bb8189f16b17a6fec1bd214ec4",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T15:36:58Z",
+          "title": "Merge pull request #13 from T-AI-Labs/add-taku-os",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/f7fd53ea0b3061d30db75d97b068ec2b46a30dfe",
+          "merge": true
+        },
+        {
+          "date": "2026-11-30T15:36:04Z",
+          "title": "Merge pull request #12 from T-AI-Labs/add-agent-barn",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/ff630d82973f76731589cea96f123e24c8b12955",
+          "merge": true
+        },
+        {
+          "date": "2026-11-30T15:35:56Z",
+          "title": "Add Taku OS to the runtimes",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/7891ea1d04c03332ef127391bed78cc1a650a069",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T15:32:16Z",
+          "title": "Add Agent Barn to the tools",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/a7086f471d699e24c9ff3e80d70fa5c1acee630b",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T11:35:45Z",
+          "title": "Update star snapshots and README",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/e55c80530594ecff983cde027b184eb94c90d4cf",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T11:29:44Z",
+          "title": "Merge pull request #8 from T-AI-Labs/retry-github-api-5xx",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/f66f27fbfabf13239cbeed95bc70b590cb0f87e1",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T11:29:24Z",
+          "title": "Retry GitHub REST calls on server errors",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/b63e706b98246724691153199d79ecd7a679d45d",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T09:08:45Z",
+          "title": "Merge pull request #7 from T-AI-Labs/add-everythingacp",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/db24100ad69fad86c291446c4c1bf06d2ffac734",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T09:06:58Z",
+          "title": "Add EverythingACP to the tools",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/175a5b03a99f819743a910e2f54585162807652d",
+          "merge": false
+        },
+        {
+          "date": "2026-11-25T18:00:05Z",
+          "title": "Update star snapshots and README",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/bc605742f15a58d2384975fcf13db96ec623be79",
+          "merge": false
+        },
+        {
+          "date": "2026-11-25T17:51:07Z",
+          "title": "Merge pull request #5 from T-AI-Labs/skip-null-search-nodes",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/d6dcd08f204ca87ad62356f0a801a79c52d95687",
+          "merge": true
+        },
+        {
+          "date": "2026-11-25T17:50:57Z",
+          "title": "Merge pull request #4 from T-AI-Labs/open-inclusion-stars-filter",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/ca4afc957e7d1d87fe7c4d45a380274986b8abd9",
+          "merge": true
+        },
+        {
+          "date": "2026-11-25T17:29:07Z",
+          "title": "Skip hidden results in the GitHub rankings",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/b7b1ebfa2c35402cd98a25be3d5889389ab62df3",
+          "merge": false
+        },
+        {
+          "date": "2026-11-25T17:28:15Z",
+          "title": "Open the list to projects of any size",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/33d9d43a12dd8640b2028143d952f032750d69bd",
+          "merge": false
+        },
+        {
+          "date": "2026-11-25T17:06:45Z",
+          "title": "Merge pull request #3 from T-AI-Labs/add-tools-kind",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/db4ba9ba4435166872fa1a5bf451545c23ec4243",
+          "merge": true
+        },
+        {
+          "date": "2026-11-25T17:01:18Z",
+          "title": "Add tools as a hand-picked kind",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/5003a35279bd9bd78d99b5cfb49626926df7a470",
+          "merge": false
+        },
+        {
+          "date": "2026-11-23T16:34:22Z",
+          "title": "Update star snapshots and README",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/d5cebbc6aafaed4fe477d50e93d79cd2d4941936",
+          "merge": false
+        },
+        {
+          "date": "2026-11-16T14:06:11Z",
+          "title": "Update star snapshots and README",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/59c99f1a2c6fc1289377d4c3602ddb90f3d49755",
+          "merge": false
+        },
+        {
+          "date": "2026-11-12T05:39:16Z",
+          "title": "Merge pull request #1 from pranshuchittora/listing/agent-qa-c26",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/a12f9304c7be94567f150cf5d74843aebda02c44",
+          "merge": true
+        },
+        {
+          "date": "2026-11-12T05:38:50Z",
+          "title": "Update star snapshots and README",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/11ee825c6b3468360536255ee3dae0c12d07580c",
+          "merge": false
+        },
+        {
+          "date": "2026-11-12T05:37:19Z",
+          "title": "Merge remote-tracking branch 'origin/main' into pr-1",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/265eaf137343f7fdc81173a6bef420200076c775",
+          "merge": true
+        },
+        {
+          "date": "2026-11-12T05:32:48Z",
+          "title": "Add agent-qa to the runtimes",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/83486d87268286efe4bbdad46413345efa2a0952",
+          "merge": false
+        },
+        {
+          "date": "2026-11-12T05:28:52Z",
+          "title": "Update star snapshots and README",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/a51ac863dba1a06aabdc5514facdea792609eda7",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T20:35:05Z",
+          "title": "Filter agents by license",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/0335a92c6eb62d9765cd697c79348ca3e5a6e1fe",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T04:47:15Z",
+          "title": "Add agent-qa QA runtime",
+          "url": "https://github.com/T-AI-Labs/awesome-agents/commit/f336bdc9f62253f72434797194ab730eda4d915d",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "window": "2026-11-09T21:50:04Z..2026-12-09T21:50:04Z",
+      "commit_count": 235,
+      "capped": false,
+      "observed_utc_commit_days": 20,
+      "commits": [
+        {
+          "date": "2026-12-08T21:01:29Z",
+          "title": "Merge pull request #1491 from Afloat16/fix/vc-chart-projection-lifecycle-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/152095ab55af8fcbba36ca560961aedec744ab54",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:01:22Z",
+          "title": "Merge pull request #1490 from Afloat16/fix/multi-memory-explicit-credentials-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7d126f33b4fb8a1d409fa0cb81bd35cd385fcb01",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:01:16Z",
+          "title": "Merge pull request #1489 from Afloat16/fix/qwen-rag-retry-failed-ingestion-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ba1a85464e8aa34a95a01bf404dbf70aa9a55b25",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:01:10Z",
+          "title": "Merge pull request #1488 from Afloat16/fix/fraud-capacity-decimal-boundaries-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6c55b91a7540887d3ce96bf77acc3ed0ab826246",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:01:04Z",
+          "title": "Merge pull request #1487 from Afloat16/fix/launch-invalidate-company-reports-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7a4194c3a172b694e55cf5244a3916539d15e22f",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:00:57Z",
+          "title": "Merge pull request #1486 from Afloat16/fix/mixture-recover-reference-failures-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/616a2b7a1b3a5fe92d78076c4720368dfc0e0173",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:00:51Z",
+          "title": "Merge pull request #1485 from Afloat16/fix/sessions-demo-storage-lifecycle-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f3830c58eb3edfbcd3c86380bc4253df61607c95",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:00:45Z",
+          "title": "Merge pull request #1484 from Afloat16/fix/substack-reuse-session-index-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/fa430900dab9abd198e5badfa2cdb9623fb47f6e",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:00:40Z",
+          "title": "Merge pull request #1483 from Afloat16/fix/personalized-memory-response-contract-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1702689913e71fdf1bb149d3252fe0a22e1c52e4",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:00:34Z",
+          "title": "Merge pull request #1482 from Afloat16/fix/mcp-builder-preserve-workspace-on-export-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/606f9a1f56261e1e430aae4c07ccf5d8d9463a74",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:00:27Z",
+          "title": "Merge pull request #1480 from Afloat16/fix/mcp-portfolio-residual-cash-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7e2976a6bee6df3035e8388acaa9910e22e1adc1",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:00:22Z",
+          "title": "Merge pull request #1478 from Afloat16/fix/thinkpath-stale-automatic-paths-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/758c559295101e7aafb85b2638711c507b6aef02",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:00:15Z",
+          "title": "Merge pull request #1476 from Afloat16/fix/utility-calendar-date-breakdown-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d14032059ed41824c405f2ea9d4b3eb6cd106aa3",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:00:08Z",
+          "title": "Merge pull request #1475 from Afloat16/fix/dependency-doctor-null-yank-reasons-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d1578a97c7406e28d543a8a49731b2133abf8aba",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T21:00:01Z",
+          "title": "Merge pull request #1474 from Afloat16/fix/excaliflow-ipv6-loopback-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/62776b99ab5b96b25fae7fb5836d95934862810f",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:59:55Z",
+          "title": "Merge pull request #1473 from Afloat16/fix/ripple-validate-classification-batches-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/db3dc2494666a1380f1d3bfb470eee261dac5a39",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:59:48Z",
+          "title": "Merge pull request #1472 from Afloat16/fix/needle-preserve-unicode-passages-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5c9e8b1379e2aa9f0d22cfc78ba04778ad4a6e65",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:59:41Z",
+          "title": "Merge pull request #1471 from Afloat16/fix/vision-pdf-reruns-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/2594ec36bf56aada68ddc7f61d51348c5d45167d",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:59:35Z",
+          "title": "Merge pull request #1470 from Afloat16/fix/routing-single-retrieval-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8e31de6fb01963cca9ed8c6f163e178cae6bae9f",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:59:29Z",
+          "title": "Merge pull request #1469 from Afloat16/fix/beifong-squared-l2-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6309cbfe37b15e22a83651f2f957ed5199fb44fa",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:59:23Z",
+          "title": "Merge pull request #1461 from Afloat16/fix/uiux-typed-tool-inputs-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/435b629e42afcaf27357716228b3ecf0417bec4c",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:59:17Z",
+          "title": "Merge pull request #1460 from Afloat16/perf/multimodal-rag-pca-products-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0fe96f671afe864f41e652abeb26fb6eb7f48bcb",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:59:11Z",
+          "title": "Merge pull request #1456 from Afloat16/fix/negotiation-session-state-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/100ff489a3cede326a171f738c23d0c83e0d82aa",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:59:05Z",
+          "title": "Merge pull request #1455 from Afloat16/fix/reader-terminal-position-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7094bb66e82fb05f1e28af42b3a198a55a2fe2f4",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:58:59Z",
+          "title": "Merge pull request #1454 from Afloat16/fix/graveyard-empty-report-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8aff886a94af598f382a7e63d5f165e360ab8874",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:58:53Z",
+          "title": "Merge pull request #1453 from Afloat16/fix/speech-analysis-failures-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/13e617c81f0505efb46a3df6624f33c599e2c53c",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:58:47Z",
+          "title": "Merge pull request #1452 from Afloat16/fix/video-bound-frame-buffers-20261207",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/a28510c5b9b4a7152ef6b96a3ff0281d43cf5f69",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:58:40Z",
+          "title": "Merge pull request #1468 from thejesh23/fix/insurance-claim-report-row",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/706ae71ef92222c8668af7e25a9fdbadde68db7d",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:58:33Z",
+          "title": "Merge pull request #1467 from thejesh23/fix/tic-tac-toe-invalid-move-retry",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9f2ba9a402f9d5f62465ea89fe4e5748b5f2a496",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:58:26Z",
+          "title": "Merge pull request #1466 from thejesh23/fix/rag-agent-cohere-pypdf",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7d2d5c826f8f8be96b51ac16a95f023efb8a33d9",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:58:20Z",
+          "title": "Merge pull request #1465 from thejesh23/fix/beifong-google-news-tool-docstring",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0b03612ead64ba5601ec3d9661d2b7bbd507f95c",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:58:13Z",
+          "title": "Merge pull request #1439 from Shubhamsaboo/fix/thinkpath-renderer-html-injection",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9284948679f2c96d056c4e050deda7083859fa64",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:58:07Z",
+          "title": "Merge pull request #1443 from leninworld/adk-anthropic-agent-claude-sonnet-5-5",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1b0b8c03cedcb647c391c3dd8083344593cb88c7",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:58:02Z",
+          "title": "Merge pull request #1450 from leninworld/recipe-gpt-6.1-terra",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/14e9bcbd92a51a6bc6aa0cbaccb8c4cb4e87f431",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:57:56Z",
+          "title": "Merge pull request #1449 from leninworld/ag2-research-gpt-6-luna",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/da40cdf1dd42d308a22a0ce767672415eb84d64d",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:57:50Z",
+          "title": "Merge pull request #1447 from leninworld/codebase-migration-gpt-6.1-terra",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/66944338c2e2da3bea63a0a735d3f7a4b344b1b0",
+          "merge": true
+        },
+        {
+          "date": "2026-12-08T20:57:12Z",
+          "title": "docs(open-capture): fix README video preview on GitHub and link PR #1441 demo (#1496)",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f87d1ba382c4ef95ecdeee55841304b72766ba5e",
+          "merge": false
+        },
+        {
+          "date": "2026-12-08T20:03:53Z",
+          "title": "feat(plugins): add Open Capture universal coding-agent plugin (#1494)",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5c4cba65ae1cab94d8f6d6d5aa186386770a2589",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T04:36:15Z",
+          "title": "fix(vc-diligence): date projections and close failed charts",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/41515f78f5e8a4bc97995d97e5e8a9339a1021ca",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T04:33:24Z",
+          "title": "fix(multi-memory): use session credentials for memory and chat",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e974198fead5a6bb16a78263fa67a33e9b716c20",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T04:18:37Z",
+          "title": "fix(qwen-rag): preserve retrievable state after failed ingestion",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6fc9641c7eeefa464a160ca72c75a2d872db4f2a",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T04:11:37Z",
+          "title": "fix(fraud-investigation): floor decimal capacity inputs exactly",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4d5b3d27df3efec293a32145cae10e83b3280a53",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T04:05:13Z",
+          "title": "fix(launch-intelligence): invalidate reports when the company changes",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/998611db9ecdb8d8381fc4334c8f9a49b4ad5e3e",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T04:00:42Z",
+          "title": "fix(mixture): preserve usable references and the original question",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/23fb1d1d250317a3c4d1540e789cf364466a61cb",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T03:57:37Z",
+          "title": "fix(sessions): honor storage lifetime in the Streamlit demo",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/37c298036c69b3888da4e8adb321de50008ce0bc",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T03:54:58Z",
+          "title": "fix(substack): reuse the newsletter index between questions",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/befd6004ed1285dc8c6787e1b967b4abbf8b07e4",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T03:49:04Z",
+          "title": "fix(personalized-memory): use the pinned Mem0 response contract",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f4c9700a5dfbb0ee9dcf5ebefeabe2c5f7b9cc9a",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T03:42:42Z",
+          "title": "fix(mcp-app-builder): preserve live workspace files during export",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/baea71d3fcc4eeeb5ae3d08d577282f0de854dcc",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T03:26:32Z",
+          "title": "fix(mcp-showcase): retain unspent portfolio allocation as cash",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/304d733e27835a67d1295992722fcb1a2ae282a8",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T03:20:46Z",
+          "title": "fix(thinkpath): ignore superseded automatic path refreshes",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ee6902d1e0f396039386c9cfe018b48cc6f9d9ef",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T03:05:34Z",
+          "title": "fix(utility): calculate date breakdowns using calendar months",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/a4e57907c0c41fd7d9e23ba3fe01e872f53f4b1c",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T03:02:42Z",
+          "title": "fix(dependency-doctor): handle absent PyPI yank reasons",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/62ab1f39e924c710e6d12938197e4230777f5d3f",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T02:58:55Z",
+          "title": "fix(excaliflow): accept IPv6 loopback for Ollama suggestions",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/cdf87f608df14ab2c274b0646ed90a426ec4d716",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T02:46:19Z",
+          "title": "fix(ripple): validate classification results per batch",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/16fda0c5d596e5ad7734271268569e1304b0d9e2",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T02:19:52Z",
+          "title": "fix(needle): preserve Unicode characters at passage boundaries",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/41fc231d8db7176f52fa1ed7dcf1823d579be14c",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T02:16:39Z",
+          "title": "fix(vision-rag): reuse processed PDF uploads across reruns",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/588f1d9e7a02a94766f6535d668ac1b9759f080d",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T02:04:56Z",
+          "title": "fix(beifong): keep at least one IVF search probe",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/13728bee03fd77df705317c7c04bb168900008a5",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T02:00:34Z",
+          "title": "fix(rag-routing): answer from the returned document snapshot",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0e247e1c0deb2ad71328f4a15c0314b19a179a51",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T01:53:03Z",
+          "title": "fix(beifong): interpret FAISS distances as squared L2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4712faa99804cc178669446a33cacd5eec7c29c1",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T21:33:40Z",
+          "title": "fix(insurance-claim): show only matching items in report, tow and other-driver rows",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0f3893b9edc05dab49374dd4b5b8a2649c74c35c",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T21:33:20Z",
+          "title": "fix(rag_agent_cohere): add missing pypdf to requirements",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/03dcc7be07fe01f00e44df9149381b39065a4740",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T21:33:12Z",
+          "title": "fix(tic-tac-toe): drop the discarded LLM call on an invalid move",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6ed2d2bbd6c0ba6de5554a3439ffe3cdfbb55bbf",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T21:31:41Z",
+          "title": "fix(beifong): give google_news_discovery_run a real docstring",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/c7f3adb3ce6425ee55213592fa9042f44a2d2069",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T19:11:06Z",
+          "title": "Accept typed ADK inputs in landing-page image tools",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/df31dfe52b5a1e93afb356718515e989271b1926",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T18:59:04Z",
+          "title": "Keep provider waits outside the multimodal retrieval index lock",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9405c31964f1112ab12bc0225c5e1974e6fd56e1",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T18:38:50Z",
+          "title": "perf(multimodal-rag): vectorize PCA covariance products",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/bb8ccec35a3679d0c94c5d7391f629d1ea95b94a",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T17:16:45Z",
+          "title": "fix(negotiation): isolate battle state by ADK session",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/49bc6ab54e95f9a5706e0d8214ce189e599c7d99",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T16:54:49Z",
+          "title": "fix(first-reader): preserve terminal reading positions in later reactions",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/399900c624e9c5439d5d26f44050d3e571d9dfb8",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T16:54:35Z",
+          "title": "fix(graveyard): refresh scan outputs when no projects are dead",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f7873e8846c379b0081752f154ca2d8030572a30",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T16:47:53Z",
+          "title": "fix(speech-trainer): keep failed transcription out of speech metrics",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/df1e067ae4192906147419d2e1fd21f82862ffc9",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T16:47:14Z",
+          "title": "perf(video): load frame bytes only for the active embedding batch",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0778e9ee0b4c012fdba645017cae59124462ad1b",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T01:17:30Z",
+          "title": "fix(ai_recipe_meal_planning_agent): move the agent off gpt-5-mini before its Dec 11 shutdown",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f97d96c0099a3e827d9e1185bbdd1207ce731d1e",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T01:04:54Z",
+          "title": "fix(ag2_adaptive_research_team): move the default off gpt-5-nano before its Dec 11 shutdown",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/adb3508b8528836dcfe3fbebd787bced178c04a5",
+          "merge": false
+        },
+        {
+          "date": "2026-12-05T21:10:48Z",
+          "title": "fix(ai_codebase_migration_agent): move the fast default off gpt-5-mini",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f09999f8890092cb1365077ee8bd9d4579ac277c",
+          "merge": false
+        },
+        {
+          "date": "2026-12-05T06:13:01Z",
+          "title": "Merge pull request #1438 from thejesh23/fix/local-hybrid-search-rag-fallback",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6927eee5c8d460b17bf44c05915d15ca9bd94098",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:57Z",
+          "title": "Merge pull request #1437 from thejesh23/fix/rag-agent-cohere-upload",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4b2f98be8c232e2ad3413bea83bd6208d1bc7c0a",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:53Z",
+          "title": "Merge pull request #1436 from thejesh23/fix/hn-scheduler-blocking-loop",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/342c6552fa7f4b53f45e032b3aded8e04fdc731c",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:50Z",
+          "title": "Merge pull request #1433 from leninworld/ai-self-evolving-agent-claude-sonnet-5-5",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8f6aae4245d5d279cac63f979b43402353768c19",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:46Z",
+          "title": "Merge pull request #1432 from leninworld/ai-meeting-agent-claude-sonnet-5-5",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f34bbead60926e9a03537439691c38fb72823cc5",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:42Z",
+          "title": "Merge pull request #1428 from Afloat16/perf/utility-word-frequency-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/fe5c7daac92b565c3c8bde8754966a9259b4714e",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:39Z",
+          "title": "Merge pull request #1427 from Afloat16/fix/router-conversation-history-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/35b27ab92dcc78a9644fd62046042bd954bd877b",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:35Z",
+          "title": "Merge pull request #1426 from Afloat16/fix/thinkpath-generated-path-schema-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/902c31518d022bded3d15ba53fc1cb38193b4c11",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:31Z",
+          "title": "Merge pull request #1425 from Afloat16/fix/toonify-literal-token-markers-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e5da42d8cf3047a319eb2282ca16677947536b09",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:24Z",
+          "title": "Merge pull request #1424 from Afloat16/perf/voice-rag-batch-ingestion-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/79dddc942ec9c2f7200ffa4f2dc75be1bf62aabb",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:20Z",
+          "title": "Merge pull request #1423 from Afloat16/fix/rendering-multipart-output-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/02f39a777394c140bc1ad4f74ad354f3b43cdb74",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:16Z",
+          "title": "Merge pull request #1422 from Afloat16/fix/voice-recording-interruption-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/3346c9073b7321a49493a161b9af4f90161489b0",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:11Z",
+          "title": "Merge pull request #1421 from Afloat16/fix/career-coach-session-reuse-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/17d8b964ecf3fd3dc0a2f251c418e3e778dd7ed9",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:07Z",
+          "title": "Merge pull request #1420 from Afloat16/fix/podcast-scheduler-stuck-recovery-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6fe59c930fd19ac73b6c5f6947f728d2f86ad3d2",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:03Z",
+          "title": "Merge pull request #1419 from Afloat16/fix/critique-candidate-recovery-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4009d43fb55c447c677f58b6ffba030ef1bf2ad1",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:12:00Z",
+          "title": "Merge pull request #1418 from Afloat16/fix/calculator-expression-integrity-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/dfe71238fc8124ddd67e494ec7e5000846f15902",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:56Z",
+          "title": "Merge pull request #1417 from Afloat16/fix/graph-rag-retrieval-seeds-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/387dc6ac6c048775b988b925fbbe2f5223b67c72",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:52Z",
+          "title": "Merge pull request #1415 from Afloat16/fix/negotiation-turn-validation-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e5e19331bc8aae568d23ca449e318368bb1298a7",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:48Z",
+          "title": "Merge pull request #1414 from Afloat16/fix/research-interaction-completion-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e1e7b2e7f4da5238fbda3fde89f88bd8819f06ed",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:45Z",
+          "title": "Merge pull request #1413 from Afloat16/fix/aqi-fetch-failure-propagation-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9a69f8398ff128fc8e36dbca58076fd043b83462",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:41Z",
+          "title": "Merge pull request #1412 from Afloat16/fix/travel-calendar-event-identities-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/a8497fbd4fbc3e6ea17f83d86c8b770c190513f9",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:36Z",
+          "title": "Merge pull request #1411 from Afloat16/fix/knowledge-graph-edge-identity-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4f28ae4d886b7fcd17cdabcbb5b16cd6682c794b",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:32Z",
+          "title": "Merge pull request #1408 from Afloat16/fix/panel-model-roster-20261202-r2",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e4087f7395b29c32449f23d9c4e05aeeba34a86c",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:28Z",
+          "title": "Merge pull request #1407 from leninworld/multi-mcp-router-claude-sonnet-5-5",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9beffaf521574a85604d714148aff31f5796ff3b",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:25Z",
+          "title": "Merge pull request #1406 from Afloat16/fix/recipe-diet-filter-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b8c7b47673015ae8fc05c3c49306fc23e0277ba3",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:21Z",
+          "title": "Merge pull request #1405 from Afloat16/fix/research-search-budget-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/829c46e42d14cdf06eceaf2c525e4186561d12d8",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:17Z",
+          "title": "Merge pull request #1404 from Afloat16/fix/audio-parallel-research-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8821780a7e8497fd7435b3d1835b487acef55f54",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:13Z",
+          "title": "Merge pull request #1403 from Afloat16/fix/financial-csv-integrity-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e4ed7ca98f3a70c2326cfdb6272512599d7e2e84",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:09Z",
+          "title": "Merge pull request #1402 from Afloat16/fix/archaeologist-literal-paths-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f6df0cb920e62c9be5e6ac04bbe2769f83fc8d48",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:06Z",
+          "title": "Merge pull request #1401 from Afloat16/fix/first-reader-signals-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1f666b550a6275f99e912ecbcd68e29b4c883339",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:11:02Z",
+          "title": "Merge pull request #1399 from Afloat16/fix/dependency-npm-names-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4ef7381eab796229b11e102560d47b468e40fb3e",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:10:59Z",
+          "title": "Merge pull request #1398 from Afloat16/fix/todo-identities-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e3377578b8bf52efde51f194470529625e05a862",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:10:55Z",
+          "title": "Merge pull request #1397 from Afloat16/fix/shadcn-checkpoint-eviction-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/a9f507f6ebabb0a6f11de783d7b4f25f7ac54329",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:10:51Z",
+          "title": "Merge pull request #1396 from Afloat16/fix/migration-validation-errors-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/695de18b602eb14a2f01d398e78a81429a29c51a",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:10:47Z",
+          "title": "Merge pull request #1395 from Afloat16/fix/transcript-invalid-segments-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/dc739472d591576fd3262a66fa99a1530323bc03",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:10:43Z",
+          "title": "Merge pull request #1394 from Afloat16/fix/mcp-call-budget-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/69190780e77cfe468078d4f1aacbbd038ada18ea",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:10:40Z",
+          "title": "Merge pull request #1393 from Afloat16/fix/devpulse-feed-entry-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4d1aa3b26be77ff02c68e08486f746202590ff57",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:10:36Z",
+          "title": "Merge pull request #1392 from Afloat16/fix/terminal-tictactoe-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/73cc50b041debf0b75552b9b97a58f259e489ae1",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T06:10:33Z",
+          "title": "Merge pull request #1391 from Afloat16/fix/travel-db-lifecycle-20261202",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/791e9fb89d686a569d14be07e2977aaeb4ea3325",
+          "merge": true
+        },
+        {
+          "date": "2026-12-04T21:15:17Z",
+          "title": "fix(google_adk 2_2): move the Anthropic agent off retired claude-sonnet-4-20250514",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8d27865602a424ca605617bbced7cf3b19751718",
+          "merge": false
+        },
+        {
+          "date": "2026-12-04T07:23:22Z",
+          "title": "docs(thinkpath): document the renderer security model",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/399674a53036b45256d7c8ba95a0ce3a01a9e602",
+          "merge": false
+        },
+        {
+          "date": "2026-12-04T07:21:08Z",
+          "title": "fix(thinkpath): escape model output and isolate the renderer",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/65088c3c300b7216650ac329c20c31749f3189bd",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T13:27:16Z",
+          "title": "fix(local-hybrid-search-rag): fallback rag() call raises TypeError",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ba430bcb83458134ab9e2debd85f2eae5d4fa713",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T13:22:55Z",
+          "title": "fix(rag_agent_cohere): accept only PDFs and re-ingest when a new file is uploaded",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/94861d5766be7d83771080e7af8002e39b560057",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T13:21:35Z",
+          "title": "fix(always-on-hn-briefing): run scheduler triggers off the event loop",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f08368e6da6dbe203b9e7a3207a8d470ba48f461",
+          "merge": false
+        },
+        {
+          "date": "2026-12-03T02:28:19Z",
+          "title": "fix(ai_self_evolving_agent): move off retired claude-3-7-sonnet-20250219",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/cea7b3c7e81c59193bdd3de31af5280cd9d349f3",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T23:51:48Z",
+          "title": "fix(ai_meeting_agent): move off retired claude-3-5-sonnet-20240620",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/37cd51e7bce09e103425573b96b145c30d47b497",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:46:28Z",
+          "title": "perf(utility): count word frequencies in one pass",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e7e9383253e226bb39ee2dbd4edf9b164d885fa4",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:36:57Z",
+          "title": "fix(router): include conversation history in routed requests",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f7f27187b6fa8b6642549eaf7c32c7fe53e427a9",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:36:56Z",
+          "title": "fix(thinkpath): validate generated paths before rendering",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/806710a031fbe0a9fdb0ab3b0cdd5943ddb70b89",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:36:10Z",
+          "title": "fix(toonify): count literal token markers as data",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/059a4df8e6100b523e454407fcd59681803c6914",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:32:15Z",
+          "title": "perf(voice-rag): batch embedding and vector uploads",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6f0b54512552c353edcc1c95648514a96c6b3f00",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:31:57Z",
+          "title": "fix(rendering): select final images from multipart model streams",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/626fe1d32502b4e9b4e058999282c8e26bf9de70",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:21:23Z",
+          "title": "fix(voice-tutorials): trim interrupted recordings by elapsed sample time",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/095854569d23dcb1672771d855c0b183e90d9c34",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:21:17Z",
+          "title": "fix(career-coach): reuse existing ADK conversation sessions",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/63536904a67dabef054d0e983f5384bdbea64676",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:21:11Z",
+          "title": "fix(podcast-scheduler): recover all interrupted executions at startup",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/67f83f78051c9e1e3c051bc31e27180eca10cb6d",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:19:05Z",
+          "title": "fix(critique-loop): retain successful candidates after partial failures",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/732b462cbbd841c424bff6cee6b0d2d981aab454",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:14:08Z",
+          "title": "fix(adk-calculator): preserve input expression meaning",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5f4b7c9f658d116ecfcb6c3213f8b4bbae78915f",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:14:03Z",
+          "title": "fix(graph-rag): retain retrieval seeds in cited answer context",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/674bc98f2c2c69102fb4afc333f92d8b8975a196",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:07:31Z",
+          "title": "fix(negotiation): validate pending turns before updating battle state",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0348bbf7ad39d6092f3d196259694953d7ab2124",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:07:25Z",
+          "title": "fix(research-planner): require successful background completion",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/45af8b85d351763a272d11deb5c53bdd2f612bfd",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T09:01:25Z",
+          "title": "fix(aqi-analysis): stop recommendations when measurement fetching fails",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/365a941b951caa73ecfe6748b8290a1df4323a77",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T08:57:18Z",
+          "title": "fix(travel-calendar): include event identities in itinerary exports",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/86af3fc17a9bf256459325e0e96c0b02ea533d68",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T08:57:12Z",
+          "title": "fix(knowledge-explorer): preserve stable directed relationship identities",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9b29588e39cc5b329f78c5ad11207ebfe536a152",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T08:51:13Z",
+          "title": "fix(llm-panel): reject duplicate model identities before paid reviews",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8f21776ee9ca2aad643303a5300cd3cc89b6e6ae",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T08:37:14Z",
+          "title": "fix(multi_mcp_agent_router): move off retired claude-sonnet-4-20250514",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b15aee266c71a12c869cf6afd5b37e0bad49371a",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T07:07:13Z",
+          "title": "fix(recipe-agent): apply dietary filters through complex search",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4650863bd8fc82228b60e658d2ff011ecdcfb042",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T07:07:06Z",
+          "title": "fix(deep-research): enforce the promised one-search budget",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/699363fa3b848b573105c6890d4b948391e14df4",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T07:07:01Z",
+          "title": "perf(audio-tour): research independent interests concurrently",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/3758d7cb6a0b2397b2ee4c63c245bb0bf54e7d05",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T07:06:55Z",
+          "title": "fix(financial-coach): reject incomplete and non-finite transaction rows",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ba031df857791c37fe4d14c6e92296f11097cd37",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T07:02:04Z",
+          "title": "fix(commit-archaeologist): treat requested filenames as literal paths",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/119f9d75903e12935f4e8c0d4a01a4a63ce98ddf",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T07:01:59Z",
+          "title": "fix(first-reader): preserve CJK skim boundaries and numeric signals",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/3b81e1fc6174ae29306de08294974dbed2058357",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T07:01:47Z",
+          "title": "fix(dependency-doctor): preserve npm package-name punctuation",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b4d22e73c59adb4b951b88fd19b3a0cc3cb8e26e",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T07:01:42Z",
+          "title": "fix(generative-ui): assign distinct identities to duplicate todos",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0b5113219a788bad73a90ae17484b79b81ae8957",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T07:01:37Z",
+          "title": "fix(shadcn-agent): release checkpoint payloads when evicting threads",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b3e7ba0d13ec819ba7820c667cfbf019d7138656",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T06:53:59Z",
+          "title": "fix(migration-agent): surface validation and planner initialization failures",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/c756e332e12cee7e0de5c347d46991b6176499f9",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T06:53:55Z",
+          "title": "fix(earnings-analyst): skip invalid transcript timestamps and text",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/3741bf81c2f71c440ff39c7f8ff8f57e14e392f1",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T06:53:49Z",
+          "title": "fix(remote-mcp): terminate repeated tool requests after budget exhaustion",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/55abbd3a8819e869115edcc58ebbb3c7e1a5df69",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T06:53:45Z",
+          "title": "fix(devpulse): retain valid results after incomplete feed entries",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4d5dfab854d7fe4fa59f31ae4c38796f73bc52df",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T06:53:41Z",
+          "title": "fix(tic-tac-toe): stop accepting moves after the game ends",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b201dbcb9e3147611bd44bea29a1f25438606069",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T06:53:36Z",
+          "title": "fix(travel-planner): recover cleanly from database startup failures",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f5270effa04f89ea3c361089f3530c9dcc39e32b",
+          "merge": false
+        },
+        {
+          "date": "2026-12-02T06:49:22Z",
+          "title": "Merge pull request #1386 from Lanqiao-Luca/codex/reuse-webpage-rag-index",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b3b6915e897d44f2721144ba325d317938eb8cc0",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:49:18Z",
+          "title": "Merge pull request #1373 from leninworld/project-graveyard-redact-issue-1372",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4c0ee791a17c9270f77867df98031de282de7e34",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:49:13Z",
+          "title": "Merge pull request #1368 from Afloat16/fix/insurance-advisor-numeric-units",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b1297e00219a30bae709da049cfdc842210157bc",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:49:08Z",
+          "title": "Merge pull request #1367 from Afloat16/fix/mcp-router-session-errors",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e175a17e55eecce28fef4ec595a6f9669c3bd430",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:49:04Z",
+          "title": "Merge pull request #1366 from Afloat16/fix/multimodal-rag-ingestion-correctness",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/86026c22678e818351656ec9933f01e1d7d99e5d",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:49:00Z",
+          "title": "Merge pull request #1365 from Afloat16/fix/typed-rag-citation-and-ingestion-correctness",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/64d7244efd3886712f5ee71ff6520cf3c36c52a1",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:48:55Z",
+          "title": "Merge pull request #1363 from Afloat16/fix/beifong-feed-query-correctness",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/aca6405be7d69ac2cefe2a1aa060e6b8d028f562",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:48:51Z",
+          "title": "Merge pull request #1375 from thejesh23/fix/beifong-null-banner-images",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/dbd719fe07939aae9a334bf9fbdd99de2f7b8b0d",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:48:45Z",
+          "title": "Merge pull request #1378 from MohammadHijjawi97/fix/release-radar-monorepo-tags",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5e654f433beecca3fb5d2b55a9c5b0ff56aa863e",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:48:41Z",
+          "title": "Merge pull request #1379 from MohammadHijjawi97/fix/trust-layer-revoke-sub-delegations",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0848dc9ffd51ceb5accd28a62c6eb8cf9d3a73ef",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:48:36Z",
+          "title": "Merge pull request #1384 from MohammadHijjawi97/fix/governance-path-prefix",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9d7709b99701ccf70f769c910c4a764f60747d42",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:48:32Z",
+          "title": "Merge pull request #1369 from Afloat16/fix/ag2-local-retrieval-and-json-boundaries",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/60880fcf268300d63154ecf20d7434b1527db884",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:48:27Z",
+          "title": "Merge pull request #1364 from Afloat16/fix/video-moment-ingestion-cleanup",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6fa17c813878eaa13dde3890b907e58c2ec238e3",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T06:48:23Z",
+          "title": "Merge pull request #1377 from leninworld/claude-sonnet-4-5-retirement-issue-1376",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/c7b7f30db2e41ad6d79a1e815baa7b10935f4a48",
+          "merge": true
+        },
+        {
+          "date": "2026-12-02T02:29:14Z",
+          "title": "Merge pull request #1381 from Shubhamsaboo/chore/2026-modernization-wave-1",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7f37f354fe0d34b1985747f423192c2e8b8ed1f0",
+          "merge": true
+        },
+        {
+          "date": "2026-12-01T10:26:59Z",
+          "title": "Fix stale context in the local Llama webpage RAG tutorial",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/73185512f418e2f5c7c8b78d41ba1df830cffda1",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T20:52:57Z",
+          "title": "Merge pull request #1383 from Shubhamsaboo/fix/excaliflow-single-window-and-prompt-resilience",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/416f8569c805fcde6125a2531760637be690f678",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T20:46:15Z",
+          "title": "feat(excaliflow): simplify canvas surfaces to Warm White (#faf8f4) and Dark Black (#000000)",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4bf16d788c509287badd1adfd4189d903d86c979",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T20:44:00Z",
+          "title": "chore(excaliflow): apply modern web platform upgrades (native dialog, color-scheme, IME safety, AbortSignal.timeout, a11y)",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f9e31518610a7070f686b0b3b33d27a530eb5ff8",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T20:37:28Z",
+          "title": "fix(ai_agent_governance): match policy directories by path, not string prefix",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/715a2daff47b147576495cc551622d293d0ae5e3",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T20:37:15Z",
+          "title": "refactor(excaliflow): remove built-in starter templates in favor of clean blank canvas",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5c0aff5703f418381cd9d6a006a8e991f7f2c3c1",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T20:31:59Z",
+          "title": "fix(excaliflow): prevent duplicate windows on draw+pulse and harden random prompt handling",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7d05fce395220389bf53a14b327fccc0b91aadce",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T20:16:03Z",
+          "title": "Merge pull request #1382 from Shubhamsaboo/docs/excaliflow-readme-two-options",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f0650cc0aee8bcff0561d49d9aeb52ba3a2b0ad4",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T20:05:35Z",
+          "title": "chore(excaliflow): make runtime toasts, tooltips, and tool description host-agnostic",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b10d96cb67e6cfde976a41f0efe538b2f3b2f702",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T20:01:36Z",
+          "title": "docs(excaliflow): simplify README to two host-agnostic usage options",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/54204d33c219033ae0c6ce6bb4f6d78f137a039b",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T19:43:48Z",
+          "title": "ci: upgrade claude action to v1 and add offline app unit tests and repo hygiene workflow",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6633f196414582e7e9dec1cec0d7e31acc3befa4",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T19:43:48Z",
+          "title": "fix(deps): replace EOL google-generativeai and duckduckgo-search, clean phidata docs, and fix crash-course manifests",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d302add4b721f0c3d442f375b00a399bdffff40b",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T19:43:48Z",
+          "title": "chore(repo): harden gitignore, prune build/banner bloat, add governance docs and sync skill metadata",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b4e0062fef946dcb251e337c1bad7081ace5a0d5",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T19:41:45Z",
+          "title": "Merge pull request #1380 from Shubhamsaboo/feat/excaliflow-mcp-app",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ac7d84b1bbf4a1c40b03173ed03bd8e895ed010c",
+          "merge": true
+        },
+        {
+          "date": "2026-11-29T04:09:09Z",
+          "title": "feat(excaliflow): add interactive MCP App, portable Antigravity installer, and docs",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/afec4664e5b187830050b0d0261ce8fcf221ecfd",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T04:09:09Z",
+          "title": "feat(excaliflow): modernize studio surfaces, layout, animated SVG export, and AI proxy",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4668aa073c59e227f1c06ceca064a6d77f4a42ae",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T22:17:20Z",
+          "title": "fix(multi_agent_trust_layer): revoke sub-delegations with their parent",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5560c17b7d169aabff2b787c611647efd19703d8",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T21:05:43Z",
+          "title": "fix(release-radar): skip monorepo releases of other packages",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e3b6e269dff56991132c473235a368b389f6ad80",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T14:42:09Z",
+          "title": "fix: move apps off claude-sonnet-4-5 before its Nov 30 retirement",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/59c1b7a7e6dadbef15078f0f88cbbab2374066f1",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T14:31:25Z",
+          "title": "fix(beifong): load podcasts whose banner_images is NULL",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/be645b984a7566417c275dd3af2e02ff3131fb3e",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T10:39:05Z",
+          "title": "fix(project-graveyard): keep real names out of --redact output",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/372dddd3868f9d02e7635ab7e3e6047c94083907",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T09:26:46Z",
+          "title": "Merge pull request #1330 from leninworld/dependency-doctor-peer-dev",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e1b69da564c5721a1baffade073ebad43c7a2403",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T09:26:42Z",
+          "title": "Merge pull request #1328 from dhwanildesai/fix/declare-missing-requirements",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e99fe07a3f4a1e093f3f277cc7ffdb1f477d27d4",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T09:26:38Z",
+          "title": "Merge pull request #1327 from pcbeingused333/fix/architect-r1-retired-claude-model",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7c6559df2edb6593ae23a41039f32949df46cf14",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T09:26:33Z",
+          "title": "Merge pull request #1325 from thejesh23/fix/beifong-delete-podcast-message",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d2d850089faad1e679c37661bd4a42ab0b485548",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T09:26:30Z",
+          "title": "Merge pull request #1324 from thejesh23/fix/recipe-meal-planner-requirements",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/dce976da4b983f9b32e7a863dc57ada49f7445c7",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T09:26:26Z",
+          "title": "Merge pull request #1320 from pratikgx/docs-fix-dead-github-links",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/02781548057645044790a6a03a18d1721511f65d",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T09:26:16Z",
+          "title": "Merge pull request #1318 from NTbankey1/NTbankey1/unexpected-model-replies-across-the-demos-crashe",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/961c821ce05591aa9eac1e74e47a837d7d535ad0",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T09:26:12Z",
+          "title": "Merge pull request #1316 from MohammadHijjawi97/fix/hn-briefing-front-page-parser",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6785eef4cb372167935f7a526425871d78fc91a3",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T09:26:09Z",
+          "title": "Merge pull request #1314 from MohammadHijjawi97/fix/recruitment-agent-agno-zoom",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d5e141504c309697488c6ca702de9ed50ef7d54b",
+          "merge": true
+        },
+        {
+          "date": "2026-11-28T09:25:10Z",
+          "title": "fix(ag2): preserve local retrieval and structured replies",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/2af5445d958693eb1e57885b94d83b86b50672f4",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T09:19:35Z",
+          "title": "fix(insurance-advisor): preserve currency and percentage units",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/c640c2bbfc728c6b1099d93beeb0ae33e36ce37b",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T09:19:13Z",
+          "title": "fix(mcp-router): clean failed connections and preserve tool errors",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5c91ff48a92fe2b73a414dc0be23f603fa18de6e",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T09:11:47Z",
+          "title": "Fix multimodal RAG ingestion and request cleanup",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6f8cb0ffee5f21f871d7c82cbf3e614fc76d5487",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T09:04:06Z",
+          "title": "fix(typed-rag): preserve citation and ingestion correctness",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5b526413200bdca8ad02d6b60036885c46d8f3da",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T09:02:21Z",
+          "title": "fix(video): preserve frame embedding cardinality and clean up deleted frames",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8022c31e262913df361a1b3d05e67c25b959542c",
+          "merge": false
+        },
+        {
+          "date": "2026-11-28T08:48:19Z",
+          "title": "fix(beifong): consolidate feed ingestion and article query fixes",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/af2b85970ee336d2f86ff9d3fa3f15889c614a41",
+          "merge": false
+        },
+        {
+          "date": "2026-11-24T17:37:38Z",
+          "title": "fix(dependency-doctor): don't call a peer/dev pair a duplicate",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/482895c584176a1d775dbd0c3a1040dd267d94d0",
+          "merge": false
+        },
+        {
+          "date": "2026-11-24T06:29:38Z",
+          "title": "fix: declare missing direct dependencies in 13 app requirements.txt files",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/fca51f9cb7a4d13b862c4011ce73ef7b98b60941",
+          "merge": false
+        },
+        {
+          "date": "2026-11-21T12:08:54Z",
+          "title": "fix(toonify_demo): read first text block and raise max_tokens for adaptive thinking",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/607c5fc3bd6fee07363ef62a2b82c2bdbb78f260",
+          "merge": false
+        },
+        {
+          "date": "2026-11-21T11:58:03Z",
+          "title": "fix: use adaptive thinking for claude-sonnet-5-5 thinking variant",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/468b882d04453269ed0b2ecf2fe052f127443a86",
+          "merge": false
+        },
+        {
+          "date": "2026-11-21T11:39:47Z",
+          "title": "fix: replace retired Claude 3.5/3.7 Sonnet ids with claude-sonnet-5-5 in examples",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/21c07b912fcd9c87a05c38161bdfa62e55ec8877",
+          "merge": false
+        },
+        {
+          "date": "2026-11-21T08:23:36Z",
+          "title": "fix(ai-recipe-meal-planning-agent): install openai and ddgs",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9898f1e7bf9c9052e6dcd64ff82ffbc36bb15168",
+          "merge": false
+        },
+        {
+          "date": "2026-11-21T08:23:07Z",
+          "title": "fix(beifong): report a successful podcast delete as deleted",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6d6be1c2ba435774490a2f930778805ca54b89a8",
+          "merge": false
+        },
+        {
+          "date": "2026-11-19T18:28:33Z",
+          "title": "docs: fix dead GitHub links in four agent READMEs",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9f34b004fffaaa62f08421c382f085225ff54690",
+          "merge": false
+        },
+        {
+          "date": "2026-11-19T16:38:59Z",
+          "title": "fix: harden demos against unexpected model replies (#1194)",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/77b2964294345fbdc5ab37cfd0db4633e2dc5b30",
+          "merge": false
+        },
+        {
+          "date": "2026-11-18T19:20:13Z",
+          "title": "fix(always-on-hn-briefing): parse every story from the HN front page",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e3533eb6fc654cac8acb33734d1551e599213b76",
+          "merge": false
+        },
+        {
+          "date": "2026-11-18T18:44:42Z",
+          "title": "fix(ai_recruitment_agent_team): import ZoomTools and logger from agno",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/12d244fbafb7570da6fd0d8ddfc55ae9603cb0b0",
+          "merge": false
+        },
+        {
+          "date": "2026-11-18T05:25:31Z",
+          "title": "Merge pull request #1312 from MohammadHijjawi97/fix/ai-blog-search-langchain-1x",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/14c5f8ff0094659f321801385d2b52ccc65fea3b",
+          "merge": true
+        },
+        {
+          "date": "2026-11-15T20:52:31Z",
+          "title": "Merge pull request #1311 from Shubhamsaboo/take-back-your-tv",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4f40918e7f6fb90db5d736f77e91c9a80800dd7e",
+          "merge": true
+        },
+        {
+          "date": "2026-11-15T20:48:28Z",
+          "title": "fix(ai_blog_search): drop langchain imports removed in langchain 1.x",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d24a34357f2b330af44be88c0a7a2dc35a3e6075",
+          "merge": false
+        },
+        {
+          "date": "2026-11-15T20:47:44Z",
+          "title": "docs(take-back-your-tv): shorten the index entry and the README",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/c11535552cfdcd8d3528577d7d5b9a9f27cd10fe",
+          "merge": false
+        },
+        {
+          "date": "2026-11-15T20:46:01Z",
+          "title": "feat(take-back-your-tv): add an agent playbook for cleaning up a smart TV",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/3d2821c4159a5755b82200523233c923c6fb270b",
+          "merge": false
+        },
+        {
+          "date": "2026-11-15T20:37:44Z",
+          "title": "Merge pull request #1264 from yangjian7zhong/fix/financial-coach-regex-raw-string",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8537df9efd945271b3a40fb71e3879945d058460",
+          "merge": true
+        },
+        {
+          "date": "2026-11-15T05:12:27Z",
+          "title": "fix(ai_financial_coach_agent): use raw strings for regex patterns",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1514bfad138a0621de186b77ae7fa893b659d8bf",
+          "merge": false
+        },
+        {
+          "date": "2026-11-15T04:29:49Z",
+          "title": "Merge pull request #1294 from divya0795/fix/earnings-signal-score-whole-word",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8d2a71dfc75806fb7f09abef3e4a4cfd41205110",
+          "merge": true
+        },
+        {
+          "date": "2026-11-15T04:29:45Z",
+          "title": "Merge pull request #1256 from yangjian7zhong/fix/openai-remote-mcp-bridge-arg-validation",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/284e123af1442e205999adb0f139d9bc6eda06cc",
+          "merge": true
+        },
+        {
+          "date": "2026-11-14T08:32:08Z",
+          "title": "fix(mcp): guard malformed inputSchema fragments in argument validation",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/984852b9e4ff177c5bd721bb2f15248be9f5dee2",
+          "merge": false
+        },
+        {
+          "date": "2026-11-12T16:26:05Z",
+          "title": "fix(earnings-call-analyst): count OpenAI, xAI and plural AI terms",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/95dd67d809cd21396af8e93c3327b8b330a8e9a5",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T07:04:32Z",
+          "title": "Merge pull request #1277 from elizabethfuentes12/add-dependency-upgrade-advisor",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ff2016e6b98a81b92a846f39f7050b7337f81695",
+          "merge": true
+        },
+        {
+          "date": "2026-11-11T07:04:25Z",
+          "title": "Merge pull request #1297 from SoulmatelynchVFX/fix/agno-agentos-doc-link",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6531a4981b6098469db2009743bcf3f67ddf22b6",
+          "merge": true
+        },
+        {
+          "date": "2026-11-10T03:13:58Z",
+          "title": "docs: correct the AgentOS link in two agent examples",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0a6e9cc38bc1b2846b91183eb4280debe5be58e0",
+          "merge": false
+        },
+        {
+          "date": "2026-11-10T01:54:12Z",
+          "title": "Merge pull request #1295 from divya0795/fix/meal-plan-days-clamp",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/38fcd0dd79441a4aacf9ade85f8cf131f6a372c7",
+          "merge": true
+        },
+        {
+          "date": "2026-11-10T01:54:05Z",
+          "title": "Merge pull request #1292 from MohammadHijjawi97/fix/rag-tutorials-text-splitters",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6832dc4ef006510ce6e71861163ca2025bde9a13",
+          "merge": true
+        },
+        {
+          "date": "2026-11-09T22:42:37Z",
+          "title": "fix(dependency_upgrade_advisor): address review feedback",
+          "url": "https://github.com/Shubhamsaboo/awesome-llm-apps/commit/996696651f3ba2db86e1a3fa625df68ff6bd2a1b",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "repo": "e2b-dev/awesome-ai-agents",
+      "window": "2026-11-09T21:50:04Z..2026-12-09T21:50:04Z",
+      "commit_count": 3,
+      "capped": false,
+      "observed_utc_commit_days": 2,
+      "commits": [
+        {
+          "date": "2026-12-05T18:29:00Z",
+          "title": "Update AutoGPT entry (#2147)",
+          "url": "https://github.com/e2b-dev/awesome-ai-agents/commit/9b6849024f885cc1fc4efbf6033ff19f512c386a",
+          "merge": true
+        },
+        {
+          "date": "2026-12-05T12:06:50Z",
+          "title": "Call the platform source-available in the license link",
+          "url": "https://github.com/e2b-dev/awesome-ai-agents/commit/d9704d6e3bd4a814d50d42a4de605d47bac6ce88",
+          "merge": false
+        },
+        {
+          "date": "2026-12-04T14:48:28Z",
+          "title": "Update AutoGPT entry",
+          "url": "https://github.com/e2b-dev/awesome-ai-agents/commit/677780d8744da83f316f907320f3d5e0e27ee7f2",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "repo": "awesome-llms-labs/awesome-ai-agents",
+      "window": "2026-11-09T21:50:04Z..2026-12-09T21:50:04Z",
+      "commit_count": 0,
+      "capped": false,
+      "observed_utc_commit_days": 0,
+      "commits": []
+    },
+    {
+      "repo": "aloth/awesome-ai-agents",
+      "window": "2026-11-09T21:50:04Z..2026-12-09T21:50:04Z",
+      "commit_count": 53,
+      "capped": false,
+      "observed_utc_commit_days": 15,
+      "commits": [
+        {
+          "date": "2026-12-08T08:00:46Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/bc0ce7b6edb4f72030007130447975e9457faaa7",
+          "merge": false
+        },
+        {
+          "date": "2026-12-08T08:00:36Z",
+          "title": "Add Aeon to Multi-Agent Orchestration (#185)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/2fd7d04a9e549e9e9eee076a1fbcb6c931d86f3e",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T17:42:53Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/e508cc62fc1e4a005b5e7632e864f7477468528b",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T17:42:41Z",
+          "title": "Update four moved GitHub repository URLs in README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/5ac0412867e935b6d58030a04c4e9f084cb3ad27",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T17:42:41Z",
+          "title": "Harden publish push retries, warn on long PR descriptions, and add weekly link health workflow",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/e8a0b372dfe43aa9b02608c6908a8287f0fc9897",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T17:09:37Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/88bf96bfde7164ef14030e591cced9324f383bbc",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T17:09:12Z",
+          "title": "Add AgentLeak paper to Safety & Evaluation (#141)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/06a60a055d46c995ed0c9cc735e818ca665dda18",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T17:08:47Z",
+          "title": "Add SerpApi MCP Server to Agent Skills & Tools (#173)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/71b5d0c319f39523d2faf8b372b4516d43696df4",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T17:08:41Z",
+          "title": "Add Seira to Multi-Agent Orchestration (#181)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/01c9f0868f1fb64a6d367d86e4b493765ce59940",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T17:08:34Z",
+          "title": "Add Folio to Agent Skills & Tools (#182)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/48317b681306cafc126432d7d0673b4d1a9d1a2f",
+          "merge": false
+        },
+        {
+          "date": "2026-12-07T17:08:28Z",
+          "title": "Add Locus to Multi-Agent Orchestration (#183)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/6d1009ebe7f704cae4de496ea5855ca830e64eec",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T07:02:50Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/5ad48eaea4865efecc031e005c4eaf6aea4eb6ff",
+          "merge": false
+        },
+        {
+          "date": "2026-12-06T07:02:39Z",
+          "title": "Add Freehand, mcpfs, and WebsiteBench",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/04c94d9c7d8b7eb90ea08c922d15d1f4f3217cad",
+          "merge": false
+        },
+        {
+          "date": "2026-12-01T09:18:19Z",
+          "title": "Add the metrics snapshot for 2026.12",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/87db2610134e3f625fd74601f7885f80982178a7",
+          "merge": false
+        },
+        {
+          "date": "2026-12-01T09:06:36Z",
+          "title": "Refine landing page CTAs, update archived/moved entries, and configure Zenodo dataset metadata",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/adac4091c8aff4a2fa6b9f219ed012d6201678f5",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T22:39:10Z",
+          "title": "Add project SVG icon, brand license, terracotta accent, and Pages asset copy",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/37bc6380a0e016f08a5c8236e7ec613ae4cdee29",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T17:49:22Z",
+          "title": "Use deploy key for automated commits to protected main branch",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/94766d2109d65e3513ea71a556a7439fd977e2e6",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T17:46:42Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/06dd730a209fa62de882a5ebbf7d73a6b25c72a4",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T17:46:32Z",
+          "title": "Harden README format validator and repair truncated LumiBot and Agent Barn entries",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/37b8e7552869956d7d21dde9a1f74839690140ff",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T17:27:23Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/d9a1e8f51e9481303d38bd86644a62ff3ae675c5",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T17:27:14Z",
+          "title": "Fix ViralForge entry formatting and truncated description in README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/4996ecd1d0f4bf70314a08e3930e54c0bf83e540",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T08:00:30Z",
+          "title": "Add Off Grid AI Desktop (#168)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/06c194d76953f298a4d578c60e82454afcb95f13",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T08:00:20Z",
+          "title": "Add Alook to multi-agent orchestration (#169)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/bad5daecd87c10e0602af8e720b1d69d4ce22ff2",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T08:00:27Z",
+          "title": "Add ViralForge (#165)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/f2b26aa9d6d0b9a772df1b9e2f591725a3c3f6b3",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T07:02:38Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/366173505faaa1e439875517703b53f07c3dab27",
+          "merge": false
+        },
+        {
+          "date": "2026-11-29T07:02:29Z",
+          "title": "Add devvm, mobile-agent-testers, and safeagents",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/66db8c0044f3b5d54eb2b69ebdf43237ee6115c8",
+          "merge": false
+        },
+        {
+          "date": "2026-11-26T08:00:35Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/0bd2775a2fd037c2f3ed189f586cb3fac5ba16a3",
+          "merge": false
+        },
+        {
+          "date": "2026-11-26T08:00:26Z",
+          "title": "Add AlphaSift under Agent Skills & Tools (#158)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/ba069a2654f3556a31fb42920fb9f76509465186",
+          "merge": false
+        },
+        {
+          "date": "2026-11-25T15:58:07Z",
+          "title": "Split Pages build and deploy into separate jobs",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/cf72abaed5266fd65014b64a733abd131e0b9d02",
+          "merge": false
+        },
+        {
+          "date": "2026-11-25T08:00:35Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/bcf344f52f7720eec0685858bcbccb13f87faacd",
+          "merge": false
+        },
+        {
+          "date": "2026-11-25T08:00:25Z",
+          "title": "Add Ailoy to Sandboxing & Execution (#157)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/e78428196e15d886f64a18fa3a3d76ae0f1469c5",
+          "merge": false
+        },
+        {
+          "date": "2026-11-24T08:00:36Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/cae971ed7cba14e69149fa1dc875d610e40c08f8",
+          "merge": false
+        },
+        {
+          "date": "2026-11-24T08:00:23Z",
+          "title": "Add 5dive to Multi-Agent Orchestration (#155)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/8e01ef3906ba7053de1e0334534aa3900cba4510",
+          "merge": false
+        },
+        {
+          "date": "2026-11-22T08:02:07Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/11a1e2713d931b703d9e3f09920080b080e0211e",
+          "merge": false
+        },
+        {
+          "date": "2026-11-22T08:01:57Z",
+          "title": "Add CodeAF to Code Agents (#152)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/42541520e7d575cddb03771d6d5cd12cf58b0303",
+          "merge": false
+        },
+        {
+          "date": "2026-11-22T07:03:35Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/89866b57ba3b8720031ddf8a12867a63548d2c7e",
+          "merge": false
+        },
+        {
+          "date": "2026-11-22T07:03:26Z",
+          "title": "Add Pinky and SoduWork",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/841e933182df2da43da8471281d359afa1edd612",
+          "merge": false
+        },
+        {
+          "date": "2026-11-20T08:02:58Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/96cbad4aff879e6a780b4d402c43b2d5c6a7024e",
+          "merge": false
+        },
+        {
+          "date": "2026-11-20T08:02:48Z",
+          "title": "Add Oh My Android (#149)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/b705bcee905f0113867839d619861d319e0295e7",
+          "merge": false
+        },
+        {
+          "date": "2026-11-17T08:04:12Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/1a91ea6f7afc70fe8d9e9e46d31b651dfe23f711",
+          "merge": false
+        },
+        {
+          "date": "2026-11-17T08:04:02Z",
+          "title": "Add Muxflow to Code Agents (#142)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/51d7d3019791a97f831365bd88331f87ef9c1618",
+          "merge": false
+        },
+        {
+          "date": "2026-11-16T08:04:05Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/8eb8fdd143d281d90d638bcd76377b522e3700c9",
+          "merge": false
+        },
+        {
+          "date": "2026-11-16T08:03:37Z",
+          "title": "Add Orchestrator to Multi-Agent Orchestration (#139)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/48ab8489ea623a8356f446423f88978c3d078a6d",
+          "merge": false
+        },
+        {
+          "date": "2026-11-16T08:03:32Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/f8d3a980a51a97a51e04c82e456ee94ef73c8d42",
+          "merge": false
+        },
+        {
+          "date": "2026-11-16T08:03:23Z",
+          "title": "Add ClickHouse Loom to Memory & State (#140)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/560945602ed800096f688a81f47808d148bfaa86",
+          "merge": false
+        },
+        {
+          "date": "2026-11-15T08:00:37Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/9555234046941612d854797a2d3400a9330281f3",
+          "merge": false
+        },
+        {
+          "date": "2026-11-15T08:00:28Z",
+          "title": "Add Firecrawl MCP Server and firecrawl/skills to Agent Skills & Tools (#138)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/904bb42357b5907724968d1b41a36437ca36f6d0",
+          "merge": false
+        },
+        {
+          "date": "2026-11-15T07:03:15Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/e031e186ed8eaa7d39b8e4a6b87f8bf11b55fc32",
+          "merge": false
+        },
+        {
+          "date": "2026-11-15T07:03:04Z",
+          "title": "Add dsh-superagent, ZCode, and Mika",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/cfe4bd8481cf08d2f90c3a72fc7a85574f2a6314",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T08:03:40Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/96422dbef84510d93b47ce223868017c84710763",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T08:03:14Z",
+          "title": "Add Kwant under Platforms & Low-Code (#135)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/9aa949c62dc0ccf9f6c9b2b68fad9cbd6166d92c",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T08:03:07Z",
+          "title": "Regenerate agents.json from README.md",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/e0181bd27e4c28d744ae8801797d06dee67a9182",
+          "merge": false
+        },
+        {
+          "date": "2026-11-11T08:02:59Z",
+          "title": "docs: add deja-vu (#137)",
+          "url": "https://github.com/aloth/awesome-ai-agents/commit/c08d15eab28ef0c21a6b120b43421b03077f5c41",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "repo": "korchasa/awesome-ai-agents",
+      "window": "2026-11-09T21:50:04Z..2026-12-09T21:50:04Z",
+      "commit_count": 3,
+      "capped": false,
+      "observed_utc_commit_days": 3,
+      "commits": [
+        {
+          "date": "2026-12-07T04:12:41Z",
+          "title": "chore: update Awesome AI Agents",
+          "url": "https://github.com/korchasa/awesome-ai-agents/commit/98c4185493dc437f2b9702d38ef97a0b1e1af974",
+          "merge": false
+        },
+        {
+          "date": "2026-11-30T04:11:35Z",
+          "title": "chore: update Awesome AI Agents",
+          "url": "https://github.com/korchasa/awesome-ai-agents/commit/d69b8a3d301da1d2a0fdbea2bbff8d8133df2547",
+          "merge": false
+        },
+        {
+          "date": "2026-11-23T04:37:00Z",
+          "title": "chore: update Awesome AI Agents",
+          "url": "https://github.com/korchasa/awesome-ai-agents/commit/7f0e687f46ece82f9052508cce65d80f1c8a5678",
+          "merge": false
+        }
+      ]
+    },
+    {
+      "repo": "ionalpha/awesome-agents",
+      "window": "2026-11-09T21:50:04Z..2026-12-09T21:50:04Z",
+      "commit_count": 0,
+      "capped": false,
+      "observed_utc_commit_days": 0,
+      "commits": []
+    }
+  ]
+}

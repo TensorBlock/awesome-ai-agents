@@ -1,0 +1,65 @@
+{
+  "id": "github-tomsiwik-godmode-9ee4e831",
+  "name": "tomsiwik/godmode",
+  "description": "agentic sandboxed swiss army knife.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 100
+  },
+  "links": {
+    "primary": "https://github.com/tomsiwik/godmode",
+    "repo": "https://github.com/tomsiwik/godmode",
+    "docs": "https://github.com/tomsiwik/godmode/blob/7a32a34f9fb7d35eaffd6404318e29d69c21b0b1/README.md",
+    "homepage": "https://godmode.so"
+  },
+  "repository": {
+    "databaseId": 1184751366,
+    "defaultBranch": "main",
+    "commit": "7a32a34f9fb7d35eaffd6404318e29d69c21b0b1",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:42.183255+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-12-03T10:54:53Z",
+    "sampledAt": "2026-12-09T22:48:42.183255+00:00",
+    "release": {
+      "tagName": "godmode@0.0.5",
+      "publishedAt": "2026-11-25T22:23:41Z"
+    }
+  }
+}

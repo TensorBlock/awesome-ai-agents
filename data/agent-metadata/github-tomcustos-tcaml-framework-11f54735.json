@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-tomcustos-tcaml-framework-11f54735",
+  "links": {
+    "docs": "https://github.com/tomcustos/tcaml-framework/blob/cf370f16527c535c8c003b32301836731b24e41e/README.md",
+    "homepage": "https://wiki.tomcustos.com"
+  },
+  "repository": {
+    "databaseId": 1289782683,
+    "defaultBranch": "main",
+    "commit": "cf370f16527c535c8c003b32301836731b24e41e",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.105044+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L399",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-07-05T08:06:52Z",
+    "sampledAt": "2026-12-09T22:05:51.105044+00:00",
+    "release": {
+      "tagName": "v1.8.1",
+      "publishedAt": "2026-07-05T07:47:52Z"
+    }
+  }
+}

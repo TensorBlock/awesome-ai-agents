@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-chatcut-inc-agent-plugin-712397b1",
+  "links": {
+    "docs": "https://github.com/ChatCut-Inc/agent-plugin/blob/eeb65a45f812dce8ef2d4249ff9b888dafddefbd/README.md",
+    "homepage": "https://chatcut.io"
+  },
+  "repository": {
+    "databaseId": 1280129499,
+    "defaultBranch": "main",
+    "commit": "eeb65a45f812dce8ef2d4249ff9b888dafddefbd",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:05.640868+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22video%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"video\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1157,
+    "pushedAt": "2026-12-09T07:15:29Z",
+    "sampledAt": "2026-12-09T22:46:05.640868+00:00",
+    "release": {
+      "tagName": "v1.11.1",
+      "publishedAt": "2026-11-05T07:17:27Z"
+    }
+  }
+}

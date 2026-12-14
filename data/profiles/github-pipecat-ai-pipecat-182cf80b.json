@@ -1,0 +1,70 @@
+{
+  "id": "github-pipecat-ai-pipecat-182cf80b",
+  "name": "pipecat-ai/pipecat",
+  "description": "Python framework for realtime voice, multimodal conversation, and coordinating multiple agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 207
+  },
+  "links": {
+    "primary": "https://github.com/pipecat-ai/pipecat",
+    "repo": "https://github.com/pipecat-ai/pipecat",
+    "docs": "https://github.com/pipecat-ai/pipecat/blob/14bf35af57e65d30b990d516f32ec03fb299f012/README.md",
+    "homepage": "https://pipecat.ai"
+  },
+  "repository": {
+    "databaseId": 736272311,
+    "defaultBranch": "main",
+    "commit": "14bf35af57e65d30b990d516f32ec03fb299f012",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:32.708821+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L58",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "repository": "ojwiya/awesome-ai-agents-now",
+        "url": "https://github.com/ojwiya/awesome-ai-agents-now/blob/main/README.md#L227",
+        "sourceBlobSha": "c68262be87a577db2f020ccccc9e2883458d8a15"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "BSD-2-Clause",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 17691,
+    "pushedAt": "2026-12-09T21:53:05Z",
+    "sampledAt": "2026-12-09T22:05:32.708821+00:00",
+    "release": {
+      "tagName": "v1.18.0",
+      "publishedAt": "2026-12-05T06:26:55Z"
+    }
+  }
+}

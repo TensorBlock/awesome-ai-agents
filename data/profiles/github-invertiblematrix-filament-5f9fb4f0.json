@@ -1,0 +1,65 @@
+{
+  "id": "github-invertiblematrix-filament-5f9fb4f0",
+  "name": "invertibleMatrix/filament",
+  "description": "Agent harness running its own coding agent alongside Claude Code, Codex, and Cursor with one shared memory.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 122
+  },
+  "links": {
+    "primary": "https://github.com/invertibleMatrix/filament",
+    "repo": "https://github.com/invertibleMatrix/filament",
+    "docs": "https://github.com/invertibleMatrix/filament/blob/a167e6377a68374d812bc928c2d03afb53506249/README.md",
+    "homepage": "https://filamentdev.com"
+  },
+  "repository": {
+    "databaseId": 1466721855,
+    "defaultBranch": "main",
+    "commit": "a167e6377a68374d812bc928c2d03afb53506249",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:00.689088+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A%3E%3D50&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:>=50"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      12
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 60,
+    "pushedAt": "2026-12-09T22:40:58Z",
+    "sampledAt": "2026-12-09T22:47:00.689088+00:00",
+    "release": {
+      "tagName": "v0.9.90",
+      "publishedAt": "2026-12-07T17:23:26Z"
+    }
+  }
+}

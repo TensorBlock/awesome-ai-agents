@@ -1,0 +1,68 @@
+{
+  "id": "github-wanxingai-lightagent-22127f4f",
+  "name": "wanxingai/LightAgent",
+  "description": "LightAgent: Lightweight Python framework for OpenAI-compatible agents with tools, memory, guardrails, tracing, lifecycle hooks, multi-agent collaboration, and workflows.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 286
+  },
+  "links": {
+    "primary": "https://github.com/wanxingai/LightAgent",
+    "repo": "https://github.com/wanxingai/LightAgent",
+    "docs": "https://github.com/wanxingai/LightAgent/blob/f8083ab03badffe3331bfc0d35e3ac6dab6812c8/README.md"
+  },
+  "repository": {
+    "databaseId": 919458554,
+    "defaultBranch": "main",
+    "commit": "f8083ab03badffe3331bfc0d35e3ac6dab6812c8",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:56.988928+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L49",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      },
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L48",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      },
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1256,
+    "pushedAt": "2026-11-15T13:39:49Z",
+    "sampledAt": "2026-12-09T22:05:56.988928+00:00",
+    "release": {
+      "tagName": "v1.0.0",
+      "publishedAt": "2026-11-15T11:44:16Z"
+    }
+  }
+}

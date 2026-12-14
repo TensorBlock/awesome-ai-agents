@@ -1,0 +1,63 @@
+{
+  "id": "github-abshkbh-arrakis-8bdae39b",
+  "name": "abshkbh/arrakis",
+  "description": "Runs agent tasks in microVMs with snapshots for restoring earlier workspace states.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/abshkbh/arrakis",
+    "repo": "https://github.com/abshkbh/arrakis",
+    "docs": "https://github.com/abshkbh/arrakis/blob/877231496acbf3b3091ab33340d2d126a251c4d5/README.md"
+  },
+  "repository": {
+    "databaseId": 838027402,
+    "defaultBranch": "main",
+    "commit": "877231496acbf3b3091ab33340d2d126a251c4d5",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.963301+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 902,
+    "pushedAt": "2025-06-02T17:54:21Z",
+    "sampledAt": "2026-12-09T22:45:35.963301+00:00",
+    "release": {
+      "tagName": "release-36",
+      "publishedAt": "2025-06-02T17:54:21Z"
+    }
+  }
+}

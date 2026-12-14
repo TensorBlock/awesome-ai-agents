@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-codez-yydd-agenthud-5ca9824e",
+  "links": {
+    "docs": "https://github.com/codez-yydd/AgentHUD/blob/da5e6bca0b2b83276e16e624d74286e2e7014b0f/README.md"
+  },
+  "repository": {
+    "databaseId": 1322503001,
+    "defaultBranch": "main",
+    "commit": "da5e6bca0b2b83276e16e624d74286e2e7014b0f",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:10.652071+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+observability%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent observability\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-12-06T06:39:20Z",
+    "sampledAt": "2026-12-09T22:46:10.652071+00:00",
+    "release": {
+      "tagName": "v2.1.4",
+      "publishedAt": "2026-12-05T16:22:33Z"
+    }
+  }
+}

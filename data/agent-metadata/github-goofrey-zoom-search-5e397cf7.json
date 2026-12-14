@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-goofrey-zoom-search-5e397cf7",
+  "links": {
+    "docs": "https://github.com/goofrey/zoom-search/blob/48f0e10147fc31df0918c6459f1f6aa2292652eb/README.md",
+    "homepage": "https://pypi.org/project/zoom-search/"
+  },
+  "repository": {
+    "databaseId": 1291659608,
+    "defaultBranch": "main",
+    "commit": "48f0e10147fc31df0918c6459f1f6aa2292652eb",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.975562+00:00",
+    "sources": [
+      {
+        "repository": "steel-dev/awesome-web-agents",
+        "url": "https://github.com/steel-dev/awesome-web-agents/blob/main/README.md#L192",
+        "sourceBlobSha": "d07dea6a8aa337c2f9a3527e06ecb52f2dc5829a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "明确为Agent设计的搜索工具，内部有改写/深入检索流程，并可封装为LangGraph工具，不只是MCP外壳",
+    "evidenceLines": [
+      38,
+      44,
+      108,
+      119
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4,
+    "pushedAt": "2026-07-16T10:42:25Z",
+    "sampledAt": "2026-12-09T22:04:59.975562+00:00",
+    "release": {
+      "tagName": "v0.1.6",
+      "publishedAt": "2026-07-16T10:43:00Z"
+    }
+  }
+}

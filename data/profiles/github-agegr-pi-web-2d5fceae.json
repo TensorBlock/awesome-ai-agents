@@ -1,0 +1,63 @@
+{
+  "id": "github-agegr-pi-web-2d5fceae",
+  "name": "agegr/pi-web",
+  "description": "Web UI for the pi coding agent.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 20
+  },
+  "links": {
+    "primary": "https://github.com/agegr/pi-web",
+    "repo": "https://github.com/agegr/pi-web",
+    "docs": "https://github.com/agegr/pi-web/blob/f7bffd154f5b7cb65943deb1a12235f27d9188da/README.md"
+  },
+  "repository": {
+    "databaseId": 1188718672,
+    "defaultBranch": "main",
+    "commit": "f7bffd154f5b7cb65943deb1a12235f27d9188da",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:36.047640+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22coding+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"coding agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8637,
+    "pushedAt": "2026-12-09T12:48:17Z",
+    "sampledAt": "2026-12-09T22:45:36.047640+00:00",
+    "release": {
+      "tagName": "v0.21.0",
+      "publishedAt": "2026-12-04T13:06:03Z"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "github-skundu42-opendevops-eb02e217",
+  "name": "skundu42/opendevops",
+  "description": "An autonomous DevOps agent which assists your SRE team.",
+  "category": "DevOps & SRE",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/devops--sre.md",
+    "line": 38
+  },
+  "links": {
+    "primary": "https://github.com/skundu42/opendevops",
+    "repo": "https://github.com/skundu42/opendevops",
+    "docs": "https://github.com/skundu42/opendevops/blob/f86eea9dad134c8027b1c11ef4e34fde24c1f5b4/README.md",
+    "homepage": "https://opendevops.vercel.app"
+  },
+  "repository": {
+    "databaseId": 1306485176,
+    "defaultBranch": "main",
+    "commit": "f86eea9dad134c8027b1c11ef4e34fde24c1f5b4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:25.011926+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+devops+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent devops in:name,description fork:false archived:false stars:>=5"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      8,
+      29,
+      13
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 100,
+    "pushedAt": "2026-10-28T04:23:40Z",
+    "sampledAt": "2026-12-09T22:48:25.011926+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-09-04T09:51:16Z"
+    }
+  }
+}

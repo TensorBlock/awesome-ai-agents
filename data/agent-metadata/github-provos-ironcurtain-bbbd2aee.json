@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-provos-ironcurtain-bbbd2aee",
+  "links": {
+    "docs": "https://github.com/provos/ironcurtain/blob/abf2b44c2e1b6138ede2d0b46337c684258088d0/README.md",
+    "homepage": "https://ironcurtain.dev"
+  },
+  "repository": {
+    "databaseId": 1163644748,
+    "defaultBranch": "master",
+    "commit": "abf2b44c2e1b6138ede2d0b46337c684258088d0",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:34.265511+00:00",
+    "sources": [
+      {
+        "repository": "aloth/awesome-ai-agents",
+        "url": "https://github.com/aloth/awesome-ai-agents/blob/main/README.md#L314",
+        "sourceBlobSha": "2e3fb48757718f8379990c253a3ebafcf4f5c958"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 687,
+    "pushedAt": "2026-12-09T21:11:35Z",
+    "sampledAt": "2026-12-09T22:05:34.265511+00:00",
+    "release": {
+      "tagName": "v0.14.0",
+      "publishedAt": "2026-09-21T20:15:17Z"
+    }
+  }
+}

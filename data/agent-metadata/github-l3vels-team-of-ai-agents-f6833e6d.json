@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-l3vels-team-of-ai-agents-f6833e6d",
+  "links": {
+    "docs": "https://github.com/l3vels/team-of-ai-agents/blob/caca1f12734b6419d6d94a5f2521a74b4993943d/README.md"
+  },
+  "repository": {
+    "databaseId": 681669747,
+    "defaultBranch": "main",
+    "commit": "caca1f12734b6419d6d94a5f2521a74b4993943d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:18.822692+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      67,
+      71
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 236,
+    "pushedAt": "2025-01-23T09:29:16Z",
+    "sampledAt": "2026-12-09T22:47:18.822692+00:00",
+    "release": {
+      "tagName": "0.0.5-beta",
+      "publishedAt": "2023-12-01T12:21:20Z"
+    }
+  }
+}

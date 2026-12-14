@@ -1,0 +1,66 @@
+{
+  "id": "github-tencent-weknora-b4484a96",
+  "name": "Tencent/WeKnora",
+  "description": "Knowledge platform combining RAG, a multi-step agent running skills in sandboxes with browser control, multi-agent delegation and a wiki.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 283
+  },
+  "links": {
+    "primary": "https://github.com/Tencent/WeKnora",
+    "repo": "https://github.com/Tencent/WeKnora",
+    "docs": "https://github.com/Tencent/WeKnora/blob/54c1a641dca92e6d98111ff8dddcc9b7252e42a8/README.md",
+    "homepage": "https://weknora.weixin.qq.com"
+  },
+  "repository": {
+    "databaseId": 1024118326,
+    "defaultBranch": "main",
+    "commit": "54c1a641dca92e6d98111ff8dddcc9b7252e42a8",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:49.982626+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L635",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "通过界面运行自带Agent，支持沙箱技能、浏览器操作和多Agent协作",
+    "evidenceLines": [
+      49,
+      56,
+      172,
+      181
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 39201,
+    "pushedAt": "2026-12-09T08:34:50Z",
+    "sampledAt": "2026-12-09T22:05:49.982626+00:00",
+    "release": {
+      "tagName": "v0.9.1",
+      "publishedAt": "2026-11-24T07:37:44Z"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "github-harveyai-harvey-labs-b1dcbece",
+  "name": "harveyai/harvey-labs",
+  "description": "A benchmark built to evaluate and improve agent capabilities for supporting legal work.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 87
+  },
+  "links": {
+    "primary": "https://github.com/harveyai/harvey-labs",
+    "repo": "https://github.com/harveyai/harvey-labs",
+    "docs": "https://github.com/harveyai/harvey-labs/blob/e92ecd4f7ad9bca5af1dd3ee84880938e0184df9/README.md",
+    "homepage": "https://www.harvey.ai/blog/introducing-harveys-legal-agent-benchmark"
+  },
+  "repository": {
+    "databaseId": 1196468510,
+    "defaultBranch": "main",
+    "commit": "e92ecd4f7ad9bca5af1dd3ee84880938e0184df9",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:50.167030+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      6,
+      17,
+      19,
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1744,
+    "pushedAt": "2026-12-09T18:04:22Z",
+    "sampledAt": "2026-12-09T22:46:50.167030+00:00",
+    "release": {
+      "tagName": "v1.4.0",
+      "publishedAt": "2026-12-04T16:34:04Z"
+    }
+  }
+}

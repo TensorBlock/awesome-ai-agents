@@ -1,0 +1,64 @@
+{
+  "id": "github-gabrieldonadel-fullstop-4bdbe7ec",
+  "name": "gabrieldonadel/fullstop",
+  "description": "Disk space guard that blocks AI coding agent shell commands and freezes child processes before the disk fills.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 58
+  },
+  "links": {
+    "primary": "https://github.com/gabrieldonadel/fullstop",
+    "repo": "https://github.com/gabrieldonadel/fullstop",
+    "docs": "https://github.com/gabrieldonadel/fullstop/blob/b3d86fce5993acf9ca6a931f78cff6c6901ef0f3/README.md",
+    "homepage": "https://fullstop.donadel.dev/"
+  },
+  "repository": {
+    "databaseId": 1484074651,
+    "defaultBranch": "main",
+    "commit": "b3d86fce5993acf9ca6a931f78cff6c6901ef0f3",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:38.733537+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A5..49&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 8,
+    "pushedAt": "2026-12-09T22:40:00Z",
+    "sampledAt": "2026-12-09T22:46:38.733537+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-12-09T20:58:10Z"
+    }
+  }
+}

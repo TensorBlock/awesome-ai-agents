@@ -1,0 +1,65 @@
+{
+  "id": "github-touchpoint-labs-gadfly-7900b727",
+  "name": "Touchpoint-Labs/Gadfly",
+  "description": "A Socratic supervision layer for AI coding agents.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 117
+  },
+  "links": {
+    "primary": "https://github.com/Touchpoint-Labs/Gadfly",
+    "repo": "https://github.com/Touchpoint-Labs/Gadfly",
+    "docs": "https://github.com/Touchpoint-Labs/Gadfly/blob/2798406b5d27a87de29ca8e6d1b86cc7f25d6408/README.md"
+  },
+  "repository": {
+    "databaseId": 1285729011,
+    "defaultBranch": "main",
+    "commit": "2798406b5d27a87de29ca8e6d1b86cc7f25d6408",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:43.480072+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aai-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:ai-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      20,
+      22
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 49,
+    "pushedAt": "2026-07-15T14:28:32Z",
+    "sampledAt": "2026-12-09T22:48:43.480072+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-07-15T14:28:32Z"
+    }
+  }
+}

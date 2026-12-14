@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-makeitfuturedev-channelgate-0364b274",
+  "links": {
+    "docs": "https://github.com/makeitfutureDev/channelgate/blob/24a8ce36a4b6a8dcc588db315c4a8fee087488ce/README.md",
+    "homepage": "https://channelgate.dev"
+  },
+  "repository": {
+    "databaseId": 1347731367,
+    "defaultBranch": "main",
+    "commit": "24a8ce36a4b6a8dcc588db315c4a8fee087488ce",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.141142+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "在Slack等中以容器运行Claude Code/Codex的自托管网关"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-12-09T21:59:52Z",
+    "sampledAt": "2026-12-09T22:05:16.141142+00:00",
+    "release": {
+      "tagName": "v0.6.3",
+      "publishedAt": "2026-10-12T07:22:51Z"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-eadmin2-jarvis-ai-f9e7e9f9",
+  "links": {
+    "docs": "https://github.com/eadmin2/jarvis_ai/blob/88998de8369e9d36f6d434b5e01feb93fcf1c33f/README.md"
+  },
+  "repository": {
+    "databaseId": 1266454367,
+    "defaultBranch": "main",
+    "commit": "88998de8369e9d36f6d434b5e01feb93fcf1c33f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:26.197670+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 218,
+    "pushedAt": "2026-06-13T20:05:33Z",
+    "sampledAt": "2026-12-09T22:46:26.197670+00:00",
+    "release": null
+  }
+}

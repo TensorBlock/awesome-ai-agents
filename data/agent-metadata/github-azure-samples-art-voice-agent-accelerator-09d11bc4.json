@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-azure-samples-art-voice-agent-accelerator-09d11bc4",
+  "links": {
+    "docs": "https://github.com/Azure-Samples/art-voice-agent-accelerator/blob/a2e1ce2edbf103661c56a861cccef73c30acacee/README.md",
+    "homepage": "https://azure-samples.github.io/art-voice-agent-accelerator/"
+  },
+  "repository": {
+    "databaseId": 1050108601,
+    "defaultBranch": "main",
+    "commit": "a2e1ce2edbf103661c56a861cccef73c30acacee",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:55.997064+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      15
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 74,
+    "pushedAt": "2026-12-07T16:57:21Z",
+    "sampledAt": "2026-12-09T22:45:55.997064+00:00",
+    "release": {
+      "tagName": "v2.1.1",
+      "publishedAt": "2026-06-29T23:17:56Z"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "github-bhancockio-adk-voice-agent-7de6e7ae",
+  "name": "bhancockio/adk-voice-agent",
+  "description": "ADK voice assistant that manages Google Calendar events through authenticated tools and a local application server.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 42
+  },
+  "links": {
+    "primary": "https://github.com/bhancockio/adk-voice-agent",
+    "repo": "https://github.com/bhancockio/adk-voice-agent",
+    "docs": "https://github.com/bhancockio/adk-voice-agent/blob/b9e1bc518bb3347702bdb330628ff2be364b80e4/README.md"
+  },
+  "repository": {
+    "databaseId": 982342420,
+    "defaultBranch": "main",
+    "commit": "b9e1bc518bb3347702bdb330628ff2be364b80e4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:58.245208+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "voice"
+        ],
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:03.449842+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-09T23:44:31.095439+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: ADK voice assistant that manages Google Calendar events through authenticated tools and a local application server.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          85,
+          102,
+          115
+        ],
+        "url": "https://github.com/bhancockio/adk-voice-agent/blob/b9e1bc518bb3347702bdb330628ff2be364b80e4/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "app/jarvis/agent.py",
+        "blobSha": "5455bc6320a83234cdd131b0d33367f152948c28",
+        "lines": [
+          12,
+          67
+        ],
+        "url": "https://github.com/bhancockio/adk-voice-agent/blob/b9e1bc518bb3347702bdb330628ff2be364b80e4/app/jarvis/agent.py"
+      }
+    ],
+    "verificationIndex": 103
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

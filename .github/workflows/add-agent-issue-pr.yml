@@ -1,0 +1,45 @@
+name: Add Agent submission
+on:
+  issues:
+    types: [opened, edited, reopened, closed]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: Add Agent issue number to retry
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: add-agent-${{ github.event.issue.number || inputs.issue_number }}
+  cancel-in-progress: false
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'Add Agent:'))
+    runs-on: ubuntu-latest
+    environment: agent-submissions
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+      - run: npm ci --ignore-scripts
+      - name: Create repository-scoped App token
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          client-id: ${{ vars.AUTOMATION_APP_CLIENT_ID }}
+          private-key: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
+          owner: TensorBlock
+          repositories: awesome-ai-agents
+          permission-contents: write
+          permission-issues: write
+          permission-pull-requests: write
+      - name: Prepare a draft or update submission feedback
+        run: node .github/scripts/create-add-agent-pr.mjs
+        env:
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
+          BOT_LOGIN: ${{ steps.app-token.outputs.app-slug }}[bot]
+          ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}

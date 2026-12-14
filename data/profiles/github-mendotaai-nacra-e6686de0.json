@@ -1,0 +1,69 @@
+{
+  "id": "github-mendotaai-nacra-e6686de0",
+  "name": "mendotaAI/nacra",
+  "description": "Nacra: Open-Source Control Plane for Agent Evaluation and RL Environments.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 136
+  },
+  "links": {
+    "primary": "https://github.com/mendotaAI/nacra",
+    "repo": "https://github.com/mendotaAI/nacra",
+    "docs": "https://github.com/mendotaAI/nacra/blob/dbe382a2bfb290b3be5efecc1a1521ce9d6f86b1/README.md",
+    "homepage": "https://github.com/mendotaAI/nacra"
+  },
+  "repository": {
+    "databaseId": 1481364915,
+    "defaultBranch": "main",
+    "commit": "dbe382a2bfb290b3be5efecc1a1521ce9d6f86b1",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:35.579943+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+created%3A%3E%3D2026-11-09+stars%3A5..49&type=repositories",
+        "query": "agent in:name,description fork:false archived:false created:>=2026-11-09 stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      15,
+      34,
+      43
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35,
+    "pushedAt": "2026-12-09T22:27:10Z",
+    "sampledAt": "2026-12-09T22:47:35.579943+00:00",
+    "release": null
+  }
+}

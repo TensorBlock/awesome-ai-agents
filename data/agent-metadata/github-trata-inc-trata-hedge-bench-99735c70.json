@@ -1,0 +1,54 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-trata-inc-trata-hedge-bench-99735c70",
+  "links": {
+    "docs": "https://github.com/Trata-Inc/trata-hedge-bench/blob/0a3c08a1e19bb62212fa4e7e30b53e9d77d46665/README.md",
+    "homepage": "https://arxiv.org/pdf/2606.03918"
+  },
+  "repository": {
+    "databaseId": 1253767152,
+    "defaultBranch": "main",
+    "commit": "0a3c08a1e19bb62212fa4e7e30b53e9d77d46665",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:43.483457+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      7,
+      16,
+      9
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 103,
+    "pushedAt": "2026-06-18T22:41:17Z",
+    "sampledAt": "2026-12-09T22:48:43.483457+00:00",
+    "release": null
+  }
+}

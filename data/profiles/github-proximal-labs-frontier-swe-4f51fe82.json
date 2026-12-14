@@ -1,0 +1,61 @@
+{
+  "id": "github-proximal-labs-frontier-swe-4f51fe82",
+  "name": "Proximal-Labs/frontier-swe",
+  "description": "FrontierSWE is an ultra long-horizon coding agent benchmark that tests implementation, performance eng and ML research.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 175
+  },
+  "links": {
+    "primary": "https://github.com/Proximal-Labs/frontier-swe",
+    "repo": "https://github.com/Proximal-Labs/frontier-swe",
+    "docs": "https://github.com/Proximal-Labs/frontier-swe/blob/5c285349aff51eb6c2d161c0aa67b8bcc4c878e5/README.md",
+    "homepage": "https://frontierswe.com"
+  },
+  "repository": {
+    "databaseId": 1177483117,
+    "defaultBranch": "main",
+    "commit": "5c285349aff51eb6c2d161c0aa67b8bcc4c878e5",
+    "archived": false,
+    "isFork": false,
+    "language": "C"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:05.139133+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+benchmark%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent benchmark\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 240,
+    "pushedAt": "2026-10-22T00:43:10Z",
+    "sampledAt": "2026-12-09T22:48:05.139133+00:00",
+    "release": null
+  }
+}

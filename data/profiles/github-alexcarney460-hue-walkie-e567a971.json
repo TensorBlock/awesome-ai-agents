@@ -1,0 +1,57 @@
+{
+  "id": "github-alexcarney460-hue-walkie-e567a971",
+  "name": "alexcarney460-hue/walkie",
+  "description": "Shared dashboard and messaging workspace for developers and their Claude Code and Codex agents.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 38
+  },
+  "links": {
+    "primary": "https://github.com/alexcarney460-hue/walkie",
+    "repo": "https://github.com/alexcarney460-hue/walkie",
+    "docs": "https://github.com/alexcarney460-hue/walkie/blob/0a8e48d2932503a8bd1c564ea1df9dbad22dccfa/README.md",
+    "homepage": "https://sqwakie.si"
+  },
+  "repository": {
+    "databaseId": 1391584396,
+    "defaultBranch": "main",
+    "commit": "0a8e48d2932503a8bd1c564ea1df9dbad22dccfa",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:33.438639+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "团队agent消息与仪表盘"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-12-06T04:17:29Z",
+    "sampledAt": "2026-12-09T22:04:33.438639+00:00",
+    "release": null
+  }
+}

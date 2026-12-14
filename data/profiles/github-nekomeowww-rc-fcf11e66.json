@@ -1,0 +1,64 @@
+{
+  "id": "github-nekomeowww-rc-fcf11e66",
+  "name": "nekomeowww/rc",
+  "description": "Runs persistent Kubernetes-native development workspaces and agent sandboxes with Git-backed worktree volumes and sandbox SDK compatibility.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 67
+  },
+  "links": {
+    "primary": "https://github.com/nekomeowww/rc",
+    "repo": "https://github.com/nekomeowww/rc",
+    "docs": "https://github.com/nekomeowww/rc/blob/bc8af9908cef75777518d959e1475ee1c9078174/README.md"
+  },
+  "repository": {
+    "databaseId": 1333281756,
+    "defaultBranch": "main",
+    "commit": "bc8af9908cef75777518d959e1475ee1c9078174",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:47.473132+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+sandbox%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent sandbox\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      17,
+      22
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 16,
+    "pushedAt": "2026-12-09T19:15:20Z",
+    "sampledAt": "2026-12-09T22:47:47.473132+00:00",
+    "release": {
+      "tagName": "v0.35.1",
+      "publishedAt": "2026-12-09T19:28:01Z"
+    }
+  }
+}

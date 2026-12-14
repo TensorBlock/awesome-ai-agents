@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-nmaroulis-protolink-6aee0ff7",
+  "links": {
+    "docs": "https://github.com/nMaroulis/protolink/blob/88e14a41544cdf880090fc11d05e19b8d7b22400/README.md",
+    "homepage": "https://nmaroulis.github.io/protolink/"
+  },
+  "repository": {
+    "databaseId": 1087258311,
+    "defaultBranch": "main",
+    "commit": "88e14a41544cdf880090fc11d05e19b8d7b22400",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:25.281885+00:00",
+    "sources": [
+      {
+        "repository": "kaushikb11/awesome-llm-agents",
+        "url": "https://github.com/kaushikb11/awesome-llm-agents/blob/main/README.md#L58",
+        "sourceBlobSha": "bcfcadfc6893d2c6deea89c1fbf9a7c69a386f7e"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 85,
+    "pushedAt": "2026-11-07T17:32:14Z",
+    "sampledAt": "2026-12-09T22:05:25.281885+00:00",
+    "release": {
+      "tagName": "v0.8.4",
+      "publishedAt": "2026-11-07T17:32:14Z"
+    }
+  }
+}

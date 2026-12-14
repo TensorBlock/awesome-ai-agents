@@ -1,0 +1,65 @@
+{
+  "id": "github-openjiuwen-ai-agent-memory-8870defe",
+  "name": "openJiuwen-ai/agent-memory",
+  "description": "Long-term memory system for AI agents with MCP, Python SDK, HTTP API, web portal, and hybrid retrieval.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 127
+  },
+  "links": {
+    "primary": "https://github.com/openJiuwen-ai/agent-memory",
+    "repo": "https://github.com/openJiuwen-ai/agent-memory",
+    "docs": "https://github.com/openJiuwen-ai/agent-memory/blob/9497410b0a262ea108c26d25d987d10f43fc20b6/README.md"
+  },
+  "repository": {
+    "databaseId": 1272875395,
+    "defaultBranch": "mem2.0",
+    "commit": "9497410b0a262ea108c26d25d987d10f43fc20b6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:56.184382+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      4,
+      29,
+      172
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 256,
+    "pushedAt": "2026-12-09T08:51:31Z",
+    "sampledAt": "2026-12-09T22:47:56.184382+00:00",
+    "release": {
+      "tagName": "v0.2.2",
+      "publishedAt": "2026-12-04T12:04:49Z"
+    }
+  }
+}

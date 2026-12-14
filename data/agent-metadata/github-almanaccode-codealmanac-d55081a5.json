@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-almanaccode-codealmanac-d55081a5",
+  "links": {
+    "docs": "https://github.com/AlmanacCode/codealmanac/blob/0f153501f40a6596fe7c47dc6198eda149363135/README.md",
+    "homepage": "https://codealmanac.com"
+  },
+  "repository": {
+    "databaseId": 1212149375,
+    "defaultBranch": "main",
+    "commit": "0f153501f40a6596fe7c47dc6198eda149363135",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:33.493684+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L266",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 953,
+    "pushedAt": "2026-11-16T00:06:21Z",
+    "sampledAt": "2026-12-09T22:04:33.493684+00:00",
+    "release": {
+      "tagName": "v0.4.4",
+      "publishedAt": "2026-07-11T19:44:00Z"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "github-vila-lab-figmirror-1145d500",
+  "name": "VILA-Lab/FigMirror",
+  "description": "An Automated AI Agent Tool for Plotting Your Data in Any Paper's Figure Style.",
+  "category": "Content & Media",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/content--media.md",
+    "line": 13
+  },
+  "links": {
+    "primary": "https://github.com/VILA-Lab/FigMirror",
+    "repo": "https://github.com/VILA-Lab/FigMirror",
+    "docs": "https://github.com/VILA-Lab/FigMirror/blob/11631cc31a3ff9f39e0db661c8e08eb480489803/README.md",
+    "homepage": "https://arxiv.org/abs/2608.28814"
+  },
+  "repository": {
+    "databaseId": 1246721062,
+    "defaultBranch": "main",
+    "commit": "11631cc31a3ff9f39e0db661c8e08eb480489803",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:49.569556+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      41,
+      42,
+      88
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 590,
+    "pushedAt": "2026-09-30T14:57:14Z",
+    "sampledAt": "2026-12-09T22:48:49.569556+00:00",
+    "release": {
+      "tagName": "v0.1.0",
+      "publishedAt": "2026-05-23T00:56:57Z"
+    }
+  }
+}

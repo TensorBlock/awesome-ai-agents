@@ -1,0 +1,60 @@
+{
+  "id": "github-choutos-agent-reliability-engineering-782e0633",
+  "name": "choutos/agent-reliability-engineering",
+  "description": "Agent Reliability Engineering: applying SRE principles to AI agent systems. Evals, imp@k metrics, self-improvement, config versioning, transfer experiments.",
+  "category": "Observability",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/observability.md",
+    "line": 23
+  },
+  "links": {
+    "primary": "https://github.com/choutos/agent-reliability-engineering",
+    "repo": "https://github.com/choutos/agent-reliability-engineering",
+    "docs": "https://github.com/choutos/agent-reliability-engineering/blob/2524b64845ca37207f1cf71ed7affc696b53cd94/README.md"
+  },
+  "repository": {
+    "databaseId": 1193039540,
+    "defaultBranch": "main",
+    "commit": "2524b64845ca37207f1cf71ed7affc696b53cd94",
+    "archived": false,
+    "isFork": false,
+    "language": "Shell"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:07.018677+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      14
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-03-26T20:13:32Z",
+    "sampledAt": "2026-12-09T22:46:07.018677+00:00",
+    "release": null
+  }
+}

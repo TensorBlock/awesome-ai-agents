@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-changdaeoh-sharpening-tax-9eae126d",
+  "links": {
+    "docs": "https://github.com/changdaeoh/sharpening-tax/blob/789ae06c82728dc40f4f80e855d0f972eff1e5c6/README.md",
+    "homepage": "https://changdaeoh.github.io/sharpening-tax/"
+  },
+  "repository": {
+    "databaseId": 1397105892,
+    "defaultBranch": "main",
+    "commit": "789ae06c82728dc40f4f80e855d0f972eff1e5c6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:05.637757+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A5..49&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:5..49"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      33
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 35,
+    "pushedAt": "2026-10-02T23:53:22Z",
+    "sampledAt": "2026-12-09T22:46:05.637757+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "github-eqtylab-mcp-guardian-9864bfc7",
+  "name": "eqtylab/mcp-guardian",
+  "description": "Manage / Proxy / Secure your MCP Servers.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 50
+  },
+  "links": {
+    "primary": "https://github.com/eqtylab/mcp-guardian",
+    "repo": "https://github.com/eqtylab/mcp-guardian",
+    "docs": "https://github.com/eqtylab/mcp-guardian/blob/54395bfe65c8db7192d62a6e6ecab246f818193f/README.md",
+    "homepage": "https://mcp-guardian.org/"
+  },
+  "repository": {
+    "databaseId": 926222936,
+    "defaultBranch": "main",
+    "commit": "54395bfe65c8db7192d62a6e6ecab246f818193f",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:29.659819+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aagentic-ai+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:agentic-ai fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      11
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 205,
+    "pushedAt": "2025-08-08T01:17:20Z",
+    "sampledAt": "2026-12-09T22:46:29.659819+00:00",
+    "release": {
+      "tagName": "v0.6.0",
+      "publishedAt": "2025-04-08T17:43:02Z"
+    }
+  }
+}

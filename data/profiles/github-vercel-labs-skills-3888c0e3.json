@@ -1,0 +1,106 @@
+{
+  "id": "github-vercel-labs-skills-3888c0e3",
+  "name": "vercel-labs/skills",
+  "description": "CLI for discovering and installing Agent Skills into supported Agent-client directory layouts.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 190
+  },
+  "links": {
+    "primary": "https://github.com/vercel-labs/skills",
+    "repo": "https://github.com/vercel-labs/skills",
+    "docs": "https://github.com/vercel-labs/skills/blob/b8bd9835b665fc434c9ed54247a5f320a4208707/README.md"
+  },
+  "repository": {
+    "databaseId": 1134543109,
+    "defaultBranch": "main",
+    "commit": "b8bd9835b665fc434c9ed54247a5f320a4208707",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:49.288006+00:00",
+    "sources": [
+      {
+        "type": "github-search",
+        "repository": "GitHub Search",
+        "path": "",
+        "blob_sha": null,
+        "line": null,
+        "labels": [
+          "skills"
+        ],
+        "url": "https://github.com/search?q=%22agent+skills%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent skills\" in:name,description fork:false archived:false stars:>=5",
+        "checkedAt": "2026-12-09T22:40:24.293422+00:00"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "runtimeTested": false,
+    "editorialPick": false,
+    "classificationMethod": "primary-source-verification",
+    "scope": "editorial assessment of cited primary documentation and implementation/definition excerpts; no installation or execution",
+    "reviewedAt": "2026-12-10T00:31:09.331453+00:00",
+    "notes": "Primary purpose and cited implementation/definition support this scoped listing: CLI for discovering and installing Agent Skills into supported Agent-client directory layouts.",
+    "evidence": [
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          3
+        ],
+        "url": "https://github.com/vercel-labs/skills/blob/b8bd9835b665fc434c9ed54247a5f320a4208707/README.md"
+      },
+      {
+        "kind": "primary-document",
+        "path": "README.md",
+        "lines": [
+          25
+        ],
+        "url": "https://github.com/vercel-labs/skills/blob/b8bd9835b665fc434c9ed54247a5f320a4208707/README.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "skills/find-skills/SKILL.md",
+        "blobSha": "a41bdd074bb587afd861332cf2f473f3154de4d7",
+        "lines": [
+          2,
+          8
+        ],
+        "url": "https://github.com/vercel-labs/skills/blob/b8bd9835b665fc434c9ed54247a5f320a4208707/skills/find-skills/SKILL.md"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "package.json",
+        "blobSha": "751f756608927783dade25fa065f908d9cfa3a6d",
+        "lines": [
+          75
+        ],
+        "url": "https://github.com/vercel-labs/skills/blob/b8bd9835b665fc434c9ed54247a5f320a4208707/package.json"
+      },
+      {
+        "kind": "implementation-or-definition",
+        "path": "src/agents/definitions.ts",
+        "blobSha": "63c7b3fa3f1759dcff28fa61546ea9944972d4b8",
+        "lines": [
+          169,
+          289
+        ],
+        "url": "https://github.com/vercel-labs/skills/blob/b8bd9835b665fc434c9ed54247a5f320a4208707/src/agents/definitions.ts"
+      }
+    ],
+    "verificationIndex": 1849
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  }
+}

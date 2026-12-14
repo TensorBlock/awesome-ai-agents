@@ -1,0 +1,60 @@
+{
+  "id": "github-threadlines-threadlines-f11ebc36",
+  "name": "Threadlines/threadlines",
+  "description": "Desktop GUI for coding agents combining agent threads, live browser, project files, terminal and source control.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 285
+  },
+  "links": {
+    "primary": "https://github.com/Threadlines/threadlines",
+    "repo": "https://github.com/Threadlines/threadlines",
+    "docs": "https://github.com/Threadlines/threadlines/blob/7a5aede7eb337f50a1b51979269e224b926aee61/README.md",
+    "homepage": "https://www.threadlines.dev"
+  },
+  "repository": {
+    "databaseId": 1248761022,
+    "defaultBranch": "main",
+    "commit": "7a5aede7eb337f50a1b51979269e224b926aee61",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:51.232159+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent桌面GUI/ADE"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 59,
+    "pushedAt": "2026-12-09T22:02:39Z",
+    "sampledAt": "2026-12-09T22:05:51.232159+00:00",
+    "release": {
+      "tagName": "v0.13.2",
+      "publishedAt": "2026-12-06T21:25:19Z"
+    }
+  }
+}

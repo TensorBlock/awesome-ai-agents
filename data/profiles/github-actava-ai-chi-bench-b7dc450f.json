@@ -1,0 +1,66 @@
+{
+  "id": "github-actava-ai-chi-bench-b7dc450f",
+  "name": "actava-ai/chi-bench",
+  "description": "Evaluates how agents follow policies across multi-step healthcare workflows.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/actava-ai/chi-bench",
+    "repo": "https://github.com/actava-ai/chi-bench",
+    "docs": "https://github.com/actava-ai/chi-bench/blob/9d5a48277d4f5867e70e171d9a670d4c1bd19b5a/README.md",
+    "homepage": "https://actava.ai/benchmarks"
+  },
+  "repository": {
+    "databaseId": 1232184481,
+    "defaultBranch": "main",
+    "commit": "9d5a48277d4f5867e70e171d9a670d4c1bd19b5a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:29.813657+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L181",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1096",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      },
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L1153",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 82,
+    "pushedAt": "2026-12-06T19:59:19Z",
+    "sampledAt": "2026-12-09T22:04:29.813657+00:00",
+    "release": null
+  }
+}

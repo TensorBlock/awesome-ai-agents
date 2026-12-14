@@ -1,0 +1,60 @@
+{
+  "id": "github-cloudbadal007-ontology-rag-firewall-c88d97e8",
+  "name": "cloudbadal007/ontology-rag-firewall",
+  "description": "OWL/SHACL firewall for RAG pipelines: validates LLM-extracted contract clauses, blocks unsafe agent actions, and routes legal/procurement risks to human review.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 32
+  },
+  "links": {
+    "primary": "https://github.com/cloudbadal007/ontology-rag-firewall",
+    "repo": "https://github.com/cloudbadal007/ontology-rag-firewall",
+    "docs": "https://github.com/cloudbadal007/ontology-rag-firewall/blob/631892998cc24779261de2461e594d73b426ed25/README.md"
+  },
+  "repository": {
+    "databaseId": 1222287548,
+    "defaultBranch": "main",
+    "commit": "631892998cc24779261de2461e594d73b426ed25",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:08.617332+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22legal%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"legal\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      111
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 11,
+    "pushedAt": "2026-09-13T13:04:04Z",
+    "sampledAt": "2026-12-09T22:46:08.617332+00:00",
+    "release": null
+  }
+}

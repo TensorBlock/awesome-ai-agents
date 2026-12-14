@@ -1,0 +1,64 @@
+{
+  "id": "github-run-llama-llama-agents-30a687d5",
+  "name": "run-llama/llama-agents",
+  "description": "Llama Agents + Workflows are an event-driven, async-first, step-based way to control the execution flow of AI applications like agents.",
+  "category": "Frameworks & SDKs",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/frameworks--sdks.md",
+    "line": 226
+  },
+  "links": {
+    "primary": "https://github.com/run-llama/llama-agents",
+    "repo": "https://github.com/run-llama/llama-agents",
+    "docs": "https://github.com/run-llama/llama-agents/blob/996c99429fed0e52b4e947c6f619eb30c1d6431f/README.md",
+    "homepage": "https://www.llamaindex.ai/"
+  },
+  "repository": {
+    "databaseId": 995990429,
+    "defaultBranch": "main",
+    "commit": "996c99429fed0e52b4e947c6f619eb30c1d6431f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:39.908944+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L289",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      },
+      {
+        "sourceType": "project-homepage",
+        "sourceName": "Project homepages",
+        "url": "https://www.llamaindex.ai/"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 474,
+    "pushedAt": "2026-12-08T22:01:12Z",
+    "sampledAt": "2026-12-09T22:05:39.908944+00:00",
+    "release": {
+      "tagName": "llama-agents-control-plane@0.13.2",
+      "publishedAt": "2026-12-02T23:05:05Z"
+    }
+  }
+}

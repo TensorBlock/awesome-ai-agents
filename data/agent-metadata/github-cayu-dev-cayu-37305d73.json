@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-cayu-dev-cayu-37305d73",
+  "links": {
+    "docs": "https://github.com/cayu-dev/cayu/blob/3ebc25ccd85328a1fa1710a18ad5326eb5329a84/README.md",
+    "homepage": "https://cayu.dev/"
+  },
+  "repository": {
+    "databaseId": 1302459541,
+    "defaultBranch": "main",
+    "commit": "3ebc25ccd85328a1fa1710a18ad5326eb5329a84",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:04.944500+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Aautonomous-agents+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D250&type=repositories",
+        "query": "topic:autonomous-agents fork:false archived:false stars:>=250"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      6
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 938,
+    "pushedAt": "2026-12-05T06:56:27Z",
+    "sampledAt": "2026-12-09T22:46:04.944500+00:00",
+    "release": {
+      "tagName": "v0.25.0",
+      "publishedAt": "2026-12-05T07:54:02Z"
+    }
+  }
+}

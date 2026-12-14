@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-codician-team-diffinery-02503c80",
+  "links": {
+    "docs": "https://github.com/codician-team/diffinery/blob/bbfcbd52a52ee2bee36e0afb24e2c0f9d41dc7e4/README.md",
+    "homepage": "https://diffinery.com"
+  },
+  "repository": {
+    "databaseId": 1433541714,
+    "defaultBranch": "main",
+    "commit": "bbfcbd52a52ee2bee36e0afb24e2c0f9d41dc7e4",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:10.652696+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22code+review%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"code review\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      20
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 88,
+    "pushedAt": "2026-11-06T09:33:58Z",
+    "sampledAt": "2026-12-09T22:46:10.652696+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-10-31T11:43:07Z"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-jeokeo011222-quantbot-21108939",
+  "links": {
+    "docs": "https://github.com/jeokeo011222/quantbot/blob/ee2cfb27d7d4d97e2c3543b6e67801518d1bd8e3/README.md"
+  },
+  "repository": {
+    "databaseId": 1348651036,
+    "defaultBranch": "main",
+    "commit": "ee2cfb27d7d4d97e2c3543b6e67801518d1bd8e3",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:05.630444+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E6%9C%BA%E5%99%A8%E4%BA%BA+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "机器人 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution; primary category corrected against the project's own repository summary",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      76,
+      84,
+      42,
+      77
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 101,
+    "pushedAt": "2026-11-09T05:31:30Z",
+    "sampledAt": "2026-12-09T22:47:05.630444+00:00",
+    "release": {
+      "tagName": "v1.8.0",
+      "publishedAt": "2026-10-15T15:41:53Z"
+    }
+  }
+}

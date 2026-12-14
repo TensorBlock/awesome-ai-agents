@@ -1,0 +1,60 @@
+{
+  "id": "github-abhigyanpatwari-medical-research-assistant-30e0482b",
+  "name": "abhigyanpatwari/Medical-Research-Assistant",
+  "description": "Coordinates research agents to answer medical questions and refine responses based on user feedback.",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/abhigyanpatwari/Medical-Research-Assistant",
+    "repo": "https://github.com/abhigyanpatwari/Medical-Research-Assistant",
+    "docs": "https://github.com/abhigyanpatwari/Medical-Research-Assistant/blob/66641be991861f1b85b51e21eab5e04fef53bf6d/readme.md"
+  },
+  "repository": {
+    "databaseId": 910273898,
+    "defaultBranch": "main",
+    "commit": "66641be991861f1b85b51e21eab5e04fef53bf6d",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:35.536072+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22medical%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"medical\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 26,
+    "pushedAt": "2025-03-24T21:37:20Z",
+    "sampledAt": "2026-12-09T22:45:35.536072+00:00",
+    "release": null
+  }
+}

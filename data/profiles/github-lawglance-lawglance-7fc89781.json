@@ -1,0 +1,56 @@
+{
+  "id": "github-lawglance-lawglance-7fc89781",
+  "name": "lawglance/lawglance",
+  "description": "Legal assistant with an agentic retrieval loop that calls document tools and produces cited answers.",
+  "category": "Legal & Compliance",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/legal--compliance.md",
+    "line": 24
+  },
+  "links": {
+    "primary": "https://github.com/lawglance/lawglance",
+    "repo": "https://github.com/lawglance/lawglance",
+    "docs": "https://github.com/lawglance/lawglance/blob/1a3d7427c9381e2479379f7e477350e3ec472e86/Readme.md",
+    "homepage": "https://lawglance.com/"
+  },
+  "repository": {
+    "databaseId": 865973067,
+    "defaultBranch": "main",
+    "commit": "1a3d7427c9381e2479379f7e477350e3ec472e86",
+    "archived": false,
+    "isFork": false,
+    "language": "Jupyter Notebook"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:12.659388+00:00",
+    "sources": [
+      {
+        "repository": "Damitoyinbo/open-source-ai-agents-directory",
+        "url": "https://github.com/Damitoyinbo/open-source-ai-agents-directory/blob/main/README.md#L91",
+        "sourceBlobSha": "f539a30c926e1d7066db3b9b25593f08d525e26a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata and primary README excerpts; no execution"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 344,
+    "pushedAt": "2026-09-21T18:37:58Z",
+    "sampledAt": "2026-12-09T22:05:12.659388+00:00",
+    "release": null
+  }
+}

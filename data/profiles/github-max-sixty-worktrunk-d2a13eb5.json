@@ -1,0 +1,65 @@
+{
+  "id": "github-max-sixty-worktrunk-d2a13eb5",
+  "name": "max-sixty/worktrunk",
+  "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows.",
+  "category": "Agent Tools & Integrations",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/tools--integrations.md",
+    "line": 113
+  },
+  "links": {
+    "primary": "https://github.com/max-sixty/worktrunk",
+    "repo": "https://github.com/max-sixty/worktrunk",
+    "docs": "https://github.com/max-sixty/worktrunk/blob/bd9f1a57a1e01356b64ec4b496d54ade3607ba37/README.md",
+    "homepage": "https://worktrunk.dev"
+  },
+  "repository": {
+    "databaseId": 1078528927,
+    "defaultBranch": "main",
+    "commit": "bd9f1a57a1e01356b64ec4b496d54ade3607ba37",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:16.847917+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L427",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22workflow%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"workflow\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 12991,
+    "pushedAt": "2026-12-09T09:04:45Z",
+    "sampledAt": "2026-12-09T22:05:16.847917+00:00",
+    "release": {
+      "tagName": "v0.84.0",
+      "publishedAt": "2026-12-08T02:57:03Z"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "github-val1-it-arvanta-ledgerguard-db4503f9",
+  "name": "Val1-IT/Arvanta-Ledgerguard",
+  "description": "Checks proposed changes to business records against approval policies and verifies the resulting state.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 119
+  },
+  "links": {
+    "primary": "https://github.com/Val1-IT/Arvanta-Ledgerguard",
+    "repo": "https://github.com/Val1-IT/Arvanta-Ledgerguard",
+    "docs": "https://github.com/Val1-IT/Arvanta-Ledgerguard/blob/128e2ac15bbbd77bc5fc46bc51a6c5c44322cc08/README.md"
+  },
+  "repository": {
+    "databaseId": 1311969829,
+    "defaultBranch": "main",
+    "commit": "128e2ac15bbbd77bc5fc46bc51a6c5c44322cc08",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:54.219272+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2,
+    "pushedAt": "2026-11-13T03:30:47Z",
+    "sampledAt": "2026-12-09T22:05:54.219272+00:00",
+    "release": {
+      "tagName": "v0.3.0",
+      "publishedAt": "2026-10-08T12:43:17Z"
+    }
+  }
+}

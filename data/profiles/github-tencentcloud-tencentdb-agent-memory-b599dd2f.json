@@ -1,0 +1,65 @@
+{
+  "id": "github-tencentcloud-tencentdb-agent-memory-b599dd2f",
+  "name": "TencentCloud/TencentDB-Agent-Memory",
+  "description": "Shared memory server for agents, connected through a proxy by changing the agent's base URL and user key.",
+  "category": "Memory & Context",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/memory--context.md",
+    "line": 156
+  },
+  "links": {
+    "primary": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+    "repo": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+    "docs": "https://github.com/TencentCloud/TencentDB-Agent-Memory/blob/ab3f56d8c754a1fded62fb57e6d4f465d077caf2/README.md",
+    "homepage": "https://tencentdb-agent-memory.com/"
+  },
+  "repository": {
+    "databaseId": 1203558071,
+    "defaultBranch": "feat/server_team",
+    "commit": "ab3f56d8c754a1fded62fb57e6d4f465d077caf2",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:49.983515+00:00",
+    "sources": [
+      {
+        "repository": "korchasa/awesome-ai-agents",
+        "url": "https://github.com/korchasa/awesome-ai-agents/blob/main/README.md#L360",
+        "sourceBlobSha": "54bb94292e1404cba08bf038ccaa9495eb37637e"
+      },
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22agent+memory%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"agent memory\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 31425,
+    "pushedAt": "2026-12-09T14:10:21Z",
+    "sampledAt": "2026-12-09T22:05:49.983515+00:00",
+    "release": {
+      "tagName": "v2.0.4",
+      "publishedAt": "2026-11-19T12:16:09Z"
+    }
+  }
+}

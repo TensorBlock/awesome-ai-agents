@@ -1,0 +1,61 @@
+{
+  "id": "github-aws-solutions-library-samples-guidance-for-multi-agent-orchestration-langgraph-on-aws-4a1caaee",
+  "name": "aws-solutions-library-samples/guidance-for-multi-agent-orchestration-langgraph-on-aws",
+  "description": "This Guidance demonstrates how to effectively orchestrate multiple specialized AI agents to solve complex customer support challenges through different coordination mechanisms on AWS.",
+  "category": "Multi-Agent Orchestration",
+  "kind": "framework",
+  "source": {
+    "docsPath": "docs/multi-agent-orchestration.md",
+    "line": 19
+  },
+  "links": {
+    "primary": "https://github.com/aws-solutions-library-samples/guidance-for-multi-agent-orchestration-langgraph-on-aws",
+    "repo": "https://github.com/aws-solutions-library-samples/guidance-for-multi-agent-orchestration-langgraph-on-aws",
+    "docs": "https://github.com/aws-solutions-library-samples/guidance-for-multi-agent-orchestration-langgraph-on-aws/blob/6672e6434115367c0846a527ad946ac8857a2627/README.md",
+    "homepage": "https://aws.amazon.com/solutions/guidance/multi-agent-orchestration-on-aws/"
+  },
+  "repository": {
+    "databaseId": 1030537702,
+    "defaultBranch": "main",
+    "commit": "6672e6434115367c0846a527ad946ac8857a2627",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:54.339393+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      1
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 40,
+    "pushedAt": "2026-01-08T23:39:25Z",
+    "sampledAt": "2026-12-09T22:45:54.339393+00:00",
+    "release": null
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-nsivaku-dart-2a3cb4ed",
+  "links": {
+    "docs": "https://github.com/nsivaku/dart/blob/61e8e84596d82b7bd09b2d98ef58e354175bd532/README.md"
+  },
+  "repository": {
+    "databaseId": 1111966559,
+    "defaultBranch": "main",
+    "commit": "61e8e84596d82b7bd09b2d98ef58e354175bd532",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:27.589031+00:00",
+    "sources": [
+      {
+        "repository": "AgenticHealthAI/Awesome-AI-Agents-for-Healthcare",
+        "url": "https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare/blob/main/README.md#L947",
+        "sourceBlobSha": "cdce2d4e6e8cc54b40d832a2d9ae2f3c19e37caa"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "研究实现，含多Agent讨论与按分歧调用工具的行为",
+    "evidenceLines": [
+      1,
+      10
+    ]
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2025-12-09T04:52:32Z",
+    "sampledAt": "2026-12-09T22:05:27.589031+00:00",
+    "release": null
+  }
+}

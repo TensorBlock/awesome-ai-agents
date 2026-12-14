@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-jina-ai-thinkgpt-19ba65bc",
+  "links": {
+    "docs": "https://github.com/jina-ai/thinkgpt/blob/59dd7e8a881d7c6cf280c140344a72321bc289d6/README.md"
+  },
+  "repository": {
+    "databaseId": 627959104,
+    "defaultBranch": "main",
+    "commit": "59dd7e8a881d7c6cf280c140344a72321bc289d6",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:07.567093+00:00",
+    "sources": [
+      {
+        "repository": "kyrolabs/awesome-agents",
+        "url": "https://github.com/kyrolabs/awesome-agents/blob/main/README.md#L117",
+        "sourceBlobSha": "c364e68f4deb59b3c603fbb65964d77e9ac0b8f3"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 1579,
+    "pushedAt": "2024-05-23T13:04:46Z",
+    "sampledAt": "2026-12-09T22:05:07.567093+00:00",
+    "release": null
+  }
+}

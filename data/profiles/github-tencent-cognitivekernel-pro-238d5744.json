@@ -1,0 +1,63 @@
+{
+  "id": "github-tencent-cognitivekernel-pro-238d5744",
+  "name": "Tencent/CognitiveKernel-Pro",
+  "description": "Framework for building deep research agents and training their models with supervised and reinforcement learning.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 45
+  },
+  "links": {
+    "primary": "https://github.com/Tencent/CognitiveKernel-Pro",
+    "repo": "https://github.com/Tencent/CognitiveKernel-Pro",
+    "docs": "https://github.com/Tencent/CognitiveKernel-Pro/blob/3f7ddd59315db27e3d381623e73f66e7ff7fc83a/readme.md"
+  },
+  "repository": {
+    "databaseId": 1030036185,
+    "defaultBranch": "main",
+    "commit": "3f7ddd59315db27e3d381623e73f66e7ff7fc83a",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:38.950518+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      2,
+      12,
+      46,
+      64
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 532,
+    "pushedAt": "2026-10-21T09:01:41Z",
+    "sampledAt": "2026-12-09T22:48:38.950518+00:00",
+    "release": null
+  }
+}

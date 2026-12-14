@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-virattt-ai-financial-agent-06c3dccc",
+  "links": {
+    "docs": "https://github.com/virattt/ai-financial-agent/blob/836d30b28ff596e01d8cc287e0b83b3d3e1a1bc1/README.md",
+    "homepage": "https://chat.financialdatasets.ai"
+  },
+  "repository": {
+    "databaseId": 906406820,
+    "defaultBranch": "main",
+    "commit": "836d30b28ff596e01d8cc287e0b83b3d3e1a1bc1",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:55.115471+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L189",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      },
+      {
+        "repository": "Damitoyinbo/open-source-ai-agents-directory",
+        "url": "https://github.com/Damitoyinbo/open-source-ai-agents-directory/blob/main/README.md#L66",
+        "sourceBlobSha": "f539a30c926e1d7066db3b9b25593f08d525e26a"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 2047,
+    "pushedAt": "2025-08-19T16:32:55Z",
+    "sampledAt": "2026-12-09T22:05:55.115471+00:00",
+    "release": null
+  }
+}

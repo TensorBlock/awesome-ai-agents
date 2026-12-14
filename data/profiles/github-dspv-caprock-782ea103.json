@@ -1,0 +1,60 @@
+{
+  "id": "github-dspv-caprock-782ea103",
+  "name": "dspv/caprock",
+  "description": "Desktop app that runs and tracks Claude Code, Codex, OpenCode and Gemini CLI sessions, spend and pull requests.",
+  "category": "Platforms & Builders",
+  "kind": "platform",
+  "source": {
+    "docsPath": "docs/platforms--builders.md",
+    "line": 108
+  },
+  "links": {
+    "primary": "https://github.com/dspv/caprock",
+    "repo": "https://github.com/dspv/caprock",
+    "docs": "https://github.com/dspv/caprock/blob/3a9edac3db3eed8a8d2fc51ef8f0557a51e82eb4/README.md",
+    "homepage": "https://caprock.dev"
+  },
+  "repository": {
+    "databaseId": 1338597192,
+    "defaultBranch": "master",
+    "commit": "3a9edac3db3eed8a8d2fc51ef8f0557a51e82eb4",
+    "archived": false,
+    "isFork": false,
+    "language": "Go"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:52.048871+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-readme-excerpt-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "model-assisted primary README excerpt review; no execution",
+    "notes": "编码agent会话桌面环境"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 64,
+    "pushedAt": "2026-12-09T18:02:25Z",
+    "sampledAt": "2026-12-09T22:04:52.048871+00:00",
+    "release": {
+      "tagName": "v0.222.1",
+      "publishedAt": "2026-12-08T23:50:23Z"
+    }
+  }
+}
