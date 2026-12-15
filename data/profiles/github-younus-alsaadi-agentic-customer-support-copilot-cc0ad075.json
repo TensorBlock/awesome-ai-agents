@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/customer-support.md",
-    "line": 44
+    "line": 47
   },
   "links": {
     "primary": "https://github.com/younus-alsaadi/Agentic-customer-support-copilot",

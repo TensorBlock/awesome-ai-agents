@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 28
+    "line": 29
   },
   "links": {
     "primary": "https://github.com/iusztinpaul/designing-real-world-ai-agents-workshop",

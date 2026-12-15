@@ -58,6 +58,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [NJU-RL/MA-RAG](https://github.com/NJU-RL/MA-RAG): ICML 2026 Official codebase for From Conflict to Consensus: Boosting Medical Reasoning via Multi-Round Agentic RAG.
 - [PKU-AICare/ConfAgents](https://github.com/PKU-AICare/ConfAgents): ConfAgents: A Conformal-Guided Multi-Agent Framework for Cost-Efficient Medical Diagnosis.
 - [PKU-AICare/EHRFlow](https://github.com/PKU-AICare/EHRFlow): Multi-agent system with planning, tool, code and review agents that decompose and execute tasks using a healthcare tool bank.
+- [RoxanneWAAANG/MMedAgent-Plus](https://github.com/RoxanneWAAANG/MMedAgent-Plus): This is official repository of MMedAgent-Plus: Scaling Multimodal Medical Agents across Modalities, Tasks and Workflows.
 - [Schuture/Meissa](https://github.com/Schuture/Meissa): Meissa is a multi-modal medical agent, built on trajectory-based agentic behavior distillation framework.
 - [sci-m-wang/AnnaAgent](https://github.com/sci-m-wang/AnnaAgent): Dynamic evolution agent system with multi-session memory for realistic seeker simulation in psychological counseling.
 - [SDH-Lab/Evo-RAD](https://github.com/SDH-Lab/Evo-RAD): Code of "Evo-RAD: Navigating Rare Retinal Disease Diagnosis via Self-Evolving Agentic Retrieval".
@@ -75,6 +76,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [wisdom-pan/Agent_Hospital](https://github.com/wisdom-pan/Agent_Hospital): Simulates doctor agents questioning patients, ordering examinations, and diagnosing, with an attending physician grading them.
 - [Wxysnx/CTAnalyticsAgent](https://github.com/Wxysnx/CTAnalyticsAgent): Multi-agent project combining CT image analysis and medical document retrieval to draft reports.
 - [XinhengLyu/WSI-Agents](https://github.com/XinhengLyu/WSI-Agents): AutoGen-based multi-agent system for whole slide image analysis, routing questions to morphology, diagnosis, treatment and report agents with verification.
+- [xxPcy/PharmaLLM-Agent](https://github.com/xxPcy/PharmaLLM-Agent): Medical LLM agent and MRI segmentation workspace built on PharmaLLM, with LangGraph, vLLM, and BEU-Net.
 - [yczhou001/MAM](https://github.com/yczhou001/MAM): MAM: ModularMulti-Agent Framework for Multi-Modal Medical Diagnosis via Role-Specialized Collaboration.
 - [yf-he/EvoClinician](https://github.com/yf-he/EvoClinician): EvoClinician: A Self-Evolving Agent for Multi-Turn Medical Diagnosis via Test-Time Evolutionary Learning.
 - [yhzhu99/HealthFlow](https://github.com/yhzhu99/HealthFlow): npj Digital Medicine 2026 HealthFlow: Automating electronic health record analysis via a strategically self-evolving multi-agent framework.

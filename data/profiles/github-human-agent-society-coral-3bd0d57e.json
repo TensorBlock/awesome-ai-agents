@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/science--ml-research.md",
-    "line": 30
+    "line": 33
   },
   "links": {
     "primary": "https://github.com/Human-Agent-Society/CORAL",

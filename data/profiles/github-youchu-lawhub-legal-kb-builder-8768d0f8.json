@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/legal--compliance.md",
-    "line": 33
+    "line": 34
   },
   "links": {
     "primary": "https://github.com/Youchu-lawhub/legal-kb-builder",

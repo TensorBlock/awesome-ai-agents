@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 25
+    "line": 28
   },
   "links": {
     "primary": "https://github.com/mholovetskyi/openclaw-business",

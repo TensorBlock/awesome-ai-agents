@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 14
+    "line": 17
   },
   "links": {
     "primary": "https://github.com/disler/big-3-super-agent",

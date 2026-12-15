@@ -1,0 +1,60 @@
+{
+  "id": "github-appletea233-onesearch-vl-e94aa3d3",
+  "name": "appletea233/OneSearch-VL",
+  "description": "A unified multimodal deep research agent for images and videos, with open models, datasets, and training and evaluation code.",
+  "category": "Research & Deep Research",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/research--deep-research.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/appletea233/OneSearch-VL",
+    "repo": "https://github.com/appletea233/OneSearch-VL",
+    "docs": "https://github.com/appletea233/OneSearch-VL/blob/e4acb5733f2dd412e4a4edaceeffb0abb7a9521f/README.md"
+  },
+  "repository": {
+    "databaseId": 1410334976,
+    "defaultBranch": "main",
+    "commit": "e4acb5733f2dd412e4a4edaceeffb0abb7a9521f",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:48.452873+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22research+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"research agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      46
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 202,
+    "pushedAt": "2026-10-11T22:41:38Z",
+    "sampledAt": "2026-12-09T22:45:48.452873+00:00",
+    "release": null
+  }
+}

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 16
+    "line": 17
   },
   "links": {
     "primary": "https://github.com/coleam00/PydanticAI-Research-Agent",

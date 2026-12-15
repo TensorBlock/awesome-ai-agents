@@ -9,8 +9,10 @@ Repository metadata and documentation presence were checked during collection. L
 - [cameronking4/ReplyGuy-clone](https://github.com/cameronking4/ReplyGuy-clone): Finds social media posts by keyword and drafts promotional replies.
 - [Chloe-MIAOmiao/Sales-Agent](https://github.com/Chloe-MIAOmiao/Sales-Agent): Reviews course sales conversations for compliance risks and drafts multilingual follow-up emails.
 - [citedy/adclaw](https://github.com/citedy/adclaw): Open-source multi-agent AI marketing team with personas, shared memory, 130+ skills, and Docker deploys for Railway and DigitalOcean.
+- [darunbeece/harvey](https://github.com/darunbeece/harvey): Harvey autonomous sales agent (copy of ethanplusai/harvey).
 - [filip-michalsky/SalesGPT](https://github.com/filip-michalsky/SalesGPT): Context-aware AI Sales Agent to automate sales outreach.
 - [iamevandrake/opensoul](https://github.com/iamevandrake/opensoul): An open-source agentic marketing stack.
+- [jaikydota/BullFlow](https://github.com/jaikydota/BullFlow): Builds a company knowledge base that agents use to create and publish marketing content.
 - [joaquinllenado/recurve-ai](https://github.com/joaquinllenado/recurve-ai): Autonomous SDR agent that generates sales strategy, finds and validates leads, and stores lessons in Neo4j for self-correction.
 - [keeply-cn/agency-agents-zh](https://github.com/keeply-cn/agency-agents-zh): Chinese localization of Agency Agents, offering AI agent personas for development, design, marketing, testing and operations.
 - [KlementMultiverse/ai-crm-agents](https://github.com/KlementMultiverse/ai-crm-agents): AI-powered CRM with 6 autonomous agents for lead qualification, email intelligence, sales pipeline, customer success, meeting scheduling, and analytics.
@@ -27,6 +29,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [termsheetinator/gapsi-agent](https://github.com/termsheetinator/gapsi-agent): B2B sales intelligence agent — analyzes call transcripts, builds loss aversion gaps, and generates next-call scripts.
 - [thearnavrustagi/marketmenow](https://github.com/thearnavrustagi/marketmenow): An agentic outbound marketing automation for startups (ClawCompatible).
 - [ToruAI/toru-claude-agents](https://github.com/ToruAI/toru-claude-agents): Claude Code plugin that coordinates development agents and checks tests, linting and builds before proceeding.
+- [zr9959/auto-xhs](https://github.com/zr9959/auto-xhs): Lets cloud AI agents run a Xiaohongshu account via browser, covering topics, scripts, videos, posting and comment replies.
 - [11cafe/local-manus](https://github.com/11cafe/local-manus): Local desktop marketing assistant with multi-provider model access, tool execution, and MCP integrations.
 - [Josephrp/burotonic](https://github.com/Josephrp/burotonic): Multi-agent business assistant for sales, marketing research, and data-analysis workflows.
 - [jpantsjoha/Agentic-Marketing-Campaign-Generator](https://github.com/jpantsjoha/Agentic-Marketing-Campaign-Generator): Marketing campaign generator demonstrating sequential agent workflows built on Google's ADK framework and Gemini API.

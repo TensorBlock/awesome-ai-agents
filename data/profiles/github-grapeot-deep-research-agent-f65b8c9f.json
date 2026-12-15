@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 25
+    "line": 26
   },
   "links": {
     "primary": "https://github.com/grapeot/deep_research_agent",

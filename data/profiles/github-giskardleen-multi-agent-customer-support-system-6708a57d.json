@@ -1,0 +1,60 @@
+{
+  "id": "github-giskardleen-multi-agent-customer-support-system-6708a57d",
+  "name": "giskardleen/multi-agent-customer-support-system",
+  "description": "A multi-agent customer support system built with Amazon Bedrock AgentCore, featuring specialized agents, RAG, guardrails, memory, and observability.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 21
+  },
+  "links": {
+    "primary": "https://github.com/giskardleen/multi-agent-customer-support-system",
+    "repo": "https://github.com/giskardleen/multi-agent-customer-support-system",
+    "docs": "https://github.com/giskardleen/multi-agent-customer-support-system/blob/00b5542cff82572061d9f85d962e1fcb015f88ab/README.md"
+  },
+  "repository": {
+    "databaseId": 1431493474,
+    "defaultBranch": "main",
+    "commit": "00b5542cff82572061d9f85d962e1fcb015f88ab",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:42.153791+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-10-25T00:27:56Z",
+    "sampledAt": "2026-12-09T22:46:42.153791+00:00",
+    "release": null
+  }
+}

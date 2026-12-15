@@ -1,0 +1,59 @@
+{
+  "id": "github-aowang-ai-seris-2dc6eee3",
+  "name": "aowang-ai/seris",
+  "description": "Open-source desktop AI trading assistant for market research: chat beside live charts, price alerts, local backtests, bring your own model.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 11
+  },
+  "links": {
+    "primary": "https://github.com/aowang-ai/seris",
+    "repo": "https://github.com/aowang-ai/seris",
+    "docs": "https://github.com/aowang-ai/seris/blob/f73dbbb0cd7e3b52601abf905bb871cdb9098550/README.md",
+    "homepage": "https://seris.im"
+  },
+  "repository": {
+    "databaseId": 1405014991,
+    "defaultBranch": "main",
+    "commit": "f73dbbb0cd7e3b52601abf905bb871cdb9098550",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.605234+00:00",
+    "sources": [
+      {
+        "repository": "aowang-ai/awesome-finance-agents",
+        "url": "https://github.com/aowang-ai/awesome-finance-agents/blob/main/README.md#L209",
+        "sourceBlobSha": "30b456e1e59544d491a1cfaac4e4810a4ef2f1d2"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 28,
+    "pushedAt": "2026-10-08T09:18:56Z",
+    "sampledAt": "2026-12-09T22:04:36.605234+00:00",
+    "release": {
+      "tagName": "v0.1.2",
+      "publishedAt": "2026-10-08T09:18:15Z"
+    }
+  }
+}

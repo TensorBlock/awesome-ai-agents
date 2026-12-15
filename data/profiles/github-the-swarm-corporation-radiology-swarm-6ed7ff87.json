@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/healthcare--life-sciences.md",
-    "line": 68
+    "line": 69
   },
   "links": {
     "primary": "https://github.com/The-Swarm-Corporation/radiology-swarm",

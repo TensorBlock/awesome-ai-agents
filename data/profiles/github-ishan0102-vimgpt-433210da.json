@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/browser--web-agents.md",
-    "line": 14
+    "line": 15
   },
   "links": {
     "primary": "https://github.com/ishan0102/vimGPT",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/personal-assistants.md",
-    "line": 14
+    "line": 16
   },
   "links": {
     "primary": "https://github.com/diggerhq/openmuse",

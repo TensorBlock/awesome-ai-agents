@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-binbingwu-multi-agent-game-localizer-63bcbe15",
+  "links": {
+    "docs": "https://github.com/binbingwu/Multi-Agent-Game-Localizer/blob/bed1d60e1025ee0884c6030d6f8f86e403679c59/README.md"
+  },
+  "repository": {
+    "databaseId": 1388423184,
+    "defaultBranch": "main",
+    "commit": "bed1d60e1025ee0884c6030d6f8f86e403679c59",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:59.375355+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22game%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"game\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      112
+    ]
+  },
+  "license": {
+    "detectedSpdx": "GPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 180,
+    "pushedAt": "2026-09-26T05:59:47Z",
+    "sampledAt": "2026-12-09T22:45:59.375355+00:00",
+    "release": null
+  }
+}

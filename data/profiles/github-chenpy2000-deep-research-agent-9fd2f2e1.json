@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 15
+    "line": 16
   },
   "links": {
     "primary": "https://github.com/chenpy2000/deep-research-agent",

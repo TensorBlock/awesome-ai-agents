@@ -29,6 +29,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [relic-yuexi/AgentCourt](https://github.com/relic-yuexi/AgentCourt): Research simulation of courtroom proceedings with LLM-driven judge and lawyer agents, where lawyer agents accumulate experience from simulated cases.
 - [sergio11/langgraph_legal_assistant](https://github.com/sergio11/langgraph_legal_assistant): Proof-of-concept legal research assistant using LangGraph agents and Tavily to compile laws, precedents, and document templates.
 - [Sivaranjanimahendhiren/Justicia](https://github.com/Sivaranjanimahendhiren/Justicia): Agentic RAG legal assistant for Indian real estate disputes under the RERA Act, built on FastAPI and ChromaDB.
+- [sysoebuilder/chinese-legal-agent](https://github.com/sysoebuilder/chinese-legal-agent): Chinese legal agent using a fixed fact-verification, law-retrieval, and basis-review workflow for statute search and case analysis.
 - [tomcustos/tcaml-framework](https://github.com/tomcustos/tcaml-framework): Open AML agent framework for local, human-supervised AML/KYC/KYB workflows.
 - [Youchu-lawhub/legal-kb-builder](https://github.com/Youchu-lawhub/legal-kb-builder): Local legal knowledge base builder that parses documents, indexes them, and serves fused BM25, vector, and structural retrieval.
 - [zahirnik/legal-agent](https://github.com/zahirnik/legal-agent): Contract review system that parses PDFs, classifies clauses, scores risk, flags missing clauses and answers questions by chat.

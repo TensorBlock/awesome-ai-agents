@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/desktop--mobile-agents.md",
-    "line": 24
+    "line": 29
   },
   "links": {
     "primary": "https://github.com/openmule/gacua",

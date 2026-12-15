@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/devops--sre.md",
-    "line": 48
+    "line": 52
   },
   "links": {
     "primary": "https://github.com/k8s-lovers-korea/ai-sre-agent",

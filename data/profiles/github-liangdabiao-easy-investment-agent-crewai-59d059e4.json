@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 33
+    "line": 37
   },
   "links": {
     "primary": "https://github.com/liangdabiao/easy_investment_Agent_crewai",

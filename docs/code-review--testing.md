@@ -7,6 +7,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [addyosmani/adverse](https://github.com/addyosmani/adverse): Command-line tool that runs multiple agents to challenge each other's code review findings.
 - [alecnielsen/adversarial-review](https://github.com/alecnielsen/adversarial-review): Claude and Codex independently review code and then critique each other's findings.
 - [AsyncFuncAI/AsyncReview](https://github.com/AsyncFuncAI/AsyncReview): Reviews GitHub pull requests and issues by exploring the repository and checking findings in a sandbox.
+- [egma-ai/jev-code-reviewer](https://github.com/egma-ai/jev-code-reviewer): Review behavior, not just diffs. Jev prioritizes human attention; OpenAI explains the changes. Local CLI + agent skill + GitHub extension.
 - [FradSer/dotclaude](https://github.com/FradSer/dotclaude): A comprehensive development environment with specialized AI agents for code review, security analysis, and technical leadership.
 - [gitbito/CodeReviewAgent](https://github.com/gitbito/CodeReviewAgent): On-demand, context-aware AI code reviews in your Git workflow or IDE as you code.
 - [gossipcat-ai/gossipcat-ai](https://github.com/gossipcat-ai/gossipcat-ai): MCP server running several review agents in parallel that verify each other's findings against cited source lines.

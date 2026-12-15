@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 59
+    "line": 64
   },
   "links": {
     "primary": "https://github.com/YizhiSong/FriesTrader",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 21
+    "line": 24
   },
   "links": {
     "primary": "https://github.com/fuweiwe1/Finance_Agents",

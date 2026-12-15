@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 38
+    "line": 43
   },
   "links": {
     "primary": "https://github.com/MikeChongCan/cfo-stack",

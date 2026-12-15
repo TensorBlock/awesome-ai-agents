@@ -1,0 +1,66 @@
+{
+  "id": "github-rogue85-kvitok-e351f83e",
+  "name": "Rogue85/kvitok",
+  "description": "Open-source customer support with an AI agent that reads your backend, drafts replies and proposes actions an operator approves.",
+  "category": "Customer Support",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/customer-support.md",
+    "line": 37
+  },
+  "links": {
+    "primary": "https://github.com/Rogue85/kvitok",
+    "repo": "https://github.com/Rogue85/kvitok",
+    "docs": "https://github.com/Rogue85/kvitok/blob/27edab9cde37a1eafced28e776b755e883df4955/README.md",
+    "homepage": "https://kvitok.nojake.com/"
+  },
+  "repository": {
+    "databaseId": 1440914221,
+    "defaultBranch": "main",
+    "commit": "27edab9cde37a1eafced28e776b755e883df4955",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:48:13.659724+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22customer+support%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"customer support\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      11,
+      20,
+      24
+    ]
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-11-04T19:58:18Z",
+    "sampledAt": "2026-12-09T22:48:13.659724+00:00",
+    "release": {
+      "tagName": "v0.6.1",
+      "publishedAt": "2026-11-04T18:01:32Z"
+    }
+  }
+}

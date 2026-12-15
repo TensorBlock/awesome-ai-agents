@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/customer-support.md",
-    "line": 34
+    "line": 36
   },
   "links": {
     "primary": "https://github.com/ro-anderson/multi-agent-rag-customer-support",

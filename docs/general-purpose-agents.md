@@ -7,10 +7,13 @@ Repository metadata and documentation presence were checked during collection. L
 - [agentcoinorg/evo.ninja](https://github.com/agentcoinorg/evo.ninja): A versatile generalist agent.
 - [agiresearch/AutoFlow](https://github.com/agiresearch/AutoFlow): Research implementation that automatically generates workflows for LLM agents, evaluated on OpenAGI and TravelPlanner tasks with a workflow interpreter LLM.
 - [AILab-CVC/GPT4Tools](https://github.com/AILab-CVC/GPT4Tools): Research system where an LLM decides on and calls visual foundation models as tools during image conversations, with LoRA-based tool-use training.
+- [ancs21/openleo](https://github.com/ancs21/openleo): A to-do board like Trello, where AI agents do the cards on their own computer. Sign in with ChatGPT, like Codex. No code.
+- [AyyazAli/hopbot](https://github.com/AyyazAli/hopbot): A crew of AI agents for your computer and servers.
 - [blackirlsama/ByteCoach](https://github.com/blackirlsama/ByteCoach): Enterprise agent system on Java, Spring Boot, and LangChain4j integrating RAG, MCP, distributed memory, and tool calling.
 - [ByteDance-Seed/m3-agent](https://github.com/ByteDance-Seed/m3-agent): Research implementation of a multimodal agent that builds long-term memory from video and audio and answers by iterative reasoning and retrieval.
 - [cagataycali/devduck](https://github.com/cagataycali/devduck): Minimalist AI agent that fixes itself when things break.
 - [congchuanling-dot/Cohort](https://github.com/congchuanling-dot/Cohort): Local-first Agent Runtime connecting LLMs to controlled tools, Chrome, desktop automation, MCP, context governance, and verifiable memory.
+- [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype): Towards a More Autonomous Agent System.
 - [disler/big-3-super-agent](https://github.com/disler/big-3-super-agent): Gemini 2.5 Computer Use + OpenAI Realtime API + Claude Code Multi-Agent Experiment.
 - [dsneed123/ollama-local-agents](https://github.com/dsneed123/ollama-local-agents): Terminal toolkit running research, web, planning, coding and review agents locally through Ollama without API keys.
 - [Elkhn/mcp-playground](https://github.com/Elkhn/mcp-playground): A Streamlit-based chat app for LLMs with plug-and-play tool support via Model Context Protocol (MCP), powered by LangChain, LangGraph, and Docker.
@@ -36,6 +39,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [shyringo/revo](https://github.com/shyringo/revo): Experimental terminal agent that maintains one continuous session across parallel coding tasks.
 - [sigoden/aichat](https://github.com/sigoden/aichat): LLM CLI with shell assistant, REPL, RAG and function calling; agents combine instructions, tools and documents.
 - [SPORT-Agents/SPORT-Agents](https://github.com/SPORT-Agents/SPORT-Agents): Research code for a multimodal tool-using agent improved through self-generated tasks, LLM-verified trajectories and preference tuning.
+- [SunnyAgrwl05/rural-guardian-intelligence-platform](https://github.com/SunnyAgrwl05/rural-guardian-intelligence-platform): AI-powered multi-agent platform for rural safety, disaster response, agriculture, health, education, and community intelligence.
 - [versionHQ/multi-agent-system](https://github.com/versionHQ/multi-agent-system): Autonomous agent networks for task automation that requires multi-step reasoning.
 - [wanikua/become-ceo](https://github.com/wanikua/become-ceo): Discord team of OpenClaw agents for engineering, finance, marketing, DevOps, and legal, coordinated by a chief-of-staff agent.
 - [weirayao/Retroformer](https://github.com/weirayao/Retroformer): Research code that tunes language-agent prompts with a retrospective model trained by policy gradient, evaluated on HotPotQA, WebShop and ALFWorld.

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 24
+    "line": 28
   },
   "links": {
     "primary": "https://github.com/HKUDS/AI-Trader",

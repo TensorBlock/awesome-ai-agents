@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 32
+    "line": 36
   },
   "links": {
     "primary": "https://github.com/kyky2347/ALTA",

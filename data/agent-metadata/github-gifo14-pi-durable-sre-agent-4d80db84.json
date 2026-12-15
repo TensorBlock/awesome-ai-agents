@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-gifo14-pi-durable-sre-agent-4d80db84",
+  "links": {
+    "docs": "https://github.com/GIFO14/Pi-Durable-SRE-Agent/blob/d6218a8d8ac509bd1c2f65de090055450cbc9a1b/README.md"
+  },
+  "repository": {
+    "databaseId": 1428072058,
+    "defaultBranch": "main",
+    "commit": "d6218a8d8ac509bd1c2f65de090055450cbc9a1b",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:40.196193+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=agent+SRE+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "agent SRE in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      3
+    ]
+  },
+  "license": {
+    "detectedSpdx": null,
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 9,
+    "pushedAt": "2026-10-21T08:07:53Z",
+    "sampledAt": "2026-12-09T22:46:40.196193+00:00",
+    "release": null
+  }
+}

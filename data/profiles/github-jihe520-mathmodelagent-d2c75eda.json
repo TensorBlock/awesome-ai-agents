@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/science--ml-research.md",
-    "line": 46
+    "line": 49
   },
   "links": {
     "primary": "https://github.com/jihe520/MathModelAgent",

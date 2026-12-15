@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 29
+    "line": 32
   },
   "links": {
     "primary": "https://github.com/myshell-ai/AIlice",

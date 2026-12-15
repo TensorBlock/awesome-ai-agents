@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/robotics--embodied.md",
-    "line": 28
+    "line": 30
   },
   "links": {
     "primary": "https://github.com/v4rl-ucy/multi_robot_coordination",

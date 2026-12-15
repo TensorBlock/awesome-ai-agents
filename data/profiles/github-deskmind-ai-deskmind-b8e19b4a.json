@@ -1,0 +1,64 @@
+{
+  "id": "github-deskmind-ai-deskmind-b8e19b4a",
+  "name": "deskmind-ai/deskmind",
+  "description": "macOS computer use agent running small local models that reads the screen, acts, and asks when tasks are ambiguous.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 17
+  },
+  "links": {
+    "primary": "https://github.com/deskmind-ai/deskmind",
+    "repo": "https://github.com/deskmind-ai/deskmind",
+    "docs": "https://github.com/deskmind-ai/deskmind/blob/ac985d222ed8e57ce40bfaeb69d5769e776445d6/README.md",
+    "homepage": "https://deskmind.dev"
+  },
+  "repository": {
+    "databaseId": 1389494168,
+    "defaultBranch": "main",
+    "commit": "ac985d222ed8e57ce40bfaeb69d5769e776445d6",
+    "archived": false,
+    "isFork": false,
+    "language": "Swift"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.580494+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22computer+use%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"computer use\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      26
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 138,
+    "pushedAt": "2026-10-27T11:53:04Z",
+    "sampledAt": "2026-12-09T22:46:18.580494+00:00",
+    "release": {
+      "tagName": "v0.4.3",
+      "publishedAt": "2026-10-17T14:58:41Z"
+    }
+  }
+}

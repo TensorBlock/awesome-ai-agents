@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/desktop--mobile-agents.md",
-    "line": 19
+    "line": 24
   },
   "links": {
     "primary": "https://github.com/Innate-Labs/Noobi.ai",

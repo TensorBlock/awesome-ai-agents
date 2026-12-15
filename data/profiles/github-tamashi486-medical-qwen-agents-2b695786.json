@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/healthcare--life-sciences.md",
-    "line": 66
+    "line": 67
   },
   "links": {
     "primary": "https://github.com/tamashi486/Medical-Qwen-Agents",

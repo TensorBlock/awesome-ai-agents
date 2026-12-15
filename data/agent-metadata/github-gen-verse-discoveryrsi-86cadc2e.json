@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-gen-verse-discoveryrsi-86cadc2e",
+  "links": {
+    "docs": "https://github.com/Gen-Verse/DiscoveryRSI/blob/d9a3dfe138a87706ac4850e1fcc6b2d5b0ec3353/README.md",
+    "homepage": "https://arxiv.org/abs/2610.23839"
+  },
+  "repository": {
+    "databaseId": 1420168904,
+    "defaultBranch": "main",
+    "commit": "d9a3dfe138a87706ac4850e1fcc6b2d5b0ec3353",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.385629+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=topic%3Allm-agents+fork%3Afalse+archived%3Afalse+stars%3A50..249&type=repositories",
+        "query": "topic:llm-agents fork:false archived:false stars:50..249"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      44
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 158,
+    "pushedAt": "2026-10-30T06:10:36Z",
+    "sampledAt": "2026-12-09T22:46:41.385629+00:00",
+    "release": null
+  }
+}

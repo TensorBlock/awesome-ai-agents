@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/browser--web-agents.md",
-    "line": 19
+    "line": 20
   },
   "links": {
     "primary": "https://github.com/magnitudedev/browser-agent",

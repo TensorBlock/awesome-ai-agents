@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 60
+    "line": 65
   },
   "links": {
     "primary": "https://github.com/Yunfan-Wang/Scalable-Agentic-Market-Simulator",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 43
+    "line": 44
   },
   "links": {
     "primary": "https://github.com/steel-dev/atlas",

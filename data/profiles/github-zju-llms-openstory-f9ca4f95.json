@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/games--simulation.md",
-    "line": 31
+    "line": 32
   },
   "links": {
     "primary": "https://github.com/ZJU-LLMs/OpenStory",

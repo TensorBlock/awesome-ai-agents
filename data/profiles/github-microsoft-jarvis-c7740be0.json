@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 26
+    "line": 29
   },
   "links": {
     "primary": "https://github.com/microsoft/JARVIS",

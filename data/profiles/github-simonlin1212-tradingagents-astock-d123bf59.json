@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 49
+    "line": 54
   },
   "links": {
     "primary": "https://github.com/simonlin1212/TradingAgents-astock",

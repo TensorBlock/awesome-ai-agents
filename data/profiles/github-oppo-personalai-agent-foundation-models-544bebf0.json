@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 33
+    "line": 36
   },
   "links": {
     "primary": "https://github.com/OPPO-PersonalAI/Agent_Foundation_Models",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 42
+    "line": 46
   },
   "links": {
     "primary": "https://github.com/xlang-ai/OpenAgents",

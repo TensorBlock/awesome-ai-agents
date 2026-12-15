@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 16
+    "line": 18
   },
   "links": {
     "primary": "https://github.com/chrisworsey55/atlas-gic",

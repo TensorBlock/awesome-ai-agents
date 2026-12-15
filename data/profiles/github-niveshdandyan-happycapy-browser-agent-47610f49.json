@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/browser--web-agents.md",
-    "line": 32
+    "line": 37
   },
   "links": {
     "primary": "https://github.com/niveshdandyan/happycapy-browser-agent",

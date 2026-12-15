@@ -8,6 +8,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [AI4Scientist/nano-scientist](https://github.com/AI4Scientist/nano-scientist): Produces technical reports with an automated review step and a user-defined budget.
 - [albertyuee/deep-research-agent](https://github.com/albertyuee/deep-research-agent): Breaks a question into searches across a document collection, checks the evidence and cites sources in a report.
 - [Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch): Tongyi DeepResearch agent and inference code for multi-step information searches.
+- [appletea233/OneSearch-VL](https://github.com/appletea233/OneSearch-VL): A unified multimodal deep research agent for images and videos, with open models, datasets, and training and evaluation code.
 - [AstraBert/llama-4-researcher](https://github.com/AstraBert/llama-4-researcher): Uses Llama 4 and Linkup search to research a topic and draft an essay.
 - [AutoLab-SAI-SJTU/Paper2Rebuttal](https://github.com/AutoLab-SAI-SJTU/Paper2Rebuttal): ACL2026 main Official implementation of "Paper2Rebuttal: A Multi-Agent Framework for Transparent Author Response Assistance".
 - [aws-samples/sample-bedrock-deep-researcher](https://github.com/aws-samples/sample-bedrock-deep-researcher): Researcher Agent to write blog posts/ articles using Amazon Bedrock and websearch.

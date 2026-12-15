@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/personal-assistants.md",
-    "line": 11
+    "line": 13
   },
   "links": {
     "primary": "https://github.com/benz33/Liagent_OS_V0.1.2",

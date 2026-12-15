@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 50
+    "line": 55
   },
   "links": {
     "primary": "https://github.com/Tanglumy/Finance-Bro",

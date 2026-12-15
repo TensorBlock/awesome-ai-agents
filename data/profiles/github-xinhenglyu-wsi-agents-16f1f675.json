@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/healthcare--life-sciences.md",
-    "line": 77
+    "line": 78
   },
   "links": {
     "primary": "https://github.com/XinhengLyu/WSI-Agents",

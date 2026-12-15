@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 43
+    "line": 48
   },
   "links": {
     "primary": "https://github.com/ojasskapre/yahoo-finance-llm-agent",

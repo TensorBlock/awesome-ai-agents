@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 18
+    "line": 19
   },
   "links": {
     "primary": "https://github.com/didilili/deepsearch-agents",

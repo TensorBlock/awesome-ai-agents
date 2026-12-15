@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 45
+    "line": 46
   },
   "links": {
     "primary": "https://github.com/Tencent/CognitiveKernel-Pro",

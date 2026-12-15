@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/voice--realtime.md",
-    "line": 46
+    "line": 49
   },
   "links": {
     "primary": "https://github.com/kylecampbell/livekit-outbound-caller-agent",

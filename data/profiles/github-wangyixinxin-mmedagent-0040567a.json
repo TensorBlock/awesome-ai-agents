@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/healthcare--life-sciences.md",
-    "line": 73
+    "line": 74
   },
   "links": {
     "primary": "https://github.com/Wangyixinxin/MMedAgent",

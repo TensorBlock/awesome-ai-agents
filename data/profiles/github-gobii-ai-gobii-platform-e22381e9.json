@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 21
+    "line": 24
   },
   "links": {
     "primary": "https://github.com/gobii-ai/gobii-platform",

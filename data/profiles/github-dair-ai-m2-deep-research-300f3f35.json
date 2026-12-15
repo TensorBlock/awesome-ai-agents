@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 17
+    "line": 18
   },
   "links": {
     "primary": "https://github.com/dair-ai/m2-deep-research",

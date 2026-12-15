@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 23
+    "line": 26
   },
   "links": {
     "primary": "https://github.com/Liam-magicbook/Tool-Planner",

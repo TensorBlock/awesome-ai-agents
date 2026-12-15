@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/devops--sre.md",
-    "line": 41
+    "line": 44
   },
   "links": {
     "primary": "https://github.com/sre-agents/sre-agents-ecs",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/voice--realtime.md",
-    "line": 18
+    "line": 20
   },
   "links": {
     "primary": "https://github.com/cycle-sync-ai/livekit-voice-ai-agent-setup",

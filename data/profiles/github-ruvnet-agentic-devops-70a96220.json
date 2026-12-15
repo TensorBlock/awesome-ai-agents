@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/devops--sre.md",
-    "line": 34
+    "line": 37
   },
   "links": {
     "primary": "https://github.com/ruvnet/agentic-devops",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 34
+    "line": 37
   },
   "links": {
     "primary": "https://github.com/proma-ai/Proma",

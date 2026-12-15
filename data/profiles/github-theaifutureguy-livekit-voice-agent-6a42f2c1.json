@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/voice--realtime.md",
-    "line": 36
+    "line": 39
   },
   "links": {
     "primary": "https://github.com/theaifutureguy/livekit-voice-agent",

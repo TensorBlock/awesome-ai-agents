@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/personal-assistants.md",
-    "line": 15
+    "line": 17
   },
   "links": {
     "primary": "https://github.com/DrWellsy/dailybrief",

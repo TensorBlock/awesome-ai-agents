@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 39
+    "line": 40
   },
   "links": {
     "primary": "https://github.com/orgexyz/BlockAGI",

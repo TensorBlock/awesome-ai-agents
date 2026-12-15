@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 31
+    "line": 35
   },
   "links": {
     "primary": "https://github.com/kamathhrishi/finance-agent",

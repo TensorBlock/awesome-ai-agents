@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 44
+    "line": 49
   },
   "links": {
     "primary": "https://github.com/olaxbt/ai-market-maker",

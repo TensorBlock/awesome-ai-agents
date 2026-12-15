@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/personal-assistants.md",
-    "line": 22
+    "line": 26
   },
   "links": {
     "primary": "https://github.com/manoj-n-dev/Eagle-AI",

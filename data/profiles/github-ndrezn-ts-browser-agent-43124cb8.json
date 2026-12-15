@@ -1,0 +1,63 @@
+{
+  "id": "github-ndrezn-ts-browser-agent-43124cb8",
+  "name": "ndrezn/ts-browser-agent",
+  "description": "Fast browser agent on langchain-typesafe.",
+  "category": "Browser & Web Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/browser--web-agents.md",
+    "line": 26
+  },
+  "links": {
+    "primary": "https://github.com/ndrezn/ts-browser-agent",
+    "repo": "https://github.com/ndrezn/ts-browser-agent",
+    "docs": "https://github.com/ndrezn/ts-browser-agent/blob/0d17ac8d6a591d7fb966fa0439080d7d90bd93bc/README.md"
+  },
+  "repository": {
+    "databaseId": 1376130842,
+    "defaultBranch": "main",
+    "commit": "0d17ac8d6a591d7fb966fa0439080d7d90bd93bc",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:47:47.146457+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "primary-document-rule-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "automated primary README pattern and repository structure screening; provisional classification, no execution",
+    "notes": "explicit-agent-role-and-implementation-signals; provisional-rule-triage",
+    "evidenceLines": [
+      5,
+      8,
+      30,
+      69
+    ]
+  },
+  "license": {
+    "detectedSpdx": "NOASSERTION",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 46,
+    "pushedAt": "2026-09-18T18:45:57Z",
+    "sampledAt": "2026-12-09T22:47:47.146457+00:00",
+    "release": null
+  }
+}

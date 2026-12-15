@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/science--ml-research.md",
-    "line": 36
+    "line": 39
   },
   "links": {
     "primary": "https://github.com/K-Dense-AI/scientific-agents",

@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-chenneyzhuang-laya-browser-agent-d33bb86c",
+  "links": {
+    "docs": "https://github.com/ChenneyZhuang/laya-browser-agent/blob/56f997b5d3650219729daefb1d0746c588077370/README.md",
+    "homepage": "https://github.com/ChenneyZhuang/laya-browser-agent#readme"
+  },
+  "repository": {
+    "databaseId": 1379111271,
+    "defaultBranch": "main",
+    "commit": "56f997b5d3650219729daefb1d0746c588077370",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:07.016097+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22browser+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"browser agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      27
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 30,
+    "pushedAt": "2026-10-01T06:21:58Z",
+    "sampledAt": "2026-12-09T22:46:07.016097+00:00",
+    "release": {
+      "tagName": "v0.3.2",
+      "publishedAt": "2026-09-26T01:06:30Z"
+    }
+  }
+}

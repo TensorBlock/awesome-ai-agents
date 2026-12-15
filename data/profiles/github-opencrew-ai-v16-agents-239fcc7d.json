@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/personal-assistants.md",
-    "line": 23
+    "line": 27
   },
   "links": {
     "primary": "https://github.com/opencrew-ai/v16-agents",

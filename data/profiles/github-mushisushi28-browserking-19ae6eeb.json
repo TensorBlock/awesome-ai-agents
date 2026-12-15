@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/browser--web-agents.md",
-    "line": 21
+    "line": 24
   },
   "links": {
     "primary": "https://github.com/Mushisushi28/BrowserKing",

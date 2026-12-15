@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ancs21-openleo-b3eda1f3",
+  "links": {
+    "docs": "https://github.com/ancs21/openleo/blob/ee345fef8549b6232f0b38e8daf247c75de9c933/README.md",
+    "homepage": "https://leooi.com"
+  },
+  "repository": {
+    "databaseId": 1410125285,
+    "defaultBranch": "main",
+    "commit": "ee345fef8549b6232f0b38e8daf247c75de9c933",
+    "archived": false,
+    "isFork": false,
+    "language": "TypeScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:36.185925+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "AGPL-3.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 26,
+    "pushedAt": "2026-10-22T06:09:24Z",
+    "sampledAt": "2026-12-09T22:04:36.185925+00:00",
+    "release": {
+      "tagName": "v0.10.22",
+      "publishedAt": "2026-10-22T06:11:33Z"
+    }
+  }
+}

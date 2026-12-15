@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 10
+    "line": 12
   },
   "links": {
     "primary": "https://github.com/blackirlsama/ByteCoach",

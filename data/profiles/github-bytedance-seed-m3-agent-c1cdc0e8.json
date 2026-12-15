@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 11
+    "line": 13
   },
   "links": {
     "primary": "https://github.com/ByteDance-Seed/m3-agent",

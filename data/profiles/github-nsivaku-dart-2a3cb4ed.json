@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 30
+    "line": 33
   },
   "links": {
     "primary": "https://github.com/nsivaku/dart",

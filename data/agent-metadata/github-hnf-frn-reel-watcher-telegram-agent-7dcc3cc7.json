@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-hnf-frn-reel-watcher-telegram-agent-7dcc3cc7",
+  "links": {
+    "docs": "https://github.com/HNF-FRN/Reel-watcher-telegram-Agent/blob/12e43096a54cc118e4765a92a51cd59914044935/README.md",
+    "homepage": "https://hnf-frn.github.io/Reel-watcher-telegram-Agent/"
+  },
+  "repository": {
+    "databaseId": 1382354724,
+    "defaultBranch": "main",
+    "commit": "12e43096a54cc118e4765a92a51cd59914044935",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:05:03.306720+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 5,
+    "pushedAt": "2026-10-13T16:18:34Z",
+    "sampledAt": "2026-12-09T22:05:03.306720+00:00",
+    "release": {
+      "tagName": "v2.0",
+      "publishedAt": "2026-09-24T18:47:19Z"
+    }
+  }
+}

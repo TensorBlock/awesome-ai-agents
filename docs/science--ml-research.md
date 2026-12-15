@@ -17,6 +17,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [DeepAuto-AI/automl-agent](https://github.com/DeepAuto-AI/automl-agent): ICML-25 AutoML-Agent: A Multi-Agent LLM Framework for Full-Pipeline AutoML.
 - [deepmodeling/build-your-agent](https://github.com/deepmodeling/build-your-agent): Collection of example scientific research agents, including symbolic regression, materials calculation, and paper search.
 - [Denario-AI/Denario](https://github.com/Denario-AI/Denario): Modular Multi-Agent System for Scientific Research Assistance.
+- [DingyangLyu/MatOS](https://github.com/DingyangLyu/MatOS): MatOS: an agent operating system for materials research, with a layered scientific asset graph, stateful adaptive workflows and evidence-driven asset evolution.
 - [dualverse-ai/station](https://github.com/dualverse-ai/station): The Station is an open-world multi-agent environment where AI agents pursue autonomous scientific discovery and build a shared literature.
 - [EduardoSebastianRodriguez/phMARL](https://github.com/EduardoSebastianRodriguez/phMARL): This repository contains all the supplementary material associated to the paper with title "Physics-Informed Multi-Agent Reinforcement Learning for Distributed Multi-Robot Problems".
 - [EvoMap/AutoResearch](https://github.com/EvoMap/AutoResearch): AI/ML research agents from idea to paper-ready evidence. An EvoMap open-source project.
@@ -24,6 +25,8 @@ Repository metadata and documentation presence were checked during collection. L
 - [frenzymath/Archon](https://github.com/frenzymath/Archon): AI-assisted Lean project automation with DAG blueprints, proof orchestration, and multi-agent coding/proving workflows.
 - [Future-House/robin](https://github.com/Future-House/robin): Robin: A multi-agent system for automating scientific discovery.
 - [GAIR-NLP/SR-Scientist](https://github.com/GAIR-NLP/SR-Scientist): ICLR 2026 SR-Scientist: Scientific Equation Discovery With Agentic AI.
+- [Gen-Verse/DiscoveryRSI](https://github.com/Gen-Verse/DiscoveryRSI): DiscoveryRSI: Recursively Learning to Discover Valuable Hypotheses.
+- [Gen-Verse/ScienceBuddy](https://github.com/Gen-Verse/ScienceBuddy): ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents.
 - [gersteinlab/ChemAgent](https://github.com/gersteinlab/ChemAgent): ICLR 2025ChemAgent: Self-updating Library in Large Language Models Improves Chemical Reasoning.
 - [HICAI-ZJU/SciToolAgent](https://github.com/HICAI-ZJU/SciToolAgent): SciToolAgent: A Knowledge Graph-Driven Scientific Agent for Multi-Tool Integration.
 - [huggingface/physics-intern-v0](https://github.com/huggingface/physics-intern-v0): An agentic framework for solving scientific research problems.

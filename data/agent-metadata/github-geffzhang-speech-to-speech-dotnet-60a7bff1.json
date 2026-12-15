@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-geffzhang-speech-to-speech-dotnet-60a7bff1",
+  "links": {
+    "docs": "https://github.com/geffzhang/speech-to-speech-dotnet/blob/598cc9078bcedd8b829f057a0c42942c22067b34/README.md",
+    "homepage": "https://github.com/geffzhang/speech-to-speech-dotnet"
+  },
+  "repository": {
+    "databaseId": 1435323893,
+    "defaultBranch": "main",
+    "commit": "598cc9078bcedd8b829f057a0c42942c22067b34",
+    "archived": false,
+    "isFork": false,
+    "language": "C#"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:41.328834+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%E8%AF%AD%E9%9F%B3+%E6%99%BA%E8%83%BD%E4%BD%93+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "语音 智能体 in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      5
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 10,
+    "pushedAt": "2026-10-30T09:33:40Z",
+    "sampledAt": "2026-12-09T22:46:41.328834+00:00",
+    "release": null
+  }
+}

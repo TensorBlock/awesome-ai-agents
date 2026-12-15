@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 24
+    "line": 27
   },
   "links": {
     "primary": "https://github.com/Lumio-Research/hermes-agent-rs",

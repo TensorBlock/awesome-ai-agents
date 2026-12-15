@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 11
+    "line": 12
   },
   "links": {
     "primary": "https://github.com/AstraBert/llama-4-researcher",

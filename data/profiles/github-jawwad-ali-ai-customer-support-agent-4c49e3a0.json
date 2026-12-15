@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/customer-support.md",
-    "line": 23
+    "line": 24
   },
   "links": {
     "primary": "https://github.com/jawwad-ali/ai-customer-support-agent",
