@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/customer-support.md",
-    "line": 24
+    "line": 26
   },
   "links": {
     "primary": "https://github.com/lc-long/smartcs",

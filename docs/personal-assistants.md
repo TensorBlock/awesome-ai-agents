@@ -5,6 +5,8 @@ Organize schedules, messages and personal tasks. [All categories](../README.md#b
 Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
 
 - [AIXerum/AI-Telegram-Assistant](https://github.com/AIXerum/AI-Telegram-Assistant): Telegram assistant for managing email, calendar events and to-do lists.
+- [alegoml/olivia-agent](https://github.com/alegoml/olivia-agent): Build your own personal assistant that never forgets. Self-hosted, open source, harness-agnostic.
+- [AliSharjeell/PockoBots](https://github.com/AliSharjeell/PockoBots): Personal AI bots that live and work on your Android phone. An open-source, phone-hosted alternative to Muse, Grok Bot and Dots.
 - [AndrewZhuang16/everything-agent](https://github.com/AndrewZhuang16/everything-agent): An intelligent AI agent system powered by LLM, designed to be a proactive personal assistant.
 - [antoniolg/aipal](https://github.com/antoniolg/aipal): Your personal assistant driven by agentic CLIs.
 - [ARPAHLS/OPSIE](https://github.com/ARPAHLS/OPSIE): An advanced Self-Centered Intelligence (SCI) prototype that represents a new paradigm in AI-human interaction.
@@ -17,6 +19,8 @@ Repository metadata and documentation presence were checked during collection. L
 - [flepied/second-brain-agent](https://github.com/flepied/second-brain-agent): 🧠 Second Brain AI agent.
 - [ganeshnikhil/J.A.R.V.I.S.2.0](https://github.com/ganeshnikhil/J.A.R.V.I.S.2.0): Voice-command assistant for weather reports, news summaries, email, CSV analysis, and Gemini image processing.
 - [georgi/claude-pipe](https://github.com/georgi/claude-pipe): Lightweight personal assistant on telegram / discord based on Pi Agent.
+- [HNF-FRN/Reel-watcher-telegram-Agent](https://github.com/HNF-FRN/Reel-watcher-telegram-Agent): Telegram bot that watches forwarded reels, reports tools and commands shown, and builds them locally with approval.
+- [hydope/actlet](https://github.com/hydope/actlet): Actlet - the little actor that does your tasks. Personal AI agent: remembers, schedules, browses, learns. Approval-gated, local-first, zero cost by default.
 - [InteractiveAgents/IAW](https://github.com/InteractiveAgents/IAW): IAW is a customizable system of specialized AI agents that work together as your personal assistant. Build intelligent agents that collaborate, remember, and improve.
 - [khoj-ai/khoj](https://github.com/khoj-ai/khoj): Personal AI app that answers from the web and your documents, with custom agents, semantic search, and automations.
 - [manoj-n-dev/Eagle-AI](https://github.com/manoj-n-dev/Eagle-AI): Voice-controlled desktop assistant that speaks, views the screen, controls apps and files, writes code, and remembers preferences.

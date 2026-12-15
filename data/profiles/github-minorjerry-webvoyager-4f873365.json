@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/browser--web-agents.md",
-    "line": 20
+    "line": 22
   },
   "links": {
     "primary": "https://github.com/MinorJerry/WebVoyager",

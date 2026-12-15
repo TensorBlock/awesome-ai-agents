@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/customer-support.md",
-    "line": 43
+    "line": 46
   },
   "links": {
     "primary": "https://github.com/yandex-ai-studio/customer-support-chatbot",

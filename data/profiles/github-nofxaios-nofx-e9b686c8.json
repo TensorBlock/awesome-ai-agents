@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 65
+    "line": 70
   },
   "links": {
     "primary": "https://github.com/NoFxAiOS/nofx",

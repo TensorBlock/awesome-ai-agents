@@ -5,6 +5,7 @@ Connect planning and perception to robots and simulated environments. [All categ
 Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
 
 - [Agentic-Robot/agentic-robot](https://github.com/Agentic-Robot/agentic-robot): Research implementation of task decomposition and vision-language-action execution for simulated long-horizon robot manipulation.
+- [ArcheOne-AI/RoboScript](https://github.com/ArcheOne-AI/RoboScript): World In-Context Learning for Agentic Robot Manipulation.
 - [batra-mlp-lab/vln-sim2real](https://github.com/batra-mlp-lab/vln-sim2real): Code for sim-to-real transfer of a pretrained Vision-and-Language Navigation (VLN) agent to a robot using ROS.
 - [cheng-haha/GPT-Policy](https://github.com/cheng-haha/GPT-Policy): GPT-Policy: In-Context Robot Learning with VLM Agents.
 - [EDEM-AI/AgentChord](https://github.com/EDEM-AI/AgentChord): RSS 2026 ''From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation'' Official Repository.
@@ -18,6 +19,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [marmotlab/MARVEL](https://github.com/marmotlab/MARVEL): ICRA2025 MARVEL: Multi-Agent Reinforcement Learning for constrained field-of-View multi-robot Exploration in Large-scale environments.
 - [nsidn98/LLaMAR](https://github.com/nsidn98/LLaMAR): Code for our paper LLaMAR: LM-based Long-Horizon Planner for Multi-Agent Robotics.
 - [nssmd/RoboRSI](https://github.com/nssmd/RoboRSI): Robot-agent harness with a CLI and local Web console for LIBERO short evaluation.
+- [openrobokit/roboskills](https://github.com/openrobokit/roboskills): A minimal set of agent workflows and tools for robotics.
 - [Phyzicalorg/Phyzical_org](https://github.com/Phyzicalorg/Phyzical_org): Browser teleoperation data for embodied AI — elizaOS-ready episodes, trajectory_db converter, onchain provenance. The fuel station for agent robot stacks.
 - [Playful-RATs/RATs](https://github.com/Playful-RATs/RATs): Implementation of paper "Playful Agentic Robot Learning".
 - [proroklab/agile-mapf](https://github.com/proroklab/agile-mapf): Concrete Multi-Agent Path Planning Enabling Kinodynamically Aggressive Maneuvers (npj Robotics 2026).
@@ -26,3 +28,5 @@ Repository metadata and documentation presence were checked during collection. L
 - [TommyZihao/openvino_tonypi](https://github.com/TommyZihao/openvino_tonypi): Agent on OpenVINO-deployed local LLMs that turns spoken instructions into action sequences for a TonyPi humanoid robot.
 - [uoe-agents/task-assignment-robotic-warehouse](https://github.com/uoe-agents/task-assignment-robotic-warehouse): Task-Assignment Multi-Robot Warehouse (TA-RWARE): A multi-agent reinforcement learning warehouse environment for task-assignment optimisation.
 - [v4rl-ucy/multi_robot_coordination](https://github.com/v4rl-ucy/multi_robot_coordination): "Multi-robot Coordination with Agent-Server Architecture for Autonomous Navigation in Partially Unknown Environments", IROS 2020.
+- [xinxinliu-ai/AgenticRoboRL](https://github.com/xinxinliu-ai/AgenticRoboRL): Post-training robot planners with SFT and multi-turn RL across agentic robotics harnesses.
+- [RM-Arena/Arena-1](https://github.com/RM-Arena/Arena-1): A RoboMaster strategy arena where users create Python robot policies, pass generated task instructions to coding agents, and practice or submit strategies in physics-based matches.

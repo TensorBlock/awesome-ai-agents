@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/healthcare--life-sciences.md",
-    "line": 84
+    "line": 86
   },
   "links": {
     "primary": "https://github.com/laigit-dot/ai-voice-agent",

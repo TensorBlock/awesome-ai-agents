@@ -1,0 +1,50 @@
+{
+  "$schema": "../../schemas/agent-metadata.schema.json",
+  "id": "github-ayyazali-hopbot-7a08f313",
+  "links": {
+    "docs": "https://github.com/AyyazAli/hopbot/blob/8f6a4df8b245768a58f3de835fe2cd62914a25a2/README.md",
+    "homepage": "https://hopbot.ai"
+  },
+  "repository": {
+    "databaseId": 1429691005,
+    "defaultBranch": "main",
+    "commit": "8f6a4df8b245768a58f3de835fe2cd62914a25a2",
+    "archived": false,
+    "isFork": false,
+    "language": "JavaScript"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:40.184659+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 4,
+    "pushedAt": "2026-11-04T09:44:10Z",
+    "sampledAt": "2026-12-09T22:04:40.184659+00:00",
+    "release": {
+      "tagName": "v0.2.0",
+      "publishedAt": "2026-11-04T09:38:24Z"
+    }
+  }
+}

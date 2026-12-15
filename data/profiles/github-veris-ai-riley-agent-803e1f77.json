@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/voice--realtime.md",
-    "line": 39
+    "line": 42
   },
   "links": {
     "primary": "https://github.com/veris-ai/riley-agent",

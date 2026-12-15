@@ -8,6 +8,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [AgenticA5/A5-Browser-Use](https://github.com/AgenticA5/A5-Browser-Use): Chrome extension and Python server for running Browser Use tasks with a choice of language models.
 - [agentrhq/webcmd](https://github.com/agentrhq/webcmd): Stores website navigation context locally so agents can reuse it on later visits.
 - [antonis19/autobrowse](https://github.com/antonis19/autobrowse): AutoBrowse is an autonomous AI agent that can perform web browsing tasks.
+- [ChenneyZhuang/laya-browser-agent](https://github.com/ChenneyZhuang/laya-browser-agent): Local, open-source Jev alternative: browser agent decisions with Laya (System One model) on your own machine. No cloud, no API key. Playwright/CDP, MCP-friendly.
 - [EmergenceAI/Agent-E](https://github.com/EmergenceAI/Agent-E): Browser agent that follows natural-language instructions to fill forms, compare products and find information on websites.
 - [esterhuizen/opensidekick](https://github.com/esterhuizen/opensidekick): Open-source, provider-agnostic AI browser agent (MV3 Chrome extension). Bring your own LLM: OpenRouter, OpenAI, Claude, Gemini, Groq, or a local model.
 - [imshaikot/browsentic](https://github.com/imshaikot/browsentic): Browser harness driving your logged-in browser from an AI side panel through your agent CLI, plus optional MCP server.
@@ -17,10 +18,14 @@ Repository metadata and documentation presence were checked during collection. L
 - [KuiChi-x/reverseloom](https://github.com/KuiChi-x/reverseloom): Browser research agent that analyzes how websites exchange data.
 - [lightfeed/browser-agent](https://github.com/lightfeed/browser-agent): Replayable Browser Agent.
 - [magnitudedev/browser-agent](https://github.com/magnitudedev/browser-agent): Open-source, vision-first browser agent.
+- [michaelswissa/jevry](https://github.com/michaelswissa/jevry): Your browser. Ready to act. An MIT-licensed desktop browser agent for website tasks, cited research, and supported games.
 - [MinorJerry/WebVoyager](https://github.com/MinorJerry/WebVoyager): Code for "WebVoyager: WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models".
+- [missarii/Web-Pilot](https://github.com/missarii/Web-Pilot): Early-development local-first AI browser agent turning natural-language tasks into browsing, extraction, and download actions.
 - [Mushisushi28/BrowserKing](https://github.com/Mushisushi28/BrowserKing): Open-source browser agent Chrome extension — use any LLM (GPT-4o, Claude, Gemini, Grok, DeepSeek, Llama, and more) to control your browser.
 - [naotaka1128/web_bowsing_agent](https://github.com/naotaka1128/web_bowsing_agent): Web Browsing Agent App.
+- [ndrezn/ts-browser-agent](https://github.com/ndrezn/ts-browser-agent): Fast browser agent on langchain-typesafe.
 - [omxyz/lumen](https://github.com/omxyz/lumen): A vision-first browser agent with self-healing deterministic replay.
+- [outcrawlai/scout](https://github.com/outcrawlai/scout): Scout: the open-source browser agent, by Outcrawl. Mirrored automatically from Outcrawl's own repository.
 - [PramodDutta/browserbash](https://github.com/PramodDutta/browserbash): CLI where an AI agent drives a real Chrome browser from plain-English objectives, with NDJSON agent mode and an MCP server for validation.
 - [SAFIYEV/MATRIXON-AGENTIC-BROWSER](https://github.com/SAFIYEV/MATRIXON-AGENTIC-BROWSER): Privacy-first AI browser agent leveraging local small language models (SLMs) for smart web automation.
 - [sazima/buddy-ai](https://github.com/sazima/buddy-ai): Chrome extension that automates multi-step browser tasks from natural-language instructions using OpenAI-compatible models.

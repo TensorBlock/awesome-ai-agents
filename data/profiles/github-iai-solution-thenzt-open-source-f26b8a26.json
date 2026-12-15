@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 28
+    "line": 32
   },
   "links": {
     "primary": "https://github.com/IAI-solution/TheNZT_Open_Source",

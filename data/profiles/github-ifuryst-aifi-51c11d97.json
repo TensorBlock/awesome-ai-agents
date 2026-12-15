@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 29
+    "line": 33
   },
   "links": {
     "primary": "https://github.com/iFurySt/aifi",

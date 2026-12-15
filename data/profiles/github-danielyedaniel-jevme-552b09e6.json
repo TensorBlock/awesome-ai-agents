@@ -1,0 +1,55 @@
+{
+  "id": "github-danielyedaniel-jevme-552b09e6",
+  "name": "danielyedaniel/jevme",
+  "description": "macOS voice agent that interprets spoken commands and carries out actions in desktop apps.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/danielyedaniel/jevme",
+    "repo": "https://github.com/danielyedaniel/jevme",
+    "docs": "https://github.com/danielyedaniel/jevme/blob/06d571f4da4d79974fb2f9792aa71ffdc00d7bb4/README.md"
+  },
+  "repository": {
+    "databaseId": 1380586213,
+    "defaultBranch": "main",
+    "commit": "06d571f4da4d79974fb2f9792aa71ffdc00d7bb4",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:48.062416+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-09-22T17:41:12Z",
+    "sampledAt": "2026-12-09T22:04:48.062416+00:00",
+    "release": null
+  }
+}

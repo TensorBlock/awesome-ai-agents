@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/customer-support.md",
-    "line": 48
+    "line": 51
   },
   "links": {
     "primary": "https://github.com/kaymen99/langgraph-email-automation",

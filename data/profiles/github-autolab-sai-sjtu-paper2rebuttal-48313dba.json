@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 12
+    "line": 13
   },
   "links": {
     "primary": "https://github.com/AutoLab-SAI-SJTU/Paper2Rebuttal",

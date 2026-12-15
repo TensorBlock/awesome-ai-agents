@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/voice--realtime.md",
-    "line": 35
+    "line": 38
   },
   "links": {
     "primary": "https://github.com/theaifutureguy/DeepSeek-R1-Voice-Agent",

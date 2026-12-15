@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/personal-assistants.md",
-    "line": 17
+    "line": 19
   },
   "links": {
     "primary": "https://github.com/flepied/second-brain-agent",

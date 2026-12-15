@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/voice--realtime.md",
-    "line": 22
+    "line": 24
   },
   "links": {
     "primary": "https://github.com/eadmin2/jarvis_ai",

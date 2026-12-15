@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/healthcare--life-sciences.md",
-    "line": 83
+    "line": 85
   },
   "links": {
     "primary": "https://github.com/zhenxianglance/medagent-cdr-agent",

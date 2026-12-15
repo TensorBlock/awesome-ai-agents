@@ -3,7 +3,7 @@
 # Awesome AI Agents ![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
 <!-- coverage:start -->
-**2,384 GitHub projects** across **32 categories**
+**2,437 GitHub projects** across **32 categories**
 <!-- coverage:end -->
 
 Find AI agents for coding, research and automation, or explore the frameworks and tools to build your own.
@@ -41,32 +41,32 @@ Each project appears in one primary category. Standalone MCP servers have a [sep
 
 <!-- categories:start -->
 <details>
-<summary><strong>Agent applications</strong> · 725 projects</summary>
+<summary><strong>Agent applications</strong> · 778 projects</summary>
 
 | Category | Projects |
 | --- | ---: |
-| [Coding & Software Development](docs/coding--software-development.md) | 62 |
-| [Code Review & Testing Agents](docs/code-review--testing.md) | 14 |
-| [DevOps & SRE](docs/devops--sre.md) | 43 |
+| [Coding & Software Development](docs/coding--software-development.md) | 64 |
+| [Code Review & Testing Agents](docs/code-review--testing.md) | 15 |
+| [DevOps & SRE](docs/devops--sre.md) | 47 |
 | [Security Agents](docs/security-agents.md) | 10 |
-| [Browser & Web Agents](docs/browser--web-agents.md) | 27 |
-| [Desktop & Mobile Agents](docs/desktop--mobile-agents.md) | 27 |
-| [Research & Deep Research](docs/research--deep-research.md) | 44 |
+| [Browser & Web Agents](docs/browser--web-agents.md) | 32 |
+| [Desktop & Mobile Agents](docs/desktop--mobile-agents.md) | 33 |
+| [Research & Deep Research](docs/research--deep-research.md) | 45 |
 | [Data Analysis & Analytics](docs/data-analysis--analytics.md) | 29 |
-| [Science & ML Research](docs/science--ml-research.md) | 41 |
-| [Finance & Trading](docs/finance--trading.md) | 59 |
-| [Content & Media](docs/content--media.md) | 10 |
-| [Marketing & Sales](docs/marketing--sales.md) | 29 |
-| [Customer Support](docs/customer-support.md) | 42 |
-| [Personal Assistants](docs/personal-assistants.md) | 20 |
+| [Science & ML Research](docs/science--ml-research.md) | 44 |
+| [Finance & Trading](docs/finance--trading.md) | 64 |
+| [Content & Media](docs/content--media.md) | 11 |
+| [Marketing & Sales](docs/marketing--sales.md) | 32 |
+| [Customer Support](docs/customer-support.md) | 45 |
+| [Personal Assistants](docs/personal-assistants.md) | 24 |
 | [Workflow Automation](docs/workflow-automation.md) | 9 |
-| [Voice & Realtime Agents](docs/voice--realtime.md) | 42 |
-| [Games & Simulation](docs/games--simulation.md) | 25 |
-| [Robotics & Embodied Agents](docs/robotics--embodied.md) | 22 |
-| [Healthcare & Life Sciences](docs/healthcare--life-sciences.md) | 78 |
+| [Voice & Realtime Agents](docs/voice--realtime.md) | 45 |
+| [Games & Simulation](docs/games--simulation.md) | 26 |
+| [Robotics & Embodied Agents](docs/robotics--embodied.md) | 26 |
+| [Healthcare & Life Sciences](docs/healthcare--life-sciences.md) | 80 |
 | [Education & Learning](docs/education--learning.md) | 21 |
-| [Legal & Compliance](docs/legal--compliance.md) | 32 |
-| [General-Purpose Agents](docs/general-purpose-agents.md) | 39 |
+| [Legal & Compliance](docs/legal--compliance.md) | 33 |
+| [General-Purpose Agents](docs/general-purpose-agents.md) | 43 |
 
 </details>
 

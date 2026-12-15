@@ -16,13 +16,16 @@ Repository metadata and documentation presence were checked during collection. L
 - [avivl/cloud-sre-agent](https://github.com/avivl/cloud-sre-agent): Go SRE agent that detects incidents from log streams and runs LLM triage, analysis, and remediation to deliver code patches.
 - [bcfmtolgahan/eks-sre-agent](https://github.com/bcfmtolgahan/eks-sre-agent): eks-sre-agent.
 - [benmoggee/sre-agent](https://github.com/benmoggee/sre-agent): MCP server acting as an AI first responder that automates production incident investigation across observability data.
+- [CiscoLearning/splunk-agent-observe](https://github.com/CiscoLearning/splunk-agent-observe): A read-only network troubleshooting agent on our own LangGraph harness, observed in Splunk Agent Observability (Cisco U. Spotlight).
 - [Cznorth/winkterm](https://github.com/Cznorth/winkterm): AI terminal where the assistant shares your PTY session and writes commands into the input line for approval.
 - [DevJadhav/srenity](https://github.com/DevJadhav/srenity): SRenity - SRE Workflow Agent with LangGraph and FastAPI.
 - [genia-dev/GeniA](https://github.com/genia-dev/GeniA): Engineering assistant for deployment, troubleshooting, log summarization, builds, and pull-request summaries.
+- [GIFO14/Pi-Durable-SRE-Agent](https://github.com/GIFO14/Pi-Durable-SRE-Agent): A durable AI SRE agent built with Pi Durable, ChatGPT authentication, real code fixes and tests, and simulated canary deployments.
 - [Ismail-2001/AutoOps](https://github.com/Ismail-2001/AutoOps): A decentralized, event-driven agentic LLM architecture orchestrating end-to-end DevOps automation, SRE, and infrastructure cost optimization at an enterprise scale.
 - [jalpatel11/Self-Healing-SRE-Agent](https://github.com/jalpatel11/Self-Healing-SRE-Agent): Multi-agent system that analyzes CI failure logs, generates and validates code fixes, and opens pull requests for human review.
 - [jvargh/arm-mcp-poc-catalog](https://github.com/jvargh/arm-mcp-poc-catalog): Catalog of proof-of-concept Copilot agents for Azure governance and reliability built on the Azure Resource Manager MCP Server.
 - [langchain-samples/sre-agent](https://github.com/langchain-samples/sre-agent): An autonomous Kubernetes SRE agent. It monitors cluster health, diagnoses issues, and applies fixes — with human approval required before any write operation.
+- [mac119/openobserve-sre-agent](https://github.com/mac119/openobserve-sre-agent): Open-source AI SRE agent that powers the native OpenObserve AI Assistant chat box — read-first grounding, SQL/VRL/PromQL generation, and confirmation-gated actions. Zero front-end changes.
 - [madhurprash/Autonomous_SRE_Agent](https://github.com/madhurprash/Autonomous_SRE_Agent): An autonomous SRE agent that tracks tasks and helps debug.
 - [MSFTLabs/msftlabs-sre-agent-demo](https://github.com/MSFTLabs/msftlabs-sre-agent-demo): Self Contained Lab for Learning about SRE Agent.
 - [mstrYoda/sre-ai-agent](https://github.com/mstrYoda/sre-ai-agent): An autonomous Kubernetes troubleshooting and healing agent powered by AI Agents and LLMs.
@@ -40,6 +43,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [SoulKyu/leandro](https://github.com/SoulKyu/leandro): AI SRE agent diagnosing Kubernetes incidents over Google Chat — security-first sandbox: NixOS VM, default-deny egress, hard tool denylist against prompt injection.
 - [sre-agents/sre-agents-ecs](https://github.com/sre-agents/sre-agents-ecs): ✨ An SRE agent skilled in ECS operations. Make the experiences of ECS Ops fast 🚀, stable ⚖️, and easy ✔️.
 - [stakpak/agent](https://github.com/stakpak/agent): Ship your code, on autopilot. An open source agent that lives on your machines 24/7 and keeps your apps running. 🦀.
+- [Ultronious/sentinel-sre-agent](https://github.com/Ultronious/sentinel-sre-agent): An autonomous AWS SRE agent that investigates cloud incidents using alarms, metrics, logs, and infrastructure evidence.
 - [Vaishnav88sk/claritty](https://github.com/Vaishnav88sk/claritty): AI SRE platform for Kubernetes combining cluster telemetry with a staged agent pipeline to detect, diagnose, and remediate incidents.
 - [vapering/SRE-Agent](https://github.com/vapering/SRE-Agent): Experimental SRE platform pairing a microservices flash-sale demo system with an LLM operations agent built on the deepagents framework.
 - [vijaygupta18/vishwakarma](https://github.com/vijaygupta18/vishwakarma): Autonomous SRE agent that investigates alerts, runs runbooks, and resolves incidents using LLMs.

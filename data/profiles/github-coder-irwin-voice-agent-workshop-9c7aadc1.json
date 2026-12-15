@@ -1,0 +1,60 @@
+{
+  "id": "github-coder-irwin-voice-agent-workshop-9c7aadc1",
+  "name": "coder-irwin/voice-agent-workshop",
+  "description": "🎙️ Local, open-source voice agent that talks back AND acts (opens YouTube, searches, scrolls). Workshop starter: whisper + ollama + kokoro + playwright.",
+  "category": "Voice & Realtime Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/voice--realtime.md",
+    "line": 16
+  },
+  "links": {
+    "primary": "https://github.com/coder-irwin/voice-agent-workshop",
+    "repo": "https://github.com/coder-irwin/voice-agent-workshop",
+    "docs": "https://github.com/coder-irwin/voice-agent-workshop/blob/784098e1e1a6b61c013824f8a0e11ffeb32b172c/README.md"
+  },
+  "repository": {
+    "databaseId": 1430537924,
+    "defaultBranch": "main",
+    "commit": "784098e1e1a6b61c013824f8a0e11ffeb32b172c",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:10.650053+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22voice+agent%22+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"voice agent\" in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      21
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 19,
+    "pushedAt": "2026-10-23T04:49:20Z",
+    "sampledAt": "2026-12-09T22:46:10.650053+00:00",
+    "release": null
+  }
+}

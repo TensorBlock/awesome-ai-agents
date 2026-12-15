@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 37
+    "line": 38
   },
   "links": {
     "primary": "https://github.com/OctagonAI/octagon-deep-research-mcp",

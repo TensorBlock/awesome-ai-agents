@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/legal--compliance.md",
-    "line": 37
+    "line": 38
   },
   "links": {
     "primary": "https://github.com/jjovalle99/colombian-law-agent",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/healthcare--life-sciences.md",
-    "line": 69
+    "line": 70
   },
   "links": {
     "primary": "https://github.com/TruhnLab/Contrastive-Agent-Reasoning",

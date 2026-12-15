@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 18
+    "line": 21
   },
   "links": {
     "primary": "https://github.com/FoundationAgents/OpenManus",

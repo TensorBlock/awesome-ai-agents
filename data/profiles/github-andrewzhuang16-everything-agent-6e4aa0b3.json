@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/personal-assistants.md",
-    "line": 8
+    "line": 10
   },
   "links": {
     "primary": "https://github.com/AndrewZhuang16/everything-agent",

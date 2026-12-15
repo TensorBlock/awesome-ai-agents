@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/healthcare--life-sciences.md",
-    "line": 71
+    "line": 72
   },
   "links": {
     "primary": "https://github.com/UnderstandingImage-Group/EgoMed-Agent",

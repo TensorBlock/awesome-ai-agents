@@ -27,5 +27,6 @@ Repository metadata and documentation presence were checked during collection. L
 - [MineDojo/Voyager](https://github.com/MineDojo/Voyager): An Open-Ended Embodied Agent with Large Language Models.
 - [Station-Sciences/bot-crossing](https://github.com/Station-Sciences/bot-crossing): A video game for AI agents. Created by Jarren Rocks.
 - [The-Pocket/PocketFlow-Tutorial-Danganronpa-Simulator](https://github.com/The-Pocket/PocketFlow-Tutorial-Danganronpa-Simulator): Danganronpa Simulator: Play Among Us-like Game with AI Agents.
+- [WenyiWU0111/RSIGame](https://github.com/WenyiWU0111/RSIGame): RSIGame: Autonomous agentic game development with recursive self-improvement.
 - [yuanzui0728/Enclave](https://github.com/yuanzui0728/Enclave): Self-hosted AI world of expert characters and a user avatar that chat, post socially and produce documents.
 - [ZJU-LLMs/OpenStory](https://github.com/ZJU-LLMs/OpenStory): An LLM-powered multi-agent framework for simulating interactive, evolving story worlds.

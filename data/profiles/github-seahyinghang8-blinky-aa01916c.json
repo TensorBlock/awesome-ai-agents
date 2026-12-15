@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/coding--software-development.md",
-    "line": 50
+    "line": 52
   },
   "links": {
     "primary": "https://github.com/seahyinghang8/blinky",

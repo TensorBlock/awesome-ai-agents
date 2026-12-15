@@ -1,0 +1,61 @@
+{
+  "id": "github-davidalmeida90-glassbench-874c8ed9",
+  "name": "davidalmeida90/glassbench",
+  "description": "Platform that runs finance agent systems on the same stock and date and records agent reasoning for comparison.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 20
+  },
+  "links": {
+    "primary": "https://github.com/davidalmeida90/glassbench",
+    "repo": "https://github.com/davidalmeida90/glassbench",
+    "docs": "https://github.com/davidalmeida90/glassbench/blob/255414b3f38b5def667d3b75faf1dfd7c0d25c9b/README.md",
+    "homepage": "https://davidariasfinance.com/glassbench/"
+  },
+  "repository": {
+    "databaseId": 1381715703,
+    "defaultBranch": "main",
+    "commit": "255414b3f38b5def667d3b75faf1dfd7c0d25c9b",
+    "archived": false,
+    "isFork": false,
+    "language": "HTML"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:46:18.188357+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22finance%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"finance\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      19
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 52,
+    "pushedAt": "2026-10-28T16:07:59Z",
+    "sampledAt": "2026-12-09T22:46:18.188357+00:00",
+    "release": null
+  }
+}

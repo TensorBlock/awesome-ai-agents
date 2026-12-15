@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/coding--software-development.md",
-    "line": 55
+    "line": 57
   },
   "links": {
     "primary": "https://github.com/tanbiralam/claude-code",

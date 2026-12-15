@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/voice--realtime.md",
-    "line": 24
+    "line": 26
   },
   "links": {
     "primary": "https://github.com/extrawest/vapi_personal_assistant_voice_agent",

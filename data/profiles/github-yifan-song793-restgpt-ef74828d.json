@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 43
+    "line": 47
   },
   "links": {
     "primary": "https://github.com/Yifan-Song793/RestGPT",

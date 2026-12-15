@@ -36,12 +36,14 @@ Repository metadata and documentation presence were checked during collection. L
 - [gimlet-ai/tddGPT](https://github.com/gimlet-ai/tddGPT): AutoGPT for Web App Development.
 - [huangd1999/AgentCoder](https://github.com/huangd1999/AgentCoder): AgentCoder: multi-agent code generation framework.
 - [joshpxyne/gpt-migrate](https://github.com/joshpxyne/gpt-migrate): Migrates codebases between languages or frameworks and generates and runs tests against the migration.
+- [kaustav1996/reflex](https://github.com/kaustav1996/reflex): A coding agent and personal assistant with System One reflexes (TypeSafe Jev) on top of the Pi coding agent.
 - [krishagarwal314/CodeJury](https://github.com/krishagarwal314/CodeJury): Terminal-first, knowledge-grounded multi-agent software delivery pipeline: scope requirements, implement changes, run tests, and gate pull requests with deterministic QA and ensemble code review.
 - [kuafuai/DevOpsGPT](https://github.com/kuafuai/DevOpsGPT): Combines LLMs with DevOps tools to convert natural language requirements into working software.
 - [lawrencewzen/hero-coding](https://github.com/lawrencewzen/hero-coding): Minimal harness for autonomous coding agents that turns user stories dropped in an inbox into git commits.
 - [lealone/Lealone](https://github.com/lealone/Lealone): Java platform with an agent mode that builds applications from prompts and defines services and workflows via SQL-like statements.
 - [openai/symphony](https://github.com/openai/symphony): An experimental Elixir service that polls a configured issue tracker, prioritizes eligible work, and dispatches isolated repository tasks to Codex-backed agents while tracking concurrency, retries, and blocked issues.
 - [OpenBMB/RepoAgent](https://github.com/OpenBMB/RepoAgent): An LLM-powered repository agent designed to assist developers and teams in generating documentation and understanding repositories quickly.
+- [parkain707/nexus-agent](https://github.com/parkain707/nexus-agent): Next-Gen Autonomous AI Engineering Agent with Dual-Engine UX (Rich TUI + Cyberpunk Glassmorphism Web Visualizer), Self-Healing AST Code Engine, and Sandboxed Tools.
 - [plandex-ai/plandex](https://github.com/plandex-ai/plandex): Open source AI coding agent. Designed for large projects and real world tasks.
 - [Primordial-Order/Tianshu-harness](https://github.com/Primordial-Order/Tianshu-harness): TypeScript coding agent runtime that manages goals, state, evidence, permissions, and stop conditions outside chat history.
 - [Pythagora-io/gpt-pilot](https://github.com/Pythagora-io/gpt-pilot): The first real AI developer.

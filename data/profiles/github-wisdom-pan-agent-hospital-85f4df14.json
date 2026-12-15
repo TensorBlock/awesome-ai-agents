@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/healthcare--life-sciences.md",
-    "line": 75
+    "line": 76
   },
   "links": {
     "primary": "https://github.com/wisdom-pan/Agent_Hospital",

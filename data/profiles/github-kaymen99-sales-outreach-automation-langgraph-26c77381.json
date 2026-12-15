@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/marketing--sales.md",
-    "line": 35
+    "line": 38
   },
   "links": {
     "primary": "https://github.com/kaymen99/sales-outreach-automation-langgraph",

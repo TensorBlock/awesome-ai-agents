@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/browser--web-agents.md",
-    "line": 30
+    "line": 35
   },
   "links": {
     "primary": "https://github.com/void5tar/Curio",

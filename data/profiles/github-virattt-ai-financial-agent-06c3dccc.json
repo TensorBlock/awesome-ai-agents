@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 54
+    "line": 59
   },
   "links": {
     "primary": "https://github.com/virattt/ai-financial-agent",

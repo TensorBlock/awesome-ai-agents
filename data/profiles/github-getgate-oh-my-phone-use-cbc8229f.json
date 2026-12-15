@@ -1,0 +1,55 @@
+{
+  "id": "github-getgate-oh-my-phone-use-cbc8229f",
+  "name": "getGate/oh-my-phone-use",
+  "description": "A $7 board turns your iPhone into a personal assistant.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 22
+  },
+  "links": {
+    "primary": "https://github.com/getGate/oh-my-phone-use",
+    "repo": "https://github.com/getGate/oh-my-phone-use",
+    "docs": "https://github.com/getGate/oh-my-phone-use/blob/870fa040b8d4c88ebcd4e8be4f39fd5f7dc5fe21/README.md"
+  },
+  "repository": {
+    "databaseId": 1376897805,
+    "defaultBranch": "main",
+    "commit": "870fa040b8d4c88ebcd4e8be4f39fd5f7dc5fe21",
+    "archived": false,
+    "isFork": false,
+    "language": "C"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:59.058503+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "MIT",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 20,
+    "pushedAt": "2026-10-13T10:06:46Z",
+    "sampledAt": "2026-12-09T22:04:59.058503+00:00",
+    "release": null
+  }
+}

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 20
+    "line": 21
   },
   "links": {
     "primary": "https://github.com/dzhng/deep-research",

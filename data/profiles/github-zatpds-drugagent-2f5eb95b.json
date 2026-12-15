@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/healthcare--life-sciences.md",
-    "line": 82
+    "line": 84
   },
   "links": {
     "primary": "https://github.com/zatpds/drugagent",

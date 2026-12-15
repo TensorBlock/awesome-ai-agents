@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 39
+    "line": 44
   },
   "links": {
     "primary": "https://github.com/noho/dayu-agent",

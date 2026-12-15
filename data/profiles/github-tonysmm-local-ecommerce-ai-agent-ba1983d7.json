@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/customer-support.md",
-    "line": 41
+    "line": 44
   },
   "links": {
     "primary": "https://github.com/TonySMM/local-ecommerce-ai-agent",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/marketing--sales.md",
-    "line": 29
+    "line": 31
   },
   "links": {
     "primary": "https://github.com/ToruAI/toru-claude-agents",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/robotics--embodied.md",
-    "line": 19
+    "line": 20
   },
   "links": {
     "primary": "https://github.com/nsidn98/LLaMAR",

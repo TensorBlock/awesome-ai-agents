@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/browser--web-agents.md",
-    "line": 22
+    "line": 25
   },
   "links": {
     "primary": "https://github.com/naotaka1128/web_bowsing_agent",

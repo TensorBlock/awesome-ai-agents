@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/voice--realtime.md",
-    "line": 27
+    "line": 30
   },
   "links": {
     "primary": "https://github.com/langchain-ai/google-adk-realtime-deepagents-example",

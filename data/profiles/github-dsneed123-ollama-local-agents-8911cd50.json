@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 15
+    "line": 18
   },
   "links": {
     "primary": "https://github.com/dsneed123/ollama-local-agents",

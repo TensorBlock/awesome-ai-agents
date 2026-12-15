@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/personal-assistants.md",
-    "line": 26
+    "line": 30
   },
   "links": {
     "primary": "https://github.com/nearai/ironclaw",

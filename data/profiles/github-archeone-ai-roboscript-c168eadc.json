@@ -1,0 +1,61 @@
+{
+  "id": "github-archeone-ai-roboscript-c168eadc",
+  "name": "ArcheOne-AI/RoboScript",
+  "description": "World In-Context Learning for Agentic Robot Manipulation.",
+  "category": "Robotics & Embodied Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/robotics--embodied.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/ArcheOne-AI/RoboScript",
+    "repo": "https://github.com/ArcheOne-AI/RoboScript",
+    "docs": "https://github.com/ArcheOne-AI/RoboScript/blob/fad0496a773ea9fee66addf43e44af5095982b78/README.md",
+    "homepage": "https://archeone-ai.github.io/RoboScript"
+  },
+  "repository": {
+    "databaseId": 1447000083,
+    "defaultBranch": "main",
+    "commit": "fad0496a773ea9fee66addf43e44af5095982b78",
+    "archived": false,
+    "isFork": false,
+    "language": "Python"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:45:49.394165+00:00",
+    "sources": [
+      {
+        "sourceType": "github-search",
+        "sourceName": "GitHub Search",
+        "url": "https://github.com/search?q=%22robotics%22+agent+in%3Aname%2Cdescription+fork%3Afalse+archived%3Afalse+stars%3A%3E%3D5&type=repositories",
+        "query": "\"robotics\" agent in:name,description fork:false archived:false stars:>=5"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-primary-document-expansion-review",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "primary README line excerpts and repository metadata reviewed; no execution",
+    "notes": "primary-document-supported",
+    "evidenceLines": [
+      33
+    ]
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 445,
+    "pushedAt": "2026-11-10T12:57:16Z",
+    "sampledAt": "2026-12-09T22:45:49.394165+00:00",
+    "release": null
+  }
+}

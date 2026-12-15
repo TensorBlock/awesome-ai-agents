@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/healthcare--life-sciences.md",
-    "line": 74
+    "line": 75
   },
   "links": {
     "primary": "https://github.com/Wenchuan-Zhang/Patho-AgenticRAG",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 62
+    "line": 67
   },
   "links": {
     "primary": "https://github.com/5afe/safe-ai-agent-tutorial",

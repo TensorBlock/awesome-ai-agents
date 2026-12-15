@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/marketing--sales.md",
-    "line": 27
+    "line": 29
   },
   "links": {
     "primary": "https://github.com/termsheetinator/gapsi-agent",

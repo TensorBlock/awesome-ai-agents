@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 35
+    "line": 36
   },
   "links": {
     "primary": "https://github.com/nickscamara/open-deep-research",

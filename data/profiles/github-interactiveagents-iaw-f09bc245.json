@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/personal-assistants.md",
-    "line": 20
+    "line": 24
   },
   "links": {
     "primary": "https://github.com/InteractiveAgents/IAW",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/personal-assistants.md",
-    "line": 25
+    "line": 29
   },
   "links": {
     "primary": "https://github.com/SJK-py/backplaned",

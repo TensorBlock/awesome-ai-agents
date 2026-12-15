@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 18
+    "line": 21
   },
   "links": {
     "primary": "https://github.com/Drakkar-Software/OctoBot-AI",

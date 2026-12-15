@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/devops--sre.md",
-    "line": 31
+    "line": 34
   },
   "links": {
     "primary": "https://github.com/Prismer-AI/k8s4claw",

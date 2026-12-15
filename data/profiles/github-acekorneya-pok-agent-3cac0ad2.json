@@ -1,0 +1,58 @@
+{
+  "id": "github-acekorneya-pok-agent-3cac0ad2",
+  "name": "Acekorneya/POK-Agent",
+  "description": "Windows desktop agent that uses one model to plan tasks and a smaller model to carry out the steps.",
+  "category": "Desktop & Mobile Agents",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/desktop--mobile-agents.md",
+    "line": 9
+  },
+  "links": {
+    "primary": "https://github.com/Acekorneya/POK-Agent",
+    "repo": "https://github.com/Acekorneya/POK-Agent",
+    "docs": "https://github.com/Acekorneya/POK-Agent/blob/e97bb68b78456319ee9650b3fd0b2384f84982b5/README.md"
+  },
+  "repository": {
+    "databaseId": 1398550115,
+    "defaultBranch": "main",
+    "commit": "e97bb68b78456319ee9650b3fd0b2384f84982b5",
+    "archived": false,
+    "isFork": false,
+    "language": "Rust"
+  },
+  "discovery": {
+    "status": "metadata-checked",
+    "checkedAt": "2026-12-09T22:04:29.813267+00:00",
+    "sources": [
+      {
+        "repository": "slavakurilyak/awesome-ai-agents",
+        "url": "https://github.com/slavakurilyak/awesome-ai-agents/blob/main/awesome-agents.json",
+        "sourceBlobSha": "381d65a2ed46f5663fbd5c7d159c58cc52664143"
+      }
+    ],
+    "readmeFound": true,
+    "publicRepository": true
+  },
+  "review": {
+    "classificationMethod": "fable-metadata-triage",
+    "runtimeTested": false,
+    "editorialPick": false,
+    "scope": "repository metadata, source categories, README presence and implementation-language check"
+  },
+  "license": {
+    "detectedSpdx": "Apache-2.0",
+    "reviewStatus": "not-manually-reviewed",
+    "reviewedLicense": "unknown"
+  },
+  "host": null,
+  "observed": {
+    "stars": 6,
+    "pushedAt": "2026-11-08T15:33:18Z",
+    "sampledAt": "2026-12-09T22:04:29.813267+00:00",
+    "release": {
+      "tagName": "v0.1.23",
+      "publishedAt": "2026-11-08T16:06:54Z"
+    }
+  }
+}

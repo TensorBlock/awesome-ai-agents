@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/customer-support.md",
-    "line": 26
+    "line": 28
   },
   "links": {
     "primary": "https://github.com/lucalullo/customer-support-agent",

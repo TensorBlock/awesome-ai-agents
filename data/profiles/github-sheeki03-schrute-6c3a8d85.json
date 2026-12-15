@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/browser--web-agents.md",
-    "line": 27
+    "line": 32
   },
   "links": {
     "primary": "https://github.com/sheeki03/schrute",

@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 22
+    "line": 23
   },
   "links": {
     "primary": "https://github.com/FranciscoMoretti/ai-sdk-deep-research",

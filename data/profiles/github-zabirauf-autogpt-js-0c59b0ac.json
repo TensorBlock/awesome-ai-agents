@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 44
+    "line": 48
   },
   "links": {
     "primary": "https://github.com/zabirauf/AutoGPT.js",

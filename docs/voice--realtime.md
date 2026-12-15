@@ -13,7 +13,9 @@ Repository metadata and documentation presence were checked during collection. L
 - [Barty-Bart/openai-realtime-api-voice-assistant-V2](https://github.com/Barty-Bart/openai-realtime-api-voice-assistant-V2): OpenAI Realtime API Voice Agent with RAG, Function Calling, and Caller History.
 - [byte271/Openlive](https://github.com/byte271/Openlive): Open, self-hosted runtime for real-time voice agents — a Rust recreation of ChatGPT's Advanced Voice Mode (GPT-Live), model-neutral.
 - [cartesia-ai/cartesia-livekit-voice-agent](https://github.com/cartesia-ai/cartesia-livekit-voice-agent): Voice agent using LiveKit (orchestration), Cartesia (STT + TTS), and OpenAI (LLM).
+- [coder-irwin/voice-agent-workshop](https://github.com/coder-irwin/voice-agent-workshop): 🎙️ Local, open-source voice agent that talks back AND acts (opens YouTube, searches, scrolls). Workshop starter: whisper + ollama + kokoro + playwright.
 - [codewithmuh/ai-voice-agent](https://github.com/codewithmuh/ai-voice-agent): I Built an AI Receptionist That Books Appointments (Claude SDK + Vapi).
+- [cryer/Realtime-Voice](https://github.com/cryer/Realtime-Voice): Realtime-Voice Agent App.
 - [cuppibla/live-dj](https://github.com/cuppibla/live-dj): Interruptible radio DJ voice agent on the Gemini Live API, built three ways: raw SDK, ADK, and ADK with gated tools.
 - [cycle-sync-ai/livekit-voice-ai-agent-setup](https://github.com/cycle-sync-ai/livekit-voice-ai-agent-setup): This is the guide to show the method to build your own AI-Powered voice agent with LiveKit and Twillio.
 - [deepgram-devs/voice-agent-medical-assistant-demo](https://github.com/deepgram-devs/voice-agent-medical-assistant-demo): A Medical / Clinical Note Taking Demo Application using Deepgram Voice Agent API.
@@ -22,6 +24,7 @@ Repository metadata and documentation presence were checked during collection. L
 - [eadmin2/jarvis_ai](https://github.com/eadmin2/jarvis_ai): Iron-Man-style voice assistant + holographic HUD for Hermes Agent. Local Whisper STT, ElevenLabs voice, agent-summoned media panels, runs on your own hardware.
 - [enricollen/fastRTC-voice-agent](https://github.com/enricollen/fastRTC-voice-agent): Realtime voice-enabled AI assistant that can engage in natural conversations.
 - [extrawest/vapi_personal_assistant_voice_agent](https://github.com/extrawest/vapi_personal_assistant_voice_agent): FastAPI backend for a Vapi voice assistant that manages tasks, reminders and calendar events.
+- [geffzhang/speech-to-speech-dotnet](https://github.com/geffzhang/speech-to-speech-dotnet): .NET implementation of Hugging Face speech-to-speech for local voice agents using the OpenAI Realtime protocol.
 - [gerkensm/callcenter.js-mcp](https://github.com/gerkensm/callcenter.js-mcp): Callcenter.JS AI Voice Agent VOIP Connector, MCP + CLI.
 - [JingHao-Leon/blue-whale-voice-agent](https://github.com/JingHao-Leon/blue-whale-voice-agent): Campus visitor registration voice agent for phone, browser and mini-program callers that pushes visitor cards to guards' WeCom.
 - [langchain-ai/google-adk-realtime-deepagents-example](https://github.com/langchain-ai/google-adk-realtime-deepagents-example): Example realtime voice agent built with Google ADK and deepagents.

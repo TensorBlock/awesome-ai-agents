@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/content--media.md",
-    "line": 13
+    "line": 14
   },
   "links": {
     "primary": "https://github.com/VILA-Lab/FigMirror",

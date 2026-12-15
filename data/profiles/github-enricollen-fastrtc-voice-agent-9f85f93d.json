@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/voice--realtime.md",
-    "line": 23
+    "line": 25
   },
   "links": {
     "primary": "https://github.com/enricollen/fastRTC-voice-agent",

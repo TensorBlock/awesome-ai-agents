@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/robotics--embodied.md",
-    "line": 24
+    "line": 26
   },
   "links": {
     "primary": "https://github.com/Robonomics/aira",

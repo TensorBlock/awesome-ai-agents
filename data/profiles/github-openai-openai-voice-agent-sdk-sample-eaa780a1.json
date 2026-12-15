@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/voice--realtime.md",
-    "line": 29
+    "line": 32
   },
   "links": {
     "primary": "https://github.com/openai/openai-voice-agent-sdk-sample",

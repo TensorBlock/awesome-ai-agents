@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/general-purpose-agents.md",
-    "line": 19
+    "line": 22
   },
   "links": {
     "primary": "https://github.com/Garrus800-stack/genesis-agent",

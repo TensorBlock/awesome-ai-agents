@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/research--deep-research.md",
-    "line": 36
+    "line": 37
   },
   "links": {
     "primary": "https://github.com/NVIDIA-AI-Blueprints/deep-researcher-agent",

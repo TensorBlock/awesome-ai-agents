@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 45
+    "line": 50
   },
   "links": {
     "primary": "https://github.com/pipiku915/FinMem-LLM-StockTrading",

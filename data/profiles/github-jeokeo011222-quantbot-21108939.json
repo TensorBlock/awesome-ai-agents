@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/finance--trading.md",
-    "line": 30
+    "line": 34
   },
   "links": {
     "primary": "https://github.com/jeokeo011222/quantbot",
