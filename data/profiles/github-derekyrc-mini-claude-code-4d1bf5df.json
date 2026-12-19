@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/coding--software-development.md",
-    "line": 24
+    "line": 25
   },
   "links": {
     "primary": "https://github.com/DerekYRC/mini-claude-code",

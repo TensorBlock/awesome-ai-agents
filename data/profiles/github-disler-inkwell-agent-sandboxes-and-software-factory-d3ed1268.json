@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/coding--software-development.md",
-    "line": 25
+    "line": 26
   },
   "links": {
     "primary": "https://github.com/disler/inkwell-agent-sandboxes-and-software-factory",

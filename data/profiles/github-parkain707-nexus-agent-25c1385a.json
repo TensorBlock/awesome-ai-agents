@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/coding--software-development.md",
-    "line": 46
+    "line": 47
   },
   "links": {
     "primary": "https://github.com/parkain707/nexus-agent",
