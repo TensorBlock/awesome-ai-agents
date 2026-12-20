@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/coding--software-development.md",
-    "line": 36
+    "line": 35
   },
   "links": {
     "primary": "https://github.com/ggwhite/4x",

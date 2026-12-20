@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/coding--software-development.md",
-    "line": 17
+    "line": 16
   },
   "links": {
     "primary": "https://github.com/bytedance/trae-agent",

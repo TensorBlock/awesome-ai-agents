@@ -5,7 +5,6 @@ Write code, implement features and maintain software projects. [All categories](
 Repository metadata and documentation presence were checked during collection. Listings are not runtime tests or editorial recommendations.
 
 - [100monkeys-ai/zaru-cli](https://github.com/100monkeys-ai/zaru-cli): Terminal assistant that asks permission before editing files, running commands or fetching web pages.
-- [1jehuang/jcode](https://github.com/1jehuang/jcode): Runs coding agents in parallel in the same repository and alerts them when another agent edits a file they’ve read.
 - [Aider-AI/aider](https://github.com/Aider-AI/aider): Terminal pair-programming assistant that works with LLMs on new and existing codebases.
 - [aiongo/mini-coding-agent-eino](https://github.com/aiongo/mini-coding-agent-eino): Local Go coding agent that calls tools through the CloudWeGo Eino framework.
 - [AMD-AGI/Apex](https://github.com/AMD-AGI/Apex): Pipeline that orchestrates third-party AI coding agents to optimize GPU kernels and re-benchmark end-to-end workloads.
@@ -69,3 +68,4 @@ Repository metadata and documentation presence were checked during collection. L
 - [Zfinix/aster](https://github.com/Zfinix/aster): An open-source agent harness for software work.
 - [carlosplanchon/spidercreator](https://github.com/carlosplanchon/spidercreator): Experimental agent that browses sites, plans and tests scraper candidates, and generates reusable Playwright spiders.
 - [nikivdev/code](https://github.com/nikivdev/code): Flow's developer CLI exposes a focused `f agents` interface that lists and runs Flow-aware and configured OpenCode/Gen coding agents, with project and task context plus reusable agent-instruction profiles.
+- [1jehuang/jcode](https://github.com/1jehuang/jcode): Runs coding agents in parallel in the same repository and alerts them when another agent edits a file they’ve read.

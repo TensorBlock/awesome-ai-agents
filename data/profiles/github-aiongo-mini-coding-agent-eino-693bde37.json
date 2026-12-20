@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/coding--software-development.md",
-    "line": 10
+    "line": 9
   },
   "links": {
     "primary": "https://github.com/aiongo/mini-coding-agent-eino",
