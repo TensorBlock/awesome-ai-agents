@@ -31132,5 +31132,13 @@
     "aliases": [
       "cloudflare/agents"
     ]
+  },
+  {
+    "id": "github-acedatacloud-maestromcp-d276d937",
+    "repositoryId": 1298746798,
+    "url": "https://github.com/AceDataCloud/MaestroMCP",
+    "aliases": [
+      "acedatacloud/maestromcp"
+    ]
   }
 ]

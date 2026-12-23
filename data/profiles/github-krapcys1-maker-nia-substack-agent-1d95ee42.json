@@ -6,7 +6,7 @@
   "kind": "agent",
   "source": {
     "docsPath": "docs/content--media.md",
-    "line": 12
+    "line": 13
   },
   "links": {
     "primary": "https://github.com/krapcys1-maker/nia-substack-agent",
