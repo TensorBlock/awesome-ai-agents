@@ -16,7 +16,9 @@ Edit one category file under `docs/`. Add a single line:
 
     - [owner/repo](https://github.com/owner/repo): A concise description of the task or agent-specific capability.
 
-Include the official quickstart and your affiliation in the PR description. You do not need to generate files or supply metadata. For new projects, CI will report a missing identity until a maintainer registers it and rebuilds the catalog.
+Include the official quickstart and your affiliation in the PR description. Start from current main and use the exact GitHub owner/repository name. Keep the description plain text (360 characters or fewer, no markup, links or mentions).
+
+For a single new listing, **Prepare Agent listing** generates the identity, metadata and directory files. On a fork, download the patch from the workflow run, unzip it on your PR branch, run `git apply --index agent.patch`, then commit and push. A maintainer can help. The directory check may report missing files until the patch lands. Please keep the original PR open for human review.
 
 Do not guess install commands, supported hosts, credentials, model support, license permissions, benchmark performance, or maintainer identity. Prefer a direct official quickstart when setup has multiple steps.
 
