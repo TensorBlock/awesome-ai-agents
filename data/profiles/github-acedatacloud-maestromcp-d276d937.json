@@ -1,0 +1,18 @@
+{
+  "id": "github-acedatacloud-maestromcp-d276d937",
+  "name": "AceDataCloud/MaestroMCP",
+  "description": "Lets an agent turn a brief and reference assets into a narrated video draft, then recover or revise the job through the metered Maestro service.",
+  "category": "Content & Media",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/content--media.md",
+    "line": 8
+  },
+  "links": {
+    "primary": "https://github.com/AceDataCloud/MaestroMCP",
+    "repo": "https://github.com/AceDataCloud/MaestroMCP"
+  },
+  "repository": {
+    "databaseId": 1298746798
+  }
+}

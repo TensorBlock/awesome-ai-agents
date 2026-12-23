@@ -24698,6 +24698,24 @@
     }
   },
   {
+    "id": "github-acedatacloud-maestromcp-d276d937",
+    "name": "AceDataCloud/MaestroMCP",
+    "description": "Lets an agent turn a brief and reference assets into a narrated video draft, then recover or revise the job through the metered Maestro service.",
+    "category": "Content & Media",
+    "kind": "agent",
+    "source": {
+      "docsPath": "docs/content--media.md",
+      "line": 8
+    },
+    "links": {
+      "primary": "https://github.com/AceDataCloud/MaestroMCP",
+      "repo": "https://github.com/AceDataCloud/MaestroMCP"
+    },
+    "repository": {
+      "databaseId": 1298746798
+    }
+  },
+  {
     "id": "github-agent-field-reels-af-211d4f58",
     "name": "Agent-Field/reels-af",
     "description": "Automate viral reel/tik-tok videos via AI multi-agent system. ~$0.1/reel.",
@@ -24705,7 +24723,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 8
+      "line": 9
     },
     "links": {
       "primary": "https://github.com/Agent-Field/reels-af",
@@ -24765,7 +24783,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 9
+      "line": 10
     },
     "links": {
       "primary": "https://github.com/binbingwu/Multi-Agent-Game-Localizer",
@@ -24825,7 +24843,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 10
+      "line": 11
     },
     "links": {
       "primary": "https://github.com/gupta-v/ai-video-analyzer",
@@ -24885,7 +24903,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 11
+      "line": 12
     },
     "links": {
       "primary": "https://github.com/GVCLab/CutClaw",
@@ -24945,7 +24963,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 12
+      "line": 13
     },
     "links": {
       "primary": "https://github.com/krapcys1-maker/nia-substack-agent",
@@ -25004,7 +25022,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 13
+      "line": 14
     },
     "links": {
       "primary": "https://github.com/Pan-Chera/Multi-Agent-CAD",
@@ -25070,7 +25088,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 14
+      "line": 15
     },
     "links": {
       "primary": "https://github.com/VILA-Lab/FigMirror",
@@ -25136,7 +25154,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 15
+      "line": 16
     },
     "links": {
       "primary": "https://github.com/waooAI/waoowaoo",
@@ -25206,7 +25224,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 16
+      "line": 17
     },
     "links": {
       "primary": "https://github.com/WayneJin0918/Omni-Rewriter",
@@ -25265,7 +25283,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 17
+      "line": 18
     },
     "links": {
       "primary": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
