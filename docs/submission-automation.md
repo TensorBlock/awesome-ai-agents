@@ -4,6 +4,14 @@ Contributor submits an issue -> bot validates the form and repository identity -
 
 The bot uses the existing Markdown, identity map and catalog builder. It never installs submitted projects, asserts runtime verification, approves PRs or merges them. Metadata/report issues remain manual. There are no account, invitation, registry or external badge actions.
 
+## Direct PRs
+
+**Prepare Agent listing** handles a human PR adding one row to a category on current main. It reads the submitted tree as data without checking it out. Only the base workflow and builder run. It reuses the issue bot's identity rules, preserves a historical ID for the same GitHub database ID and exact URL, and leaves moves and duplicates for review. It records GitHub observations and a pinned README when available, not a license review or runtime test.
+
+The read-only job uploads `agent.patch` for 14 days. The separate publisher uses the same App and environment below. It can commit generated files to an unchanged, unprotected, non-default branch in this repository only. For forks it posts a patch link instead. If the App client ID is absent, use the workflow summary and artifact directly. Sync a stale branch with main before retrying. Reopen the PR to regenerate the patch.
+
+Apply the patch only on the indicated PR head, review the staged changes, commit and push on the same branch. Check the normal **Check Agent directory** result after that push. Preparation never approves, merges or replaces a PR. Do not make preparation a required check.
+
 ## Enablement
 
 1. Keep the workflow disabled while configuring it. Merge the App adaptation through human review; do not bypass the required approval. It executes only code from `main`.
@@ -20,7 +28,7 @@ If GitHub blocks PR creation, the issue receives a link to the prepared branch s
 
 ## Checks and Retry
 
-The bot runs `npm run check` before publishing and restricts changes to the chosen category, identity map, README counts, catalog and the new profile. The draft PR carries the submitted usage link and host as unverified context for the maintainer. Optional metadata stays absent until reviewed, instead of creating fictitious review evidence. Numeric GitHub identity prevents duplicate entries after a rename; historical identities require human review.
+For issue submissions, the bot runs `npm run check` before publishing and restricts changes to the chosen category, identity map, README counts, catalog and the new profile. The draft PR carries the submitted usage link and host as unverified context for the maintainer. Optional metadata stays absent until reviewed, instead of creating fictitious review evidence. Numeric GitHub identity prevents duplicate entries after a rename; historical identities require human review.
 
 App-created PRs start normal CI on draft creation. Marking the draft ready also triggers checks. Neither event approves or merges it; a maintainer must review the exact diff and approve before merge. Do not merge based only on the submission run.
 

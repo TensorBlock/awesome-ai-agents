@@ -1,0 +1,91 @@
+name: Prepare Agent listing
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, synchronize, ready_for_review]
+    paths: ['docs/*.md']
+permissions:
+  contents: read
+concurrency:
+  group: prepare-agent-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.repository == 'TensorBlock/awesome-ai-agents' && github.event.pull_request.user.type == 'User' && github.event.pull_request.changed_files == 1 && github.event.pull_request.additions == 1 && github.event.pull_request.deletions == 0
+    runs-on: ubuntu-latest
+    outputs:
+      status: ${{ steps.build.outputs.status }}
+      artifact: ${{ steps.patch.outputs.artifact-id }}
+    steps:
+      # Only the trusted base is checked out. The submitted tree is read as data.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+      - run: npm ci --ignore-scripts
+      - name: Validate and generate patch
+        id: build
+        run: node .github/scripts/prepare-direct-pr.mjs prepare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        id: patch
+        if: steps.build.outputs.status == 'prepared'
+        with:
+          name: agent-pr-${{ github.event.number }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/agent.patch
+          if-no-files-found: error
+          retention-days: 14
+
+  publish:
+    needs: prepare
+    if: needs.prepare.outputs.status != ''
+    environment: agent-submissions
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+      - name: Download this run's patch for a same-repository branch
+        if: needs.prepare.outputs.status == 'prepared' && github.event.pull_request.head.repo.id == github.event.repository.id
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.prepare.outputs.artifact }}
+          merge-multiple: true
+          path: ${{ runner.temp }}
+      - name: Stage generated data without changing the trusted checkout
+        if: needs.prepare.outputs.status == 'prepared' && github.event.pull_request.head.repo.id == github.event.repository.id
+        env:
+          PR_NUMBER: ${{ github.event.number }}
+        run: |
+          git fetch --no-tags --depth=1 origin "refs/pull/$PR_NUMBER/head"
+          git apply --cached "$RUNNER_TEMP/agent.patch"
+      - name: Create repository-scoped App token
+        id: app
+        if: vars.AUTOMATION_APP_CLIENT_ID != ''
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          client-id: ${{ vars.AUTOMATION_APP_CLIENT_ID }}
+          private-key: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
+          owner: TensorBlock
+          repositories: awesome-ai-agents
+          permission-contents: ${{ github.event.pull_request.head.repo.id == github.event.repository.id && 'write' || 'read' }}
+          permission-pull-requests: write
+      - name: Update the PR or link its patch
+        if: steps.app.outcome == 'success'
+        run: node .github/scripts/prepare-direct-pr.mjs publish
+        env:
+          GITHUB_TOKEN: ${{ steps.app.outputs.token }}
+          BOT_LOGIN: ${{ steps.app.outputs.app-slug }}[bot]
+          STATUS: ${{ needs.prepare.outputs.status }}
+          ARTIFACT_ID: ${{ needs.prepare.outputs.artifact }}
+      - if: vars.AUTOMATION_APP_CLIENT_ID == ''
+        run: echo "::warning::Configure the agent-submissions App to publish results. See the preparation summary."

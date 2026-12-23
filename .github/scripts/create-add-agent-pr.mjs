@@ -27,12 +27,7 @@ export function parseSubmission(body, categories) {
   const values = sections.map((section, index) => normalized.slice(
     section.index + section[0].length, sections[index + 1]?.index ?? normalized.length).trim());
   const [repository, description, categoryName, quickstart, host, relationship, checks] = values;
-  if (!description || description === "_No response_" || description.length > 360 || /[\x00-\x1f\x7f]/.test(description)) {
-    throw new Error("Use one plain-text description line of at most 360 characters.");
-  }
-  if (/[<>\[\]`@\\]|:\/\/|www\./i.test(description)) {
-    throw new Error("Keep the description plain text without links, mentions, HTML or code markup. Put documentation links in the quickstart field.");
-  }
+  validateDescription(description);
   const category = categories.find(item => item.name === categoryName);
   if (!category) throw new Error("Choose a category from the Add Agent form.");
   let docs;
@@ -52,6 +47,15 @@ export function parseSubmission(body, categories) {
   }
   return { url: repositoryUrl(repository), description, category,
     quickstart: docs.href.replace(/[<>`]/g, character => encodeURIComponent(character)), host: requiredHost };
+}
+
+export function validateDescription(description) {
+  if (!description.trim() || description === "_No response_" || description.length > 360 || /[\x00-\x1f\x7f]/.test(description)) {
+    throw new Error("Use one plain-text description line of at most 360 characters.");
+  }
+  if (/[<>\[\]`@\\]|:\/\/|www\./i.test(description)) {
+    throw new Error("Keep the description plain text without links, mentions, HTML or code markup.");
+  }
 }
 
 export function planEntry(submission, repo, ids, catalog) {
@@ -80,20 +84,7 @@ export async function processIssue({ api, number, repository, prepare, botLogin,
   const issue = await api("GET", `${root}/issues/${number}`);
   if (issue.pull_request || !issue.title.startsWith("Add Agent:")) return "skipped";
   const branch = `agents/add-issue-${number}`;
-  const comment = async message => {
-    // Only replace this bot's own status comment, not a contributor's marker.
-    let page = 1;
-    while (true) {
-      const comments = await api("GET", `${root}/issues/${number}/comments?per_page=100&page=${page++}`);
-      const previous = comments.find(item => item.user?.login === botLogin && item.body.startsWith(marker));
-      if (previous) {
-        if (previous.body !== `${marker}\n${message}`) await api("PATCH", `${root}/issues/comments/${previous.id}`, { body: `${marker}\n${message}` });
-        return;
-      }
-      if (comments.length < 100) break;
-    }
-    await api("POST", `${root}/issues/${number}/comments`, { body: `${marker}\n${message}` });
-  };
+  const comment = message => updateStatus(api, root, number, botLogin, marker, message);
   const prs = await api("GET", `${root}/pulls?state=all&head=${repository.split("/")[0]}:${branch}&per_page=100`);
   const existingPr = prs.find(pr => pr.head?.ref === branch && pr.head?.repo?.full_name === repository);
   // Closing an issue alone is not evidence of inclusion. Use the merged PR and trusted catalog, not the editable issue body.
@@ -200,16 +191,30 @@ export async function prepareFiles(body, client) {
     files: paths.map(path => ({ path, content: readFileSync(path, "utf8") })) };
 }
 
+export async function updateStatus(api, root, number, botLogin, marker, message) {
+  const body = `${marker}\n${message}`;
+  for (let page = 1; ; page++) {
+    const comments = await api("GET", `${root}/issues/${number}/comments?per_page=100&page=${page}`);
+    const previous = comments.find(item => item.user?.login === botLogin && item.body.startsWith(marker));
+    if (previous) {
+      if (previous.body !== body) await api("PATCH", `${root}/issues/comments/${previous.id}`, { body });
+      return;
+    }
+    if (comments.length < 100) return api("POST", `${root}/issues/${number}/comments`, { body });
+  }
+}
+
+export async function api(method, path, body) {
+  const response = await fetch(`https://api.github.com${path}`, { method,
+    headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+    ...(body ? { body: JSON.stringify(body) } : {}) });
+  if (!response.ok) throw Object.assign(new Error(`GitHub API ${method} failed (${response.status})`), { status: response.status });
+  return response.status === 204 ? null : response.json();
+}
+
 async function main() {
   const repository = process.env.GITHUB_REPOSITORY;
   if (repository !== "TensorBlock/awesome-ai-agents") throw new Error("Unexpected target repository.");
-  const api = async (method, path, body) => {
-    const response = await fetch(`https://api.github.com${path}`, { method,
-      headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
-      ...(body ? { body: JSON.stringify(body) } : {}) });
-    if (!response.ok) throw Object.assign(new Error(`GitHub API ${method} failed (${response.status})`), { status: response.status });
-    return response.status === 204 ? null : response.json();
-  };
   console.log("Submission result:", await processIssue({ api, number: process.env.ISSUE_NUMBER, repository,
     prepare: prepareFiles, botLogin: process.env.BOT_LOGIN,
     catalogSha: execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(),
