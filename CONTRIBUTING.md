@@ -8,7 +8,7 @@ Use the [Add Agent form](https://github.com/TensorBlock/awesome-ai-agents/issues
 2. Choose one category and describe what the project does in one short English sentence.
 3. Link to the GitHub repository and official usage documentation. Include any required host and disclose your affiliation. Self-submissions are welcome.
 
-The bot checks for duplicates and prepares a draft PR. If validation fails, edit the same issue to retry. Once a PR exists, request corrections on the PR. A maintainer reviews and merges submissions manually.
+The bot checks for duplicates and opens a PR ready for review. If validation fails, edit the same issue to retry. Once a PR exists, request corrections on the PR. A maintainer reviews and merges submissions manually.
 
 ### Prefer a pull request?
 
@@ -59,7 +59,7 @@ Before accepting a new identity, update `data/id-map.json` with its numeric GitH
 
 The maintainer checks GitHub and README availability, relevance, implementation scope and host requirements.
 
-For bot PRs, review the source issue, official documentation and any prior research decision. Optional metadata must not imply an inspection or runtime test that has not happened. PR CI runs when the App creates the draft. Mark it ready after review, then merge after approval and passing checks. `Closes #N` closes the submission issue on merge; the bot then updates its status comment with the directory link after confirming inclusion. See [submission automation](docs/submission-automation.md) for setup and conflict handling.
+For bot PRs, review the source issue, official documentation and any prior research decision. Optional metadata must not imply an inspection or runtime test that has not happened. CI runs when the App opens the PR. Merge only after human approval and passing checks. `Closes #N` closes the submission issue on merge; the bot then updates its status comment with the directory link after confirming inclusion. See [submission automation](docs/submission-automation.md) for setup and conflict handling.
 
 ### Correction reports
 

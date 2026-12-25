@@ -140,7 +140,7 @@ export async function processIssue({ api, number, repository, prepare, botLogin,
   await api("POST", `${root}/git/refs`, { ref: `refs/heads/${branch}`, sha: commit.sha });
   let pr;
   try {
-    pr = await api("POST", `${root}/pulls`, { title: `Add ${prepared.fullName}`, head: branch, base: "main", draft: true,
+    pr = await api("POST", `${root}/pulls`, { title: `Add ${prepared.fullName}`, head: branch, base: "main", draft: false,
       body: `Closes #${number}\n\nPrepared from the Add Agent form. Human review is required.\n\n` +
         `Contributor-provided context (not yet verified):\n` +
         `- Usage documentation: <${prepared.quickstart}>\n` +
@@ -148,15 +148,15 @@ export async function processIssue({ api, number, repository, prepare, botLogin,
         `- Verify scope, implementation, official usage documentation and category.\n` +
         `- Check duplicate/previous identities${prepared.fork ? " and compare this fork with its upstream" : ""}.\n` +
         `- Review the source issue for affiliation. Verify the usage link and host; record supported metadata in a sidecar when confirmed.\n` +
-        `- Review the diff, mark ready and merge only after approval and passing PR checks.\n\n` +
+        `- Review the diff and merge only after approval and passing PR checks.\n\n` +
         (prepared.previousReview ? "Historical research contains a prior decision for this repository; review data/research/dispositions.json before accepting.\n\n" : "") +
         `No runtime testing or metadata review is asserted by this automation.` });
   } catch (error) {
     if (![403, 422].includes(error.status)) throw error;
-    await comment(`The branch is validated, but GitHub could not create the draft PR. A maintainer can inspect https://github.com/${repository}/compare/main...${branch} and check the GitHub App installation and repository permissions.`);
+    await comment(`The branch is validated, but GitHub could not create the PR. A maintainer can inspect https://github.com/${repository}/compare/main...${branch} and check the GitHub App installation and repository permissions.`);
     throw error;
   }
-  await comment(`Draft PR: ${pr.html_url}. A maintainer will review it before merging. For corrections, comment on the PR; editing this issue does not overwrite it. Thanks for contributing.`);
+  await comment(`Thanks! ${pr.html_url} is ready for maintainer review. Please post corrections on the PR.`);
   return "created";
 }
 
