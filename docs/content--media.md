@@ -6,6 +6,7 @@ Repository metadata and documentation presence were checked during collection. L
 
 - [11cafe/jaaz](https://github.com/11cafe/jaaz): The open-source multimodal creative assistant This is a substitute for Canva and Manus that prioritizes privacy and is usable locally.
 - [AceDataCloud/MaestroMCP](https://github.com/AceDataCloud/MaestroMCP): Lets an agent turn a brief and reference assets into a narrated video draft, then recover or revise the job through the metered Maestro service.
+- [AL-Global-Org/martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin): Claude Code plugin that makes product photos and short ad clips from a product URL or prompt through the MartLLM API, quoting the cost before each call.
 - [Agent-Field/reels-af](https://github.com/Agent-Field/reels-af): Automate viral reel/tik-tok videos via AI multi-agent system. ~$0.1/reel.
 - [binbingwu/Multi-Agent-Game-Localizer](https://github.com/binbingwu/Multi-Agent-Game-Localizer): Game localization tool where Claude orchestrates and reviews while local LLMs translate text and patches are built locally.
 - [gupta-v/ai-video-analyzer](https://github.com/gupta-v/ai-video-analyzer): Streamlit app that analyzes uploaded videos with Gemini 1.5 Flash and answers questions using DuckDuckGo web search.
