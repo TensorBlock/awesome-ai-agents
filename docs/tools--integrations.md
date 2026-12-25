@@ -189,3 +189,4 @@ Repository metadata and documentation presence were checked during collection. L
 - [nickrunning/wechat-selkies](https://github.com/nickrunning/wechat-selkies): Self-hosted WeChat and QQ desktop bridge with an Agent-control API and installable automation skill.
 - [vercel-labs/skills](https://github.com/vercel-labs/skills): CLI for discovering and installing Agent Skills into supported Agent-client directory layouts.
 - [leestott/foundry-cicd](https://github.com/leestott/foundry-cicd): Reference GitHub Actions and Azure DevOps pipelines for Microsoft Foundry agents, with build/config validation, unit and tool tests, evaluation quality gates, staged promotion, approvals and smoke tests.
+- [leadsets/leadsets-mcp](https://github.com/leadsets/leadsets-mcp): Connects AI agents over remote MCP to search B2B people and companies, enrich contact and company records, verify work emails, and scrape public company pages.

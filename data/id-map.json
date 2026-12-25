@@ -31140,5 +31140,13 @@
     "aliases": [
       "acedatacloud/maestromcp"
     ]
+  },
+  {
+    "id": "github-leadsets-leadsets-mcp-4dfc362a",
+    "repositoryId": 1450055017,
+    "url": "https://github.com/leadsets/leadsets-mcp",
+    "aliases": [
+      "leadsets/leadsets-mcp"
+    ]
   }
 ]
