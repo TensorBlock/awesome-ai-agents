@@ -31140,5 +31140,13 @@
     "aliases": [
       "acedatacloud/maestromcp"
     ]
+  },
+  {
+    "id": "github-openkeep-opentiara-667fd59b",
+    "repositoryId": 1501488399,
+    "url": "https://github.com/openkeep/opentiara",
+    "aliases": [
+      "openkeep/opentiara"
+    ]
   }
 ]
