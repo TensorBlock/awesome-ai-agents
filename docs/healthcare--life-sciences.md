@@ -84,3 +84,4 @@ Repository metadata and documentation presence were checked during collection. L
 - [zatpds/drugagent](https://github.com/zatpds/drugagent): Multi-agent LLM system for drug-target interaction prediction, with coordinator, ML prediction, knowledge graph, search and reasoning agents.
 - [zhenxianglance/medagent-cdr-agent](https://github.com/zhenxianglance/medagent-cdr-agent): A medagent for CDR selection and execution.
 - [laigit-dot/ai-voice-agent](https://github.com/laigit-dot/ai-voice-agent): Voice-based healthcare prototype with LangGraph workflows for patient intake and triage.
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com): Connects AI agents over zero-auth Streamable HTTP MCP (12 read-only tools) and clinical skills to query 60 browser-private medical calculators, 52 health quizzes, 134,700+ Vietnam clinics, and cited clinical methodology notes across 15 languages (educational reference only, Zero-PHI).
