@@ -31140,5 +31140,13 @@
     "aliases": [
       "acedatacloud/maestromcp"
     ]
+  },
+  {
+    "id": "github-mvplab-ai-boxfork-35dd97ca",
+    "repositoryId": 1484834367,
+    "url": "https://github.com/mvplab-ai/boxfork",
+    "aliases": [
+      "mvplab-ai/boxfork"
+    ]
   }
 ]
