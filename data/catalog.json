@@ -154684,6 +154684,24 @@
     }
   },
   {
+    "id": "github-openkeep-opentiara-667fd59b",
+    "name": "openkeep/opentiara",
+    "description": "Local-first human sidecar for coding and browser agents that pauses at 2FA, passkeys, Turnstile and irreversible actions so the user can approve them from a phone without exposing secrets to the model.",
+    "category": "Guardrails & Safety",
+    "kind": "infrastructure",
+    "source": {
+      "docsPath": "docs/guardrails--safety.md",
+      "line": 131
+    },
+    "links": {
+      "primary": "https://github.com/openkeep/opentiara",
+      "repo": "https://github.com/openkeep/opentiara"
+    },
+    "repository": {
+      "databaseId": 1501488399
+    }
+  },
+  {
     "id": "github-5dive-ai-openagent-381fd659",
     "name": "5dive-ai/openagent",
     "description": "Open spec and CLI (MIT) for AI agent identity and agent-to-agent messaging. Runs with npx.",
