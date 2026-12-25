@@ -5,7 +5,7 @@ labels: ["agent-submission"]
 body:
   - type: markdown
     attributes:
-      value: "Standalone skills, plugins, roles and starter templates are out of scope. The bot prepares a draft PR; a maintainer reviews and merges it. If validation fails, edit this issue to retry. Once a PR exists, request corrections on that PR."
+      value: "Standalone skills, plugins, roles and starter templates are out of scope. The bot opens a PR ready for review; a maintainer reviews and merges it. If validation fails, edit this issue to retry. Once a PR exists, request corrections on that PR."
   - type: input
     id: repository
     attributes:

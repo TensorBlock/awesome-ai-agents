@@ -1,6 +1,6 @@
 # Add Agent Submission Workflow
 
-Contributor submits an issue -> bot validates the form and repository identity -> draft PR and CI -> human project review -> human marks ready -> human merge after approval and passing checks -> source issue closes -> bot updates its status comment with the directory link.
+Contributor submits an issue -> bot validates the form and repository identity -> PR ready for review and CI -> human project review -> human merge after approval and passing checks -> source issue closes -> bot updates its status comment with the directory link.
 
 The bot uses the existing Markdown, identity map and catalog builder. It never installs submitted projects, asserts runtime verification, approves PRs or merges them. Metadata/report issues remain manual. There are no account, invitation, registry or external badge actions.
 
@@ -18,7 +18,7 @@ Apply the patch only on the indicated PR head, review the staged changes, commit
 2. Ensure the `agent-submission`, `metadata` and `entry-report` issue labels exist. The latter two identify manually reviewed correction queues. Protect `main` with a required approving review and the GitHub Actions `check` status, including administrators. Do not add the App as a bypass actor or make the submission workflow a required check.
 3. Add only `awesome-ai-agents` to the existing `tensorblock-mcp-automation` App installation's selected repositories. Preserve its existing MCP access and permissions: Contents, Issues and Pull requests write. Do not change organization Actions policy.
 4. Create the `agent-submissions` environment with a single deployment rule for the **branch** `main`, no tag rules, admin bypass disabled and no required environment reviewers. Store `AUTOMATION_APP_CLIENT_ID` as an environment variable and `AUTOMATION_APP_PRIVATE_KEY` as an environment secret. Do not duplicate the key as a repository or organization secret. An App manager can generate an additional key without replacing or revoking the key used by MCP.
-5. Enable the workflow after the App installation, credentials and code are ready. Submit one real project through the form. While its draft is open, dispatch the workflow again for the same issue and verify that it reuses the existing PR and status comment. Review the draft, mark it ready, check CI and merge manually. Confirm the source issue closes and the catalog/profile appear on main.
+5. Enable the workflow after the App installation, credentials and code are ready. Submit one real project through the form. While its PR is open, dispatch the workflow again for the same issue and verify that it reuses the existing PR and status comment. Review the PR, check CI and merge manually. Confirm the source issue closes and the catalog/profile appear on main.
 
 The job's built-in `GITHUB_TOKEN` remains read-only. Immediately before submission processing, the pinned token action requests a short-lived App token restricted to `TensorBlock/awesome-ai-agents` with the three write permissions above, and revokes it after the job. The script removes this token from the environment passed to `npm run check`. It never approves or merges a PR.
 
@@ -28,9 +28,9 @@ If GitHub blocks PR creation, the issue receives a link to the prepared branch s
 
 ## Checks and Retry
 
-For issue submissions, the bot runs `npm run check` before publishing and restricts changes to the chosen category, identity map, README counts, catalog and the new profile. The draft PR carries the submitted usage link and host as unverified context for the maintainer. Optional metadata stays absent until reviewed, instead of creating fictitious review evidence. Numeric GitHub identity prevents duplicate entries after a rename; historical identities require human review.
+For issue submissions, the bot runs `npm run check` before publishing and restricts changes to the chosen category, identity map, README counts, catalog and the new profile. The PR carries the submitted usage link and host as unverified context for the maintainer. Optional metadata stays absent until reviewed, instead of creating fictitious review evidence. Numeric GitHub identity prevents duplicate entries after a rename; historical identities require human review.
 
-App-created PRs start normal CI on draft creation. Marking the draft ready also triggers checks. Neither event approves or merges it; a maintainer must review the exact diff and approve before merge. Do not merge based only on the submission run.
+App-created PRs open ready for review and start normal CI. This does not approve or merge them; a maintainer must review the exact diff and approve before merge. Do not merge based only on the submission run.
 
 Invalid forms receive a short correction message. Edit the issue to retry. The workflow can also be dispatched with an issue number. It reuses its status comment. Existing PRs, including closed ones, are never recreated or overwritten. A branch left after a failed API request must be inspected by a maintainer before opening a PR from it.
 
@@ -42,4 +42,4 @@ For bot-authored PRs, if the source issue was closed before the PR merged, `Clos
 
 Two additions may conflict in generated files or the identity map. On the existing PR branch, merge current main, retain both intended Markdown entries and identity records, resolve generated-file conflicts, then run `npm run check` to regenerate README, catalog and profiles. Commit and push to that same branch; no replacement PR is needed. Preserve existing stable IDs and historical identity mappings. Recheck for duplicate numeric repository IDs before merging.
 
-Corrections after draft creation are incorporated by a maintainer. The bot deliberately does not force-push over human edits. Disabling the Add Agent workflow stops automation without affecting direct PRs or existing listings.
+Corrections after PR creation are incorporated by a maintainer. The bot deliberately does not force-push over human edits. Disabling the Add Agent workflow stops automation without affecting direct PRs or existing listings.

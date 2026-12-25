@@ -94,14 +94,15 @@ function fixture({ existing = false, branch = false, blocked = false, closed = f
   const lookupEntry = id => id === "github-new-name-12345678" ? { id, source: { docsPath: "docs/coding.md", line: 12 } } : null;
   return { args: { api, number: 1, repository: "test/repo", prepare, botLogin, lookupEntry, catalogSha: "a".repeat(40) }, calls, comments, prRecord, files };
 }
-test("issue creates a draft, preserves human review, and repeated events do not recreate it", async () => {
-  const { args, calls } = fixture();
+test("issue opens a PR ready for review, preserves human review, and repeated events do not recreate it", async () => {
+  const { args, calls, comments } = fixture();
   assert.equal(await processIssue(args), "created");
+  assert.match(comments[0].body, /ready for maintainer review/);
   assert.equal(await processIssue(args), "existing-pr");
   assert.equal(await processIssue(args), "existing-pr");
   const creates = calls.filter(call => call.path.endsWith("/pulls"));
   assert.equal(creates.length, 1);
-  assert.equal(creates[0].payload.draft, true);
+  assert.equal(creates[0].payload.draft, false);
   assert.match(creates[0].payload.body, /Closes #1/);
   assert.match(creates[0].payload.body, /compare this fork/);
   assert.match(creates[0].payload.body, /Historical research/);
@@ -170,7 +171,7 @@ test("merged feedback reuses the bot comment and links the catalog entry without
   prRecord.state = "closed";
   prRecord.merged_at = "2026-12-11T17:25:05Z";
   args.prepare = async () => { throw new Error("Closed issues must not prepare files"); };
-  comments.push({ id: 4, body: "<!-- add-agent-submission -->\nDraft PR", user: { login: args.botLogin } });
+  comments.push({ id: 4, body: "<!-- add-agent-submission -->\nSubmission PR", user: { login: args.botLogin } });
   assert.equal(await processIssue(args), "merged");
   assert.equal(await processIssue(args), "merged");
   assert.equal(comments.length, 1);

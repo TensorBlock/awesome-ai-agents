@@ -37,7 +37,7 @@ jobs:
           permission-contents: write
           permission-issues: write
           permission-pull-requests: write
-      - name: Prepare a draft or update submission feedback
+      - name: Open a PR or update submission feedback
         run: node .github/scripts/create-add-agent-pr.mjs
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}

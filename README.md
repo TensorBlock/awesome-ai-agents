@@ -101,7 +101,7 @@ Each project appears in one primary category. Standalone MCP servers have a [sep
 
 [Open the Add Agent form](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml) with a GitHub repository, a short description and an official usage link. Self-submissions are welcome. **No pull request required.**
 
-The bot checks for duplicates and prepares a draft PR. A maintainer reviews the project and decides whether to merge. Once accepted, the bot links to your listing in the original issue.
+The bot checks for duplicates and opens a PR ready for review. A maintainer reviews the project and decides whether to merge. Once accepted, the bot links to your listing in the original issue.
 
 Prefer a PR? Edit one category file under `docs/`. CI may flag a missing ID until a maintainer registers it and rebuilds the catalog. See [contribution guidelines](CONTRIBUTING.md).
 
