@@ -3,7 +3,7 @@
 # Awesome AI Agents ![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
 <!-- coverage:start -->
-**2,438 GitHub projects** across **32 categories**
+**2,439 GitHub projects** across **32 categories**
 <!-- coverage:end -->
 
 Find AI agents for coding, research and automation, or explore the frameworks and tools to build your own.
@@ -82,13 +82,13 @@ Each project appears in one primary category. Standalone MCP servers have a [sep
 </details>
 
 <details>
-<summary><strong>Agent infrastructure</strong> · 969 projects</summary>
+<summary><strong>Agent infrastructure</strong> · 970 projects</summary>
 
 | Category | Projects |
 | --- | ---: |
 | [Memory & Context](docs/memory--context.md) | 176 |
 | [Sandboxes & Execution](docs/sandboxes--execution.md) | 101 |
-| [Agent Tools & Integrations](docs/tools--integrations.md) | 185 |
+| [Agent Tools & Integrations](docs/tools--integrations.md) | 186 |
 | [Evaluation & Benchmarks](docs/evaluation--benchmarks.md) | 259 |
 | [Observability](docs/observability.md) | 84 |
 | [Guardrails & Safety](docs/guardrails--safety.md) | 124 |

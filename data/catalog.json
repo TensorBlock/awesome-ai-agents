@@ -125340,6 +125340,24 @@
     }
   },
   {
+    "id": "github-leadsets-leadsets-mcp-4dfc362a",
+    "name": "leadsets/leadsets-mcp",
+    "description": "Connects AI agents over remote MCP to search B2B people and companies, enrich contact and company records, verify work emails, and scrape public company pages.",
+    "category": "Agent Tools & Integrations",
+    "kind": "infrastructure",
+    "source": {
+      "docsPath": "docs/tools--integrations.md",
+      "line": 192
+    },
+    "links": {
+      "primary": "https://github.com/leadsets/leadsets-mcp",
+      "repo": "https://github.com/leadsets/leadsets-mcp"
+    },
+    "repository": {
+      "databaseId": 1450055017
+    }
+  },
+  {
     "id": "github-0717376-cowork-bench-c02a9916",
     "name": "0717376/cowork_bench",
     "description": "Tests agents on office workflows that span multiple MCP tools, from querying data to creating documents.",
