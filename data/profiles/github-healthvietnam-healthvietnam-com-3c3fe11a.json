@@ -1,0 +1,18 @@
+{
+  "id": "github-healthvietnam-healthvietnam-com-3c3fe11a",
+  "name": "healthvietnam/healthvietnam.com",
+  "description": "Connects AI agents over zero-auth Streamable HTTP MCP (12 read-only tools) and clinical skills to query 60 browser-private medical calculators, 52 health quizzes, 134,700+ Vietnam clinics, and cited clinical methodology notes across 15 languages (educational reference only, Zero-PHI).",
+  "category": "Healthcare & Life Sciences",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/healthcare--life-sciences.md",
+    "line": 87
+  },
+  "links": {
+    "primary": "https://github.com/healthvietnam/healthvietnam.com",
+    "repo": "https://github.com/healthvietnam/healthvietnam.com"
+  },
+  "repository": {
+    "databaseId": 1495811144
+  }
+}
