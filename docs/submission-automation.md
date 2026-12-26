@@ -1,8 +1,14 @@
 # Add Agent Submission Workflow
 
-Contributor submits an issue -> bot validates the form and repository identity -> PR ready for review and CI -> human project review -> human merge after approval and passing checks -> source issue closes -> bot updates its status comment with the directory link.
+Contributor submits an issue -> bot validates the form and repository identity -> PR ready for review and CI -> directory agent verifies the project -> merge after passing checks -> source issue closes -> bot updates its status comment with the directory link.
 
-The bot uses the existing Markdown, identity map and catalog builder. It never installs submitted projects, asserts runtime verification, approves PRs or merges them. Metadata/report issues remain manual. There are no account, invitation, registry or external badge actions.
+The bot uses the existing Markdown, identity map and catalog builder. It never installs submitted projects, asserts runtime verification, approves PRs or merges them. There are no account, invitation, registry or external badge actions.
+
+## Directory reviewer
+
+The [Lagrange reviewer](../agents/daily-awesome-ai-agents-review/AGENTS.md) independently reviews open issues and PRs. It may merge verified directory changes, request a specific correction or explain and close invalid submissions. It does not merge code, workflow or policy changes. Configure `AGENT_REVIEW_TOKEN` only for this repository (Contents, Issues and Pull requests: write; Actions and Checks: read). Never copy the submission App private key to the reviewer.
+
+GitHub Actions handles contributor thanks on issue closure and PR closure or merge into main. Direct contributions get a comment on their own thread. For an App submission, both events share one comment on the source issue. The optional star request and Lagrange Cloud credit offer are independent of acceptance. The reviewer must not repeat them.
 
 ## Direct PRs
 
@@ -15,10 +21,10 @@ Apply the patch only on the indicated PR head, review the staged changes, commit
 ## Enablement
 
 1. Keep the workflow disabled while configuring it. Merge the App adaptation through human review; do not bypass the required approval. It executes only code from `main`.
-2. Ensure the `agent-submission`, `metadata` and `entry-report` issue labels exist. The latter two identify manually reviewed correction queues. Protect `main` with a required approving review and the GitHub Actions `check` status, including administrators. Do not add the App as a bypass actor or make the submission workflow a required check.
+2. Ensure the `agent-submission`, `metadata` and `entry-report` issue labels exist. The latter two identify correction queues. Require the GitHub Actions `check` result before merging submissions. Do not add the App as a bypass actor or make the submission workflow a required check.
 3. Add only `awesome-ai-agents` to the existing `tensorblock-mcp-automation` App installation's selected repositories. Preserve its existing MCP access and permissions: Contents, Issues and Pull requests write. Do not change organization Actions policy.
 4. Create the `agent-submissions` environment with a single deployment rule for the **branch** `main`, no tag rules, admin bypass disabled and no required environment reviewers. Store `AUTOMATION_APP_CLIENT_ID` as an environment variable and `AUTOMATION_APP_PRIVATE_KEY` as an environment secret. Do not duplicate the key as a repository or organization secret. An App manager can generate an additional key without replacing or revoking the key used by MCP.
-5. Enable the workflow after the App installation, credentials and code are ready. Submit one real project through the form. While its PR is open, dispatch the workflow again for the same issue and verify that it reuses the existing PR and status comment. Review the PR, check CI and merge manually. Confirm the source issue closes and the catalog/profile appear on main.
+5. Enable the workflow after the App installation, credentials and code are ready. Submit one real project through the form. While its PR is open, dispatch the workflow again for the same issue and verify that it reuses the existing PR and status comment. Verify that review and passing CI precede merge. Confirm the source issue closes and the catalog/profile appear on main.
 
 The job's built-in `GITHUB_TOKEN` remains read-only. Immediately before submission processing, the pinned token action requests a short-lived App token restricted to `TensorBlock/awesome-ai-agents` with the three write permissions above, and revokes it after the job. The script removes this token from the environment passed to `npm run check`. It never approves or merges a PR.
 
@@ -28,18 +34,18 @@ If GitHub blocks PR creation, the issue receives a link to the prepared branch s
 
 ## Checks and Retry
 
-For issue submissions, the bot runs `npm run check` before publishing and restricts changes to the chosen category, identity map, README counts, catalog and the new profile. The PR carries the submitted usage link and host as unverified context for the maintainer. Optional metadata stays absent until reviewed, instead of creating fictitious review evidence. Numeric GitHub identity prevents duplicate entries after a rename; historical identities require human review.
+For issue submissions, the bot runs `npm run check` before publishing and restricts changes to the chosen category, identity map, README counts, catalog and the new profile. The PR carries the submitted usage link and host as unverified context for the maintainer. Optional metadata stays absent until reviewed, instead of creating fictitious review evidence. Numeric GitHub identity prevents duplicate entries after a rename; historical identities require verification before reuse.
 
-App-created PRs open ready for review and start normal CI. This does not approve or merge them; a maintainer must review the exact diff and approve before merge. Do not merge based only on the submission run.
+App-created PRs open ready for review and start normal CI. This does not approve or merge them; the independent reviewer must verify the exact diff and check CI before merge. Do not merge based only on the submission run.
 
 Invalid forms receive a short correction message. Edit the issue to retry. The workflow can also be dispatched with an issue number. It reuses its status comment. Existing PRs, including closed ones, are never recreated or overwritten. A branch left after a failed API request must be inspected by a maintainer before opening a PR from it.
 
-Closing an issue triggers a feedback check, not approval or inclusion. The bot requires its same-repository submission PR to have merged into `main`, exactly one added profile in that PR, and the corresponding entry in the trusted current catalog. It updates only its own status comment with a snapshot link pinned to the exact catalog checkout, so later edits or category removals cannot move the target. Closed issues without a matching merged listing stay untouched; reopening a merged submission preserves the merged feedback. No files are prepared for closed issues.
+Closing an issue triggers a feedback check, not approval or inclusion. The bot requires its same-repository submission PR to have merged into `main`, exactly one added profile in that PR, and the corresponding entry in the trusted current catalog. It updates only its own status comment with a snapshot link pinned to the exact catalog checkout, so later edits or category removals cannot move the target. Issues without a matching merged listing get no listing link; reopening a merged submission preserves the merged feedback. No files are prepared for closed issues.
 
-For bot-authored PRs, if the source issue was closed before the PR merged, `Closes #N` was removed, or the feedback run failed, dispatch the workflow from `main` with the issue number after merge. This retries the same comment without creating another PR. Direct contributor PRs, maintainer-opened fallback PRs and metadata/problem reports retain manual feedback; the maintainer should link the corrected listing when resolving the report.
+For bot-authored PRs, if the source issue was closed before the PR merged, `Closes #N` was removed, or the feedback run failed, dispatch the workflow from `main` with the issue number after merge. This retries the same comment without creating another PR. Link the corrected listing when resolving a report.
 
 ## Concurrent Submissions and Conflicts
 
 Two additions may conflict in generated files or the identity map. On the existing PR branch, merge current main, retain both intended Markdown entries and identity records, resolve generated-file conflicts, then run `npm run check` to regenerate README, catalog and profiles. Commit and push to that same branch; no replacement PR is needed. Preserve existing stable IDs and historical identity mappings. Recheck for duplicate numeric repository IDs before merging.
 
-Corrections after PR creation are incorporated by a maintainer. The bot deliberately does not force-push over human edits. Disabling the Add Agent workflow stops automation without affecting direct PRs or existing listings.
+Corrections after PR creation are incorporated by a maintainer. The bot deliberately does not force-push over human edits. Pause the Lagrange trigger to stop autonomous reviews. The two submission workflows handle their own feedback separately.

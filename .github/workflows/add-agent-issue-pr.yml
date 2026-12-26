@@ -14,7 +14,10 @@ concurrency:
   cancel-in-progress: false
 jobs:
   prepare:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'Add Agent:'))
+    if: github.repository == 'TensorBlock/awesome-ai-agents' && github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.action == 'closed' || startsWith(github.event.issue.title, 'Add Agent:'))
+    concurrency:
+      group: agent-feedback-agents/add-issue-${{ github.event.issue.number || inputs.issue_number }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     environment: agent-submissions
     steps:
@@ -34,10 +37,17 @@ jobs:
           private-key: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
           owner: TensorBlock
           repositories: awesome-ai-agents
-          permission-contents: write
+          permission-contents: ${{ github.event.action == 'closed' && 'read' || 'write' }}
           permission-issues: write
-          permission-pull-requests: write
+          permission-pull-requests: ${{ github.event.action == 'closed' && 'read' || 'write' }}
+      - name: Thank the issue author
+        if: github.event.action == 'closed'
+        run: node .github/scripts/close-feedback.mjs
+        env:
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
+          BOT_LOGIN: ${{ steps.app-token.outputs.app-slug }}[bot]
       - name: Open a PR or update submission feedback
+        if: "!cancelled() && steps.app-token.outcome == 'success' && (github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'Add Agent:'))"
         run: node .github/scripts/create-add-agent-pr.mjs
         env:
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
