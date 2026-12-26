@@ -117,7 +117,7 @@ export async function processIssue({ api, number, repository, prepare, botLogin,
     return "needs-input";
   }
   if (prepared.existing) {
-    await comment(prepared.existing === "listed" ? `This GitHub repository is already listed. [Improve metadata](https://github.com/${repository}/issues/new?template=improve-metadata.yml) for usage, host or license details; [report an entry problem](https://github.com/${repository}/issues/new?template=report-broken-entry.yml) for links, duplicates, categories or descriptions. Maintainers review both.` :
+    await comment(prepared.existing === "listed" ? `This GitHub repository is already listed. [Improve metadata](https://github.com/${repository}/issues/new?template=improve-metadata.yml) for usage, host or license details; [report an entry problem](https://github.com/${repository}/issues/new?template=report-broken-entry.yml) for links, duplicates, categories or descriptions. Both are reviewed.` :
       "This repository has a historical identity. A maintainer must review it before restoring an entry; no new ID was created.");
     return prepared.existing;
   }
@@ -141,14 +141,14 @@ export async function processIssue({ api, number, repository, prepare, botLogin,
   let pr;
   try {
     pr = await api("POST", `${root}/pulls`, { title: `Add ${prepared.fullName}`, head: branch, base: "main", draft: false,
-      body: `Closes #${number}\n\nPrepared from the Add Agent form. Human review is required.\n\n` +
+      body: `Closes #${number}\n\nPrepared from the Add Agent form.\n\n` +
         `Contributor-provided context (not yet verified):\n` +
         `- Usage documentation: <${prepared.quickstart}>\n` +
         `- Required host: ${prepared.host ? "`" + prepared.host + "`" : "Not supplied"}\n\n` +
         `- Verify scope, implementation, official usage documentation and category.\n` +
         `- Check duplicate/previous identities${prepared.fork ? " and compare this fork with its upstream" : ""}.\n` +
         `- Review the source issue for affiliation. Verify the usage link and host; record supported metadata in a sidecar when confirmed.\n` +
-        `- Review the diff and merge only after approval and passing PR checks.\n\n` +
+        `- Review the diff and merge only after verification and passing PR checks.\n\n` +
         (prepared.previousReview ? "Historical research contains a prior decision for this repository; review data/research/dispositions.json before accepting.\n\n" : "") +
         `No runtime testing or metadata review is asserted by this automation.` });
   } catch (error) {
@@ -156,7 +156,7 @@ export async function processIssue({ api, number, repository, prepare, botLogin,
     await comment(`The branch is validated, but GitHub could not create the PR. A maintainer can inspect https://github.com/${repository}/compare/main...${branch} and check the GitHub App installation and repository permissions.`);
     throw error;
   }
-  await comment(`Thanks! ${pr.html_url} is ready for maintainer review. Please post corrections on the PR.`);
+  await comment(`Thanks! ${pr.html_url} is ready for review. Please post corrections on the PR.`);
   return "created";
 }
 
@@ -191,13 +191,13 @@ export async function prepareFiles(body, client) {
     files: paths.map(path => ({ path, content: readFileSync(path, "utf8") })) };
 }
 
-export async function updateStatus(api, root, number, botLogin, marker, message) {
+export async function updateStatus(api, root, number, botLogin, marker, message, replace = true) {
   const body = `${marker}\n${message}`;
   for (let page = 1; ; page++) {
     const comments = await api("GET", `${root}/issues/${number}/comments?per_page=100&page=${page}`);
     const previous = comments.find(item => item.user?.login === botLogin && item.body.startsWith(marker));
     if (previous) {
-      if (previous.body !== body) await api("PATCH", `${root}/issues/comments/${previous.id}`, { body });
+      if (replace && previous.body !== body) await api("PATCH", `${root}/issues/comments/${previous.id}`, { body });
       return;
     }
     if (comments.length < 100) return api("POST", `${root}/issues/${number}/comments`, { body });

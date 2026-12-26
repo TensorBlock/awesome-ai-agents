@@ -2,8 +2,7 @@ name: Prepare Agent listing
 on:
   pull_request_target:
     branches: [main]
-    types: [opened, reopened, synchronize, ready_for_review]
-    paths: ['docs/*.md']
+    types: [opened, reopened, synchronize, ready_for_review, closed]
 permissions:
   contents: read
 concurrency:
@@ -11,8 +10,35 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  feedback:
+    if: github.repository == 'TensorBlock/awesome-ai-agents' && github.event.action == 'closed'
+    runs-on: ubuntu-latest
+    environment: agent-submissions
+    # A submission PR and its source issue may close together.
+    concurrency:
+      group: ${{ github.event.pull_request.user.type == 'Bot' && github.event.pull_request.head.repo.id == github.event.repository.id && format('agent-feedback-{0}', github.event.pull_request.head.ref) || format('agent-feedback-pr-{0}', github.event.number) }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        id: app
+        with:
+          client-id: ${{ vars.AUTOMATION_APP_CLIENT_ID }}
+          private-key: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
+          owner: TensorBlock
+          repositories: awesome-ai-agents
+          permission-issues: write
+          permission-pull-requests: read
+      - run: node .github/scripts/close-feedback.mjs
+        env:
+          GITHUB_TOKEN: ${{ steps.app.outputs.token }}
+          BOT_LOGIN: ${{ steps.app.outputs.app-slug }}[bot]
+
   prepare:
-    if: github.repository == 'TensorBlock/awesome-ai-agents' && github.event.pull_request.user.type == 'User' && github.event.pull_request.changed_files == 1 && github.event.pull_request.additions == 1 && github.event.pull_request.deletions == 0
+    if: github.repository == 'TensorBlock/awesome-ai-agents' && github.event.action != 'closed' && github.event.pull_request.user.type == 'User' && github.event.pull_request.changed_files == 1 && github.event.pull_request.additions == 1 && github.event.pull_request.deletions == 0
     runs-on: ubuntu-latest
     outputs:
       status: ${{ steps.build.outputs.status }}

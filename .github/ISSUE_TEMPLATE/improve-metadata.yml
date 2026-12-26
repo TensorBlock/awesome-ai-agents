@@ -5,7 +5,7 @@ labels: ["metadata"]
 body:
   - type: markdown
     attributes:
-      value: "Anyone can propose metadata corrections. A maintainer reviews the evidence and prepares or reviews a PR; this form does not create a PR automatically. For a broken link, duplicate, wrong category or description, use [Report an entry problem](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=report-broken-entry.yml)."
+      value: "Anyone can propose metadata corrections. The review agent checks the evidence. This form does not create a PR automatically. For a broken link, duplicate, wrong category or description, use [Report an entry problem](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=report-broken-entry.yml)."
   - type: input
     id: entry
     attributes:
