@@ -4214,6 +4214,24 @@
     }
   },
   {
+    "id": "github-1jehuang-jcode-2a7f0fdd",
+    "name": "1jehuang/jcode",
+    "description": "Runs coding agents in parallel in the same repository and alerts them when another agent edits a file they’ve read.",
+    "category": "Coding & Software Development",
+    "kind": "agent",
+    "source": {
+      "docsPath": "docs/coding--software-development.md",
+      "line": 71
+    },
+    "links": {
+      "primary": "https://github.com/1jehuang/jcode",
+      "repo": "https://github.com/1jehuang/jcode"
+    },
+    "repository": {
+      "databaseId": 1128204614
+    }
+  },
+  {
     "id": "github-addyosmani-adverse-58097562",
     "name": "addyosmani/adverse",
     "description": "Command-line tool that runs multiple agents to challenge each other's code review findings.",

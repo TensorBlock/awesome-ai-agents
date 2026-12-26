@@ -45,7 +45,7 @@ Each project appears in one primary category. Standalone MCP servers have a [sep
 
 | Category | Projects |
 | --- | ---: |
-| [Coding & Software Development](docs/coding--software-development.md) | 64 |
+| [Coding & Software Development](docs/coding--software-development.md) | 65 |
 | [Code Review & Testing Agents](docs/code-review--testing.md) | 15 |
 | [DevOps & SRE](docs/devops--sre.md) | 47 |
 | [Security Agents](docs/security-agents.md) | 10 |

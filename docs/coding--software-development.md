@@ -68,3 +68,4 @@ Repository metadata and documentation presence were checked during collection. L
 - [Zfinix/aster](https://github.com/Zfinix/aster): An open-source agent harness for software work.
 - [carlosplanchon/spidercreator](https://github.com/carlosplanchon/spidercreator): Experimental agent that browses sites, plans and tests scraper candidates, and generates reusable Playwright spiders.
 - [nikivdev/code](https://github.com/nikivdev/code): Flow's developer CLI exposes a focused `f agents` interface that lists and runs Flow-aware and configured OpenCode/Gen coding agents, with project and task context plus reusable agent-instruction profiles.
+- [1jehuang/jcode](https://github.com/1jehuang/jcode): Runs coding agents in parallel in the same repository and alerts them when another agent edits a file they’ve read.
