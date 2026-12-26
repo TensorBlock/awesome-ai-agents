@@ -1,0 +1,18 @@
+{
+  "id": "github-mvplab-ai-boxfork-35dd97ca",
+  "name": "mvplab-ai/boxfork",
+  "description": "Runs agent code in gVisor-isolated Linux sandboxes on a machine you own: one Go binary serves a CLI, Python and TypeScript SDKs, an HTTP API and an MCP server, with file snapshot, fork and reset, sandboxes with the network off, and sandboxes with a whole NVIDIA GPU.",
+  "category": "Sandboxes & Execution",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/sandboxes--execution.md",
+    "line": 108
+  },
+  "links": {
+    "primary": "https://github.com/mvplab-ai/boxfork",
+    "repo": "https://github.com/mvplab-ai/boxfork"
+  },
+  "repository": {
+    "databaseId": 1484834367
+  }
+}
