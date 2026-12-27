@@ -37,3 +37,4 @@ Repository metadata and documentation presence were checked during collection. L
 - [X-PLUG/MobileAgent](https://github.com/X-PLUG/MobileAgent): Mobile-Agent: The Powerful GUI Agent Family.
 - [xlang-ai/OpenCUA](https://github.com/xlang-ai/OpenCUA): NeurIPS 2025 Spotlight OpenCUA: Open Foundations for Computer-Use Agents.
 - [jeffrey-zang/opus](https://github.com/jeffrey-zang/opus): On-device computer use agent that runs fully in the background 🪄.
+- [Townsvilledh/free-agent](https://github.com/Townsvilledh/free-agent): Lille is a free, open-source autonomous AI agent for Android with persistent chats, tasks in a visible in-chat browser panel, encrypted backup to the user's own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day.
