@@ -94,10 +94,10 @@ function fixture({ existing = false, branch = false, blocked = false, closed = f
   const lookupEntry = id => id === "github-new-name-12345678" ? { id, source: { docsPath: "docs/coding.md", line: 12 } } : null;
   return { args: { api, number: 1, repository: "test/repo", prepare, botLogin, lookupEntry, catalogSha: "a".repeat(40) }, calls, comments, prRecord, files };
 }
-test("issue opens a PR ready for review, preserves human review, and repeated events do not recreate it", async () => {
+test("issue opens a PR ready for review, does not self-merge, and repeated events do not recreate it", async () => {
   const { args, calls, comments } = fixture();
   assert.equal(await processIssue(args), "created");
-  assert.match(comments[0].body, /ready for maintainer review/);
+  assert.match(comments[0].body, /ready for review/);
   assert.equal(await processIssue(args), "existing-pr");
   assert.equal(await processIssue(args), "existing-pr");
   const creates = calls.filter(call => call.path.endsWith("/pulls"));

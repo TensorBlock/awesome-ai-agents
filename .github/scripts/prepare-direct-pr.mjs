@@ -128,7 +128,7 @@ export async function publish(pr, event, result, client, botLogin, runUrl) {
         variables: { input },
       });
       if (!response.data?.createCommitOnBranch?.commit?.oid) throw new Error("Could not update the PR head. Check the prepared patch.");
-      return comment("Thanks! The directory files are ready. A maintainer will review the submission.");
+      return comment("Thanks! The directory files are ready for review.");
     }
   }
   return comment(`Thanks! [Download the directory patch](${runUrl}) for \`${pr.head.sha.slice(0, 10)}\`. ` +
@@ -152,8 +152,11 @@ async function main() {
       summary(feedback[status]);
       appendFileSync(GITHUB_OUTPUT, "status=" + status + "\n");
     };
+    const categories = read("data/categories.json");
+    const paths = git("diff", "--no-renames", "--name-only", "-z", pr.base.sha, pr.head.sha).split("\0");
+    if (!categories.some(category => paths.includes("docs/" + category.file))) return;
     let entry, result;
-    try { entry = directEntry(pr.base.sha, pr.head.sha, read("data/categories.json")); }
+    try { entry = directEntry(pr.base.sha, pr.head.sha, categories); }
     catch (error) {
       if (error.code || error.status) throw error;
       console.log(error.message);
@@ -168,7 +171,7 @@ async function main() {
     }
     if (result.existing) return notify("listed");
     writeFileSync(RUNNER_TEMP + "/agent.patch", result.patch);
-    summary(`Patch for \`${pr.head.sha}\`. If the bot cannot push, download the artifact, unzip and run \`git apply --index agent.patch\` on this exact PR head. Commit and push for human review.`);
+    summary(`Patch for \`${pr.head.sha}\`. If the bot cannot push, download the artifact, unzip and run \`git apply --index agent.patch\` on this exact PR head. Commit and push for review.`);
     appendFileSync(GITHUB_OUTPUT, "status=prepared\n");
     return;
   }

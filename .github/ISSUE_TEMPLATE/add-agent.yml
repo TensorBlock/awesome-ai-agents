@@ -5,7 +5,7 @@ labels: ["agent-submission"]
 body:
   - type: markdown
     attributes:
-      value: "Standalone skills, plugins, roles and starter templates are out of scope. The bot opens a PR ready for review; a maintainer reviews and merges it. If validation fails, edit this issue to retry. Once a PR exists, request corrections on that PR."
+      value: "Standalone skills, plugins, roles and starter templates are out of scope. The bot opens a PR ready for review; the review agent may merge, request changes or close it. If validation fails, edit this issue to retry. Once a PR exists, request corrections on that PR."
   - type: input
     id: repository
     attributes:
@@ -31,7 +31,7 @@ body:
     id: quickstart
     attributes:
       label: Official quickstart or usage documentation
-      description: One HTTP or HTTPS URL, without spaces or embedded credentials. A maintainer will verify it.
+      description: One HTTP or HTTPS URL, without spaces or embedded credentials. This link will be verified.
     validations:
       required: true
   - type: input

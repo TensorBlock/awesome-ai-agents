@@ -8,7 +8,7 @@ Use the [Add Agent form](https://github.com/TensorBlock/awesome-ai-agents/issues
 2. Choose one category and describe what the project does in one short English sentence.
 3. Link to the GitHub repository and official usage documentation. Include any required host and disclose your affiliation. Self-submissions are welcome.
 
-The bot checks for duplicates and opens a PR ready for review. If validation fails, edit the same issue to retry. Once a PR exists, request corrections on the PR. A maintainer reviews and merges submissions manually.
+The bot checks for duplicates and opens a PR ready for review. If validation fails, edit the same issue to retry. Once a PR exists, request corrections on the PR. The directory review agent can merge after verification and passing CI, request changes or close an invalid submission.
 
 ### Prefer a pull request?
 
@@ -18,7 +18,7 @@ Edit one category file under `docs/`. Add a single line:
 
 Include the official quickstart and your affiliation in the PR description. Start from current main and use the exact GitHub owner/repository name. Keep the description plain text (360 characters or fewer, no markup, links or mentions).
 
-For a single new listing, **Prepare Agent listing** generates the identity, metadata and directory files. On a fork, download the patch from the workflow run, unzip it on your PR branch, run `git apply --index agent.patch`, then commit and push. A maintainer can help. The directory check may report missing files until the patch lands. Please keep the original PR open for human review.
+For a single new listing, **Prepare Agent listing** generates the identity, metadata and directory files. On a fork, download the patch from the workflow run, unzip it on your PR branch, run `git apply --index agent.patch`, then commit and push. A maintainer can help. The directory check may report missing files until the patch lands. Please keep the original PR open for review.
 
 Do not guess install commands, supported hosts, credentials, model support, license permissions, benchmark performance, or maintainer identity. Prefer a direct official quickstart when setup has multiple steps.
 
@@ -41,7 +41,7 @@ A focused tutorial or research prototype can qualify when it delivers a usable A
 
 Standalone skills, plugins, subagent roles and starter templates are outside the directory's scope. A project that also ships these files can qualify based on its agent application, framework, platform or infrastructure.
 
-## Maintainer review
+## Directory review
 
 Scope a monorepo description to its actual Agent component and record `focusPath`. For binary distributions, verify official provenance, real release artifacts and usage instructions separately from source review. Network errors or an incomplete sample are evidence gaps, not proof of absent implementation.
 
@@ -57,13 +57,13 @@ Before accepting a new identity, update `data/id-map.json` with its numeric GitH
 
     npm run check
 
-The maintainer checks GitHub and README availability, relevance, implementation scope and host requirements.
+The reviewer checks GitHub and README availability, relevance, implementation scope and host requirements.
 
-For bot PRs, review the source issue, official documentation and any prior research decision. Optional metadata must not imply an inspection or runtime test that has not happened. CI runs when the App opens the PR. Merge only after human approval and passing checks. `Closes #N` closes the submission issue on merge; the bot then updates its status comment with the directory link after confirming inclusion. See [submission automation](docs/submission-automation.md) for setup and conflict handling.
+For bot PRs, review the source issue, official documentation and any prior research decision. Optional metadata must not imply an inspection or runtime test that has not happened. CI runs when the App opens the PR. Merge only after verifying the exact diff and passing checks. `Closes #N` closes the submission issue on merge; the bot then updates its status comment with the directory link after confirming inclusion. See [submission automation](docs/submission-automation.md) for setup and conflict handling.
 
 ### Correction reports
 
-Review metadata and problem reports manually. A maintainer checks the evidence, prepares or reviews a focused PR, preserves the stable ID and existing evidence, and runs `npm run check`. Use `Closes #N` only when the PR resolves the report; otherwise keep the issue open and state what remains. Unrelated missing optional fields do not block closing a resolved report. After merge, leave a short link to the corrected category entry. The submission bot does not automatically process or close these correction issues.
+Check the evidence in metadata and problem reports. For a correction PR, preserve the stable ID and existing evidence and run `npm run check`. Use `Closes #N` only when the PR resolves the report; otherwise keep the issue open and state what remains. Unrelated missing optional fields do not block closing a resolved report. After merge, leave a short link to the corrected category entry. The submission bot does not automatically process or close these correction issues.
 
 ## Field ownership
 
