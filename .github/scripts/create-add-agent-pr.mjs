@@ -204,9 +204,9 @@ export async function updateStatus(api, root, number, botLogin, marker, message,
   }
 }
 
-export async function api(method, path, body) {
+export async function api(method, path, body, token = process.env.GITHUB_TOKEN) {
   const response = await fetch(`https://api.github.com${path}`, { method,
-    headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+    headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
     ...(body ? { body: JSON.stringify(body) } : {}) });
   if (!response.ok) throw Object.assign(new Error(`GitHub API ${method} failed (${response.status})`), { status: response.status });
   return response.status === 204 ? null : response.json();

@@ -1,8 +1,7 @@
 name: daily-awesome-ai-agents-review
 harness: codex
 instructions: ./AGENTS.md
-secrets:
-  - AGENT_REVIEW_TOKEN
+platform_api: false
 egress:
   allow:
     - api.github.com

@@ -6,7 +6,9 @@ The bot uses the existing Markdown, identity map and catalog builder. It never i
 
 ## Directory reviewer
 
-The [Lagrange reviewer](../agents/daily-awesome-ai-agents-review/AGENTS.md) independently reviews open issues and PRs. It may merge verified directory changes, request a specific correction or explain and close invalid submissions. It does not merge code, workflow or policy changes. Configure `AGENT_REVIEW_TOKEN` only for this repository (Contents, Issues and Pull requests: write; Actions and Checks: read). Never copy the submission App private key to the reviewer.
+The [Lagrange reviewer](../agents/daily-awesome-ai-agents-review/AGENTS.md) decides whether to merge directory PRs, request a correction, close an invalid submission or skip. The **Review Agent directory** workflow sends a public submission snapshot to the reviewer, checks the returned decisions against it, then rechecks each item and merge CI before using the existing repository-scoped App. The reviewer receives no GitHub credentials.
+
+In the main-only `agent-submissions` environment set variable `LGR_REVIEW_AGENT_ID` to the deployed agent ID and secret `LGR_REVIEW_CALLER_KEY` to its caller key, never a project key. Run the workflow manually with dry run selected to log decisions without minting an App token. Only enable scheduled writes after a successful dry run.
 
 GitHub Actions handles contributor thanks on issue closure and PR closure or merge into main. Direct contributions get a comment on their own thread. For an App submission, both events share one comment on the source issue. The optional star request and Lagrange Cloud credit offer are independent of acceptance. The reviewer must not repeat them.
 
@@ -48,4 +50,4 @@ For bot-authored PRs, if the source issue was closed before the PR merged, `Clos
 
 Two additions may conflict in generated files or the identity map. On the existing PR branch, merge current main, retain both intended Markdown entries and identity records, resolve generated-file conflicts, then run `npm run check` to regenerate README, catalog and profiles. Commit and push to that same branch; no replacement PR is needed. Preserve existing stable IDs and historical identity mappings. Recheck for duplicate numeric repository IDs before merging.
 
-Corrections after PR creation are incorporated by a maintainer. The bot deliberately does not force-push over human edits. Pause the Lagrange trigger to stop autonomous reviews. The two submission workflows handle their own feedback separately.
+Corrections after PR creation are incorporated by a maintainer. The bot deliberately does not force-push over human edits. Disable **Review Agent directory** to stop autonomous reviews. The two submission workflows handle their own feedback separately.
