@@ -30,8 +30,9 @@ jobs:
           private-key: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
           owner: TensorBlock
           repositories: awesome-ai-agents
-          permission-issues: write
-          permission-pull-requests: read
+          # Direct submissions receive the comment on the PR; App PRs use their source issue.
+          permission-issues: ${{ github.event.pull_request.user.type == 'User' && 'read' || 'write' }}
+          permission-pull-requests: ${{ github.event.pull_request.user.type == 'User' && 'write' || 'read' }}
       - run: node .github/scripts/close-feedback.mjs
         env:
           GITHUB_TOKEN: ${{ steps.app.outputs.token }}
