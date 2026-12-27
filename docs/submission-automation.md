@@ -8,7 +8,7 @@ The bot uses the existing Markdown, identity map and catalog builder. It never i
 
 The [Lagrange reviewer](../agents/daily-awesome-ai-agents-review/AGENTS.md) decides whether to merge directory PRs, request a correction, close an invalid submission or skip. The **Review Agent directory** workflow sends a public submission snapshot to the reviewer, checks the returned decisions against it, then rechecks each item and merge CI before using the existing repository-scoped App. The reviewer receives no GitHub credentials.
 
-In the main-only `agent-submissions` environment set variable `LGR_REVIEW_AGENT_ID` to the deployed agent ID and secret `LGR_REVIEW_CALLER_KEY` to its caller key, never a project key. Run the workflow manually with dry run selected to log decisions without minting an App token. Only enable scheduled writes after a successful dry run.
+In the main-only `agent-submissions` environment set variable `LGR_REVIEW_AGENT_ID` to the deployed agent ID and secret `LGR_REVIEW_CALLER_KEY` to its caller key, never a project key. Run the workflow manually with dry run selected to log decisions without minting an App token. After verification, set the same environment's `LGR_REVIEW_ENABLED` variable to `true` for daily writes at 08:00 America/Los_Angeles. Without it, scheduled reviews are read-only.
 
 GitHub Actions handles contributor thanks on issue closure and PR closure or merge into main. Direct contributions get a comment on their own thread. For an App submission, both events share one comment on the source issue. The optional star request and Lagrange Cloud credit offer are independent of acceptance. The reviewer must not repeat them.
 
