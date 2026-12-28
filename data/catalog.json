@@ -154702,6 +154702,24 @@
     }
   },
   {
+    "id": "github-apples090-agent-undo-timeline-93714abd",
+    "name": "apples090/agent-undo-timeline",
+    "description": "Agent Undo Timeline snapshots files before an AI coding agent runs and provides a timeline with one-click rollback to undo unwanted file changes.",
+    "category": "Guardrails & Safety",
+    "kind": "infrastructure",
+    "source": {
+      "docsPath": "docs/guardrails--safety.md",
+      "line": 131
+    },
+    "links": {
+      "primary": "https://github.com/apples090/agent-undo-timeline",
+      "repo": "https://github.com/apples090/agent-undo-timeline"
+    },
+    "repository": {
+      "databaseId": 1513200790
+    }
+  },
+  {
     "id": "github-5dive-ai-openagent-381fd659",
     "name": "5dive-ai/openagent",
     "description": "Open spec and CLI (MIT) for AI agent identity and agent-to-agent messaging. Runs with npx.",
