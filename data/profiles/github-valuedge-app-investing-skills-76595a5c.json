@@ -1,0 +1,18 @@
+{
+  "id": "github-valuedge-app-investing-skills-76595a5c",
+  "name": "valuedge-app/investing-skills",
+  "description": "Runs investing research workflows in Claude Code and Codex, connecting to the ValuEdge MCP server for stock valuation with transparent DCF and multiples assumptions, screening, dividends and portfolio analytics.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 71
+  },
+  "links": {
+    "primary": "https://github.com/valuedge-app/investing-skills",
+    "repo": "https://github.com/valuedge-app/investing-skills"
+  },
+  "repository": {
+    "databaseId": 1494691583
+  }
+}
