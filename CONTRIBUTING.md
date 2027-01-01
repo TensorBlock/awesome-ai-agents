@@ -8,7 +8,7 @@ Use the [Add Agent form](https://github.com/TensorBlock/awesome-ai-agents/issues
 2. Choose one category and describe what the project does in one short English sentence.
 3. Link to the GitHub repository and official usage documentation. Include any required host and disclose your affiliation. Self-submissions are welcome.
 
-The bot checks for duplicates and opens a PR ready for review. If validation fails, edit the same issue to retry. Once a PR exists, request corrections on the PR. The directory review agent can merge after verification and passing CI, request changes or close an invalid submission.
+The bot checks for duplicates and opens a PR ready for review. If validation fails, edit the same issue to retry. Once a PR exists, post corrections on that PR. The reviewer can fix verified wording, categories, renames and generated-file conflicts on the original branch, then merge after the new commit passes CI. If evidence is missing, it can ask for clarification or close an invalid submission.
 
 ### Prefer a pull request?
 
