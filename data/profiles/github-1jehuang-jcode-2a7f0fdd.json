@@ -1,7 +1,7 @@
 {
   "id": "github-1jehuang-jcode-2a7f0fdd",
   "name": "1jehuang/jcode",
-  "description": "Runs coding agents in parallel in the same repository and alerts them when another agent edits a file they’ve read.",
+  "description": "Runs coding agents in parallel in a shared repository and coordinates overlapping file edits through Swarm.",
   "category": "Coding & Software Development",
   "kind": "agent",
   "source": {

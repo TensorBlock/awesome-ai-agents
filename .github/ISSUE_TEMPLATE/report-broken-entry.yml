@@ -5,7 +5,7 @@ labels: ["entry-report"]
 body:
   - type: markdown
     attributes:
-      value: "Anyone can report a problem. A maintainer reviews the report and prepares or reviews a correction PR; this form does not create a PR automatically. For usage, host or license details, use [Improve Agent metadata](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=improve-metadata.yml)."
+      value: "Anyone can report a problem. The review agent checks the report. This form does not create a PR automatically. For usage, host or license details, use [Improve Agent metadata](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=improve-metadata.yml)."
   - type: input
     id: entry
     attributes:

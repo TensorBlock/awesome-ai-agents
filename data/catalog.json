@@ -4216,7 +4216,7 @@
   {
     "id": "github-1jehuang-jcode-2a7f0fdd",
     "name": "1jehuang/jcode",
-    "description": "Runs coding agents in parallel in the same repository and alerts them when another agent edits a file they’ve read.",
+    "description": "Runs coding agents in parallel in a shared repository and coordinates overlapping file edits through Swarm.",
     "category": "Coding & Software Development",
     "kind": "agent",
     "source": {
@@ -5175,6 +5175,24 @@
       "pushedAt": "2026-09-05T08:10:51Z",
       "sampledAt": "2026-12-09T22:49:04.800816+00:00",
       "release": null
+    }
+  },
+  {
+    "id": "github-apples090-done-or-not-13ceb91e",
+    "name": "apples090/done-or-not",
+    "description": "Records Git diff statistics, changed-file hashes, and optional test results in a receipt file for AI coding work.",
+    "category": "Code Review & Testing Agents",
+    "kind": "agent",
+    "source": {
+      "docsPath": "docs/code-review--testing.md",
+      "line": 22
+    },
+    "links": {
+      "primary": "https://github.com/apples090/done-or-not",
+      "repo": "https://github.com/apples090/done-or-not"
+    },
+    "repository": {
+      "databaseId": 1513201807
     }
   },
   {
@@ -13015,6 +13033,24 @@
       "detectedSpdx": "MIT",
       "reviewStatus": "not-manually-reviewed",
       "reviewedLicense": "unknown"
+    }
+  },
+  {
+    "id": "github-townsvilledh-free-agent-cd2c039d",
+    "name": "Townsvilledh/free-agent",
+    "description": "Lille runs agent tasks on Android with persistent chats, an in-app browser panel and a companion wallet with spending controls.",
+    "category": "Desktop & Mobile Agents",
+    "kind": "agent",
+    "source": {
+      "docsPath": "docs/desktop--mobile-agents.md",
+      "line": 40
+    },
+    "links": {
+      "primary": "https://github.com/Townsvilledh/free-agent",
+      "repo": "https://github.com/Townsvilledh/free-agent"
+    },
+    "repository": {
+      "databaseId": 1469390501
     }
   },
   {
@@ -24716,6 +24752,24 @@
     }
   },
   {
+    "id": "github-acedatacloud-maestromcp-d276d937",
+    "name": "AceDataCloud/MaestroMCP",
+    "description": "Lets an agent turn a brief and reference assets into a narrated video draft, then recover or revise the job through the metered Maestro service.",
+    "category": "Content & Media",
+    "kind": "agent",
+    "source": {
+      "docsPath": "docs/content--media.md",
+      "line": 8
+    },
+    "links": {
+      "primary": "https://github.com/AceDataCloud/MaestroMCP",
+      "repo": "https://github.com/AceDataCloud/MaestroMCP"
+    },
+    "repository": {
+      "databaseId": 1298746798
+    }
+  },
+  {
     "id": "github-agent-field-reels-af-211d4f58",
     "name": "Agent-Field/reels-af",
     "description": "Automate viral reel/tik-tok videos via AI multi-agent system. ~$0.1/reel.",
@@ -24723,7 +24777,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 8
+      "line": 9
     },
     "links": {
       "primary": "https://github.com/Agent-Field/reels-af",
@@ -24783,7 +24837,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 9
+      "line": 10
     },
     "links": {
       "primary": "https://github.com/binbingwu/Multi-Agent-Game-Localizer",
@@ -24843,7 +24897,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 10
+      "line": 11
     },
     "links": {
       "primary": "https://github.com/gupta-v/ai-video-analyzer",
@@ -24903,7 +24957,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 11
+      "line": 12
     },
     "links": {
       "primary": "https://github.com/GVCLab/CutClaw",
@@ -24963,7 +25017,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 12
+      "line": 13
     },
     "links": {
       "primary": "https://github.com/krapcys1-maker/nia-substack-agent",
@@ -25022,7 +25076,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 13
+      "line": 14
     },
     "links": {
       "primary": "https://github.com/Pan-Chera/Multi-Agent-CAD",
@@ -25088,7 +25142,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 14
+      "line": 15
     },
     "links": {
       "primary": "https://github.com/VILA-Lab/FigMirror",
@@ -25154,7 +25208,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 15
+      "line": 16
     },
     "links": {
       "primary": "https://github.com/waooAI/waoowaoo",
@@ -25224,7 +25278,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 16
+      "line": 17
     },
     "links": {
       "primary": "https://github.com/WayneJin0918/Omni-Rewriter",
@@ -25283,7 +25337,7 @@
     "kind": "agent",
     "source": {
       "docsPath": "docs/content--media.md",
-      "line": 17
+      "line": 18
     },
     "links": {
       "primary": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
@@ -113394,6 +113448,24 @@
     }
   },
   {
+    "id": "github-mvplab-ai-boxfork-35dd97ca",
+    "name": "mvplab-ai/boxfork",
+    "description": "Runs agent code in gVisor-isolated Linux sandboxes on a machine you own: one Go binary serves a CLI, Python and TypeScript SDKs, an HTTP API and an MCP server, with file snapshot, fork and reset, sandboxes with the network off, and sandboxes with a whole NVIDIA GPU.",
+    "category": "Sandboxes & Execution",
+    "kind": "infrastructure",
+    "source": {
+      "docsPath": "docs/sandboxes--execution.md",
+      "line": 108
+    },
+    "links": {
+      "primary": "https://github.com/mvplab-ai/boxfork",
+      "repo": "https://github.com/mvplab-ai/boxfork"
+    },
+    "repository": {
+      "databaseId": 1484834367
+    }
+  },
+  {
     "id": "github-aas-ee-open-websearch-7daace09",
     "name": "Aas-ee/open-webSearch",
     "description": "Provides web search and page retrieval for agents through a CLI, local daemon or MCP server.",
@@ -154681,6 +154753,42 @@
       "detectedSpdx": "NOASSERTION",
       "reviewStatus": "not-manually-reviewed",
       "reviewedLicense": "unknown"
+    }
+  },
+  {
+    "id": "github-apples090-agent-undo-timeline-93714abd",
+    "name": "apples090/agent-undo-timeline",
+    "description": "Snapshot timeline for AI agent file edits; copies a rollback command for the user to run in the terminal.",
+    "category": "Guardrails & Safety",
+    "kind": "infrastructure",
+    "source": {
+      "docsPath": "docs/guardrails--safety.md",
+      "line": 131
+    },
+    "links": {
+      "primary": "https://github.com/apples090/agent-undo-timeline",
+      "repo": "https://github.com/apples090/agent-undo-timeline"
+    },
+    "repository": {
+      "databaseId": 1513200790
+    }
+  },
+  {
+    "id": "github-openkeep-opentiara-667fd59b",
+    "name": "OpenAgenticFlow/tiara",
+    "description": "Pauses coding and browser agents at sensitive steps so a person can approve the action or take over from a phone.",
+    "category": "Guardrails & Safety",
+    "kind": "infrastructure",
+    "source": {
+      "docsPath": "docs/guardrails--safety.md",
+      "line": 132
+    },
+    "links": {
+      "primary": "https://github.com/OpenAgenticFlow/tiara",
+      "repo": "https://github.com/OpenAgenticFlow/tiara"
+    },
+    "repository": {
+      "databaseId": 1501488399
     }
   },
   {

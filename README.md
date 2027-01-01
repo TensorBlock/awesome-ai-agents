@@ -3,7 +3,7 @@
 # Awesome AI Agents ![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
 <!-- coverage:start -->
-**2,438 GitHub projects** across **32 categories**
+**2,444 GitHub projects** across **32 categories**
 <!-- coverage:end -->
 
 Find AI agents for coding, research and automation, or explore the frameworks and tools to build your own.
@@ -41,21 +41,21 @@ Each project appears in one primary category. Standalone MCP servers have a [sep
 
 <!-- categories:start -->
 <details>
-<summary><strong>Agent applications</strong> · 779 projects</summary>
+<summary><strong>Agent applications</strong> · 782 projects</summary>
 
 | Category | Projects |
 | --- | ---: |
 | [Coding & Software Development](docs/coding--software-development.md) | 65 |
-| [Code Review & Testing Agents](docs/code-review--testing.md) | 15 |
+| [Code Review & Testing Agents](docs/code-review--testing.md) | 16 |
 | [DevOps & SRE](docs/devops--sre.md) | 47 |
 | [Security Agents](docs/security-agents.md) | 10 |
 | [Browser & Web Agents](docs/browser--web-agents.md) | 32 |
-| [Desktop & Mobile Agents](docs/desktop--mobile-agents.md) | 33 |
+| [Desktop & Mobile Agents](docs/desktop--mobile-agents.md) | 34 |
 | [Research & Deep Research](docs/research--deep-research.md) | 45 |
 | [Data Analysis & Analytics](docs/data-analysis--analytics.md) | 29 |
 | [Science & ML Research](docs/science--ml-research.md) | 44 |
 | [Finance & Trading](docs/finance--trading.md) | 64 |
-| [Content & Media](docs/content--media.md) | 11 |
+| [Content & Media](docs/content--media.md) | 12 |
 | [Marketing & Sales](docs/marketing--sales.md) | 32 |
 | [Customer Support](docs/customer-support.md) | 45 |
 | [Personal Assistants](docs/personal-assistants.md) | 24 |
@@ -82,16 +82,16 @@ Each project appears in one primary category. Standalone MCP servers have a [sep
 </details>
 
 <details>
-<summary><strong>Agent infrastructure</strong> · 969 projects</summary>
+<summary><strong>Agent infrastructure</strong> · 972 projects</summary>
 
 | Category | Projects |
 | --- | ---: |
 | [Memory & Context](docs/memory--context.md) | 176 |
-| [Sandboxes & Execution](docs/sandboxes--execution.md) | 101 |
+| [Sandboxes & Execution](docs/sandboxes--execution.md) | 102 |
 | [Agent Tools & Integrations](docs/tools--integrations.md) | 185 |
 | [Evaluation & Benchmarks](docs/evaluation--benchmarks.md) | 259 |
 | [Observability](docs/observability.md) | 84 |
-| [Guardrails & Safety](docs/guardrails--safety.md) | 124 |
+| [Guardrails & Safety](docs/guardrails--safety.md) | 126 |
 | [Protocols & Interoperability](docs/protocols--interoperability.md) | 40 |
 
 </details>
@@ -101,9 +101,9 @@ Each project appears in one primary category. Standalone MCP servers have a [sep
 
 [Open the Add Agent form](https://github.com/TensorBlock/awesome-ai-agents/issues/new?template=add-agent.yml) with a GitHub repository, a short description and an official usage link. Self-submissions are welcome. **No pull request required.**
 
-The bot checks for duplicates and prepares a draft PR. A maintainer reviews the project and decides whether to merge. Once accepted, the bot links to your listing in the original issue.
+The bot checks for duplicates and opens a PR ready for review. The directory review agent can merge eligible projects after CI passes, ask for changes or close invalid submissions. Once accepted, the bot links to your listing in the original issue.
 
-Prefer a PR? Edit one category file under `docs/`. CI may flag a missing ID until a maintainer registers it and rebuilds the catalog. See [contribution guidelines](CONTRIBUTING.md).
+Prefer a PR? Edit one category file under `docs/`. The bot prepares the ID and generated files, with a patch for fork PRs. See [contribution guidelines](CONTRIBUTING.md).
 
 ### Improve a listing
 

@@ -27,12 +27,7 @@ export function parseSubmission(body, categories) {
   const values = sections.map((section, index) => normalized.slice(
     section.index + section[0].length, sections[index + 1]?.index ?? normalized.length).trim());
   const [repository, description, categoryName, quickstart, host, relationship, checks] = values;
-  if (!description || description === "_No response_" || description.length > 360 || /[\x00-\x1f\x7f]/.test(description)) {
-    throw new Error("Use one plain-text description line of at most 360 characters.");
-  }
-  if (/[<>\[\]`@\\]|:\/\/|www\./i.test(description)) {
-    throw new Error("Keep the description plain text without links, mentions, HTML or code markup. Put documentation links in the quickstart field.");
-  }
+  validateDescription(description);
   const category = categories.find(item => item.name === categoryName);
   if (!category) throw new Error("Choose a category from the Add Agent form.");
   let docs;
@@ -52,6 +47,15 @@ export function parseSubmission(body, categories) {
   }
   return { url: repositoryUrl(repository), description, category,
     quickstart: docs.href.replace(/[<>`]/g, character => encodeURIComponent(character)), host: requiredHost };
+}
+
+export function validateDescription(description) {
+  if (!description.trim() || description === "_No response_" || description.length > 360 || /[\x00-\x1f\x7f]/.test(description)) {
+    throw new Error("Use one plain-text description line of at most 360 characters.");
+  }
+  if (/[<>\[\]`@\\]|:\/\/|www\./i.test(description)) {
+    throw new Error("Keep the description plain text without links, mentions, HTML or code markup.");
+  }
 }
 
 export function planEntry(submission, repo, ids, catalog) {
@@ -80,20 +84,7 @@ export async function processIssue({ api, number, repository, prepare, botLogin,
   const issue = await api("GET", `${root}/issues/${number}`);
   if (issue.pull_request || !issue.title.startsWith("Add Agent:")) return "skipped";
   const branch = `agents/add-issue-${number}`;
-  const comment = async message => {
-    // Only replace this bot's own status comment, not a contributor's marker.
-    let page = 1;
-    while (true) {
-      const comments = await api("GET", `${root}/issues/${number}/comments?per_page=100&page=${page++}`);
-      const previous = comments.find(item => item.user?.login === botLogin && item.body.startsWith(marker));
-      if (previous) {
-        if (previous.body !== `${marker}\n${message}`) await api("PATCH", `${root}/issues/comments/${previous.id}`, { body: `${marker}\n${message}` });
-        return;
-      }
-      if (comments.length < 100) break;
-    }
-    await api("POST", `${root}/issues/${number}/comments`, { body: `${marker}\n${message}` });
-  };
+  const comment = message => updateStatus(api, root, number, botLogin, marker, message);
   const prs = await api("GET", `${root}/pulls?state=all&head=${repository.split("/")[0]}:${branch}&per_page=100`);
   const existingPr = prs.find(pr => pr.head?.ref === branch && pr.head?.repo?.full_name === repository);
   // Closing an issue alone is not evidence of inclusion. Use the merged PR and trusted catalog, not the editable issue body.
@@ -126,7 +117,7 @@ export async function processIssue({ api, number, repository, prepare, botLogin,
     return "needs-input";
   }
   if (prepared.existing) {
-    await comment(prepared.existing === "listed" ? `This GitHub repository is already listed. [Improve metadata](https://github.com/${repository}/issues/new?template=improve-metadata.yml) for usage, host or license details; [report an entry problem](https://github.com/${repository}/issues/new?template=report-broken-entry.yml) for links, duplicates, categories or descriptions. Maintainers review both.` :
+    await comment(prepared.existing === "listed" ? `This GitHub repository is already listed. [Improve metadata](https://github.com/${repository}/issues/new?template=improve-metadata.yml) for usage, host or license details; [report an entry problem](https://github.com/${repository}/issues/new?template=report-broken-entry.yml) for links, duplicates, categories or descriptions. Both are reviewed.` :
       "This repository has a historical identity. A maintainer must review it before restoring an entry; no new ID was created.");
     return prepared.existing;
   }
@@ -149,23 +140,23 @@ export async function processIssue({ api, number, repository, prepare, botLogin,
   await api("POST", `${root}/git/refs`, { ref: `refs/heads/${branch}`, sha: commit.sha });
   let pr;
   try {
-    pr = await api("POST", `${root}/pulls`, { title: `Add ${prepared.fullName}`, head: branch, base: "main", draft: true,
-      body: `Closes #${number}\n\nPrepared from the Add Agent form. Human review is required.\n\n` +
+    pr = await api("POST", `${root}/pulls`, { title: `Add ${prepared.fullName}`, head: branch, base: "main", draft: false,
+      body: `Closes #${number}\n\nPrepared from the Add Agent form.\n\n` +
         `Contributor-provided context (not yet verified):\n` +
         `- Usage documentation: <${prepared.quickstart}>\n` +
         `- Required host: ${prepared.host ? "`" + prepared.host + "`" : "Not supplied"}\n\n` +
         `- Verify scope, implementation, official usage documentation and category.\n` +
         `- Check duplicate/previous identities${prepared.fork ? " and compare this fork with its upstream" : ""}.\n` +
         `- Review the source issue for affiliation. Verify the usage link and host; record supported metadata in a sidecar when confirmed.\n` +
-        `- Review the diff, mark ready and merge only after approval and passing PR checks.\n\n` +
+        `- Review the diff and merge only after verification and passing PR checks.\n\n` +
         (prepared.previousReview ? "Historical research contains a prior decision for this repository; review data/research/dispositions.json before accepting.\n\n" : "") +
         `No runtime testing or metadata review is asserted by this automation.` });
   } catch (error) {
     if (![403, 422].includes(error.status)) throw error;
-    await comment(`The branch is validated, but GitHub could not create the draft PR. A maintainer can inspect https://github.com/${repository}/compare/main...${branch} and check the GitHub App installation and repository permissions.`);
+    await comment(`The branch is validated, but GitHub could not create the PR. A maintainer can inspect https://github.com/${repository}/compare/main...${branch} and check the GitHub App installation and repository permissions.`);
     throw error;
   }
-  await comment(`Draft PR: ${pr.html_url}. A maintainer will review it before merging. For corrections, comment on the PR; editing this issue does not overwrite it. Thanks for contributing.`);
+  await comment(`Thanks! ${pr.html_url} is ready for review. Please post corrections on the PR.`);
   return "created";
 }
 
@@ -200,16 +191,30 @@ export async function prepareFiles(body, client) {
     files: paths.map(path => ({ path, content: readFileSync(path, "utf8") })) };
 }
 
+export async function updateStatus(api, root, number, botLogin, marker, message, replace = true) {
+  const body = `${marker}\n${message}`;
+  for (let page = 1; ; page++) {
+    const comments = await api("GET", `${root}/issues/${number}/comments?per_page=100&page=${page}`);
+    const previous = comments.find(item => item.user?.login === botLogin && item.body.startsWith(marker));
+    if (previous) {
+      if (replace && previous.body !== body) await api("PATCH", `${root}/issues/comments/${previous.id}`, { body });
+      return;
+    }
+    if (comments.length < 100) return api("POST", `${root}/issues/${number}/comments`, { body });
+  }
+}
+
+export async function api(method, path, body, token = process.env.GITHUB_TOKEN) {
+  const response = await fetch(`https://api.github.com${path}`, { method,
+    headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
+    ...(body ? { body: JSON.stringify(body) } : {}) });
+  if (!response.ok) throw Object.assign(new Error(`GitHub API ${method} failed (${response.status})`), { status: response.status });
+  return response.status === 204 ? null : response.json();
+}
+
 async function main() {
   const repository = process.env.GITHUB_REPOSITORY;
   if (repository !== "TensorBlock/awesome-ai-agents") throw new Error("Unexpected target repository.");
-  const api = async (method, path, body) => {
-    const response = await fetch(`https://api.github.com${path}`, { method,
-      headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json", "Content-Type": "application/json" },
-      ...(body ? { body: JSON.stringify(body) } : {}) });
-    if (!response.ok) throw Object.assign(new Error(`GitHub API ${method} failed (${response.status})`), { status: response.status });
-    return response.status === 204 ? null : response.json();
-  };
   console.log("Submission result:", await processIssue({ api, number: process.env.ISSUE_NUMBER, repository,
     prepare: prepareFiles, botLogin: process.env.BOT_LOGIN,
     catalogSha: execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(),

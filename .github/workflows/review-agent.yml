@@ -1,0 +1,57 @@
+name: Review Agent directory
+on:
+  schedule:
+    - cron: '0 8 * * *'
+      timezone: America/Los_Angeles
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Report decisions without writing to GitHub
+        type: boolean
+        default: true
+permissions:
+  contents: read
+  issues: read
+  pull-requests: read
+  actions: read
+concurrency:
+  group: review-agent-directory
+  cancel-in-progress: false
+jobs:
+  review:
+    if: github.repository == 'TensorBlock/awesome-ai-agents' && github.ref == 'refs/heads/main'
+    environment: agent-submissions
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+      - name: Collect review decisions
+        run: node .github/scripts/review-agent.mjs review
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LGR_REVIEW_AGENT_ID: ${{ vars.LGR_REVIEW_AGENT_ID }}
+          LGR_REVIEW_CALLER_KEY: ${{ secrets.LGR_REVIEW_CALLER_KEY }}
+      - name: Mint a short-lived token for this repository only
+        if: (github.event_name == 'schedule' && vars.LGR_REVIEW_ENABLED == 'true') || (github.event_name == 'workflow_dispatch' && !inputs.dry_run)
+        id: app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        with:
+          client-id: ${{ vars.AUTOMATION_APP_CLIENT_ID }}
+          private-key: ${{ secrets.AUTOMATION_APP_PRIVATE_KEY }}
+          owner: TensorBlock
+          repositories: awesome-ai-agents
+          permission-contents: write
+          permission-issues: write
+          permission-pull-requests: write
+      - name: Recheck revisions and apply decisions
+        if: steps.app.outcome == 'success'
+        run: node .github/scripts/review-agent.mjs apply
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          APP_TOKEN: ${{ steps.app.outputs.token }}
+          BOT_LOGIN: ${{ steps.app.outputs.app-slug }}[bot]

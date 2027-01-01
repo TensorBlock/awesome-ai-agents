@@ -105,3 +105,4 @@ Repository metadata and documentation presence were checked during collection. L
 - [visible/sandbox](https://github.com/visible/sandbox): one api for agent sandboxes.
 - [vstorm-co/pydantic-ai-backend](https://github.com/vstorm-co/pydantic-ai-backend): Agent environments for Pydantic AI: manage sandboxes, browser use and computer use with isolated workspaces, persistent state and lifecycle controls.
 - [e2b-dev/code-interpreter](https://github.com/e2b-dev/code-interpreter): SDKs and isolated execution runtimes for running agent-generated Python and JavaScript code.
+- [mvplab-ai/boxfork](https://github.com/mvplab-ai/boxfork): Runs agent code in gVisor-isolated Linux sandboxes on a machine you own: one Go binary serves a CLI, Python and TypeScript SDKs, an HTTP API and an MCP server, with file snapshot, fork and reset, sandboxes with the network off, and sandboxes with a whole NVIDIA GPU.
