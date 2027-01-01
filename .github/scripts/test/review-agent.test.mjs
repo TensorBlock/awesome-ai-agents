@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { apply, decisions, directoryFiles, mergeCorrection } from "../review-agent.mjs";
+import { apply, decisions, directoryFiles, mergeCorrection, snapshot } from "../review-agent.mjs";
 import { correction, submission } from "../fix-listing.mjs";
 import { idFromUrl } from "../../../packages/catalog-builder/src/buildCatalog.mjs";
 
@@ -8,6 +8,50 @@ const sha = "a".repeat(40);
 const pr = { number: 12, updated_at: "2026-12-20T00:00:00Z", sha, ci: true };
 const item = { ...pr, state: "open", mergeable: true, head: { sha }, base: { ref: "main" } };
 const merge = { ...pr, action: "merge", reason: "Verified." };
+
+test("review legacy [Submission] issues without including unrelated or locked issues", async () => {
+  const issues = ["[Submission] ReMynd", "[submission]: Another", "Add Agent: New", "Entry report: Missing",
+    "Metadata: Docs", "Question about [Submission]", "[Submission] Locked"].map((title, i) =>
+    ({ title, number: i + 1, labels: [], locked: i === 6 }));
+  const items = await snapshot(async () => issues);
+  assert.deepEqual(items.map(i => i.number), [1, 2, 3, 4, 5]);
+  assert.ok(items.every(i => i.sha === null && !i.can_fix));
+});
+
+test("linked PR closure tolerates only unchanged issue content and App thanks", async t => {
+  const bot = "test-app[bot]";
+  const before = process.env.BOT_LOGIN;
+  process.env.BOT_LOGIN = bot;
+  t.after(() => {
+    if (before === undefined) delete process.env.BOT_LOGIN;
+    else process.env.BOT_LOGIN = before;
+  });
+  const close = { ...pr, number: 28, action: "close", reason: "Out of scope." };
+  const source = { ...close, number: 27, sha: null };
+  const pull = { ...item, number: 28, user: { login: bot }, head: { sha, ref: "agents/add-issue-27",
+    repo: { full_name: "TensorBlock/awesome-ai-agents" } } };
+  const thanks = { id: 1, user: { login: bot }, body: "<!-- awesome-ai-agents:contributor-thanks -->" };
+  const author = { id: 2, user: { login: "author" }, body: "Details" };
+  async function run(changes = {}, comments = [author], linked = true) {
+    const pending = new Map([[27, { updated_at: pr.updated_at }]]);
+    const issue = { number: 27, state: "open", title: "Add Agent: Test", body: "Original", labels: [], updated_at: pr.updated_at };
+    let discussion = [author];
+    const read = async (_, path) => path.includes("/pulls/") ? pull : path.includes("/comments") ? discussion : issue;
+    const write = async (method, path, body) => method === "GET" ? [] : body;
+    if (linked) assert.equal(await apply(close, write, read, pending), "closed");
+    Object.assign(issue, { updated_at: "later" }, changes);
+    discussion = comments;
+    return apply(source, write, read, pending);
+  }
+  assert.equal(await run(), "closed");
+  assert.equal(await run({}, [author, thanks]), "closed");
+  assert.equal(await run({}, [author], false), "stale");
+  for (const changes of [{ locked: true }, { body: "Edited" }, { title: "Updated" }, { labels: [{ id: 3 }] }]) {
+    assert.equal(await run(changes), "stale");
+  }
+  assert.equal(await run({}, [{ ...author, body: "Correction" }]), "stale");
+  assert.equal(await run({}, [author, { ...thanks, user: author.user }]), "stale");
+});
 
 const fix = { ...merge, action: "fix", category: "guardrails--safety.md", repository_id: 17,
   description: "Copies a rollback command.", evidence: "https://github.com/example/new/blob/" + sha + "/undo.py" };
