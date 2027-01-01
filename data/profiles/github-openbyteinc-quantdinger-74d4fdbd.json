@@ -1,0 +1,18 @@
+{
+  "id": "github-openbyteinc-quantdinger-74d4fdbd",
+  "name": "OpenByteInc/QuantDinger",
+  "description": "AI agents examine company filings and test Python strategies against historical market data.",
+  "category": "Finance & Trading",
+  "kind": "agent",
+  "source": {
+    "docsPath": "docs/finance--trading.md",
+    "line": 71
+  },
+  "links": {
+    "primary": "https://github.com/OpenByteInc/QuantDinger",
+    "repo": "https://github.com/OpenByteInc/QuantDinger"
+  },
+  "repository": {
+    "databaseId": 1124295269
+  }
+}
