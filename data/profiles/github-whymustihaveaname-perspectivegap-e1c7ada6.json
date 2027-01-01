@@ -1,7 +1,7 @@
 {
   "id": "github-whymustihaveaname-perspectivegap-e1c7ada6",
   "name": "WhymustIhaveaname/PerspectiveGap",
-  "description": "PerspectiveGap is the first benchmark for multi-agent orchestration prompt writing and tests how LLMs distribute information to agent roles across 110 scenarios and 10 loop topologies.",
+  "description": "PerspectiveGap benchmarks how LLMs assign information to agent roles and write role-specific prompts for multi-agent systems across 110 scenarios.",
   "category": "Evaluation & Benchmarks",
   "kind": "infrastructure",
   "source": {
