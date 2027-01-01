@@ -263,3 +263,4 @@ Repository metadata and documentation presence were checked during collection. L
 - [zenml-io/kitaru](https://github.com/zenml-io/kitaru): Instill trust in your agent evals.
 - [zheng977/MutiAgent4Fraud](https://github.com/zheng977/MutiAgent4Fraud): ICLR 2026 "When AI Agents Collude Online: Financial Fraud Risks by Collaborative LLM Agents on Social Platforms".
 - [RLE-Bench/RLE-Bench](https://github.com/RLE-Bench/RLE-Bench): A coding-agent qualification benchmark for robotics-engineering tasks, with pinned task families and a runner that launches isolated agent policies under task-specific resource settings.
+- [WhymustIhaveaname/PerspectiveGap](https://github.com/WhymustIhaveaname/PerspectiveGap): PerspectiveGap is the first benchmark for multi-agent orchestration prompt writing and tests how LLMs distribute information to agent roles across 110 scenarios and 10 loop topologies.

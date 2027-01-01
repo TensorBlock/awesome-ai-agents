@@ -141553,6 +141553,24 @@
     }
   },
   {
+    "id": "github-whymustihaveaname-perspectivegap-e1c7ada6",
+    "name": "WhymustIhaveaname/PerspectiveGap",
+    "description": "PerspectiveGap is the first benchmark for multi-agent orchestration prompt writing and tests how LLMs distribute information to agent roles across 110 scenarios and 10 loop topologies.",
+    "category": "Evaluation & Benchmarks",
+    "kind": "infrastructure",
+    "source": {
+      "docsPath": "docs/evaluation--benchmarks.md",
+      "line": 266
+    },
+    "links": {
+      "primary": "https://github.com/WhymustIhaveaname/PerspectiveGap",
+      "repo": "https://github.com/WhymustIhaveaname/PerspectiveGap"
+    },
+    "repository": {
+      "databaseId": 1257669641
+    }
+  },
+  {
     "id": "github-23min-agent-lens-3a4b120f",
     "name": "23min/agent-lens",
     "description": "VS Code extension that makes your AI coding agents observable. Works with GitHub Copilot and Claude Code.",
