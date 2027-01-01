@@ -5160,6 +5160,24 @@
     }
   },
   {
+    "id": "github-apples090-done-or-not-13ceb91e",
+    "name": "apples090/done-or-not",
+    "description": "Records Git diff statistics, changed-file hashes, and optional test results in a receipt file for AI coding work.",
+    "category": "Code Review & Testing Agents",
+    "kind": "agent",
+    "source": {
+      "docsPath": "docs/code-review--testing.md",
+      "line": 22
+    },
+    "links": {
+      "primary": "https://github.com/apples090/done-or-not",
+      "repo": "https://github.com/apples090/done-or-not"
+    },
+    "repository": {
+      "databaseId": 1513201807
+    }
+  },
+  {
     "id": "github-3cornsoups-shannon-os-baf703c6",
     "name": "3CornSoups/Shannon-OS",
     "description": "Plans, runs and monitors server maintenance tasks over SSH from natural-language requests.",
@@ -13002,7 +13020,7 @@
   {
     "id": "github-townsvilledh-free-agent-cd2c039d",
     "name": "Townsvilledh/free-agent",
-    "description": "Lille is a free, open-source autonomous AI agent for Android with persistent chats, tasks in a visible in-chat browser panel, encrypted backup to the user's own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day.",
+    "description": "Lille runs agent tasks on Android with persistent chats, an in-app browser panel and a companion wallet with spending controls.",
     "category": "Desktop & Mobile Agents",
     "kind": "agent",
     "source": {
@@ -154717,6 +154735,24 @@
       "detectedSpdx": "NOASSERTION",
       "reviewStatus": "not-manually-reviewed",
       "reviewedLicense": "unknown"
+    }
+  },
+  {
+    "id": "github-apples090-agent-undo-timeline-93714abd",
+    "name": "apples090/agent-undo-timeline",
+    "description": "Snapshot timeline for AI agent file edits; copies a rollback command for the user to run in the terminal.",
+    "category": "Guardrails & Safety",
+    "kind": "infrastructure",
+    "source": {
+      "docsPath": "docs/guardrails--safety.md",
+      "line": 131
+    },
+    "links": {
+      "primary": "https://github.com/apples090/agent-undo-timeline",
+      "repo": "https://github.com/apples090/agent-undo-timeline"
+    },
+    "repository": {
+      "databaseId": 1513200790
     }
   },
   {

@@ -1,7 +1,7 @@
 {
   "id": "github-townsvilledh-free-agent-cd2c039d",
   "name": "Townsvilledh/free-agent",
-  "description": "Lille is a free, open-source autonomous AI agent for Android with persistent chats, tasks in a visible in-chat browser panel, encrypted backup to the user's own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day.",
+  "description": "Lille runs agent tasks on Android with persistent chats, an in-app browser panel and a companion wallet with spending controls.",
   "category": "Desktop & Mobile Agents",
   "kind": "agent",
   "source": {
