@@ -3,7 +3,7 @@
 # Awesome AI Agents ![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
 <!-- coverage:start -->
-**2,440 GitHub projects** across **32 categories**
+**2,441 GitHub projects** across **32 categories**
 <!-- coverage:end -->
 
 Find AI agents for coding, research and automation, or explore the frameworks and tools to build your own.
@@ -41,12 +41,12 @@ Each project appears in one primary category. Standalone MCP servers have a [sep
 
 <!-- categories:start -->
 <details>
-<summary><strong>Agent applications</strong> · 779 projects</summary>
+<summary><strong>Agent applications</strong> · 780 projects</summary>
 
 | Category | Projects |
 | --- | ---: |
 | [Coding & Software Development](docs/coding--software-development.md) | 64 |
-| [Code Review & Testing Agents](docs/code-review--testing.md) | 15 |
+| [Code Review & Testing Agents](docs/code-review--testing.md) | 16 |
 | [DevOps & SRE](docs/devops--sre.md) | 47 |
 | [Security Agents](docs/security-agents.md) | 10 |
 | [Browser & Web Agents](docs/browser--web-agents.md) | 32 |

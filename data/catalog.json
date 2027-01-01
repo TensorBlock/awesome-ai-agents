@@ -5160,6 +5160,24 @@
     }
   },
   {
+    "id": "github-apples090-done-or-not-13ceb91e",
+    "name": "apples090/done-or-not",
+    "description": "Records Git diff statistics, changed-file hashes, and optional test results in a receipt file for AI coding work.",
+    "category": "Code Review & Testing Agents",
+    "kind": "agent",
+    "source": {
+      "docsPath": "docs/code-review--testing.md",
+      "line": 22
+    },
+    "links": {
+      "primary": "https://github.com/apples090/done-or-not",
+      "repo": "https://github.com/apples090/done-or-not"
+    },
+    "repository": {
+      "databaseId": 1513201807
+    }
+  },
+  {
     "id": "github-3cornsoups-shannon-os-baf703c6",
     "name": "3CornSoups/Shannon-OS",
     "description": "Plans, runs and monitors server maintenance tasks over SSH from natural-language requests.",
