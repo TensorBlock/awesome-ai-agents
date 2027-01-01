@@ -19,4 +19,4 @@ Repository metadata and documentation presence were checked during collection. L
 - [spencermarx/open-code-review](https://github.com/spencermarx/open-code-review): AI-powered multi-agent code review. Simulates a customizable team of Engineers performing code review with built-in discourse.
 - [wshm-dev/wshm](https://github.com/wshm-dev/wshm): AI-powered repository agent for GitHub, GitLab, Gitea, Azure DevOps. Issue triage, PR analysis, merge queue, notifications, dashboard, backup. Self-hosted, multi-provider.
 - [ZJunCher/mr-agent](https://github.com/ZJunCher/mr-agent): An open-source multi-agent platform for GitLab MR code review, governance, and CI self-healing.
-- [apples090/done-or-not](https://github.com/apples090/done-or-not): DoneOrNot verifies AI coding agent work by generating a receipt with the git diff, test results, file hashes, secret scanning and a pass or fail verdict.
+- [apples090/done-or-not](https://github.com/apples090/done-or-not): Records Git diff statistics, changed-file hashes, and optional test results in a receipt file for AI coding work.
