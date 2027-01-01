@@ -154702,6 +154702,24 @@
     }
   },
   {
+    "id": "github-apples090-agent-undo-timeline-93714abd",
+    "name": "apples090/agent-undo-timeline",
+    "description": "Snapshot timeline for AI agent file edits; copies a rollback command for the user to run in the terminal.",
+    "category": "Guardrails & Safety",
+    "kind": "infrastructure",
+    "source": {
+      "docsPath": "docs/guardrails--safety.md",
+      "line": 131
+    },
+    "links": {
+      "primary": "https://github.com/apples090/agent-undo-timeline",
+      "repo": "https://github.com/apples090/agent-undo-timeline"
+    },
+    "repository": {
+      "databaseId": 1513200790
+    }
+  },
+  {
     "id": "github-5dive-ai-openagent-381fd659",
     "name": "5dive-ai/openagent",
     "description": "Open spec and CLI (MIT) for AI agent identity and agent-to-agent messaging. Runs with npx.",
