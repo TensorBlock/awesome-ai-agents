@@ -1,7 +1,7 @@
 {
   "id": "github-apples090-agent-undo-timeline-93714abd",
   "name": "apples090/agent-undo-timeline",
-  "description": "Agent Undo Timeline snapshots files before an AI coding agent runs and provides a timeline with one-click rollback to undo unwanted file changes.",
+  "description": "Snapshot timeline for AI agent file edits; copies a rollback command for the user to run in the terminal.",
   "category": "Guardrails & Safety",
   "kind": "infrastructure",
   "source": {
