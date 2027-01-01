@@ -3,7 +3,7 @@
 # Awesome AI Agents ![Awesome](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)
 
 <!-- coverage:start -->
-**2,444 GitHub projects** across **32 categories**
+**2,445 GitHub projects** across **32 categories**
 <!-- coverage:end -->
 
 Find AI agents for coding, research and automation, or explore the frameworks and tools to build your own.
@@ -41,7 +41,7 @@ Each project appears in one primary category. Standalone MCP servers have a [sep
 
 <!-- categories:start -->
 <details>
-<summary><strong>Agent applications</strong> · 782 projects</summary>
+<summary><strong>Agent applications</strong> · 783 projects</summary>
 
 | Category | Projects |
 | --- | ---: |
@@ -54,7 +54,7 @@ Each project appears in one primary category. Standalone MCP servers have a [sep
 | [Research & Deep Research](docs/research--deep-research.md) | 45 |
 | [Data Analysis & Analytics](docs/data-analysis--analytics.md) | 29 |
 | [Science & ML Research](docs/science--ml-research.md) | 44 |
-| [Finance & Trading](docs/finance--trading.md) | 64 |
+| [Finance & Trading](docs/finance--trading.md) | 65 |
 | [Content & Media](docs/content--media.md) | 12 |
 | [Marketing & Sales](docs/marketing--sales.md) | 32 |
 | [Customer Support](docs/customer-support.md) | 45 |
