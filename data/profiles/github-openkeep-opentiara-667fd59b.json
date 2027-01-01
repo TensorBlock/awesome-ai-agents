@@ -1,0 +1,18 @@
+{
+  "id": "github-openkeep-opentiara-667fd59b",
+  "name": "OpenAgenticFlow/tiara",
+  "description": "Pauses coding and browser agents at sensitive steps so a person can approve the action or take over from a phone.",
+  "category": "Guardrails & Safety",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/guardrails--safety.md",
+    "line": 132
+  },
+  "links": {
+    "primary": "https://github.com/OpenAgenticFlow/tiara",
+    "repo": "https://github.com/OpenAgenticFlow/tiara"
+  },
+  "repository": {
+    "databaseId": 1501488399
+  }
+}

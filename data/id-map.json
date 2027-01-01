@@ -31172,5 +31172,14 @@
     "aliases": [
       "townsvilledh/free-agent"
     ]
+  },
+  {
+    "id": "github-openkeep-opentiara-667fd59b",
+    "repositoryId": 1501488399,
+    "url": "https://github.com/OpenAgenticFlow/tiara",
+    "aliases": [
+      "openagenticflow/tiara",
+      "openkeep/opentiara"
+    ]
   }
 ]

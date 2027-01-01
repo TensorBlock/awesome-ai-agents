@@ -129,3 +129,4 @@ Repository metadata and documentation presence were checked during collection. L
 - [zamorofthat/elida](https://github.com/zamorofthat/elida): Session-aware reverse proxy for AI agents: OWASP LLM Top 10 security policies for SOC and SRE teams.
 - [Infisical/infisical](https://github.com/Infisical/infisical): Infisical Agent Vault brokers Agent-initiated API and MCP requests through a credential proxy, providing access-bundle-scoped services, time-bound sessions, host policy and encrypted session logs so Agents do not receive provider credentials directly.
 - [apples090/agent-undo-timeline](https://github.com/apples090/agent-undo-timeline): Snapshot timeline for AI agent file edits; copies a rollback command for the user to run in the terminal.
+- [OpenAgenticFlow/tiara](https://github.com/OpenAgenticFlow/tiara): Pauses coding and browser agents at sensitive steps so a person can approve the action or take over from a phone.
