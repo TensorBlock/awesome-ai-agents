@@ -5160,6 +5160,24 @@
     }
   },
   {
+    "id": "github-apples090-done-or-not-13ceb91e",
+    "name": "apples090/done-or-not",
+    "description": "Records Git diff statistics, changed-file hashes, and optional test results in a receipt file for AI coding work.",
+    "category": "Code Review & Testing Agents",
+    "kind": "agent",
+    "source": {
+      "docsPath": "docs/code-review--testing.md",
+      "line": 22
+    },
+    "links": {
+      "primary": "https://github.com/apples090/done-or-not",
+      "repo": "https://github.com/apples090/done-or-not"
+    },
+    "repository": {
+      "databaseId": 1513201807
+    }
+  },
+  {
     "id": "github-3cornsoups-shannon-os-baf703c6",
     "name": "3CornSoups/Shannon-OS",
     "description": "Plans, runs and monitors server maintenance tasks over SSH from natural-language requests.",
@@ -12997,6 +13015,24 @@
       "detectedSpdx": "MIT",
       "reviewStatus": "not-manually-reviewed",
       "reviewedLicense": "unknown"
+    }
+  },
+  {
+    "id": "github-townsvilledh-free-agent-cd2c039d",
+    "name": "Townsvilledh/free-agent",
+    "description": "Lille runs agent tasks on Android with persistent chats, an in-app browser panel and a companion wallet with spending controls.",
+    "category": "Desktop & Mobile Agents",
+    "kind": "agent",
+    "source": {
+      "docsPath": "docs/desktop--mobile-agents.md",
+      "line": 40
+    },
+    "links": {
+      "primary": "https://github.com/Townsvilledh/free-agent",
+      "repo": "https://github.com/Townsvilledh/free-agent"
+    },
+    "repository": {
+      "databaseId": 1469390501
     }
   },
   {
@@ -113394,6 +113430,24 @@
     }
   },
   {
+    "id": "github-mvplab-ai-boxfork-35dd97ca",
+    "name": "mvplab-ai/boxfork",
+    "description": "Runs agent code in gVisor-isolated Linux sandboxes on a machine you own: one Go binary serves a CLI, Python and TypeScript SDKs, an HTTP API and an MCP server, with file snapshot, fork and reset, sandboxes with the network off, and sandboxes with a whole NVIDIA GPU.",
+    "category": "Sandboxes & Execution",
+    "kind": "infrastructure",
+    "source": {
+      "docsPath": "docs/sandboxes--execution.md",
+      "line": 108
+    },
+    "links": {
+      "primary": "https://github.com/mvplab-ai/boxfork",
+      "repo": "https://github.com/mvplab-ai/boxfork"
+    },
+    "repository": {
+      "databaseId": 1484834367
+    }
+  },
+  {
     "id": "github-aas-ee-open-websearch-7daace09",
     "name": "Aas-ee/open-webSearch",
     "description": "Provides web search and page retrieval for agents through a CLI, local daemon or MCP server.",
@@ -154684,9 +154738,9 @@
     }
   },
   {
-    "id": "github-openkeep-opentiara-667fd59b",
-    "name": "openkeep/opentiara",
-    "description": "Local-first human sidecar for coding and browser agents that pauses at 2FA, passkeys, Turnstile and irreversible actions so the user can approve them from a phone without exposing secrets to the model.",
+    "id": "github-apples090-agent-undo-timeline-93714abd",
+    "name": "apples090/agent-undo-timeline",
+    "description": "Snapshot timeline for AI agent file edits; copies a rollback command for the user to run in the terminal.",
     "category": "Guardrails & Safety",
     "kind": "infrastructure",
     "source": {
@@ -154694,8 +154748,26 @@
       "line": 131
     },
     "links": {
-      "primary": "https://github.com/openkeep/opentiara",
-      "repo": "https://github.com/openkeep/opentiara"
+      "primary": "https://github.com/apples090/agent-undo-timeline",
+      "repo": "https://github.com/apples090/agent-undo-timeline"
+    },
+    "repository": {
+      "databaseId": 1513200790
+    }
+  },
+  {
+    "id": "github-openkeep-opentiara-667fd59b",
+    "name": "OpenAgenticFlow/tiara",
+    "description": "Pauses coding and browser agents at sensitive steps so a person can approve the action or take over from a phone.",
+    "category": "Guardrails & Safety",
+    "kind": "infrastructure",
+    "source": {
+      "docsPath": "docs/guardrails--safety.md",
+      "line": 132
+    },
+    "links": {
+      "primary": "https://github.com/OpenAgenticFlow/tiara",
+      "repo": "https://github.com/OpenAgenticFlow/tiara"
     },
     "repository": {
       "databaseId": 1501488399

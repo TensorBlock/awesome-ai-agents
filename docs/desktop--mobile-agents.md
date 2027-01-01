@@ -37,3 +37,4 @@ Repository metadata and documentation presence were checked during collection. L
 - [X-PLUG/MobileAgent](https://github.com/X-PLUG/MobileAgent): Mobile-Agent: The Powerful GUI Agent Family.
 - [xlang-ai/OpenCUA](https://github.com/xlang-ai/OpenCUA): NeurIPS 2025 Spotlight OpenCUA: Open Foundations for Computer-Use Agents.
 - [jeffrey-zang/opus](https://github.com/jeffrey-zang/opus): On-device computer use agent that runs fully in the background 🪄.
+- [Townsvilledh/free-agent](https://github.com/Townsvilledh/free-agent): Lille runs agent tasks on Android with persistent chats, an in-app browser panel and a companion wallet with spending controls.
