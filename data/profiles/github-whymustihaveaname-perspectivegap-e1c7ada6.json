@@ -1,0 +1,18 @@
+{
+  "id": "github-whymustihaveaname-perspectivegap-e1c7ada6",
+  "name": "WhymustIhaveaname/PerspectiveGap",
+  "description": "PerspectiveGap benchmarks how LLMs assign information to agent roles and write role-specific prompts for multi-agent systems across 110 scenarios.",
+  "category": "Evaluation & Benchmarks",
+  "kind": "infrastructure",
+  "source": {
+    "docsPath": "docs/evaluation--benchmarks.md",
+    "line": 266
+  },
+  "links": {
+    "primary": "https://github.com/WhymustIhaveaname/PerspectiveGap",
+    "repo": "https://github.com/WhymustIhaveaname/PerspectiveGap"
+  },
+  "repository": {
+    "databaseId": 1257669641
+  }
+}
