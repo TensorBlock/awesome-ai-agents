@@ -4232,6 +4232,24 @@
     }
   },
   {
+    "id": "github-yanstd888-superblood-142c6c1a",
+    "name": "yanstd888/superblood",
+    "description": "Pre-alpha coding agent harness written in Blood with per-task scope limits, secret redaction, and logged fallback to a configured model after HTTP 429. Use only disposable workspaces and throwaway API keys.",
+    "category": "Coding & Software Development",
+    "kind": "agent",
+    "source": {
+      "docsPath": "docs/coding--software-development.md",
+      "line": 72
+    },
+    "links": {
+      "primary": "https://github.com/yanstd888/superblood",
+      "repo": "https://github.com/yanstd888/superblood"
+    },
+    "repository": {
+      "databaseId": 1521059703
+    }
+  },
+  {
     "id": "github-addyosmani-adverse-58097562",
     "name": "addyosmani/adverse",
     "description": "Command-line tool that runs multiple agents to challenge each other's code review findings.",

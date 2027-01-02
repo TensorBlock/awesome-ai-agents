@@ -69,3 +69,4 @@ Repository metadata and documentation presence were checked during collection. L
 - [carlosplanchon/spidercreator](https://github.com/carlosplanchon/spidercreator): Experimental agent that browses sites, plans and tests scraper candidates, and generates reusable Playwright spiders.
 - [nikivdev/code](https://github.com/nikivdev/code): Flow's developer CLI exposes a focused `f agents` interface that lists and runs Flow-aware and configured OpenCode/Gen coding agents, with project and task context plus reusable agent-instruction profiles.
 - [1jehuang/jcode](https://github.com/1jehuang/jcode): Runs coding agents in parallel in a shared repository and coordinates overlapping file edits through Swarm.
+- [yanstd888/superblood](https://github.com/yanstd888/superblood): Pre-alpha coding agent harness written in Blood with per-task scope limits, secret redaction, and logged fallback to a configured model after HTTP 429. Use only disposable workspaces and throwaway API keys.
