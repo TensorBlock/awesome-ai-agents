@@ -1,7 +1,7 @@
 {
   "id": "github-yanstd888-superblood-142c6c1a",
   "name": "yanstd888/superblood",
-  "description": "Pre-alpha coding agent harness in Blood with quota-aware routing, explained HTTP 429 fallback, per-task scope-lock, secret redaction, and Telegram supervision; not yet safe for real API keys.",
+  "description": "Pre-alpha coding agent harness written in Blood with per-task scope limits, secret redaction, and logged fallback to a configured model after HTTP 429. Use only disposable workspaces and throwaway API keys.",
   "category": "Coding & Software Development",
   "kind": "agent",
   "source": {
